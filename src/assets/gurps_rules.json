@@ -14783,7 +14783,25 @@
     "Link": "B376"
   },
   {
+    "Rule": "Successive Parries with a Fencing Weapon are at -2 not -4",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "376",
+    "Link": "B376"
+  },
+  {
     "Rule": "Active Defense Options",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "377",
+    "Link": "B377"
+  },
+  {
+    "Rule": "Cannot Retreat if Sitting, Knealing, or Stunned",
     "Category": [
       "Combat"
     ],
@@ -15748,6 +15766,15 @@
     "Link": "B397"
   },
   {
+    "Rule": "A rider who is stunned must make a Riding roll at -4 or fall off",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
     "Rule": "Aerial Attack and Defense",
     "Category": [
       "Combat"
@@ -15766,6 +15793,16 @@
     "Link": "B398"
   },
   {
+    "Rule": "An attack on a rider that misses by 1 hits the mount instead",
+    "Category": [
+      "Mounts",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
     "Rule": "Flying Combat",
     "Category": [
       "Combat"
@@ -15777,6 +15814,35 @@
   {
     "Rule": "Hit Location",
     "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
+    "Rule": "Injured Mount: Rider must roll Riding -Shock Penalty to Keep Mount from Spooking",
+    "Category": [
+      "Mounts",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
+    "Rule": "Knockback on a Mounted Rider may cause a fall",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
+    "Rule": "Multiple Riders on a Horse",
+    "Category": [
+      "Mounts",
       "Combat"
     ],
     "Book": "Basic",
@@ -27384,9 +27450,218 @@
     "Link": "DF10:8"
   },
   {
-    "Rule": "Adversity Casting Power-Up",
+    "Rule": "Racial Attribute Max Limits",
     "Category": [
-      "Magic",
+      "Attributes",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "5",
+    "Link": "DF11:5"
+  },
+  {
+    "Rule": "Cleaving Strike, General Power-Up",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "10",
+    "Link": "DF11:10"
+  },
+  {
+    "Rule": "Acrobatic Feints",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Brave, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Combat Perks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Combat Pole-Vaulting, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Dirty Fighting, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Dual Ready, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Finishing Move, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Flourish, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Follow-Through, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Pack Rat, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Quick-Sheathe, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Reach Mastery, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Sacrificial Parry, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "11",
+    "Link": "DF11:11"
+  },
+  {
+    "Rule": "Master at Disarms, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Mortal Foe, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Not Without My Weapon, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Perfect Recovery, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Run and Hit, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Shield-Wall Training, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Trademark Move, Combat Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "12",
+    "Link": "DF11:12"
+  },
+  {
+    "Rule": "Adversity Casting, Power-Up",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "13",
+    "Link": "DF11:13"
+  },
+  {
+    "Rule": "Slayer Training (Attack to Neck, to Skull, to Eye, to Vitals), Power-Up",
+    "Category": [
       "Traits"
     ],
     "Book": "Dungeon Fantasy 11",
@@ -27394,8 +27669,28 @@
     "Link": "DF11:13"
   },
   {
-    "Rule": "Familiar (as a Dungeon Fantasy Power-Up)",
+    "Rule": "Two-Weapon Fighting (Specialized Two-Weapon Fighting), Power-Up",
     "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "13",
+    "Link": "DF11:13"
+  },
+  {
+    "Rule": "Area Spell Mastery, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Familiar, Power-Up [31 to 43 pts]",
+    "Category": [
+      "Traits",
       "Creatures",
       "NPCs"
     ],
@@ -27404,7 +27699,7 @@
     "Link": "DF11:14"
   },
   {
-    "Rule": "Ghost Blaster",
+    "Rule": "Far-Casting, Magic Perk",
     "Category": [
       "Magic",
       "Traits"
@@ -27414,7 +27709,97 @@
     "Link": "DF11:14"
   },
   {
+    "Rule": "Ghost Blaster, Power-Up",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Huge Subjects, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Magic Spell Perks",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Melee Spell Mastery, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Missile Spell Mastery, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "14",
+    "Link": "DF11:14"
+  },
+  {
+    "Rule": "Magical Stability, Power-Up",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
+    "Rule": "Power Casting, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
     "Rule": "Protection from Evil/Good",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
+    "Rule": "Psychic Guidance, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
+    "Rule": "Rule of 17, Magic Perk",
     "Category": [
       "Magic",
       "Traits"
@@ -27434,6 +27819,26 @@
     "Link": "DF11:15"
   },
   {
+    "Rule": "Spell Hardiness, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
+    "Rule": "Spell Resistance, Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
     "Rule": "Spell-Archery",
     "Category": [
       "Magic",
@@ -27442,6 +27847,70 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "15",
     "Link": "DF11:15"
+  },
+  {
+    "Rule": "Spell-Archery, Power-Up",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "15",
+    "Link": "DF11:15"
+  },
+  {
+    "Rule": "Adventurers' Bond, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "16",
+    "Link": "DF11:16"
+  },
+  {
+    "Rule": "Claim to Hospitality, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "16",
+    "Link": "DF11:16"
+  },
+  {
+    "Rule": "Hero, Power-Up",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "16",
+    "Link": "DF11:16"
+  },
+  {
+    "Rule": "Team Player, Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "16",
+    "Link": "DF11:16"
+  },
+  {
+    "Rule": "Artifact Lore, Artificer Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "17",
+    "Link": "DF11:17"
+  },
+  {
+    "Rule": "Artificer Perks (Doodad, Potion Implant, Spot Weakness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "17",
+    "Link": "DF11:17"
   },
   {
     "Rule": "Artificer Power-Ups",
@@ -27453,6 +27922,24 @@
     "Link": "DF11:17"
   },
   {
+    "Rule": "Improvisation, Artificer Power-Up, [5 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "17",
+    "Link": "DF11:17"
+  },
+  {
+    "Rule": "Barbarian Perks (Focused Fury, Huge Weapons)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "18",
+    "Link": "DF11:18"
+  },
+  {
     "Rule": "Barbarian Power-Ups",
     "Category": [
       "Traits"
@@ -27460,6 +27947,24 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "18",
     "Link": "DF11:18"
+  },
+  {
+    "Rule": "Spellsmith, Artificer Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "18",
+    "Link": "DF11:18"
+  },
+  {
+    "Rule": "Barbarian Perk (Power Grappling)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
   },
   {
     "Rule": "Bard Power-Ups",
@@ -27471,6 +27976,96 @@
     "Link": "DF11:19"
   },
   {
+    "Rule": "Great Rage, Barbarian Power-Up, [20/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
+  },
+  {
+    "Rule": "Heroic Lifts, Barbarian Power-Up, [6/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
+  },
+  {
+    "Rule": "Mr. Smash, Barbarian Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
+  },
+  {
+    "Rule": "Ragnar's Breath, Barbarian Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
+  },
+  {
+    "Rule": "Seafarer, Barbarian Power-Up, [10/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "19",
+    "Link": "DF11:19"
+  },
+  {
+    "Rule": "Allure, Bard Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "20",
+    "Link": "DF11:20"
+  },
+  {
+    "Rule": "Artifact Lore, Bard Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "20",
+    "Link": "DF11:20"
+  },
+  {
+    "Rule": "Bard-Lore, Bard Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "20",
+    "Link": "DF11:20"
+  },
+  {
+    "Rule": "Craftiness, Bard Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "20",
+    "Link": "DF11:20"
+  },
+  {
+    "Rule": "Songs, Bard Power-Up, (Alarum, Dirge)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "20",
+    "Link": "DF11:20"
+  },
+  {
     "Rule": "Cleric Power-Ups",
     "Category": [
       "Traits"
@@ -27478,6 +28073,69 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "21",
     "Link": "DF11:21"
+  },
+  {
+    "Rule": "Songs, Bard Power-Up, (Paean, Siren Song, Triumph, Warning)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "21",
+    "Link": "DF11:21"
+  },
+  {
+    "Rule": "Street-Smart, Bard Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "21",
+    "Link": "DF11:21"
+  },
+  {
+    "Rule": "Cleric Perks (Focused Exorcist, Flagellant’s Blessing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "22",
+    "Link": "DF11:22"
+  },
+  {
+    "Rule": "Close to Heaven, Cleric Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "22",
+    "Link": "DF11:22"
+  },
+  {
+    "Rule": "Combat Medic, Cleric Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "22",
+    "Link": "DF11:22"
+  },
+  {
+    "Rule": "Dismissive Wave, Cleric Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "22",
+    "Link": "DF11:22"
+  },
+  {
+    "Rule": "Great Prayer, Cleric Power-Up, [30 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "22",
+    "Link": "DF11:22"
   },
   {
     "Rule": "New Realm Power-Up, Allows Clerics additional Spell Lists",
@@ -27498,6 +28156,42 @@
     "Link": "DF11:23"
   },
   {
+    "Rule": "Retribution, Cleric Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "23",
+    "Link": "DF11:23"
+  },
+  {
+    "Rule": "Shield of Faith, Cleric Power-Up, [30 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "23",
+    "Link": "DF11:23"
+  },
+  {
+    "Rule": "Close to Hell, Demonologist Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "24",
+    "Link": "DF11:24"
+  },
+  {
+    "Rule": "Demonologist Perks (Focused Exorcist, Life Force Burn, Magical Lawyer)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "24",
+    "Link": "DF11:24"
+  },
+  {
     "Rule": "Demonologist Power-Ups",
     "Category": [
       "Traits"
@@ -27514,6 +28208,42 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "24",
     "Link": "DF11:24"
+  },
+  {
+    "Rule": "Hellfire, Demonologist Power-Up, [30 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "24",
+    "Link": "DF11:24"
+  },
+  {
+    "Rule": "Close to the Earth, Druid Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "25",
+    "Link": "DF11:25"
+  },
+  {
+    "Rule": "Do Unto Others (Enemies May Get Power-Ups Too)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "25",
+    "Link": "DF11:25"
+  },
+  {
+    "Rule": "Druid Perks (Eye of the Storm, Friendly Undergrowth)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "25",
+    "Link": "DF11:25"
   },
   {
     "Rule": "Elementalist Power-Ups",
@@ -27534,6 +28264,96 @@
     "Link": "DF11:25"
   },
   {
+    "Rule": "New Realm, Druid Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "25",
+    "Link": "DF11:25"
+  },
+  {
+    "Rule": "Reincarnation, Druid Power-Up, [20/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "25",
+    "Link": "DF11:25"
+  },
+  {
+    "Rule": "Elementalist Perks (Filter, Kindle, Pebbles, Rinse)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "26",
+    "Link": "DF11:26"
+  },
+  {
+    "Rule": "Inextinguishable Power, Elementalist Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "26",
+    "Link": "DF11:26"
+  },
+  {
+    "Rule": "Power Reincarnate, Elementalist Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "26",
+    "Link": "DF11:26"
+  },
+  {
+    "Rule": "Storms, Elementalist Power-Up, [40/Storm]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "26",
+    "Link": "DF11:26"
+  },
+  {
+    "Rule": "Close to Hell, Evil Cleric Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Doom, Evil Cleric Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Evil Cleric Perk (Tainted Touch)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Evil Cleric Perks (Dark Karma, Flagellant's Blessing, Focused Exorcist, Life-Force Burn)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
     "Rule": "Evil Cleric Power-Ups",
     "Category": [
       "Traits"
@@ -27541,6 +28361,69 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "27",
     "Link": "DF11:27"
+  },
+  {
+    "Rule": "New Realm, Evil Cleric Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Storm of Air, Elementalist Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Storm of Earth, Elementalist Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Storm of Fire, Elementalist Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Storm of Water, Elementalist Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "27",
+    "Link": "DF11:27"
+  },
+  {
+    "Rule": "Artifact Lore, Innkeeper Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Close to Heaven, Holy Warrior Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
   },
   {
     "Rule": "Holy Warrior Power-Ups",
@@ -27561,6 +28444,78 @@
     "Link": "DF11:28"
   },
   {
+    "Rule": "Jack of All Trades, Innkeeper Power-Up, [10/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "New Realm, Holy Warrior Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Piecemeal Knowledge, Innkeeper Power-Up, [1/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Retribution, Holy Warrior Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Shield of Faith, Holy Warrior Power-Up, [30 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Street-Smart, Innkeeper Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "28",
+    "Link": "DF11:28"
+  },
+  {
+    "Rule": "Armor Mastery, Knight Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "29",
+    "Link": "DF11:29"
+  },
+  {
+    "Rule": "Hand of Death, Martial Artist Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "29",
+    "Link": "DF11:29"
+  },
+  {
     "Rule": "Knight Power-Ups",
     "Category": [
       "Traits"
@@ -27579,6 +28534,42 @@
     "Link": "DF11:29"
   },
   {
+    "Rule": "Shield Mastery, Knight Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "29",
+    "Link": "DF11:29"
+  },
+  {
+    "Rule": "Close to Hell, Necromancer Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "30",
+    "Link": "DF11:30"
+  },
+  {
+    "Rule": "Foul Limb, Necromancer Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "30",
+    "Link": "DF11:30"
+  },
+  {
+    "Rule": "Martial-Artist Perks (Armor Familiarity, Drunken Fighting, Iron Hands)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "30",
+    "Link": "DF11:30"
+  },
+  {
     "Rule": "Necromancer Power-Ups",
     "Category": [
       "Traits"
@@ -27586,6 +28577,42 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "30",
     "Link": "DF11:30"
+  },
+  {
+    "Rule": "Seven Secret Kicks, Martial Artist Power-Up, [7 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "30",
+    "Link": "DF11:30"
+  },
+  {
+    "Rule": "Uninterrupted Flurry, Martial Artist Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "30",
+    "Link": "DF11:30"
+  },
+  {
+    "Rule": "Ghoul Arm, Necromancer Foul Limb Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "31",
+    "Link": "DF11:31"
+  },
+  {
+    "Rule": "Necromancer Perks (Corpse Smart, Lesser Lichdom, Life-Force Burn)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "31",
+    "Link": "DF11:31"
   },
   {
     "Rule": "Scholar Power-Ups",
@@ -27597,6 +28624,96 @@
     "Link": "DF11:31"
   },
   {
+    "Rule": "Vampirize, Necromancer Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "31",
+    "Link": "DF11:31"
+  },
+  {
+    "Rule": "Wraith Arm, Necromancer Foul Limb Power-Up, [55 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "31",
+    "Link": "DF11:31"
+  },
+  {
+    "Rule": "Zombie Arm, Necromancer Foul Limb Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "31",
+    "Link": "DF11:31"
+  },
+  {
+    "Rule": "Applied Wisdom, Scholar Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Artifact Lore, Scholar Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Bow Fencer, Scout Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Craftiness, Scout Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Double-Shot, Scout Power-Up, [7 or 6 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Jack of All Trades, Scholar Power-Up, [10/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
+    "Rule": "Oracle (Scholarly), Scholar Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "32",
+    "Link": "DF11:32"
+  },
+  {
     "Rule": "Scout Power-Ups",
     "Category": [
       "Traits"
@@ -27606,6 +28723,51 @@
     "Link": "DF11:32"
   },
   {
+    "Rule": "Elder's Blessing, Shaman Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
+    "Rule": "New Realm, Shaman Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
+    "Rule": "Quick-Shot, Scout Power-Up, [5 or 3 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
+    "Rule": "Seafarer, Scout Power-Up, [10/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
+    "Rule": "Shaman Perks (Focused Exorcist, Karma Bank, Spirit Item)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
     "Rule": "Shaman Power-Ups",
     "Category": [
       "Traits"
@@ -27613,6 +28775,60 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "33",
     "Link": "DF11:33"
+  },
+  {
+    "Rule": "Strongbow, Scout Combat Perk, [1 pt]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "33",
+    "Link": "DF11:33"
+  },
+  {
+    "Rule": "Botte Segrete, Swashbuckler Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "34",
+    "Link": "DF11:34"
+  },
+  {
+    "Rule": "Chandelier Leap, Swashbuckler Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "34",
+    "Link": "DF11:34"
+  },
+  {
+    "Rule": "Coup de Jarnac, Swashbuckler Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "34",
+    "Link": "DF11:34"
+  },
+  {
+    "Rule": "Spirit-Talker, Shaman Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "34",
+    "Link": "DF11:34"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Armor Familiarity, Combat Haberdashery, Sheer Speed)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "34",
+    "Link": "DF11:34"
   },
   {
     "Rule": "Swashbuckler Power-Ups",
@@ -27633,6 +28849,42 @@
     "Link": "DF11:35"
   },
   {
+    "Rule": "Craftiness, Thief Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "35",
+    "Link": "DF11:35"
+  },
+  {
+    "Rule": "Nondetection, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "35",
+    "Link": "DF11:35"
+  },
+  {
+    "Rule": "Street-Smart, Thief Power-Up, [5/level]",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "35",
+    "Link": "DF11:35"
+  },
+  {
+    "Rule": "Sure Grasp, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "35",
+    "Link": "DF11:35"
+  },
+  {
     "Rule": "Thief Power-Ups",
     "Category": [
       "Traits"
@@ -27640,6 +28892,60 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "35",
     "Link": "DF11:35"
+  },
+  {
+    "Rule": "Close to Hell, Unholy Warrior Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
+  },
+  {
+    "Rule": "Doom, Unholy Warrior Power-Up, [40 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
+  },
+  {
+    "Rule": "Inextinguishable Power, Wizard Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
+  },
+  {
+    "Rule": "New Realm, Unholy Warrior Power-Up, [Variable]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
+  },
+  {
+    "Rule": "Trap Sense, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
+  },
+  {
+    "Rule": "Unholy Warrior Perks (Blood Harming, Blood Healing, Venomous Tongue)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "36",
+    "Link": "DF11:36"
   },
   {
     "Rule": "Unholy Warrior Power-Ups",
@@ -27658,6 +28964,421 @@
     "Book": "Dungeon Fantasy 11",
     "Page": "36",
     "Link": "DF11:36"
+  },
+  {
+    "Rule": "Magical Bolt, Wizard Power-Up, [5 to 45 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "37",
+    "Link": "DF11:37"
+  },
+  {
+    "Rule": "New Faces, New Power-Ups (Power-Ups for New Templates)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "37",
+    "Link": "DF11:37"
+  },
+  {
+    "Rule": "Power Reincarnate, Wizard Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "37",
+    "Link": "DF11:37"
+  },
+  {
+    "Rule": "Secret Teleportation Spell, Wizard Power-Up, [100 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "37",
+    "Link": "DF11:37"
+  },
+  {
+    "Rule": "Air-Infused Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "38",
+    "Link": "DF11:38"
+  },
+  {
+    "Rule": "Call of the Wind, Air-Infused Power-Up, [5, 15, or 25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "38",
+    "Link": "DF11:38"
+  },
+  {
+    "Rule": "Cat-Folk Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "38",
+    "Link": "DF11:38"
+  },
+  {
+    "Rule": "Celestial Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "38",
+    "Link": "DF11:38"
+  },
+  {
+    "Rule": "Racial Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "38",
+    "Link": "DF11:38"
+  },
+  {
+    "Rule": "Becoming the Dragon, Dragon-Blooded Power-Up, [20, 40, or 60 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Coleopteran Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Corpse-Eater Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Dark One Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Dragon-Blooded Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Embrace Inner Squid, Dark One Power-Up, [20, 35, or 50 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Faith Is My Shield, Celestial Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "One of Us, Corpse-Eater Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Peace Treaty, Celestial Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "39",
+    "Link": "DF11:39"
+  },
+  {
+    "Rule": "Call of the Soil, Earth-Infused Power-Up, [5, 15, or 25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "40",
+    "Link": "DF11:40"
+  },
+  {
+    "Rule": "Dwarf Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "40",
+    "Link": "DF11:40"
+  },
+  {
+    "Rule": "Earth-Infused Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "40",
+    "Link": "DF11:40"
+  },
+  {
+    "Rule": "Elder-Spawn Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "40",
+    "Link": "DF11:40"
+  },
+  {
+    "Rule": "Call of the Flame, Fire-Infused Power-Up, [5, 15, or 25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Elf Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Faerie Folk Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Fire-Infused Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Inner Light Table",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Inner Light, Faerie Folk Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "The Look, Elder-Spawn Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "41",
+    "Link": "DF11:41"
+  },
+  {
+    "Rule": "Forgiven, Infernal Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Gargoyle Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Gnome Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Goblin-Kin Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Halfling Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Infernal Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Lizard Man Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Minotaur Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Unholy as Hell, Infernal Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "42",
+    "Link": "DF11:42"
+  },
+  {
+    "Rule": "Call of the Deep, Water-Infused Power-Up, [5, 15, or 25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Day Sight, Troll Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Longhorn, Minotaur Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Ogre Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Trial by Fire, Troll Power-Up, [35 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Troll Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Water-Infused Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
+  },
+  {
+    "Rule": "Wildman Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 11",
+    "Page": "43",
+    "Link": "DF11:43"
   },
   {
     "Rule": "Ninja Training Power (Dungeon Fantasy)",
@@ -28501,6 +30222,15 @@
     "Book": "Dungeon Fantasy 13",
     "Page": "27",
     "Link": "DF13:27"
+  },
+  {
+    "Rule": "Assassin Loadout, Gear",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 13",
+    "Page": "28",
+    "Link": "DF13:28"
   },
   {
     "Rule": "Wizard Gear",
@@ -31226,6 +32956,24 @@
     "Book": "Dungeon Fantasy 17",
     "Page": "12",
     "Link": "DF17:12"
+  },
+  {
+    "Rule": "Mafia",
+    "Category": [
+      "Professions"
+    ],
+    "Book": "Dungeon Fantasy 17",
+    "Page": "16",
+    "Link": "DF17:16"
+  },
+  {
+    "Rule": "Thieves' Guild",
+    "Category": [
+      "Professions"
+    ],
+    "Book": "Dungeon Fantasy 17",
+    "Page": "17",
+    "Link": "DF17:17"
   },
   {
     "Rule": "Merchant House",
@@ -40696,7 +42444,34 @@
     "Link": "DFDB4"
   },
   {
+    "Rule": "Stacking Barbarian Templates and Lenses",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "4",
+    "Link": "DFDB4"
+  },
+  {
+    "Rule": "Building a Better Barbarian (ST Is Your Strength, Home on the Range)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "5",
+    "Link": "DFDB5"
+  },
+  {
     "Rule": "Rage Barbarian (Denizens)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "6",
+    "Link": "DFDB6"
+  },
+  {
+    "Rule": "Rage Barbarian Customization (Rage Caster, Shouter, Skinchanger)",
     "Category": [
       "Templates"
     ],
@@ -40712,6 +42487,26 @@
     "Book": "Dungeon Fantasy Denizens Barbarians",
     "Page": "7",
     "Link": "DFDB7"
+  },
+  {
+    "Rule": "Combat Customizations (Armored Barbarian, Flailsman, Grappler, Shieldrusher)",
+    "Category": [
+      "Templates",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "8",
+    "Link": "DFDB8"
+  },
+  {
+    "Rule": "Even Scarier Barbarians (Optional Weapon Master for All Barbarians)",
+    "Category": [
+      "Templates",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "8",
+    "Link": "DFDB8"
   },
   {
     "Rule": "Survivor Barbarian (Denizens)",
@@ -40731,6 +42526,15 @@
     "Book": "Dungeon Fantasy Denizens Barbarians",
     "Page": "9",
     "Link": "DFDB9"
+  },
+  {
+    "Rule": "Barbarians Everywhere! (Barbaric Knight, Barbaric Swordsman, Barbarian Lens)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "10",
+    "Link": "DFDB10"
   },
   {
     "Rule": "Refined Savage Barbarian",
@@ -40753,6 +42557,15 @@
     "Link": "DFDB10"
   },
   {
+    "Rule": "Barbarian Wildcard Skills (Barbarian!, Savage Warrior!, Sea Raider!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "11",
+    "Link": "DFDB11"
+  },
+  {
     "Rule": "Shirtless Savage Barbarian Lens",
     "Category": [
       "Templates",
@@ -40773,6 +42586,215 @@
     "Link": "DFDB11"
   },
   {
+    "Rule": "Barbarian-Artificer Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "12",
+    "Link": "DFDB12"
+  },
+  {
+    "Rule": "Barbarian-Assassin Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "12",
+    "Link": "DFDB12"
+  },
+  {
+    "Rule": "Barbarian-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "12",
+    "Link": "DFDB12"
+  },
+  {
+    "Rule": "Cross-Training Barbarian Lenses",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "12",
+    "Link": "DFDB12"
+  },
+  {
+    "Rule": "Starting With Cross-Training Lenses (Barbarians)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "12",
+    "Link": "DFDB12"
+  },
+  {
+    "Rule": "Barbarian-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "13",
+    "Link": "DFDB13"
+  },
+  {
+    "Rule": "Barbarian-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "13",
+    "Link": "DFDB13"
+  },
+  {
+    "Rule": "Barbarian-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "13",
+    "Link": "DFDB13"
+  },
+  {
+    "Rule": "Barbarian-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "13",
+    "Link": "DFDB13"
+  },
+  {
+    "Rule": "Barbarian-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Barbarian-Ninja Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Barbaric Options (New Modifiers and Combat Maneuver)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Committed Attack (Determined or Strong), Barbaric Option",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Doesn't Stack With Armor, Damage Resistance Limitation (-20%)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Enraged, Berserk Limitation (-50%)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "14",
+    "Link": "DFDB14"
+  },
+  {
+    "Rule": "Barbarian-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "15",
+    "Link": "DFDB15"
+  },
+  {
+    "Rule": "Barbarian-Shaman Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "15",
+    "Link": "DFDB15"
+  },
+  {
+    "Rule": "Barbarian-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "15",
+    "Link": "DFDB15"
+  },
+  {
+    "Rule": "Barbarian-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "15",
+    "Link": "DFDB15"
+  },
+  {
+    "Rule": "Barbarian-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "15",
+    "Link": "DFDB15"
+  },
+  {
+    "Rule": "Animal Friend, Barbarian Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "16",
+    "Link": "DFDB16"
+  },
+  {
     "Rule": "Barbaric Power-Ups (Denizens)",
     "Category": [
       "Traits"
@@ -40782,6 +42804,52 @@
     "Link": "DFDB16"
   },
   {
+    "Rule": "Outdoorsman, Barbarian Talent, [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "16",
+    "Link": "DFDB16"
+  },
+  {
+    "Rule": "Power-Up Limits (Barbarian DR and Talent Maximums)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "16",
+    "Link": "DFDB16"
+  },
+  {
+    "Rule": "Barbarian Perks (Battle Cry, Brave, Butchery, Crude Armourer, Focused Fury)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "17",
+    "Link": "DFDB17"
+  },
+  {
+    "Rule": "Barbarian Perks (Extra Option: Beefcake Protection or Walk It Off)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "17",
+    "Link": "DFDB17"
+  },
+  {
+    "Rule": "Barbarian Perks (Ferocious Beard: Thick Beard or Ridiculously Thick Beard)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "17",
+    "Link": "DFDB17"
+  },
+  {
     "Rule": "Barbaric Perks (Denizens)",
     "Category": [
       "Traits"
@@ -40789,6 +42857,162 @@
     "Book": "Dungeon Fantasy Denizens Barbarians",
     "Page": "17",
     "Link": "DFDB17"
+  },
+  {
+    "Rule": "Picking Power-Ups (General Power-Ups for Barbarians)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "17",
+    "Link": "DFDB17"
+  },
+  {
+    "Rule": "Barbarian Perks (Giant Weapons, Heroic Sacrifice, Huge Weapons, Is That All You've Got?)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "18",
+    "Link": "DFDB18"
+  },
+  {
+    "Rule": "Barbarian Perks (Momentary Strength, Mountain of Meat, Naval Training, Not Done Killing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "18",
+    "Link": "DFDB18"
+  },
+  {
+    "Rule": "Barbarian Perks (Power Grappling, Ramming Speed, Reach Mastery, Sure-Footed)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "18",
+    "Link": "DFDB18"
+  },
+  {
+    "Rule": "Allies for Barbarians (Animals, Henchmen, Ally Costs)",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "19",
+    "Link": "DFDB19"
+  },
+  {
+    "Rule": "Barbarian Perk (You're Next!)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "19",
+    "Link": "DFDB19"
+  },
+  {
+    "Rule": "Bear Hug, Barbarian Power-Up, [7 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "19",
+    "Link": "DFDB19"
+  },
+  {
+    "Rule": "Bone Breaker, Barbarian Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "19",
+    "Link": "DFDB19"
+  },
+  {
+    "Rule": "Emergency Casting, Barbarian Power-Up, [5/spell]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "19",
+    "Link": "DFDB19"
+  },
+  {
+    "Rule": "Epic Smash, Barbarian Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "20",
+    "Link": "DFDB20"
+  },
+  {
+    "Rule": "Great Rage, Barbarian Power-Up, [20/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "20",
+    "Link": "DFDB20"
+  },
+  {
+    "Rule": "Greater Cleaving Strike, Barbarian Power-Up, [20/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "20",
+    "Link": "DFDB20"
+  },
+  {
+    "Rule": "Heroic Lifts, Barbarian Power-Up, [6/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "21",
+    "Link": "DFDB21"
+  },
+  {
+    "Rule": "Heroic Reserves, Barbarian Power-Up, [3/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "21",
+    "Link": "DFDB21"
+  },
+  {
+    "Rule": "Mr. Smash, Barbarian Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "21",
+    "Link": "DFDB21"
+  },
+  {
+    "Rule": "Naked Rage, Barbarian Power-Up, [35 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "21",
+    "Link": "DFDB21"
+  },
+  {
+    "Rule": "Outdoorsman Is Too Expensive! (Alternative Talent Costs for Barbarians)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "21",
+    "Link": "DFDB21"
   },
   {
     "Rule": "Barbarian Rage Abilities",
@@ -40801,6 +43025,43 @@
   },
   {
     "Rule": "Rage Power PM Wrath",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "22",
+    "Link": "DFDB22"
+  },
+  {
+    "Rule": "Ragnar's Breath, Barbarian Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "22",
+    "Link": "DFDB22"
+  },
+  {
+    "Rule": "Seafarer, Barbarian Talent, [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "22",
+    "Link": "DFDB22"
+  },
+  {
+    "Rule": "Terrain Adaptation, Barbarian Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "22",
+    "Link": "DFDB22"
+  },
+  {
+    "Rule": "Weapon Master (Barbaric Weapons), Barbarian Power-Up, [40 pts]",
     "Category": [
       "Traits"
     ],
@@ -40829,8 +43090,77 @@
     "Link": "DFDB23"
   },
   {
+    "Rule": "Shout of Destruction, Barbarian Rage Ability, [25 or 49 pts]",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "23",
+    "Link": "DFDB23"
+  },
+  {
+    "Rule": "Shout of Fear, Barbarian Rage Ability, [38 pts]",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "23",
+    "Link": "DFDB23"
+  },
+  {
+    "Rule": "Shout of Force, Barbarian Rage Ability, [14 or 27 pts]",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "23",
+    "Link": "DFDB23"
+  },
+  {
     "Rule": "Barbarian Skinchanger",
     "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "24",
+    "Link": "DFDB24"
+  },
+  {
+    "Rule": "Mastering the Beast (Optional Skinchanger Cost Rule)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "24",
+    "Link": "DFDB24"
+  },
+  {
+    "Rule": "More Shouting! (Creating New Barbarian Shouts)",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "24",
+    "Link": "DFDB24"
+  },
+  {
+    "Rule": "Not Just Any Shout Will Do (Guidelines for New Barbarian Shouts)",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Barbarians",
+    "Page": "24",
+    "Link": "DFDB24"
+  },
+  {
+    "Rule": "Shout of Power, Barbarian Rage Ability, [64 pts]",
+    "Category": [
+      "Combat",
       "Traits"
     ],
     "Book": "Dungeon Fantasy Denizens Barbarians",
@@ -41276,6 +43606,15 @@
     "Link": "DFDB29"
   },
   {
+    "Rule": "Stacking Swashbuckler Templates and Lenses",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "4",
+    "Link": "DFDS4"
+  },
+  {
     "Rule": "Swashbuckler (PC Class Denizens)",
     "Category": [
       "Templates"
@@ -41283,6 +43622,16 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "4",
     "Link": "DFDS4"
+  },
+  {
+    "Rule": "Statting a Superior Swashbuckler",
+    "Category": [
+      "Templates",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "5",
+    "Link": "DFDS5"
   },
   {
     "Rule": "Aristocrat Swashbuckler (Denizens)",
@@ -41294,6 +43643,34 @@
     "Link": "DFDS6"
   },
   {
+    "Rule": "Higher Purpose (Blood Will Tell), Swashbuckler Advantage, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "7",
+    "Link": "DFDS7"
+  },
+  {
+    "Rule": "Seafarer, Swashbuckler Talent, [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "7",
+    "Link": "DFDS7"
+  },
+  {
+    "Rule": "Swashbuckler Advantages (Higher Purpose (Blood Will Tell), Seafarer)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "7",
+    "Link": "DFDS7"
+  },
+  {
     "Rule": "Buccaneer Swashbuckler (Denizens)",
     "Category": [
       "Templates"
@@ -41301,6 +43678,15 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "8",
     "Link": "DFDS8"
+  },
+  {
+    "Rule": "Combat Customizations (One or Two Weapons, Swing or Thrust, Fencing or Not)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "9",
+    "Link": "DFDS9"
   },
   {
     "Rule": "Duelist Swashbuckler (Denizens)",
@@ -41319,6 +43705,15 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "11",
     "Link": "DFDS11"
+  },
+  {
+    "Rule": "One for All, All for One (All-Swashbuckler Parties)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "12",
+    "Link": "DFDS12"
   },
   {
     "Rule": "Old n Bold Swashbuckler",
@@ -41341,6 +43736,42 @@
     "Link": "DFDS13"
   },
   {
+    "Rule": "Fast-Draw (Staff), Swashbuckler Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
+    "Rule": "Mental Strength, Swashbuckler Skill (Diestro Prerequisite)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
+    "Rule": "Parry Missile Weapons (Staff), Swashbuckler Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
+    "Rule": "Philosophy (Martial), Swashbuckler Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
     "Rule": "Portly Swashbuckler",
     "Category": [
       "Templates",
@@ -41361,6 +43792,51 @@
     "Link": "DFDS14"
   },
   {
+    "Rule": "Swashbuckler Skills",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
+    "Rule": "Thrown Weapon (Sword), Swashbuckler Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "14",
+    "Link": "DFDS14"
+  },
+  {
+    "Rule": "Little John's Blow, Staff-Swinging Power-Up (Coup de Jarnac with Staff)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "15",
+    "Link": "DFDS15"
+  },
+  {
+    "Rule": "Swashbuckler! Wildcard Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "15",
+    "Link": "DFDS15"
+  },
+  {
+    "Rule": "Wall of Wood, Staff-Swinging Power-Up (Wall of Steel with Staff)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "15",
+    "Link": "DFDS15"
+  },
+  {
     "Rule": "Worldly Swashbuckler Lens",
     "Category": [
       "Templates",
@@ -41369,6 +43845,267 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "15",
     "Link": "DFDS15"
+  },
+  {
+    "Rule": "Cross-Training Swashbuckler Lenses",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "16",
+    "Link": "DFDS16"
+  },
+  {
+    "Rule": "Starting with Cross-Training Lenses",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "16",
+    "Link": "DFDS16"
+  },
+  {
+    "Rule": "Swashbuckler-Artificer Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "16",
+    "Link": "DFDS16"
+  },
+  {
+    "Rule": "Swashbuckler-Assassin Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "16",
+    "Link": "DFDS16"
+  },
+  {
+    "Rule": "Swashbuckler-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "16",
+    "Link": "DFDS16"
+  },
+  {
+    "Rule": "Swashbuckler-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "17",
+    "Link": "DFDS17"
+  },
+  {
+    "Rule": "Swashbuckler-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "17",
+    "Link": "DFDS17"
+  },
+  {
+    "Rule": "Swashbuckler-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "17",
+    "Link": "DFDS17"
+  },
+  {
+    "Rule": "Swashbuckler-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "17",
+    "Link": "DFDS17"
+  },
+  {
+    "Rule": "All-Out Attack (Long), Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Better Two-Handed Parrying, Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Defensive Attack Maneuver, Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Defensive Feint, Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Dropping In (Rappelling with a Blade), Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Extreme Rapid Strike, Swashbuckler Move",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Holy Warrior of Messengers and Rogues Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Swashbuckler Moves",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "18",
+    "Link": "DFDS18"
+  },
+  {
+    "Rule": "Swashbuckler-Innkeeper Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "19",
+    "Link": "DFDS19"
+  },
+  {
+    "Rule": "Swashbuckler-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "19",
+    "Link": "DFDS19"
+  },
+  {
+    "Rule": "Swashbuckler-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "19",
+    "Link": "DFDS19"
+  },
+  {
+    "Rule": "Swashbuckler-Ninja Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "19",
+    "Link": "DFDS19"
+  },
+  {
+    "Rule": "Swashbuckler-Scholar Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "20",
+    "Link": "DFDS20"
+  },
+  {
+    "Rule": "Swashbuckler-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "20",
+    "Link": "DFDS20"
+  },
+  {
+    "Rule": "Swashbuckler-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "20",
+    "Link": "DFDS20"
+  },
+  {
+    "Rule": "Swashbuckler-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "20",
+    "Link": "DFDS20"
+  },
+  {
+    "Rule": "Alternative Power-Ups (Aristocrat, Buccaneer, Duelist, Rogue)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "21",
+    "Link": "DFDS21"
+  },
+  {
+    "Rule": "Swashbuckler Perk (A Sword Is A Sword)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "21",
+    "Link": "DFDS21"
   },
   {
     "Rule": "Swashbuckler Perks",
@@ -41389,6 +44126,89 @@
     "Link": "DFDS21"
   },
   {
+    "Rule": "Picking Power-Ups (General Power-Ups for Swashbucklers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "22",
+    "Link": "DFDS22"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Armor Familiarity, Blinding Strike, Caped Crusader, Clean Fighting)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "22",
+    "Link": "DFDS22"
+  },
+  {
+    "Rule": "Feints with Flair Perk (Stare-Down)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "23",
+    "Link": "DFDS23"
+  },
+  {
+    "Rule": "Feints with Flair Perks (Acrobatic Feints, Fancy Footwork, Jumpin' Jack Flash, Sexy Feints)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "23",
+    "Link": "DFDS23"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Combat Haberdashery, Dazzling Draw, Feints with Flair)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "23",
+    "Link": "DFDS23"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Flawless Fast-Draw, Like Lightning, Naval Training, Put It In HIS Eye)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "23",
+    "Link": "DFDS23"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Quick-Swap, Sharp-Dressed, Sheer Speed)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "23",
+    "Link": "DFDS23"
+  },
+  {
+    "Rule": "Allies for Swashbucklers (Animals and Henchmen)",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "24",
+    "Link": "DFDS24"
+  },
+  {
+    "Rule": "Lucky Mascot Meta-Trait (Animal Ally)",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "24",
+    "Link": "DFDS24"
+  },
+  {
     "Rule": "Swashbuckler Finesse",
     "Category": [
       "Traits"
@@ -41398,6 +44218,69 @@
     "Link": "DFDS24"
   },
   {
+    "Rule": "Swashbuckler Perk (Weapon Bond (Roguish))",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "24",
+    "Link": "DFDS24"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Superstylin', Third Hand, Unarmed Parry, Van Gogh My Van Dyke)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "24",
+    "Link": "DFDS24"
+  },
+  {
+    "Rule": "Acrobatic Evade, Swashbuckler Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "25",
+    "Link": "DFDS25"
+  },
+  {
+    "Rule": "Avenger, Swashbuckler Power-Up, [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "25",
+    "Link": "DFDS25"
+  },
+  {
+    "Rule": "Botte Segrete, Swashbuckler Power-Up, [20/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "25",
+    "Link": "DFDS25"
+  },
+  {
+    "Rule": "Chandelier Leap, Swashbuckler Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "25",
+    "Link": "DFDS25"
+  },
+  {
+    "Rule": "Coup de Jarnac, Swashbuckler Power-Up, [15/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "25",
+    "Link": "DFDS25"
+  },
+  {
     "Rule": "Swashbuckler Audacity",
     "Category": [
       "Traits"
@@ -41405,6 +44288,43 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "25",
     "Link": "DFDS25"
+  },
+  {
+    "Rule": "Diestro, Swashbuckler Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "26",
+    "Link": "DFDS26"
+  },
+  {
+    "Rule": "Dramatic Entrance, Swashbuckler Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "26",
+    "Link": "DFDS26"
+  },
+  {
+    "Rule": "Every One's a Critical, Swashbuckler Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "26",
+    "Link": "DFDS26"
+  },
+  {
+    "Rule": "Flying Lunge, Swashbuckler Power-Up, [5/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "26",
+    "Link": "DFDS26"
   },
   {
     "Rule": "Clockwork Prosthetic Hand (As Good as Original, Leaves Distinctive Features [-1], $7,000)",
@@ -41427,6 +44347,43 @@
     "Link": "DFDS27"
   },
   {
+    "Rule": "Dueling Scars (Buying Off One Eye, One Hand, or Missing Legs)",
+    "Category": [
+      "Traits",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "27",
+    "Link": "DFDS27"
+  },
+  {
+    "Rule": "Great Void, Swashbuckler Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "27",
+    "Link": "DFDS27"
+  },
+  {
+    "Rule": "Greater Weapon Bond, Swashbuckler Power-Up, [5/weapon]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "27",
+    "Link": "DFDS27"
+  },
+  {
+    "Rule": "Heroic Reserves, Swashbuckler Power-Up, [3/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "27",
+    "Link": "DFDS27"
+  },
+  {
     "Rule": "Replacement Parts (Magic Cures, Peg Leg, Eye-Patch, Hook, or Clockwork Prosthetics)",
     "Category": [
       "Gear",
@@ -41435,6 +44392,78 @@
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "27",
     "Link": "DFDS27"
+  },
+  {
+    "Rule": "Interdiction, Swashbuckler Power-Up, [5/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "28",
+    "Link": "DFDS28"
+  },
+  {
+    "Rule": "Relinquishment, Swashbuckler Power-Up, [5/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "28",
+    "Link": "DFDS28"
+  },
+  {
+    "Rule": "Springing Attack, Swashbuckler Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "28",
+    "Link": "DFDS28"
+  },
+  {
+    "Rule": "Two-Weapon Mastery, Swashbuckler Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "28",
+    "Link": "DFDS28"
+  },
+  {
+    "Rule": "Ultimate Slayer Training, Swashbuckler Power-Up, [6 to 12 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "28",
+    "Link": "DFDS28"
+  },
+  {
+    "Rule": "Mastering Your Weapons (Weapon Master Options for Swashbucklers, 20 to 40 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "29",
+    "Link": "DFDS29"
+  },
+  {
+    "Rule": "Wall of Steel, Swashbuckler Power-Up, [3/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "29",
+    "Link": "DFDS29"
+  },
+  {
+    "Rule": "Wizard-Hunter, Swashbuckler Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "29",
+    "Link": "DFDS29"
   },
   {
     "Rule": "Aristocratic Attire (Double Courtly Couture Benefits, $600+, 2 lbs.)",
@@ -41674,6 +44703,15 @@
     "Rule": "Longsword (Broadsword or Two-Handed Sword, sw+1 cut, thr+2 imp, $700, 4 lbs., ST 10)",
     "Category": [
       "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "32",
+    "Link": "DFDS32"
+  },
+  {
+    "Rule": "Old Blades, New Tricks (Tip Slash and Thrown Swords)",
+    "Category": [
+      "Combat"
     ],
     "Book": "Dungeon Fantasy Denizens Swashbucklers",
     "Page": "32",
@@ -41936,6 +44974,15 @@
     "Link": "DFDS34"
   },
   {
+    "Rule": "Ultimate Weapons (Upgrades for Swashbuckler Blades)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Denizens Swashbucklers",
+    "Page": "34",
+    "Link": "DFDS34"
+  },
+  {
     "Rule": "Whippy Blade Weapon Modifier (-1 to Enemy Block and Parry, +1 Tip Slash Damage, +3 CF)",
     "Category": [
       "Weapons"
@@ -41985,6 +45032,15 @@
     "Link": "DFDS35"
   },
   {
+    "Rule": "Stacking Thief Templates and Lenses",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "4",
+    "Link": "DFDT4"
+  },
+  {
     "Rule": "Thief (Denizens PC Class)",
     "Category": [
       "Templates"
@@ -42001,6 +45057,34 @@
     "Book": "Dungeon Fantasy Denizens Thieves",
     "Page": "5",
     "Link": "DFDT5"
+  },
+  {
+    "Rule": "Thinking Through a Thief (Combat, Social, and Infiltrator Thieves)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "5",
+    "Link": "DFDT5"
+  },
+  {
+    "Rule": "Crafty Thieves (Starting with Craftiness or Bushwhacker)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "6",
+    "Link": "DFDT6"
+  },
+  {
+    "Rule": "Backstabbing for Fun and Profit (Surprise Attacks, Value as a Limitation)",
+    "Category": [
+      "Combat",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "7",
+    "Link": "DFDT7"
   },
   {
     "Rule": "Burglar (Denizens PC Class)",
@@ -42030,6 +45114,34 @@
     "Link": "DFDT9"
   },
   {
+    "Rule": "Extended Planning With Skills (Mastermind)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "10",
+    "Link": "DFDT10"
+  },
+  {
+    "Rule": "Intelligence Analysis, Mastermind Skill Uses",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "10",
+    "Link": "DFDT10"
+  },
+  {
+    "Rule": "Tactics, Mastermind Pre-Combat Planning",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "10",
+    "Link": "DFDT10"
+  },
+  {
     "Rule": "Spell-Thief (Denizens PC Class), uses PM Chicanery",
     "Category": [
       "Templates"
@@ -42037,6 +45149,34 @@
     "Book": "Dungeon Fantasy Denizens Thieves",
     "Page": "11",
     "Link": "DFDT11"
+  },
+  {
+    "Rule": "Spell-Thief Expertise, [11/level]",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "11",
+    "Link": "DFDT11"
+  },
+  {
+    "Rule": "Spell-Thief Spells (DX-Based Spell List by Talent Level)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "11",
+    "Link": "DFDT11"
+  },
+  {
+    "Rule": "A Rogues' Gallery (All-Thief Parties)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "12",
+    "Link": "DFDT12"
   },
   {
     "Rule": "Brutish Thief",
@@ -42059,6 +45199,26 @@
     "Link": "DFDT12"
   },
   {
+    "Rule": "Cross-Training Thief Lenses",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "13",
+    "Link": "DFDT13"
+  },
+  {
+    "Rule": "Starting With Cross-Training Lenses (Thieves)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "13",
+    "Link": "DFDT13"
+  },
+  {
     "Rule": "Suave Thief Lens",
     "Category": [
       "Templates",
@@ -42067,6 +45227,274 @@
     "Book": "Dungeon Fantasy Denizens Thieves",
     "Page": "13",
     "Link": "DFDT13"
+  },
+  {
+    "Rule": "Thief! Wildcard Skill",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "13",
+    "Link": "DFDT13"
+  },
+  {
+    "Rule": "Thief-Artificer Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "13",
+    "Link": "DFDT13"
+  },
+  {
+    "Rule": "Inspired Trapping (Using Gizmos to Set Traps in Combat)",
+    "Category": [
+      "Traps",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "14",
+    "Link": "DFDT14"
+  },
+  {
+    "Rule": "Thief-Assassin Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "14",
+    "Link": "DFDT14"
+  },
+  {
+    "Rule": "Thief-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "14",
+    "Link": "DFDT14"
+  },
+  {
+    "Rule": "Thief-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "14",
+    "Link": "DFDT14"
+  },
+  {
+    "Rule": "Thief-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "14",
+    "Link": "DFDT14"
+  },
+  {
+    "Rule": "Thief-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "15",
+    "Link": "DFDT15"
+  },
+  {
+    "Rule": "Thief-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "15",
+    "Link": "DFDT15"
+  },
+  {
+    "Rule": "Thief-Innkeeper Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "15",
+    "Link": "DFDT15"
+  },
+  {
+    "Rule": "Thief-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "15",
+    "Link": "DFDT15"
+  },
+  {
+    "Rule": "Thief-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "15",
+    "Link": "DFDT15"
+  },
+  {
+    "Rule": "Goop in the Eyes, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Hidden Weapons, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Mighty Blows, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Multiple Acrobatic Dodges, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Parting Stab, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Ruses and Dirty Tricks, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Sentry Removal, Thief Trick",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Thief Tricks",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Thief-Ninja Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "16",
+    "Link": "DFDT16"
+  },
+  {
+    "Rule": "Combat Customization (Thief Weapon Choices)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "17",
+    "Link": "DFDT17"
+  },
+  {
+    "Rule": "Thief-Scholar Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "17",
+    "Link": "DFDT17"
+  },
+  {
+    "Rule": "Thief-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "17",
+    "Link": "DFDT17"
+  },
+  {
+    "Rule": "Thief-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "17",
+    "Link": "DFDT17"
+  },
+  {
+    "Rule": "Thief-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "17",
+    "Link": "DFDT17"
+  },
+  {
+    "Rule": "Alternative Power-Ups (Bandit, Burglar, Cutthroat, Mastermind, Spell-Thief)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "18",
+    "Link": "DFDT18"
+  },
+  {
+    "Rule": "Thief Perk (Agile)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "18",
+    "Link": "DFDT18"
   },
   {
     "Rule": "Thief Perks (Denizens)",
@@ -42087,6 +45515,215 @@
     "Link": "DFDT18"
   },
   {
+    "Rule": "Assassin Power-Ups (Thief Power-Ups Available to Assassins)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "19",
+    "Link": "DFDT19"
+  },
+  {
+    "Rule": "Thief Perks (Better Part of Valor, Defensive Blade, Distraction, Dungeon Freerunner)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "19",
+    "Link": "DFDT19"
+  },
+  {
+    "Rule": "Thief Perks (Kayo, Kick 'Em While They're Down, Light-Footed, Precise Strike)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "19",
+    "Link": "DFDT19"
+  },
+  {
+    "Rule": "Thief Perks (Quick Appraiser, Shhhh)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "19",
+    "Link": "DFDT19"
+  },
+  {
+    "Rule": "Picking Power-Ups (General Power-Ups for Thieves)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "20",
+    "Link": "DFDT20"
+  },
+  {
+    "Rule": "Thief Perks (Shrewd at (Skill), Smuggler's Purse, Striking Blade, Superior Agility)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "20",
+    "Link": "DFDT20"
+  },
+  {
+    "Rule": "Thief Perks (Supreme Sneakiness, Trapmeister, Unnerving Stare)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "20",
+    "Link": "DFDT20"
+  },
+  {
+    "Rule": "Acrobatic Attacker, Thief Power-Up, [14 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "21",
+    "Link": "DFDT21"
+  },
+  {
+    "Rule": "Acrobatic Step, Thief Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "21",
+    "Link": "DFDT21"
+  },
+  {
+    "Rule": "Combat Tumbler, Thief Power-Up, [6 pts, +3/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "21",
+    "Link": "DFDT21"
+  },
+  {
+    "Rule": "Crossbow Pistoleer, Thief Power-Up, [12 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "21",
+    "Link": "DFDT21"
+  },
+  {
+    "Rule": "Death-Dealing Throw, Thief Power-Up, [10/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "21",
+    "Link": "DFDT21"
+  },
+  {
+    "Rule": "Double-Throw, Thief Power-Up, [7 or 6 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "22",
+    "Link": "DFDT22"
+  },
+  {
+    "Rule": "Grand Acrobatic Guard, Thief Power-Up, [13 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "22",
+    "Link": "DFDT22"
+  },
+  {
+    "Rule": "Hail of Fire, Thief Power-Up, [10 or 7 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "22",
+    "Link": "DFDT22"
+  },
+  {
+    "Rule": "Heroic Thrower, Thief Power-Up, [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "22",
+    "Link": "DFDT22"
+  },
+  {
+    "Rule": "1,000 Ways to Kill, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "23",
+    "Link": "DFDT23"
+  },
+  {
+    "Rule": "A Little Help for My Friends, Thief Power-Up, [3/gizmo]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "23",
+    "Link": "DFDT23"
+  },
+  {
+    "Rule": "Ambusher, Thief Power-Up, [40 pts, +10/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "23",
+    "Link": "DFDT23"
+  },
+  {
+    "Rule": "Quicksilver Strike, Thief Power-Up, [12 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "23",
+    "Link": "DFDT23"
+  },
+  {
+    "Rule": "Superior Evaluate, Thief Power-Up, [25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "23",
+    "Link": "DFDT23"
+  },
+  {
+    "Rule": "Backstabber, Thief Power-Up, [10/15/20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "24",
+    "Link": "DFDT24"
+  },
+  {
+    "Rule": "Bushwhacker, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "24",
+    "Link": "DFDT24"
+  },
+  {
     "Rule": "Consumables Stash (Free Consumables Each Session, $100 to $200 per Level, 1 point/level)",
     "Category": [
       "Traits",
@@ -42097,6 +45734,280 @@
     "Link": "DFDT24"
   },
   {
+    "Rule": "Craftiness, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "24",
+    "Link": "DFDT24"
+  },
+  {
+    "Rule": "Daylight Robbery, Thief Power-Up, [8 pts, +3/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "25",
+    "Link": "DFDT25"
+  },
+  {
+    "Rule": "Devious Defense, Thief Power-Up, [30 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "25",
+    "Link": "DFDT25"
+  },
+  {
+    "Rule": "Dolorous Blow, Thief Power-Up, [31 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "25",
+    "Link": "DFDT25"
+  },
+  {
+    "Rule": "Finesse, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "25",
+    "Link": "DFDT25"
+  },
+  {
+    "Rule": "Flanking Mastery, Thief Power-Up, [7 or 14 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "25",
+    "Link": "DFDT25"
+  },
+  {
+    "Rule": "Garrote Mastery, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "26",
+    "Link": "DFDT26"
+  },
+  {
+    "Rule": "Graceful, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "26",
+    "Link": "DFDT26"
+  },
+  {
+    "Rule": "Hamstring, Thief Power-Up, [4/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "26",
+    "Link": "DFDT26"
+  },
+  {
+    "Rule": "Hidden Draw, Thief Power-Up, [9/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "26",
+    "Link": "DFDT26"
+  },
+  {
+    "Rule": "Improved Catfall, Thief Power-Up, [17, 27, 32, or 37 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "26",
+    "Link": "DFDT26"
+  },
+  {
+    "Rule": "Leave 'Em Open, Thief Power-Up, [11 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "27",
+    "Link": "DFDT27"
+  },
+  {
+    "Rule": "Libra Strike, Thief Power-Up, [31 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "27",
+    "Link": "DFDT27"
+  },
+  {
+    "Rule": "Magical Disabler, Thief Power-Up, [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "27",
+    "Link": "DFDT27"
+  },
+  {
+    "Rule": "Masterful Locksmith, Thief Power-Up, [11 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "28",
+    "Link": "DFDT28"
+  },
+  {
+    "Rule": "Masterful Planning, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "28",
+    "Link": "DFDT28"
+  },
+  {
+    "Rule": "Masterful Reflexes, Thief Power-Up, [13, 19, or 25 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "28",
+    "Link": "DFDT28"
+  },
+  {
+    "Rule": "Masterful Trapper, Thief Power-Up, [11 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "28",
+    "Link": "DFDT28"
+  },
+  {
+    "Rule": "Nondetection, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "28",
+    "Link": "DFDT28"
+  },
+  {
+    "Rule": "Sneak Attack, Thief Power-Up, [30, 32, or 34 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Sneaky Throw, Thief Power-Up, [8 or 13 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Street-Smart, Thief Talent, [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Superior Acrobatic Defense, Thief Power-Up, [18 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Sure Grasp, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Thief-Sign, Thief Power-Up, [7 or 5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "29",
+    "Link": "DFDT29"
+  },
+  {
+    "Rule": "Perfect Balance Is Too Expensive! (Alternate Costs for Perfect Balance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "30",
+    "Link": "DFDT30"
+  },
+  {
+    "Rule": "Tic-Tac-Tock, Thief Power-Up, [6, 11, or 16 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "30",
+    "Link": "DFDT30"
+  },
+  {
+    "Rule": "Trap Sense, Thief Power-Up, [5/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "30",
+    "Link": "DFDT30"
+  },
+  {
+    "Rule": "Tuck and Roll!, Thief Power-Up, [6 or 19 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "30",
+    "Link": "DFDT30"
+  },
+  {
+    "Rule": "Twist the Knife, Thief Power-Up, [10 or 20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "30",
+    "Link": "DFDT30"
+  },
+  {
     "Rule": "Spell-Thief Abilities using Chicanery Power Modifier",
     "Category": [
       "Traits"
@@ -42104,6 +46015,84 @@
     "Book": "Dungeon Fantasy Denizens Thieves",
     "Page": "31",
     "Link": "DFDT31"
+  },
+  {
+    "Rule": "Spell-Thief Talent, [8/level]",
+    "Category": [
+      "Traits",
+      "Talents",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "31",
+    "Link": "DFDT31"
+  },
+  {
+    "Rule": "Vanish, Thief Power-Up, [51 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "31",
+    "Link": "DFDT31"
+  },
+  {
+    "Rule": "Withdraw, Thief Power-Up, [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "31",
+    "Link": "DFDT31"
+  },
+  {
+    "Rule": "Work by Touch, Thief Power-Up, [6 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "31",
+    "Link": "DFDT31"
+  },
+  {
+    "Rule": "Decoy, Spell-Thief Ability, [17 pts]",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "32",
+    "Link": "DFDT32"
+  },
+  {
+    "Rule": "Open Locks, Spell-Thief Ability, [3 pts, +2/level]",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "32",
+    "Link": "DFDT32"
+  },
+  {
+    "Rule": "Shadow Port, Spell-Thief Ability, [35 pts]",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "32",
+    "Link": "DFDT32"
+  },
+  {
+    "Rule": "Steal Spells, Spell-Thief Ability, [58 pts]",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "32",
+    "Link": "DFDT32"
   },
   {
     "Rule": "Armor-Piercing Weapon Modifier (-1 Damage, Armor Divisor (2), +3 or +9 CF)",
@@ -42357,6 +46346,15 @@
     "Rule": "Saucer-Grenade (Thrown Grenade Disc, thr-2 cr, Acc 2, $500, 1 lb.)",
     "Category": [
       "Gear",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Denizens Thieves",
+    "Page": "34",
+    "Link": "DFDT34"
+  },
+  {
+    "Rule": "Sneaky Weapons (Recommended Thief Weapons and Enchantments)",
+    "Category": [
       "Weapons"
     ],
     "Book": "Dungeon Fantasy Denizens Thieves",
@@ -57348,7 +61346,7 @@
     "Link": "FUR16"
   },
   {
-    "Rule": "Mouth Grapple (Mouth)",
+    "Rule": "Mouth Grapple (Mouth), Bite and then next round Grapple with Teeth",
     "Category": [
       "Combat"
     ],
@@ -75054,6 +79052,52 @@
     "Link": "HT251"
   },
   {
+    "Rule": "Costs and Customization (Converting $ to Historical Dollars and Pounds, Decorated Guns)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "4",
+    "Link": "HTAG4"
+  },
+  {
+    "Rule": "Firearms and the Law (Control Ratings for Firearms in the USA, U.K., and Cow Towns)",
+    "Category": [
+      "Weapons",
+      "Setting"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "4",
+    "Link": "HTAG4"
+  },
+  {
+    "Rule": "Obsolete Muzzleloaders (Half Cost in the 1870s, as Little as 10% of Cost by Late TL6)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "4",
+    "Link": "HTAG4"
+  },
+  {
+    "Rule": "Optional Rule: Cost Factor (Combining Firearm Cost Multipliers, Minimum 20% of List Cost)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "4",
+    "Link": "HTAG4"
+  },
+  {
+    "Rule": "Very Fine Guns (Fine Guns Made Very Fine at x2.75 Cost if Accurate, x1.8 if Reliable)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "4",
+    "Link": "HTAG4"
+  },
+  {
     "Rule": "Western Gun Slang",
     "Category": [
       "Setting"
@@ -75072,6 +79116,52 @@
     "Link": "HTAG6"
   },
   {
+    "Rule": "Non-Repeating Pistols (TL5, Deringer, Volcanic No. 2, Sharps No. 2, Lindsay Young America)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "6",
+    "Link": "HTAG6"
+  },
+  {
+    "Rule": "Non-Repeating Pistols (TL5-6, Dagger-Pistol, Remington M1871, Colt-Thuer, Le Protector)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "7",
+    "Link": "HTAG7"
+  },
+  {
+    "Rule": "Non-Repeating Pistols (TL5-6, Merwin & Bray, Remington-Elliott, Remington Double-Derringer)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "7",
+    "Link": "HTAG7"
+  },
+  {
+    "Rule": "Non-Repeating Pistols (TL6, Lancaster Howdah, Greener Double-Grip Pistol, Shattuck Unique)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "8",
+    "Link": "HTAG8"
+  },
+  {
+    "Rule": "Chain Fire (Caplock Revolver Mishap, an 18 Fires Several Chambers at Once)",
+    "Category": [
+      "Weapons",
+      "Combat"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "9",
+    "Link": "HTAG9"
+  },
+  {
     "Rule": "Revolvers (TL5 and TL6)",
     "Category": [
       "Weapons"
@@ -75079,6 +79169,150 @@
     "Book": "High Tech: Adventure Guns",
     "Page": "9",
     "Link": "HTAG9"
+  },
+  {
+    "Rule": "Revolvers (TL5, Allen Pepperbox, Colt No. 5 Holster, Mariette Poivrière, Colt M1847 Walker)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "9",
+    "Link": "HTAG9"
+  },
+  {
+    "Rule": "Revolvers (TL5, Colt M1848 Dragoon, Wesson & Leavitt Dragoon, Colt Model 1849 Pocket)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "10",
+    "Link": "HTAG10"
+  },
+  {
+    "Rule": "Revolvers (TL5, Colt M1851 Navy, Cogswell Improved Revolving Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "10",
+    "Link": "HTAG10"
+  },
+  {
+    "Rule": "Revolvers (TL5, Beaumont-Adams Mk I, Lefaucheux Mle 1854, LeMat Grape Shot Revolver)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "11",
+    "Link": "HTAG11"
+  },
+  {
+    "Rule": "Revolvers (TL5, Starr M1858 Army, S&W No. 1)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "11",
+    "Link": "HTAG11"
+  },
+  {
+    "Rule": "Revolvers (TL5, Rupertus Model 8 Pepperbox, Reid's My Friend)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "12",
+    "Link": "HTAG12"
+  },
+  {
+    "Rule": "Revolvers (TL5, Savage M1859 Navy, Colt M1860 Army, Remington New Model Army)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "12",
+    "Link": "HTAG12"
+  },
+  {
+    "Rule": "Revolvers (TL5, Webley RIC No. 1, Tranter Man-Stopper, Colt House Pistol, S&W No. 3 Russian)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "13",
+    "Link": "HTAG13"
+  },
+  {
+    "Rule": "Revolvers (TL5, Chamelot-Delvigne Mle 1873, Colt M1873 SAA)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "14",
+    "Link": "HTAG14"
+  },
+  {
+    "Rule": "Revolvers (TL5, Colt .44 Open Top, Webley No. 2 British Bull Dog, Dolne Revolver Combine)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "14",
+    "Link": "HTAG14"
+  },
+  {
+    "Rule": "Revolvers (TL5-6, Remington Model 1875, Colt Model 1877 Lightning, Colt Model 1878 D.A.)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "15",
+    "Link": "HTAG15"
+  },
+  {
+    "Rule": "Revolvers (TL6, GPK Reichsrevolver 83, S&W .44 D.A. Frontier, Scheufler Polizeirevolver M86)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "16",
+    "Link": "HTAG16"
+  },
+  {
+    "Rule": "Revolvers (TL6, Webley No. 5 New Model Army Express, Mauser C78 Zick-Zack, Enfield Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "16",
+    "Link": "HTAG16"
+  },
+  {
+    "Rule": "Revolvers (TL6, Colt New Pocket, Colt New Police, Webley Mk III M&P)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "17",
+    "Link": "HTAG17"
+  },
+  {
+    "Rule": "Revolvers (TL6, S&W .32 Safety Hammerless, Webley Mk I, Colt M1892 New Army)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "17",
+    "Link": "HTAG17"
+  },
+  {
+    "Rule": "Smokeless Ammunition (TL6, from 1886, an 18 Explodes Black-Powder Guns for 1d-2 cr ex)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "17",
+    "Link": "HTAG17"
   },
   {
     "Rule": "Semiautomatic Pistols (TL6)",
@@ -75090,6 +79324,24 @@
     "Link": "HTAG19"
   },
   {
+    "Rule": "Semiautomatic Pistols (TL6, Borchardt C93, Bergmann Nr.3, Bergmann Nr.5, Mauser C96)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "19",
+    "Link": "HTAG19"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, FN-Browning Mle 1900, Luger Parabellum, Steyr-Roth M.7)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "20",
+    "Link": "HTAG20"
+  },
+  {
     "Rule": "Shotguns (TL5 and TL6)",
     "Category": [
       "Weapons"
@@ -75097,6 +79349,97 @@
     "Book": "High Tech: Adventure Guns",
     "Page": "20",
     "Link": "HTAG20"
+  },
+  {
+    "Rule": "Shotguns (TL5, Colt Model 1855, Roper Repeating Shotgun, Parker Lifter)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "21",
+    "Link": "HTAG21"
+  },
+  {
+    "Rule": "Shotguns (TL5, Eclipse Meteor, Remington-Whitmore Hammer Lifter, Loomis IXL No. 15)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "21",
+    "Link": "HTAG21"
+  },
+  {
+    "Rule": "The Coach Gun (Sawed-Off Shotgun, 18-20 in. Barrels, Sawing Off Removes Chokes)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "21",
+    "Link": "HTAG21"
+  },
+  {
+    "Rule": "Shotgun Chokes (Optional Rule, Extremely Close Range 20% of 1/2D, x1.5 Hits Beyond)",
+    "Category": [
+      "Weapons",
+      "Combat"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "22",
+    "Link": "HTAG22"
+  },
+  {
+    "Rule": "Shotguns (TL6, Greener Facile Princeps, Stevens Model 1877, Remington 1878, Colt Model 1878)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "22",
+    "Link": "HTAG22"
+  },
+  {
+    "Rule": "Shotguns (TL6, W. Richards Hammer Gun, Spencer Model 1882, Colt Model 1883)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "22",
+    "Link": "HTAG22"
+  },
+  {
+    "Rule": "Shotguns (TL6, H&H Paradox Gun, Crescent Hammer Gun, Winchester 1887, Remington Model 1889)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "23",
+    "Link": "HTAG23"
+  },
+  {
+    "Rule": "Shotguns (TL6, Winchester 1893, Remington-Rider No. 3, Burgess Police Gun, Winchester 1897)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "23",
+    "Link": "HTAG23"
+  },
+  {
+    "Rule": "A Load of Dimes (Coins in a Shotgun Shell, Half Damage and Range, Silver vs. Monsters)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "24",
+    "Link": "HTAG24"
+  },
+  {
+    "Rule": "Musket and Rifle Projectiles (Soft-Lead Bullets as Hollow-Points, Explosive Express Bullets)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "25",
+    "Link": "HTAG25"
   },
   {
     "Rule": "Muskets and Rifles (TL5 and TL6)",
@@ -75108,6 +79451,115 @@
     "Link": "HTAG25"
   },
   {
+    "Rule": "Muskets and Rifles (TL5, Enfield P/1853, Volcanic Repeating Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "25",
+    "Link": "HTAG25"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5, Colt M1855 Revolving Rifle, Whitworth Rifle, Sharps M1859)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "26",
+    "Link": "HTAG26"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5, Springfield M1861, Henry Repeating Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "27",
+    "Link": "HTAG27"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5, Spencer M1860, Winchester Model 1866, Remington No. 1 Rolling Block)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "28",
+    "Link": "HTAG28"
+  },
+  {
+    "Rule": "Ammo Supply (Martini-Henry Ammo Boxes of 600 Rounds, 80 lbs., Screwed Shut)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "29",
+    "Link": "HTAG29"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5, Berdan PVB-1870, Martini-Henry Mk I, Mauser IG71, Evans Sporter)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "29",
+    "Link": "HTAG29"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5, Springfield M1873, Winchester Model 1873)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "30",
+    "Link": "HTAG30"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5-6, Sharps Sporting Model 1874, Winchester 1876, Remington-Keene 1880)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "31",
+    "Link": "HTAG31"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL5-6, Greener Elephant Rifle, Colt Lightning Rifle, Bullard Express)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "32",
+    "Link": "HTAG32"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL6, Lebel Mle 1886, Winchester 1886, Mannlicher M.88, Lee-Metford Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "32",
+    "Link": "HTAG32"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL6, GPK Gew88, Mosin-Nagant, Mannlicher-Carcano Mod 91, Winchester 1892)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "33",
+    "Link": "HTAG33"
+  },
+  {
+    "Rule": "Muskets and Rifles (TL6, Krag-Jørgensen, Winchester 1894, Mauser Gew98, Remington Model 8)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "34",
+    "Link": "HTAG34"
+  },
+  {
     "Rule": "Mechanical Machine Guns (TL5)",
     "Category": [
       "Weapons"
@@ -75117,7 +79569,34 @@
     "Link": "HTAG36"
   },
   {
+    "Rule": "Mechanical Machine Guns (TL5, C&A Union Repeating Gun, Gatling M1874)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "36",
+    "Link": "HTAG36"
+  },
+  {
+    "Rule": "Mechanical Machine Guns (TL5, Hotchkiss 1-pdr, Nordenfelt .450 G.G. Mk II, Gardner .450 Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "38",
+    "Link": "HTAG38"
+  },
+  {
     "Rule": "Machine Guns and Autocannon (TL6)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "40",
+    "Link": "HTAG40"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Maxim 1-pdr, Maxim .450 M.H. Mk I, Skoda-Schwarzlose M.93)",
     "Category": [
       "Weapons"
     ],
@@ -75135,6 +79614,34 @@
     "Link": "HTAG42"
   },
   {
+    "Rule": "Cannon (TL5-6, Hotchkiss Canon de Montagne, Hotchkiss 6-pdr Q.F. Mk I, Elswick 4-in. Mk II)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "42",
+    "Link": "HTAG42"
+  },
+  {
+    "Rule": "Machine Guns (TL6, Colt Model 1895, Rexer Machine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "42",
+    "Link": "HTAG42"
+  },
+  {
+    "Rule": "Space Guns (Ether Ironclad Gatlings, Nordenfelts, Hotchkiss and Maxims, Custom Gun Battery)",
+    "Category": [
+      "Weapons",
+      "Space"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "43",
+    "Link": "HTAG43"
+  },
+  {
     "Rule": "Ammunition Table (Wild West)",
     "Category": [
       "Reference",
@@ -75143,6 +79650,46 @@
     "Book": "High Tech: Adventure Guns",
     "Page": "44",
     "Link": "HTAG44"
+  },
+  {
+    "Rule": "Percussion Caps (Tin of 100, $25)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "44",
+    "Link": "HTAG44"
+  },
+  {
+    "Rule": "Belt Swivel Rig (TL6, Holsterless Revolver Mount, +1 Fast-Draw, -2 Guns (Pistol), $25, neg.)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Canvas Cartridge Belt (TL6, Mills-Style, 45-100 Loops, No Verdigris, $30, 0.3 lb.)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Double Cartridge Belt (Revolver and Rifle Cartridge Rows, Bulky, Double Cost and Weight)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
   },
   {
     "Rule": "Firearm Accessories (Wild West)",
@@ -75154,7 +79701,75 @@
     "Link": "HTAG45"
   },
   {
+    "Rule": "Grave Torpedo (TL5, Buried Mine in a Grave, 8d [2d] cr ex, Fails on 15-18, $50, 8 lbs.)",
+    "Category": [
+      "Weapons",
+      "Traps"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Leather Cartridge Belt (TL5, Open Loops for 18-50 Cartridges, Money Belt, $20, 0.5 lb.)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Open-Loop Cartridge Belts (Verdigris Worsens Malf. by -1, -2 to Fast-Draw (Ammo))",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Trap Gun (TL5, Tripwire-Fired Gun, Treat as Deringer, Traps Roll to Rig)",
+    "Category": [
+      "Weapons",
+      "Traps"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "45",
+    "Link": "HTAG45"
+  },
+  {
+    "Rule": "Excelsior (TL5, Impact Grenade, 5d-1 [2d] cr ex, 60 Seconds to Prime, $25, 1.7 lbs. LC1)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "46",
+    "Link": "HTAG46"
+  },
+  {
     "Rule": "Hand Grenades (TL5)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "46",
+    "Link": "HTAG46"
+  },
+  {
+    "Rule": "Harden Star (TL5, Fire Extinguisher Grenade, Puts Out Fire in 1-Yard Radius, $20, 2 lbs. LC4)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "High Tech: Adventure Guns",
+    "Page": "46",
+    "Link": "HTAG46"
+  },
+  {
+    "Rule": "Ketchum Grenade (TL5, Finned Impact Grenade, 5d [2d] cr ex, Malf. 16, $20, 1.3 lbs. LC1)",
     "Category": [
       "Weapons"
     ],
@@ -110581,6 +115196,15 @@
     "Link": "MA106"
   },
   {
+    "Rule": "Parrying a Charging Foe, Weight of Weapon ST/10 if Grab or Grapple, ST Otherwise",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Martial Arts",
+    "Page": "106",
+    "Link": "MA106"
+  },
+  {
     "Rule": "Acrobatic Attack",
     "Category": [
       "Combat"
@@ -129422,7 +134046,8 @@
   {
     "Rule": "Cost of Talents (Number of Skills vs Point Cost)",
     "Category": [
-      "Skills"
+      "Skills",
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "4",
@@ -129432,7 +134057,8 @@
     "Rule": "Defaults and Talents",
     "Category": [
       "Skills",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "4",
@@ -129441,7 +134067,7 @@
   {
     "Rule": "Academic Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129450,7 +134076,7 @@
   {
     "Rule": "Alien Friend Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129459,7 +134085,7 @@
   {
     "Rule": "Allure Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129468,7 +134094,7 @@
   {
     "Rule": "Animal Friend Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129477,7 +134103,7 @@
   {
     "Rule": "Antiquary Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129486,7 +134112,7 @@
   {
     "Rule": "Artificer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129495,7 +134121,7 @@
   {
     "Rule": "Bard Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129504,7 +134130,7 @@
   {
     "Rule": "Beastmaster Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129513,7 +134139,7 @@
   {
     "Rule": "Born Entertainer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "6",
@@ -129522,7 +134148,7 @@
   {
     "Rule": "Born Spacer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129531,7 +134157,7 @@
   {
     "Rule": "Business Acumen Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129540,7 +134166,7 @@
   {
     "Rule": "Chi Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129549,7 +134175,7 @@
   {
     "Rule": "Forceful Chi Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129558,7 +134184,7 @@
   {
     "Rule": "Inner Balance Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129567,7 +134193,7 @@
   {
     "Rule": "Ninja Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "7",
@@ -129576,7 +134202,7 @@
   {
     "Rule": "Born to be Wired Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129585,7 +134211,7 @@
   {
     "Rule": "Circuit Sense Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129594,7 +134220,7 @@
   {
     "Rule": "Close to Earth Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129603,7 +134229,7 @@
   {
     "Rule": "Close to Heaven Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129612,7 +134238,7 @@
   {
     "Rule": "Close to Hell Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129621,7 +134247,7 @@
   {
     "Rule": "Clown Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129630,7 +134256,7 @@
   {
     "Rule": "Strong Chi Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "8",
@@ -129639,7 +134265,7 @@
   {
     "Rule": "Computer Wizard Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129648,7 +134274,7 @@
   {
     "Rule": "Craftiness Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129657,7 +134283,7 @@
   {
     "Rule": "Cultural Chameleon Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129666,7 +134292,7 @@
   {
     "Rule": "Cunning Folk Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129675,7 +134301,7 @@
   {
     "Rule": "Cyberneticist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129684,7 +134310,7 @@
   {
     "Rule": "Devotion Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129693,7 +134319,7 @@
   {
     "Rule": "Evil Computer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "9",
@@ -129702,7 +134328,7 @@
   {
     "Rule": "Drivers Reflexes Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129711,7 +134337,7 @@
   {
     "Rule": "Dungeon Artificer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129720,7 +134346,7 @@
   {
     "Rule": "Elder Gift Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129729,7 +134355,7 @@
   {
     "Rule": "Empath Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129738,7 +134364,7 @@
   {
     "Rule": "Explorer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129747,7 +134373,7 @@
   {
     "Rule": "Forest Guardian Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129756,7 +134382,7 @@
   {
     "Rule": "Gifted Artist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129765,7 +134391,7 @@
   {
     "Rule": "Goodwife Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "10",
@@ -129774,7 +134400,7 @@
   {
     "Rule": "Green Thumb Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129783,7 +134409,7 @@
   {
     "Rule": "Halfling Marksmanship Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129792,7 +134418,7 @@
   {
     "Rule": "Healer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129801,7 +134427,7 @@
   {
     "Rule": "Hot Pilot Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129810,7 +134436,7 @@
   {
     "Rule": "Impersonator Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129819,7 +134445,7 @@
   {
     "Rule": "Intuitive Statesman Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129828,7 +134454,7 @@
   {
     "Rule": "Jack of all Trades Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129837,7 +134463,7 @@
   {
     "Rule": "Master Builder Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "11",
@@ -129846,7 +134472,7 @@
   {
     "Rule": "Born Soldier Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129855,7 +134481,7 @@
   {
     "Rule": "Born Tactician Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129864,7 +134490,7 @@
   {
     "Rule": "Born War-Leader Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129873,7 +134499,7 @@
   {
     "Rule": "Intuitive Admiral Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129882,7 +134508,7 @@
   {
     "Rule": "Mathematical Ability Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129891,7 +134517,7 @@
   {
     "Rule": "Memetics Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129900,7 +134526,7 @@
   {
     "Rule": "Mesmerist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "12",
@@ -129909,7 +134535,7 @@
   {
     "Rule": "Born Sailor Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129918,7 +134544,7 @@
   {
     "Rule": "Mariner Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129927,7 +134553,7 @@
   {
     "Rule": "Mister Smash Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129936,7 +134562,7 @@
   {
     "Rule": "Musical Ability Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129945,7 +134571,7 @@
   {
     "Rule": "Natural Athlete Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129954,7 +134580,7 @@
   {
     "Rule": "Natural Copper Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129963,7 +134589,7 @@
   {
     "Rule": "Natural Diver Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129972,7 +134598,7 @@
   {
     "Rule": "Natural Scientist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "13",
@@ -129981,7 +134607,7 @@
   {
     "Rule": "Occultist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -129990,7 +134616,7 @@
   {
     "Rule": "Outdoorsman Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -129999,7 +134625,7 @@
   {
     "Rule": "Parapsychologist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -130008,7 +134634,7 @@
   {
     "Rule": "Pickaxe Penchant Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -130017,7 +134643,7 @@
   {
     "Rule": "Poet Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -130026,7 +134652,7 @@
   {
     "Rule": "Pop Culture Maven Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -130035,7 +134661,7 @@
   {
     "Rule": "Seafarer Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "14",
@@ -130044,7 +134670,7 @@
   {
     "Rule": "Psientist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130053,7 +134679,7 @@
   {
     "Rule": "Sage Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130062,7 +134688,7 @@
   {
     "Rule": "Smooth Operator Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130071,7 +134697,7 @@
   {
     "Rule": "Social Scientist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130080,7 +134706,7 @@
   {
     "Rule": "Spirit-Talker Talent",
     "Category": [
-      "Traits",
+      "Talents",
       "Supernatural"
     ],
     "Book": "Power-Ups 3: Talents",
@@ -130090,7 +134716,7 @@
   {
     "Rule": "Stalker Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130099,7 +134725,7 @@
   {
     "Rule": "Strangler Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "15",
@@ -130108,7 +134734,7 @@
   {
     "Rule": "Street Smarts Talent (different than Street-Smart)",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130117,7 +134743,7 @@
   {
     "Rule": "Street-Smart Talent (different than Street Smarts)",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130126,7 +134752,7 @@
   {
     "Rule": "Super Spy Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130135,7 +134761,7 @@
   {
     "Rule": "Superior Equilibrioception Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130144,7 +134770,7 @@
   {
     "Rule": "Survivor Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130153,8 +134779,7 @@
   {
     "Rule": "Talker Talent",
     "Category": [
-      "Traits",
-      "Professions"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130163,7 +134788,7 @@
   {
     "Rule": "Thanatologist Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130172,7 +134797,7 @@
   {
     "Rule": "Tough Guy Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130181,7 +134806,7 @@
   {
     "Rule": "Trivia Sponge Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "16",
@@ -130190,7 +134815,7 @@
   {
     "Rule": "Truth-Seeker Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "17",
@@ -130199,7 +134824,7 @@
   {
     "Rule": "Unseelie Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "17",
@@ -130208,7 +134833,7 @@
   {
     "Rule": "Whiz Kid Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "17",
@@ -130217,7 +134842,7 @@
   {
     "Rule": "Widget-Worker Talent",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "17",
@@ -130227,7 +134852,8 @@
     "Rule": "Trait Requirements for Talents Bought In-Game",
     "Category": [
       "Skills",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Power-Ups 3: Talents",
     "Page": "23",
@@ -132655,6 +137281,118 @@
     "Link": "PY101:24"
   },
   {
+    "Rule": "Mage-Hunter (PC Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "11",
+    "Link": "PY109:11"
+  },
+  {
+    "Rule": "Caster Sense [10 points]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "12",
+    "Link": "PY109:12"
+  },
+  {
+    "Rule": "Dead Stop Mage-Hunter Perk, Ends Enemy Spells when Spellcaster Dies",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "13",
+    "Link": "PY109:13"
+  },
+  {
+    "Rule": "Higher Purpose (Mage Hunting) [5 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "13",
+    "Link": "PY109:13"
+  },
+  {
+    "Rule": "Mage-Hunter Gear Perk",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "13",
+    "Link": "PY109:13"
+  },
+  {
+    "Rule": "Magical Toughening [5 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "13",
+    "Link": "PY109:13"
+  },
+  {
+    "Rule": "Dispel Magic, Mage-Hunter Skill, Will/Hard",
+    "Category": [
+      "DFRPG",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "14",
+    "Link": "PY109:14"
+  },
+  {
+    "Rule": "Selective Magic Resistance [4 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "14",
+    "Link": "PY109:14"
+  },
+  {
+    "Rule": "Spellpiercer, Mage-Hunter Power-Up [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "14",
+    "Link": "PY109:14"
+  },
+  {
+    "Rule": "Bardic Talent (Songshaping) [8 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "33",
+    "Link": "PY109:33"
+  },
+  {
+    "Rule": "Songshaper Lens",
+    "Category": [
+      "Lens",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "33",
+    "Link": "PY109:33"
+  },
+  {
+    "Rule": "Songshaper Power-Ups",
+    "Category": [
+      "Lens",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/109",
+    "Page": "33",
+    "Link": "PY109:33"
+  },
+  {
     "Rule": "Egyptian / Nile Crocodile Stat Block",
     "Category": [
       "Creatures"
@@ -134964,6 +139702,42 @@
     "Link": "PY50:25"
   },
   {
+    "Rule": "Assassin Perks (Bane Brewer)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "33",
+    "Link": "PY50:33"
+  },
+  {
+    "Rule": "Assassin Power-Ups (Backstabber, Focused Fury, Nondetection)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "33",
+    "Link": "PY50:33"
+  },
+  {
+    "Rule": "Assassin Perks (Combat Poisoner, Hidden Weapons, Planned Assassination)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "34",
+    "Link": "PY50:34"
+  },
+  {
+    "Rule": "Assassin Perks (Poison Mixer, Practical Poisoner, Weapon Cleaner)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "34",
+    "Link": "PY50:34"
+  },
+  {
     "Rule": "Abominable and Animated Snowman",
     "Category": [
       "Creatures"
@@ -134999,6 +139773,397 @@
     "Book": "Pyramid #3/60",
     "Page": "4",
     "Link": "PY60:4"
+  },
+  {
+    "Rule": "Double-Edged Weapon Training Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Heroic Sacrifice Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Put It In His Eye Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Ramming Speed Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Retroactive Poisoning Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Sacrificial Block Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Third Hand Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "4",
+    "Link": "PY61:4"
+  },
+  {
+    "Rule": "Double-Ended Mastery [5/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "5",
+    "Link": "PY61:5"
+  },
+  {
+    "Rule": "Double-Ended Weapons Table",
+    "Category": [
+      "Weapons",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "5",
+    "Link": "PY61:5"
+  },
+  {
+    "Rule": "Willful Warrior Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "5",
+    "Link": "PY61:5"
+  },
+  {
+    "Rule": "Greater Weapon Bond [5 pts/weapon]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "6",
+    "Link": "PY61:6"
+  },
+  {
+    "Rule": "Heroic Reserves [3 pts/level], like ER but for Warriors and FP",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "6",
+    "Link": "PY61:6"
+  },
+  {
+    "Rule": "Interdiction [5 pts/skill], \"Parries\" an Enemy Moving Past You Doing Damage",
+    "Category": [
+      "Traits",
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "6",
+    "Link": "PY61:6"
+  },
+  {
+    "Rule": "Killer Hair [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "7",
+    "Link": "PY61:7"
+  },
+  {
+    "Rule": "Peerless Slayer Training [variable cost]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "7",
+    "Link": "PY61:7"
+  },
+  {
+    "Rule": "Two-Weapon Mastery [20 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "7",
+    "Link": "PY61:7"
+  },
+  {
+    "Rule": "Ultimate Ramming Speed [15 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "7",
+    "Link": "PY61:7"
+  },
+  {
+    "Rule": "Wizard-Hunter [variable cost]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "7",
+    "Link": "PY61:7"
+  },
+  {
+    "Rule": "Barbarian Perks (Mountain of Meat, Sure-Footed, You're Next!)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "8",
+    "Link": "PY61:8"
+  },
+  {
+    "Rule": "Greater Cleaving Strike [20 pts/skill]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "8",
+    "Link": "PY61:8"
+  },
+  {
+    "Rule": "Naked Rage [35 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "8",
+    "Link": "PY61:8"
+  },
+  {
+    "Rule": "Bodyguard, Knight Power-Up [5 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "9",
+    "Link": "PY61:9"
+  },
+  {
+    "Rule": "Emergency Casting, Holy Warrior Power-Up [5 pts/spell]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "9",
+    "Link": "PY61:9"
+  },
+  {
+    "Rule": "Holy Weapon, Holy Warrior Power-Up [15 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "9",
+    "Link": "PY61:9"
+  },
+  {
+    "Rule": "Rallying Cry, Knight Power-Up [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "9",
+    "Link": "PY61:9"
+  },
+  {
+    "Rule": "Tactician, Knight Power-Up [5 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "9",
+    "Link": "PY61:9"
+  },
+  {
+    "Rule": "Chi Blasts (Chi Edge, Chi Thrust, Dragon's Breath, Flying Fists, Yin/Yang Blasts)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "10",
+    "Link": "PY61:10"
+  },
+  {
+    "Rule": "Chi Blasts, Martial Artist Power-Up [variable cost], Chi Blast Table",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "10",
+    "Link": "PY61:10"
+  },
+  {
+    "Rule": "Weapon-and-Shield Fighter, Knight Power-Up [10 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "10",
+    "Link": "PY61:10"
+  },
+  {
+    "Rule": "Fists of Power, Martial Artist Power-Up [8 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "11",
+    "Link": "PY61:11"
+  },
+  {
+    "Rule": "Grand Flying Kick, Martial Artist Power-Up [20 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "11",
+    "Link": "PY61:11"
+  },
+  {
+    "Rule": "Hundred-Handed Strike, Martial Artist Power-Up [variable cost]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "11",
+    "Link": "PY61:11"
+  },
+  {
+    "Rule": "Martial Artist Perks (Chain Belt, Inner Alchemy, Mr. Pushy)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "12",
+    "Link": "PY61:12"
+  },
+  {
+    "Rule": "Master of Lethal Strikes, Martial Artist Power-Up [4 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "12",
+    "Link": "PY61:12"
+  },
+  {
+    "Rule": "Rolling Throw, Martial Artist Power-Up [5 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "12",
+    "Link": "PY61:12"
+  },
+  {
+    "Rule": "Serenity, Martial Artist Power-Up [10 pts/level]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "12",
+    "Link": "PY61:12"
+  },
+  {
+    "Rule": "Mifter Teef (“Mr. Teeth”), Scout Power-Up [10 points]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "13",
+    "Link": "PY61:13"
+  },
+  {
+    "Rule": "Scout Perks (Flawless Fast-Draw, Flawless Nocking, Sure-Footed, Wind in the Trees)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "13",
+    "Link": "PY61:13"
+  },
+  {
+    "Rule": "Unarmed Master, Martial Artist Power-Up [25 points]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "13",
+    "Link": "PY61:13"
+  },
+  {
+    "Rule": "Great Void, Swashbuckler Power-Up [10 points]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "14",
+    "Link": "PY61:14"
+  },
+  {
+    "Rule": "Relinquishment, Swashbuckler Power-Up [5 pts/skill]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "14",
+    "Link": "PY61:14"
+  },
+  {
+    "Rule": "Swashbuckler Perks (Blinding Strike, Caped Crusader, Like Lightning, Van Gogh)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/61",
+    "Page": "14",
+    "Link": "PY61:14"
   },
   {
     "Rule": "20 Developed Fire Sorcery Spells",
@@ -148067,6 +153232,16 @@
     "Link": "T67"
   },
   {
+    "Rule": "No Spell Prerequisites is a +30% Enhancement",
+    "Category": [
+      "Magic",
+      "Enhancements"
+    ],
+    "Book": "Thaumatology",
+    "Page": "67",
+    "Link": "T67"
+  },
+  {
     "Rule": "Power Investiture Shouldn't be Limited or Enhanced",
     "Category": [
       "Traits",
@@ -150044,6 +155219,110 @@
     "Link": "TMS4"
   },
   {
+    "Rule": "Magical Style Types (Theoretical, Experimental, Applied, Elemental)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "4",
+    "Link": "TMS4"
+  },
+  {
+    "Rule": "Required Skills for Magical Styles",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "4",
+    "Link": "TMS4"
+  },
+  {
+    "Rule": "Magical Style Types (Folk, Guild, Martial, Temple)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "5",
+    "Link": "TMS5"
+  },
+  {
+    "Rule": "Skills Required By Optional Rules",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "5",
+    "Link": "TMS5"
+  },
+  {
+    "Rule": "Basic Spells (Spells With No Prerequisites)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "6",
+    "Link": "TMS6"
+  },
+  {
+    "Rule": "Required Spells for Magical Styles",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "6",
+    "Link": "TMS6"
+  },
+  {
+    "Rule": "The Meaning of \"Guild\"",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "6",
+    "Link": "TMS6"
+  },
+  {
+    "Rule": "Quick Picks (Basic Spells by College)",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Reference"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "8",
+    "Link": "TMS8"
+  },
+  {
+    "Rule": "Long Chains (Styles Built Around an Advanced Spell)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "10",
+    "Link": "TMS10"
+  },
+  {
+    "Rule": "Magical Style Prerequisites (Minimum IQ, Minimum Magery, Other)",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "11",
+    "Link": "TMS11"
+  },
+  {
     "Rule": "Allowable Magical Perks per Magical Style",
     "Category": [
       "Reference",
@@ -150056,6 +155335,140 @@
     "Link": "TMS12"
   },
   {
+    "Rule": "Perks by Style Type (Elemental, Experimental, Folk, Guild, Martial, Temple, Theoretical)",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "12",
+    "Link": "TMS12"
+  },
+  {
+    "Rule": "Perks for Magical Styles",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "12",
+    "Link": "TMS12"
+  },
+  {
+    "Rule": "Spells and Perks Table",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Reference"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "12",
+    "Link": "TMS12"
+  },
+  {
+    "Rule": "Populating the List (Magical Style Spell Lists)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "14",
+    "Link": "TMS14"
+  },
+  {
+    "Rule": "Secret Spells (Magical Styles)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "14",
+    "Link": "TMS14"
+  },
+  {
+    "Rule": "Spell List (Magical Styles)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "14",
+    "Link": "TMS14"
+  },
+  {
+    "Rule": "Spells by Style Type (Elemental, Experimental, Folk, Guild, Martial, Temple, Theoretical)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "15",
+    "Link": "TMS15"
+  },
+  {
+    "Rule": "Alternative Prerequisites",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "16",
+    "Link": "TMS16"
+  },
+  {
+    "Rule": "Waiving Prerequisites",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "16",
+    "Link": "TMS16"
+  },
+  {
+    "Rule": "Waiving Prerequisites is a +30% Enhancement",
+    "Category": [
+      "Enhancements",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "16",
+    "Link": "TMS16"
+  },
+  {
+    "Rule": "Restructuring Prerequisites",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "17",
+    "Link": "TMS17"
+  },
+  {
+    "Rule": "Shifting Colleges",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "17",
+    "Link": "TMS17"
+  },
+  {
+    "Rule": "Optional Traits for Magical Styles",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "18",
+    "Link": "TMS18"
+  },
+  {
     "Rule": "Buying Magical Styles",
     "Category": [
       "Styles"
@@ -150063,6 +155476,56 @@
     "Book": "Thaumatology: Magical Styles",
     "Page": "19",
     "Link": "TMS19"
+  },
+  {
+    "Rule": "Buying Multiple Styles",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "19",
+    "Link": "TMS19"
+  },
+  {
+    "Rule": "Buying Styles at Character Creation",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "19",
+    "Link": "TMS19"
+  },
+  {
+    "Rule": "Buying Styles in Play",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "19",
+    "Link": "TMS19"
+  },
+  {
+    "Rule": "Ex-Stylists",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "20",
+    "Link": "TMS20"
+  },
+  {
+    "Rule": "Lapsed Practitioner Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "20",
+    "Link": "TMS20"
   },
   {
     "Rule": "Magical Perks",
@@ -150094,6 +155557,16 @@
     "Link": "TMS20"
   },
   {
+    "Rule": "Adjustable Spell Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "21",
+    "Link": "TMS21"
+  },
+  {
     "Rule": "Mages Guild Rank",
     "Category": [
       "Traits",
@@ -150104,7 +155577,47 @@
     "Link": "TMS21"
   },
   {
+    "Rule": "What's in a Name? (Naming Magical Styles)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "21",
+    "Link": "TMS21"
+  },
+  {
+    "Rule": "Afflicted Casting Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "22",
+    "Link": "TMS22"
+  },
+  {
     "Rule": "Area Spell Mastery Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "22",
+    "Link": "TMS22"
+  },
+  {
+    "Rule": "Attribute Substitution Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "22",
+    "Link": "TMS22"
+  },
+  {
+    "Rule": "Better Magic Items Perk",
     "Category": [
       "Magic",
       "Traits"
@@ -150122,6 +155635,66 @@
     "Book": "Thaumatology: Magical Styles",
     "Page": "23",
     "Link": "TMS23"
+  },
+  {
+    "Rule": "Combat Ceremony Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "23",
+    "Link": "TMS23"
+  },
+  {
+    "Rule": "Continuous Ritual Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "23",
+    "Link": "TMS23"
+  },
+  {
+    "Rule": "Convenience Casting Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "23",
+    "Link": "TMS23"
+  },
+  {
+    "Rule": "Covenant of Rest Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "23",
+    "Link": "TMS23"
+  },
+  {
+    "Rule": "Elixir Resistance Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "24",
+    "Link": "TMS24"
+  },
+  {
+    "Rule": "Extra Option Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "24",
+    "Link": "TMS24"
   },
   {
     "Rule": "Far-Casting Perk",
@@ -150144,6 +155717,67 @@
     "Link": "TMS25"
   },
   {
+    "Rule": "Huge Subjects Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "25",
+    "Link": "TMS25"
+  },
+  {
+    "Rule": "Immunity to (Specific Hazard) Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "25",
+    "Link": "TMS25"
+  },
+  {
+    "Rule": "Improvised Items Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "25",
+    "Link": "TMS25"
+  },
+  {
+    "Rule": "Improvised Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "25",
+    "Link": "TMS25"
+  },
+  {
+    "Rule": "Intuitive Cantrip Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "25",
+    "Link": "TMS25"
+  },
+  {
+    "Rule": "What of Clerics? (Magical Styles for Clerics)",
+    "Category": [
+      "Magic",
+      "Styles",
+      "Divinity"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "26",
+    "Link": "TMS26"
+  },
+  {
     "Rule": "Kill Switch Perk",
     "Category": [
       "Magic",
@@ -150154,7 +155788,57 @@
     "Link": "TMS27"
   },
   {
+    "Rule": "License Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "27",
+    "Link": "TMS27"
+  },
+  {
     "Rule": "Life-Force Burn Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "27",
+    "Link": "TMS27"
+  },
+  {
+    "Rule": "Limited Energy Reserve Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "27",
+    "Link": "TMS27"
+  },
+  {
+    "Rule": "Magical Style Adaptation Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "27",
+    "Link": "TMS27"
+  },
+  {
+    "Rule": "Magical Weapon Bond Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "27",
+    "Link": "TMS27"
+  },
+  {
+    "Rule": "Mana Compensation Perk",
     "Category": [
       "Magic",
       "Traits"
@@ -150184,6 +155868,46 @@
     "Link": "TMS27"
   },
   {
+    "Rule": "Missile Spell Mastery Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
+    "Rule": "Mundane Magic Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
+    "Rule": "Named Possession Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
+    "Rule": "No Gestures Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
     "Rule": "No Incantations Perk",
     "Category": [
       "Traits",
@@ -150194,6 +155918,36 @@
     "Link": "TMS28"
   },
   {
+    "Rule": "Obscure True Name Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
+    "Rule": "Permit Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "28",
+    "Link": "TMS28"
+  },
+  {
+    "Rule": "Power Casting Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
     "Rule": "Psychic Guidance",
     "Category": [
       "Traits"
@@ -150201,6 +155955,306 @@
     "Book": "Thaumatology: Magical Styles",
     "Page": "29",
     "Link": "TMS29"
+  },
+  {
+    "Rule": "Quick and Focused Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
+    "Rule": "Reduced Footprint Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
+    "Rule": "Rote Alchemy Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
+    "Rule": "Rule of 17 Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
+    "Rule": "Rules Exemption Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "29",
+    "Link": "TMS29"
+  },
+  {
+    "Rule": "Sacrificial Blocking Spell Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Sanctum Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Scroll-Reading (Language) Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Secret Mage Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Secret Spell Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Secret Words Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Shaman's Trance Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Shortcut to Power Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "30",
+    "Link": "TMS30"
+  },
+  {
+    "Rule": "Special Exercises Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "31",
+    "Link": "TMS31"
+  },
+  {
+    "Rule": "Spell Bond Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "31",
+    "Link": "TMS31"
+  },
+  {
+    "Rule": "Spell Duelist Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "31",
+    "Link": "TMS31"
+  },
+  {
+    "Rule": "Spell Hardiness Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "31",
+    "Link": "TMS31"
+  },
+  {
+    "Rule": "Spell Resistance Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "31",
+    "Link": "TMS31"
+  },
+  {
+    "Rule": "Other Magic Systems (Adapting Magical Styles to Ritual Magic and More)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "32",
+    "Link": "TMS32"
+  },
+  {
+    "Rule": "Spirit Contract Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "32",
+    "Link": "TMS32"
+  },
+  {
+    "Rule": "Staff Attunement Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "32",
+    "Link": "TMS32"
+  },
+  {
+    "Rule": "Staff Bond Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "32",
+    "Link": "TMS32"
+  },
+  {
+    "Rule": "Standard Operating Procedure Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "32",
+    "Link": "TMS32"
+  },
+  {
+    "Rule": "Super-Sympathy Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "33",
+    "Link": "TMS33"
+  },
+  {
+    "Rule": "Thaumatological Doublespeak Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "33",
+    "Link": "TMS33"
+  },
+  {
+    "Rule": "Willful Casting Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "33",
+    "Link": "TMS33"
+  },
+  {
+    "Rule": "Wizardly Dabbler Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "33",
+    "Link": "TMS33"
+  },
+  {
+    "Rule": "Wizardly Garb Perk",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "33",
+    "Link": "TMS33"
+  },
+  {
+    "Rule": "The Onyx Path (Sample Magical Style)",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "34",
+    "Link": "TMS34"
+  },
+  {
+    "Rule": "Design Notes: The Onyx Path",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Magical Styles",
+    "Page": "36",
+    "Link": "TMS36"
   },
   {
     "Rule": "Limited Colleges",
