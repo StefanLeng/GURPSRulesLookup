@@ -6574,6 +6574,177 @@
     "Link": "B148"
   },
   {
+    "Rule": "Being Alone Phobia (Autophobia, Cannot Stand to Be Alone, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Blood Phobia (Hemophobia, Sight of Blood, Roll During Most Combats, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Cats Phobia (Ailurophobia, Fear of Cats, -5 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Crowds Phobia (Demophobia, Groups Over a Dozen Strangers, Larger Crowds Worse, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Darkness Phobia (Scotophobia, Fear of the Dark, Avoid Being Underground, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Death and the Dead Phobia (Necrophobia, Dead Bodies and Ghosts, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Dirt Phobia (Mysophobia, Infection, Dirt, and Filth, -5 to Eat Unfamiliar Food, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Dogs Phobia (Cynophobia, All Canines, -5 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Enclosed Spaces Phobia (Claustrophobia, Small Rooms, Vehicles, No Sky Overhead, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "149",
+    "Link": "B149"
+  },
+  {
+    "Rule": "Fire Phobia (Pyrophobia, Any Fire within Five Yards, -5 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Heights Phobia (Acrophobia, No Higher than 15 Feet, -5 if Fall Possible, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Insects Phobia (Entomophobia, All Bugs, Worse for Large or Venomous, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Loud Noises Phobia (Brontophobia, Sudden Loud Noises and Thunderstorms, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Machinery Phobia (Technophobia, Can't Repair or Use Machines, -5 or -15 pts by TL)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Magic Phobia (Manaphobia, Can't Learn Magic, Fear of Its Users, -5 to -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Monsters Phobia (Teratophobia, Any Unnatural Creature, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Number 13 Phobia (Triskaidekaphobia, Anything Involving 13, -5 on Friday the 13th, -5 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Oceans Phobia (Thalassophobia, Large Bodies of Water and Ocean Travel, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Open Spaces Phobia (Agoraphobia, Outdoors, Frightened with No Walls within 50 Feet, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
     "Rule": "Post-Combat Shakes",
     "Category": [
       "Traits"
@@ -6583,7 +6754,79 @@
     "Link": "B150"
   },
   {
+    "Rule": "Psionic Powers Phobia (Psionophobia, Psis and Displays of Psionic Power, -5 to -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
     "Rule": "Reprogrammable",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Reptiles Phobia (Herpetophobia, Reptiles, Amphibians, and Scaly Creatures, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Sex Phobia (Coitophobia, Sexual Relations or Loss of Virginity, -10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Sharp Things Phobia (Aichmophobia, Swords, Knives, and Needles, -15 or -10 pts by TL)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Spiders Phobia (Arachnophobia, Fear of Spiders, -5 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Strange and Unknown Things Phobia (Xenophobia, Strangers and Odd Situations, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Sun Phobia (Heliophobia, Fear of the Sun, -15 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Weapons Phobia (Hoplophobia, Any Weaponry, -2 to Use or Face One, -20 pts)",
     "Category": [
       "Traits"
     ],
@@ -117017,6 +117260,150 @@
     "Link": "MA217"
   },
   {
+    "Rule": "Hungamunga, African Throwing Iron",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Iklwa, Zulu Short Spear",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jang Bong, Korean Quarterstaff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jang Gum, Korean One or Two Handed Katana",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Ji, Chinese Halberd",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jian, Chinese One-Handed Sword, Can Be Used as a Fencing Weapon",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jitte, Japanese Sharp, Spearhead-like Blade with Two Side Prongs for Disarming",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jo, Japanese Four to Five Foot Staff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Jutte, Japanese Blunt Baton with a Single Prong for Catching Parried Blades",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Kabutowari, Japanese Curved Metal Truncheon, \"Helmet Breaker\"",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Kakute, Japanese Ring with Small Teeth or \"Horns\" for Grappling",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Kama, Japanese Sickle",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Katana, Japanese Slightly Curved, Single-edged Sword, 1 or 2 Handed Use",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Katar, Indian Knife, Large Katar Uses Shortsword Skill",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Kettukari, Indian Quarterstaff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
+    "Rule": "Kittate, Japanese Iron Pick",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "217",
+    "Link": "MA217"
+  },
+  {
     "Rule": "Concealed and Disguised Weapons",
     "Category": [
       "Weapons"
@@ -117024,6 +117411,105 @@
     "Book": "Martial Arts",
     "Page": "218",
     "Link": "MA218"
+  },
+  {
+    "Rule": "Knife-Wheel, Chinese Slashing Wheel",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kontos, Ancient Greece, Heavy Spear",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kozuka, Japanese Small Knife",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Krabi, Thai Light, Curved Sword with a Long Handle, Treat as a Saber",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kris, Indonesian Wavy-Bladed Knife",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kukri, Nepalese Heavy Chopping Blade, Curved in the Middle, Fashioned in Many Sizes",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kusari, Japanese Chain Weighted at Both Ends",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kusarigama, Japanese Sickle with a Kusari Attached to Entangle Foes",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Kusarijutte, Japanese Two Yard Jutte with a Kusari Attached to the Handle",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Lajatang, Indonesian Polearm",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Liangtjat, Indonesian Wooden Stake",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
   },
   {
     "Rule": "Hurled Melee Weapons (Skills)",
