@@ -1883,7 +1883,8 @@
   {
     "Rule": "Jack of All Trades (Action)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Action 4: Specialists",
     "Page": "32",
@@ -4751,7 +4752,8 @@
   {
     "Rule": "Green Thumb Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "89",
@@ -4760,7 +4762,8 @@
   {
     "Rule": "Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "89",
@@ -4769,7 +4772,8 @@
   {
     "Rule": "Cost of Talents",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "90",
@@ -6870,7 +6874,8 @@
   {
     "Rule": "Taking Penalties to Skill Rolls via Quirk or a \"negative Talent\"",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "166",
@@ -13270,7 +13275,8 @@
   {
     "Rule": "Alternative Benefits for Talents",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "324",
@@ -13288,7 +13294,8 @@
   {
     "Rule": "Ten Popular Talents from Power-Ups 3: Talents",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "325",
@@ -13333,7 +13340,8 @@
   {
     "Rule": "Jack of All Trades",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "327",
@@ -21922,7 +21930,8 @@
     "Rule": "Talents and Powers (Organizations)",
     "Category": [
       "Traits",
-      "Organizations"
+      "Organizations",
+      "Talents"
     ],
     "Book": "Boardroom and Curia",
     "Page": "7",
@@ -23462,7 +23471,8 @@
     "Rule": "Expanded Bardic Talent",
     "Category": [
       "DFRPG",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Delvers to Grow",
     "Page": "33",
@@ -27996,7 +28006,7 @@
   {
     "Rule": "Mr. Smash, Barbarian Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "19",
@@ -28023,7 +28033,7 @@
   {
     "Rule": "Allure, Bard Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "20",
@@ -28104,7 +28114,7 @@
   {
     "Rule": "Close to Heaven, Cleric Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "22",
@@ -28176,7 +28186,7 @@
   {
     "Rule": "Close to Hell, Demonologist Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "24",
@@ -28320,7 +28330,7 @@
   {
     "Rule": "Close to Hell, Evil Cleric Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "27",
@@ -28419,7 +28429,7 @@
   {
     "Rule": "Close to Heaven, Holy Warrior Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "28",
@@ -28446,7 +28456,7 @@
   {
     "Rule": "Jack of All Trades, Innkeeper Power-Up, [10/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "28",
@@ -28545,7 +28555,7 @@
   {
     "Rule": "Close to Hell, Necromancer Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "30",
@@ -28698,7 +28708,7 @@
   {
     "Rule": "Jack of All Trades, Scholar Power-Up, [10/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "32",
@@ -28815,7 +28825,7 @@
   {
     "Rule": "Spirit-Talker, Shaman Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "34",
@@ -28896,7 +28906,7 @@
   {
     "Rule": "Close to Hell, Unholy Warrior Power-Up, [5/level]",
     "Category": [
-      "Traits"
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 11",
     "Page": "36",
@@ -30255,7 +30265,8 @@
     "Rule": "Psi Talent (+1/Level to Use Psionics Abilities, Usual Max 6, 5 pts/Level)",
     "Category": [
       "Psionics",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 14",
     "Page": "4",
@@ -31022,7 +31033,8 @@
     "Rule": "Psientist (Mentalist Talent, +1/Level Psi Skills and Psi Reactions, Max 4, 5 pts/Level)",
     "Category": [
       "Traits",
-      "Psionics"
+      "Psionics",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 14",
     "Page": "21",
@@ -35314,7 +35326,8 @@
   {
     "Rule": "Bardic Magery, Bard-Song Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "20",
@@ -40703,7 +40716,8 @@
     "Rule": "The Path (Chi Talent Advancement Track)",
     "Category": [
       "Traits",
-      "DFRPG"
+      "DFRPG",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy Companion 2",
     "Page": "51",
@@ -42816,7 +42830,8 @@
   {
     "Rule": "Power-Up Limits (Barbarian DR and Talent Maximums)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy Denizens Barbarians",
     "Page": "16",
@@ -52801,7 +52816,8 @@
     "Rule": "Bardic Spells, Bardic Talent Replaces Magery for Bards",
     "Category": [
       "DFRPG",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy RPG: Spells",
     "Page": "7",
@@ -59097,7 +59113,8 @@
   {
     "Rule": "Dark-Gift Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Fantasy Folk: Elves",
     "Page": "18",
@@ -112741,7 +112758,8 @@
     "Rule": "Hedge Magician Talent Access",
     "Category": [
       "Traits",
-      "Magic"
+      "Magic",
+      "Talents"
     ],
     "Book": "Magical Styles: Horror Magic",
     "Page": "13",
@@ -117407,7 +117425,8 @@
   {
     "Rule": "Fairbairn Talents (Born Sailor, Born Soldier, Natural Copper, Stalker)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Martial Arts: Fairbairn Close Combat Systems",
     "Page": "17",
@@ -123002,7 +123021,8 @@
   {
     "Rule": "Born War-Leader",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "25",
@@ -123011,7 +123031,8 @@
   {
     "Rule": "Close to Heaven",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "25",
@@ -123020,7 +123041,8 @@
   {
     "Rule": "Craftiness",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "25",
@@ -123038,7 +123060,8 @@
   {
     "Rule": "Parapsychologist Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "25",
@@ -123407,7 +123430,8 @@
   {
     "Rule": "Bioenhancement Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "42",
@@ -123731,7 +123755,8 @@
     "Rule": "Mysticism Talent",
     "Category": [
       "Traits",
-      "Divinity"
+      "Divinity",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "45",
@@ -124025,7 +124050,8 @@
   {
     "Rule": "Psionic Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "48",
@@ -126544,7 +126570,8 @@
     "Rule": "Tough Guy (Monster Hunters)",
     "Category": [
       "Combat",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Monster Hunters Power-Ups 1",
     "Page": "10",
@@ -130691,7 +130718,8 @@
   {
     "Rule": "Power Talents",
     "Category": [
-      "Powers"
+      "Powers",
+      "Talents"
     ],
     "Book": "Powers",
     "Page": "8",
@@ -130727,7 +130755,8 @@
   {
     "Rule": "Pricing Talents",
     "Category": [
-      "Skills"
+      "Skills",
+      "Talents"
     ],
     "Book": "Powers",
     "Page": "29",
@@ -133312,7 +133341,8 @@
     "Rule": "Talent Boosting Imbuement Skills",
     "Category": [
       "Traits",
-      "Skills"
+      "Skills",
+      "Talents"
     ],
     "Book": "Power-Ups 1: Imbuements",
     "Page": "6",
@@ -133751,7 +133781,8 @@
   {
     "Rule": "Imbuement and Imbuement Talent",
     "Category": [
-      "Imbuements"
+      "Imbuements",
+      "Talents"
     ],
     "Book": "Power-Ups 1: Imbuements",
     "Page": "17",
@@ -133761,7 +133792,8 @@
     "Rule": "Imbuement Talent",
     "Category": [
       "Traits",
-      "Magic"
+      "Magic",
+      "Talents"
     ],
     "Book": "Power-Ups 1: Imbuements",
     "Page": "17",
@@ -135964,7 +135996,8 @@
     "Rule": "Psionic Talents",
     "Category": [
       "Psionics",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Psionic Powers",
     "Page": "5",
@@ -136132,7 +136165,8 @@
     "Rule": "Power Talents for Each Psionic Power",
     "Category": [
       "Psionics",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Psionic Powers",
     "Page": "18",
@@ -136326,7 +136360,8 @@
     "Rule": "Craftiness Talent",
     "Category": [
       "Traits",
-      "Skills"
+      "Skills",
+      "Talents"
     ],
     "Book": "Psis",
     "Page": "5",
@@ -136336,7 +136371,8 @@
     "Rule": "Parapsychologist Talent",
     "Category": [
       "Traits",
-      "Skills"
+      "Skills",
+      "Talents"
     ],
     "Book": "Psis",
     "Page": "5",
@@ -137366,7 +137402,8 @@
   {
     "Rule": "Bardic Talent (Songshaping) [8 pts/level]",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Pyramid #3/109",
     "Page": "33",
@@ -138424,7 +138461,8 @@
     "Rule": "Psi Talents and Power Groups in Psionics as Magic",
     "Category": [
       "Psionics",
-      "Magic"
+      "Magic",
+      "Talents"
     ],
     "Book": "Pyramid #3/29",
     "Page": "17",
@@ -139558,7 +139596,8 @@
   {
     "Rule": "New Talent: Close to the Grave",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Pyramid #3/50",
     "Page": "13",
@@ -140408,7 +140447,8 @@
   {
     "Rule": "Imitation Abilities and Imitation Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Pyramid #3/72",
     "Page": "31",
@@ -140426,7 +140466,8 @@
   {
     "Rule": "New Imitation Ability: Emulation, Prereq: Imitation Talent 1",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Pyramid #3/72",
     "Page": "31",
@@ -141620,7 +141661,8 @@
   {
     "Rule": "Dungeon Artificer Talent",
     "Category": [
-      "Skills"
+      "Traits",
+      "Talents"
     ],
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "80",
@@ -145680,7 +145722,8 @@
   {
     "Rule": "Talents (also Basic page 89)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Space",
     "Page": "220",
@@ -153609,7 +153652,8 @@
     "Rule": "Power Talents and Magic",
     "Category": [
       "Magic",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology",
     "Page": "203",
@@ -153987,7 +154031,8 @@
     "Rule": "Power Talent (Chinese Elemental Powers)",
     "Category": [
       "Powers",
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology: Chinese Elemental Powers",
     "Page": "8",
@@ -154209,7 +154254,8 @@
   {
     "Rule": "Chinese Elemental Talents (Earth, Fire, Metal, Water, Wood)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology: Chinese Elemental Powers",
     "Page": "16",
@@ -154218,7 +154264,8 @@
   {
     "Rule": "Forceful Chi (Talent)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology: Chinese Elemental Powers",
     "Page": "16",
@@ -154227,7 +154274,8 @@
   {
     "Rule": "Inner Balance (Talent)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology: Chinese Elemental Powers",
     "Page": "16",
@@ -156306,7 +156354,8 @@
   {
     "Rule": "Sorcery Talent",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Thaumatology: Sorcery",
     "Page": "5",
@@ -172414,7 +172463,8 @@
   {
     "Rule": "Natural Scientist (Talent)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Underground Adventures",
     "Page": "19",
@@ -172479,7 +172529,8 @@
   {
     "Rule": "Strangler (Talent)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Underground Adventures",
     "Page": "19",
@@ -172497,7 +172548,8 @@
   {
     "Rule": "Survivor (Talent)",
     "Category": [
-      "Traits"
+      "Traits",
+      "Talents"
     ],
     "Book": "Underground Adventures",
     "Page": "19",
