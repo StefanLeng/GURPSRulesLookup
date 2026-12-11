@@ -138568,6 +138568,128 @@
     "Link": "PY14:20"
   },
   {
+    "Rule": "Shores Beyond the Night (Pele-3 Infinite Worlds Timeline, Alien Ruins in Space)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "4",
+    "Link": "PY18:4"
+  },
+  {
+    "Rule": "Close Encounters of the Unwanted Kind (Five Dangerous Alien Encounters)",
+    "Category": [
+      "Setting",
+      "Space",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "14",
+    "Link": "PY18:14"
+  },
+  {
+    "Rule": "Ruins and More (Exploration Card System, Natural Feature and Ruin Cards)",
+    "Category": [
+      "Space",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "19",
+    "Link": "PY18:19"
+  },
+  {
+    "Rule": "Cold Horizon (Kuiper Belt and Cometary Colonies)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "23",
+    "Link": "PY18:23"
+  },
+  {
+    "Rule": "Horizon-Class Deep Space Colony (TL10, SM+15 Habitat, $352,020M)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "25",
+    "Link": "PY18:25"
+  },
+  {
+    "Rule": "Geology (Ice Dwarfs) for Cometary Bodies",
+    "Category": [
+      "Skills",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "27",
+    "Link": "PY18:27"
+  },
+  {
+    "Rule": "Secondhand Space Exploration (Probes, Messages, and Probe Adventures)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "29",
+    "Link": "PY18:29"
+  },
+  {
+    "Rule": "Economy Life Pod Locker Contents (TL9, $65,000)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "35",
+    "Link": "PY18:35"
+  },
+  {
+    "Rule": "Exploration Life Pod Locker Contents (TL9, 360 Man-Days, $300,000)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "36",
+    "Link": "PY18:36"
+  },
+  {
+    "Rule": "Luxury Life Pod Locker Contents (TL9, $250,000)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "36",
+    "Link": "PY18:36"
+  },
+  {
+    "Rule": "Military Life Pod Locker Contents (TL9, Includes 4 Assault Carbines)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "36",
+    "Link": "PY18:36"
+  },
+  {
+    "Rule": "Standard Life Pod Locker Contents (TL9)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Pyramid #3/18",
+    "Page": "36",
+    "Link": "PY18:36"
+  },
+  {
     "Rule": "Phlogiston Arc, Air College",
     "Category": [
       "Spells"
@@ -139837,6 +139959,172 @@
     "Link": "PY37:21"
   },
   {
+    "Rule": "The Golden Geniza of Ezkali (Dungeon Fantasy Adventure, Conflicting Legend Versions)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "4",
+    "Link": "PY38:4"
+  },
+  {
+    "Rule": "Golden Geniza Traps (Spike Corridor, Sea Monster Room, Flipping Bridge, Demon Gates)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "6",
+    "Link": "PY38:6"
+  },
+  {
+    "Rule": "The Geniza Library (Research Rolls for Manuals, Primer, Textbook, Thesis)",
+    "Category": [
+      "Skills",
+      "Treasure"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "8",
+    "Link": "PY38:8"
+  },
+  {
+    "Rule": "Aegis, Mythical Artifact (Shield of Zeus, Medusa Head, DB 3)",
+    "Category": [
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "13",
+    "Link": "PY38:13"
+  },
+  {
+    "Rule": "Coir Cethar Chuin, Mythical Artifact (Harp of the Dagda, Bard-Song Enhancer)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "14",
+    "Link": "PY38:14"
+  },
+  {
+    "Rule": "Golden Fleece, Mythical Artifact (Aura of Majesty, Poison Immunity)",
+    "Category": [
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "14",
+    "Link": "PY38:14"
+  },
+  {
+    "Rule": "Helm of Hades, Mythical Artifact (Invisible to Magic, Illusory Disguise, DR 15)",
+    "Category": [
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "14",
+    "Link": "PY38:14"
+  },
+  {
+    "Rule": "Necklace of Skulls, Mythical Artifact (Kali's Fury, Berserk)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "15",
+    "Link": "PY38:15"
+  },
+  {
+    "Rule": "Nothung, Mythical Artifact (Anti-Magic Titanic Sword, sw+9 cut)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "15",
+    "Link": "PY38:15"
+  },
+  {
+    "Rule": "Tezcatlipoca's Smoking Mirror, Mythical Artifact (Power Item, +3 Power Investiture)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "16",
+    "Link": "PY38:16"
+  },
+  {
+    "Rule": "Baba Yaga (Grey Alien Hybrid NPC)",
+    "Category": [
+      "NPCs",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "17",
+    "Link": "PY38:17"
+  },
+  {
+    "Rule": "Baba Yaga's Hut (TL10^ Walking Scout Mecha)",
+    "Category": [
+      "Vehicles",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "19",
+    "Link": "PY38:19"
+  },
+  {
+    "Rule": "The Journey of the Dead (Death Omens, Psychopomps, Underworld Gates and Rivers)",
+    "Category": [
+      "Setting",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "20",
+    "Link": "PY38:20"
+  },
+  {
+    "Rule": "Harvest Demon (Underworld Judgment Monster)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "23",
+    "Link": "PY38:23"
+  },
+  {
+    "Rule": "The Bear Myth (Using the Myth in Campaigns)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "24",
+    "Link": "PY38:24"
+  },
+  {
+    "Rule": "Babylon Rising (Returned Mesopotamian Gods Urban Fantasy Setting)",
+    "Category": [
+      "Setting",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "27",
+    "Link": "PY38:27"
+  },
+  {
+    "Rule": "Art of Prophecy (Wording Prophecies, Archetypal Prophets)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/38",
+    "Page": "33",
+    "Link": "PY38:33"
+  },
+  {
     "Rule": "Changeling, 200 pts",
     "Category": [
       "Creatures"
@@ -140270,6 +140558,281 @@
     "Book": "Pyramid #3/50",
     "Page": "38",
     "Link": "PY50:38"
+  },
+  {
+    "Rule": "Lord of the Manor (Overlord Income from Farming Domains)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "4",
+    "Link": "PY52:4"
+  },
+  {
+    "Rule": "Conditional Modifier Table (Environment, Harvest Period, Bless Plants)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "5",
+    "Link": "PY52:5"
+  },
+  {
+    "Rule": "Overlord Income Table (Income per Household by TL and Control Rating)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "5",
+    "Link": "PY52:5"
+  },
+  {
+    "Rule": "Cash Crops Table (Livestock and Luxury Crop Income, Land, and Prep Time)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "6",
+    "Link": "PY52:6"
+  },
+  {
+    "Rule": "Sample Domains (Villa, Village, Chateau, Spice Plantation)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "7",
+    "Link": "PY52:7"
+  },
+  {
+    "Rule": "Urban Carrying Capacity Table (City Size Supported by Farmland)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "8",
+    "Link": "PY52:8"
+  },
+  {
+    "Rule": "Concealed Armor (Hiding Armor, Holdout Penalties, Reactions)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "10",
+    "Link": "PY52:10"
+  },
+  {
+    "Rule": "Searching for Armor (Search vs. Holdout, Skin Search)",
+    "Category": [
+      "Armor",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "11",
+    "Link": "PY52:11"
+  },
+  {
+    "Rule": "Asian Jack of Plates, Kikko (Torso, DR 2*, $300, 10 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "12",
+    "Link": "PY52:12"
+  },
+  {
+    "Rule": "Concealed Brigandine (Torso, DR 3, $16,431, 9.8 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "12",
+    "Link": "PY52:12"
+  },
+  {
+    "Rule": "Concealed Jazerant (Torso, Arms, DR 3*, $2,076, 19.9 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "12",
+    "Link": "PY52:12"
+  },
+  {
+    "Rule": "Reinforced Clothing (Splinted Sleeves and Trousers, DR 1 vs. Cutting)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "12",
+    "Link": "PY52:12"
+  },
+  {
+    "Rule": "Bradshaw's Hat, Steel-Reinforced Hat (Skull, DR 6, $5,808, 3.3 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "13",
+    "Link": "PY52:13"
+  },
+  {
+    "Rule": "Concealed Iron Secrète Skullcap (Skull, DR 3, $1,480, 2 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "13",
+    "Link": "PY52:13"
+  },
+  {
+    "Rule": "Concealed Mail Collar (Neck, DR 3, $187.50, 0.9 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "13",
+    "Link": "PY52:13"
+  },
+  {
+    "Rule": "Plated Sleeves (Arms, DR 2*, $150, 5 lbs.)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "13",
+    "Link": "PY52:13"
+  },
+  {
+    "Rule": "Stunning Hats (Unpadded Reinforced Hats and Stunning)",
+    "Category": [
+      "Armor",
+      "Injury"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "13",
+    "Link": "PY52:13"
+  },
+  {
+    "Rule": "Low-Tech Armor Design (Build-Your-Own Armor by Surface Area)",
+    "Category": [
+      "Armor",
+      "Crafting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "15",
+    "Link": "PY52:15"
+  },
+  {
+    "Rule": "Armor Coverage Table (Surface Area by Hit Location)",
+    "Category": [
+      "Reference",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "16",
+    "Link": "PY52:16"
+  },
+  {
+    "Rule": "Armor Material Table (Bone to Orichalcum, Weight and Cost per DR)",
+    "Category": [
+      "Reference",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "18",
+    "Link": "PY52:18"
+  },
+  {
+    "Rule": "Armor Construction Table (Fabric, Scales, Mail, Segmented Plate, Plate)",
+    "Category": [
+      "Reference",
+      "Armor"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "19",
+    "Link": "PY52:19"
+  },
+  {
+    "Rule": "Puckle Gun (TL4 Revolving Defence Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "20",
+    "Link": "PY52:20"
+  },
+  {
+    "Rule": "Puckle Gun Table (1-Inch Round, 1-Inch Square, 1.25-Inch, 1.5-Inch)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "21",
+    "Link": "PY52:21"
+  },
+  {
+    "Rule": "Setup Attack (Optional Attack, Penalizes Foe's Defense on Your Next Attack)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "23",
+    "Link": "PY52:23"
+  },
+  {
+    "Rule": "Optional Rules for Setups (Stacked Setups, Everyone's Invited, Hit Locations)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "24",
+    "Link": "PY52:24"
+  },
+  {
+    "Rule": "Setup Attack Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "24",
+    "Link": "PY52:24"
+  },
+  {
+    "Rule": "Caravanserai (Desert Waystation Construction and Services)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "26",
+    "Link": "PY52:26"
+  },
+  {
+    "Rule": "The Prophet's Rest (Caravanserai Location, Map, and NPCs)",
+    "Category": [
+      "Setting",
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "28",
+    "Link": "PY52:28"
+  },
+  {
+    "Rule": "Caravanserai Random Visitors Table",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/52",
+    "Page": "33",
+    "Link": "PY52:33"
   },
   {
     "Rule": "Military Uniforms TL8",
