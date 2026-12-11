@@ -110657,7 +110657,7 @@
     "Link": "M196"
   },
   {
-    "Rule": "Lightning, Weather and Air Colleges",
+    "Rule": "Lightning, Missile Spell, Weather and Air Colleges",
     "Category": [
       "Spells"
     ],
@@ -141151,6 +141151,244 @@
     "Link": "PY82:13"
   },
   {
+    "Rule": "Havens and Hells (Dungeon Fantasy Setting, Respawning Heroes, No Money)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "4",
+    "Link": "PY89:4"
+  },
+  {
+    "Rule": "Collector Meta-Trait (Havens and Hells) [5 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "9",
+    "Link": "PY89:9"
+  },
+  {
+    "Rule": "Death and Rebirth (Havens and Hells Resurrection Rules)",
+    "Category": [
+      "Setting",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "10",
+    "Link": "PY89:10"
+  },
+  {
+    "Rule": "Eastern Adventures (Mysterious East Dungeon Fantasy Campaigns)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "15",
+    "Link": "PY89:15"
+  },
+  {
+    "Rule": "Gaijin and Foreigners (Social Stigma + Unusual Background) [0 pts]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "15",
+    "Link": "PY89:15"
+  },
+  {
+    "Rule": "It's a Matter of Style (Martial-Arts Styles in Dungeon Fantasy)",
+    "Category": [
+      "Styles",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "16",
+    "Link": "PY89:16"
+  },
+  {
+    "Rule": "Mysterious East Spell Lists (Cleric and Druid)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "17",
+    "Link": "PY89:17"
+  },
+  {
+    "Rule": "Heroic Thrower [20 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "18",
+    "Link": "PY89:18"
+  },
+  {
+    "Rule": "Samurai Lens (Knight or Swashbuckler) [0 pts]",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "19",
+    "Link": "PY89:19"
+  },
+  {
+    "Rule": "Social Regard in Dungeon Fantasy (Up to +8 Levels)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "19",
+    "Link": "PY89:19"
+  },
+  {
+    "Rule": "Hengeyokai, Shapeshifter Race [50 pts]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "20",
+    "Link": "PY89:20"
+  },
+  {
+    "Rule": "Mysterious East Race Lenses (Rakshasa, Preta, Ainu, Hsien, Yaksha, Mogwai, Oni, Yeti)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "20",
+    "Link": "PY89:20"
+  },
+  {
+    "Rule": "One With Nature, Hsien Talent [5 pts/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "20",
+    "Link": "PY89:20"
+  },
+  {
+    "Rule": "Aggressive Defense [2 or 7 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "21",
+    "Link": "PY89:21"
+  },
+  {
+    "Rule": "Tengu Swordsmanship, Tengu Talent [5 pts/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "21",
+    "Link": "PY89:21"
+  },
+  {
+    "Rule": "Tengu, Winged Race [50 pts]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "21",
+    "Link": "PY89:21"
+  },
+  {
+    "Rule": "Combat Perks (Chi Training, Weapon Fencer)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "22",
+    "Link": "PY89:22"
+  },
+  {
+    "Rule": "Flash-Step, Martial Artist Power-Up [10 to 60 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "22",
+    "Link": "PY89:22"
+  },
+  {
+    "Rule": "Martial-Arts Styles and Power-Ups (Praying Mantis, Shaolin, Taijutsu)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "22",
+    "Link": "PY89:22"
+  },
+  {
+    "Rule": "Quicksilver Strike [34 pts]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "22",
+    "Link": "PY89:22"
+  },
+  {
+    "Rule": "Eastern Weapon Modifiers (Balanced Stick, Holy, Spirit Wood, Hagane)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "23",
+    "Link": "PY89:23"
+  },
+  {
+    "Rule": "Knifehand, Martial Artist Power-Up [4 pts/level]",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "23",
+    "Link": "PY89:23"
+  },
+  {
+    "Rule": "Duel of Skill, Will, or Wits",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "24",
+    "Link": "PY89:24"
+  },
+  {
+    "Rule": "The Titan's House (Dungeon Fantasy Adventure, Giant-Scale Dungeon)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "25",
+    "Link": "PY89:25"
+  },
+  {
+    "Rule": "Explorer Lens (Secret Dungeon-Crawler Society) [0 pts]",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #3/89",
+    "Page": "38",
+    "Link": "PY89:38"
+  },
+  {
     "Rule": "Alloy Metal, Metal College",
     "Category": [
       "Spells"
@@ -141383,6 +141621,294 @@
     "Book": "Pyramid #3/91",
     "Page": "28",
     "Link": "PY91:28"
+  },
+  {
+    "Rule": "The Emerald Hell (Jungle Adventuring Rules)",
+    "Category": [
+      "Environment",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "4",
+    "Link": "PY95:4"
+  },
+  {
+    "Rule": "Jungle Travel (Terrain Multipliers, Treacherous Footing, Vehicles, Boats)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "5",
+    "Link": "PY95:5"
+  },
+  {
+    "Rule": "The Wild Rippling Water (Rolling River Current Speed)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "5",
+    "Link": "PY95:5"
+  },
+  {
+    "Rule": "Jungle Navigation (Navigation and Area Knowledge Under the Canopy)",
+    "Category": [
+      "Skills",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "6",
+    "Link": "PY95:6"
+  },
+  {
+    "Rule": "Trailblazing (Hacking Through Jungle Undergrowth)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "6",
+    "Link": "PY95:6"
+  },
+  {
+    "Rule": "Undergrowth Table (HP per Hex, Vision, Hearing, and Movement by Vegetation)",
+    "Category": [
+      "Reference",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "6",
+    "Link": "PY95:6"
+  },
+  {
+    "Rule": "Jungle Combat (Swing Clearance, Cover Damage Reduction)",
+    "Category": [
+      "Combat",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "7",
+    "Link": "PY95:7"
+  },
+  {
+    "Rule": "Jungle Senses (Vision, Hearing, and Smell Penalties)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "7",
+    "Link": "PY95:7"
+  },
+  {
+    "Rule": "Precipitation Penalties Table (Fog, Haze, and Rain Vision Ranges)",
+    "Category": [
+      "Reference",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "7",
+    "Link": "PY95:7"
+  },
+  {
+    "Rule": "Jungle Fever (Sepsis, Gangrene, and Waterborne Illnesses)",
+    "Category": [
+      "Medical",
+      "Afflictions"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "8",
+    "Link": "PY95:8"
+  },
+  {
+    "Rule": "Jungle Survival (Finding Food and Water, Starting Fires)",
+    "Category": [
+      "Skills",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "8",
+    "Link": "PY95:8"
+  },
+  {
+    "Rule": "A Cruel Climate (Jungle Heat Stroke and Water Needs)",
+    "Category": [
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "9",
+    "Link": "PY95:9"
+  },
+  {
+    "Rule": "Gimme Shelter (Jungle Campsites)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "9",
+    "Link": "PY95:9"
+  },
+  {
+    "Rule": "Jungle Random Weather Table",
+    "Category": [
+      "Reference",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "9",
+    "Link": "PY95:9"
+  },
+  {
+    "Rule": "Paddy Foot (Tropical Immersion Foot)",
+    "Category": [
+      "Medical",
+      "Hazard"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "9",
+    "Link": "PY95:9"
+  },
+  {
+    "Rule": "Jungle Natural Hazards (Flash Floods, Mudslides, Poisonous Plants, Falling Trees, Wildfires)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "10",
+    "Link": "PY95:10"
+  },
+  {
+    "Rule": "Jungle Pit Traps (Clamp, Foot, Funnel, and Meat Grinder Traps)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "11",
+    "Link": "PY95:11"
+  },
+  {
+    "Rule": "Porter Transportation Costs and Summary Table",
+    "Category": [
+      "Reference",
+      "Professions"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "13",
+    "Link": "PY95:13"
+  },
+  {
+    "Rule": "Vehicle and Beast of Burden Maintenance Costs",
+    "Category": [
+      "Vehicles",
+      "Mounts"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "13",
+    "Link": "PY95:13"
+  },
+  {
+    "Rule": "Optional Rules for Riding (Fatigue per Mile, Horse Foundering)",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "14",
+    "Link": "PY95:14"
+  },
+  {
+    "Rule": "Transportation by Beast (Pack Animal Costs and Summary Table)",
+    "Category": [
+      "Reference",
+      "Mounts"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "15",
+    "Link": "PY95:15"
+  },
+  {
+    "Rule": "Transportation by Cart or Wagon (Costs and Summary Table)",
+    "Category": [
+      "Reference",
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "16",
+    "Link": "PY95:16"
+  },
+  {
+    "Rule": "Exotic Transportation (Dogsled, Elephant)",
+    "Category": [
+      "Mounts",
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "17",
+    "Link": "PY95:17"
+  },
+  {
+    "Rule": "Transportation by Boat or Barge (River Speeds and Costs)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "17",
+    "Link": "PY95:17"
+  },
+  {
+    "Rule": "New Jobs (Merchant Trader, Muleteer, Teamster)",
+    "Category": [
+      "Professions"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "18",
+    "Link": "PY95:18"
+  },
+  {
+    "Rule": "Transportation by Ship (Sea Cargo and Passage Costs)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "18",
+    "Link": "PY95:18"
+  },
+  {
+    "Rule": "Monster Caravan (Orc Wagon Train Adventure)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "21",
+    "Link": "PY95:21"
+  },
+  {
+    "Rule": "The Village Green (Building Low-Tech Villages, Village Types)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "30",
+    "Link": "PY95:30"
+  },
+  {
+    "Rule": "Village NPCs (Villager, Blacksmith, Craftsman, Healer, Lord, Priest)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "33",
+    "Link": "PY95:33"
+  },
+  {
+    "Rule": "Intolerance (Outsiders) and Area Knowledge (Village) for Villagers",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/95",
+    "Page": "34",
+    "Link": "PY95:34"
   },
   {
     "Rule": "Alcohol Tolerance, Poison College",
