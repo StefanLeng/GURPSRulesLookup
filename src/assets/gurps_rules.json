@@ -9910,6 +9910,1360 @@
     "Link": "B238"
   },
   {
+    "Rule": "Area Spells (Spell Class, Base Cost per Yard of Radius)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "239",
+    "Link": "B239"
+  },
+  {
+    "Rule": "Area Spells on a Battle Map",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "239",
+    "Link": "B239"
+  },
+  {
+    "Rule": "Colleges of Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "239",
+    "Link": "B239"
+  },
+  {
+    "Rule": "Regular Spells (Spell Class, Range Penalties, Subject SM Cost)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "239",
+    "Link": "B239"
+  },
+  {
+    "Rule": "Spell Classes",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "239",
+    "Link": "B239"
+  },
+  {
+    "Rule": "Magic Staffs (Wand, Short Staff, Full Staff)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Basic",
+    "Page": "240",
+    "Link": "B240"
+  },
+  {
+    "Rule": "Melee Spells (Spell Class, Charging a Hand or Staff)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "240",
+    "Link": "B240"
+  },
+  {
+    "Rule": "Missile Spells (Spell Class, Innate Attack to Hit, Up to 3 Seconds to Build)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "240",
+    "Link": "B240"
+  },
+  {
+    "Rule": "Blocking Spells (Spell Class, Magical Active Defense)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "241",
+    "Link": "B241"
+  },
+  {
+    "Rule": "Dissipating Held Melee and Missile Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "241",
+    "Link": "B241"
+  },
+  {
+    "Rule": "Information Spells (Spell Class, GM Rolls in Secret)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "241",
+    "Link": "B241"
+  },
+  {
+    "Rule": "Long-Distance Modifiers Table",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "241",
+    "Link": "B241"
+  },
+  {
+    "Rule": "Resisted Spells (Quick Contest vs. Resistance Roll)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "241",
+    "Link": "B241"
+  },
+  {
+    "Rule": "Alternative Magic Systems (Clerical Magic, Ritual Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "242",
+    "Link": "B242"
+  },
+  {
+    "Rule": "Resisted Area Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "242",
+    "Link": "B242"
+  },
+  {
+    "Rule": "Special Spells (Spell Class)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "242",
+    "Link": "B242"
+  },
+  {
+    "Rule": "Spell List (93 Sample Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "242",
+    "Link": "B242"
+  },
+  {
+    "Rule": "Breathe Water, Water and Air Colleges (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Create Air, Air College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Earth to Air, Air and Earth Colleges (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "No-Smell, Air College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Predict Weather, Air College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Purify Air, Air College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Shape Air, Air College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Walk on Air, Air College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "243",
+    "Link": "B243"
+  },
+  {
+    "Rule": "Clumsiness, Body Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Hinder, Body Control and Movement Colleges (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Itch, Body Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Lightning, Air College (Missile)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Pain, Body Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Paralyze Limb, Body Control College (Melee, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Rooted Feet, Body Control College (Regular, Resisted by ST)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Spasm, Body Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Stench, Air College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Wither Limb, Body Control College (Melee, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "244",
+    "Link": "B244"
+  },
+  {
+    "Rule": "Deathtouch, Body Control College (Melee)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Earth to Stone, Earth College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Hide Thoughts, Communication College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Mind-Reading, Communication College (Regular, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Seek Earth, Earth College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Sense Emotion, Communication College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Sense Foes, Communication College (Information, Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Shape Earth, Earth College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Truthsayer, Communication College (Information, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "245",
+    "Link": "B245"
+  },
+  {
+    "Rule": "Create Earth, Earth College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Create Fire, Fire College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Deflect Energy, Fire College (Blocking)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Entombment, Earth College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Flesh to Stone, Earth College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Ignite Fire, Fire College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Shape Fire, Fire College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Stone to Earth, Earth College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Stone to Flesh, Earth College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "246",
+    "Link": "B246"
+  },
+  {
+    "Rule": "Cold, Fire College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Explosive Fireball, Fire College (Missile)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Extinguish Fire, Fire College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Fireball, Fire College (Missile)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Heat, Fire College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Planar Summons, Gate College (Special)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Resist Cold, Fire College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Resist Fire, Fire College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "247",
+    "Link": "B247"
+  },
+  {
+    "Rule": "Awaken, Healing College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Great Healing, Healing College (Regular, VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Lend Energy, Healing College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Lend Vitality, Healing College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Major Healing, Healing College (Regular, VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Minor Healing, Healing College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Plane Shift, Gate College (Special, VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Recover Energy, Healing College (Special)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "248",
+    "Link": "B248"
+  },
+  {
+    "Rule": "Analyze Magic, Knowledge College (Information, Resisted by Concealing Spells)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Aura, Knowledge College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Continual Light, Light & Darkness College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Detect Magic, Knowledge College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Identify Spell, Knowledge College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Light, Light & Darkness College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Seeker, Knowledge College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Trace, Knowledge College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "249",
+    "Link": "B249"
+  },
+  {
+    "Rule": "Blur, Light & Darkness College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Counterspell, Meta-Spell College (Regular, Resisted by Subject Spell)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Darkness, Light & Darkness College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Daze, Mind Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Dispel Magic, Meta-Spell College (Area, Resisted by Subject Spells)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Foolishness, Mind Control College (Regular, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Forgetfulness, Mind Control College (Regular, Resisted by Will or Skill)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "250",
+    "Link": "B250"
+  },
+  {
+    "Rule": "Apportation, Movement College (Regular, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Command, Mind Control College (Blocking, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Death Vision, Necromancy College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Deflect Missile, Movement College (Blocking)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Great Haste, Movement College (Regular, VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Haste, Movement College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Lockmaster, Movement College (Regular, Resisted by Magelock)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Mass Daze, Mind Control College (Area, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Mass Sleep, Mind Control College (Area, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Sleep, Mind Control College (Regular, Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "251",
+    "Link": "B251"
+  },
+  {
+    "Rule": "Banish, Necromancy College (Special, Resisted by Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Sense Spirit, Necromancy College (Information, Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Shield, Protection & Warning College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Summon Demon, Necromancy College (Special)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Summon Spirit, Necromancy College (Information, Resisted by Spirit's Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Turn Zombie, Necromancy College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Zombie, Necromancy College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "252",
+    "Link": "B252"
+  },
+  {
+    "Rule": "Armor, Protection & Warning College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Create Water, Water College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Destroy Water, Water College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Fog, Water College (Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Icy Weapon, Water College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Magelock, Protection & Warning College (Regular, Resists Lockmaster)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Purify Water, Water College (Special)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Seek Water, Water College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Shape Water, Water College (Regular)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Basic",
+    "Page": "253",
+    "Link": "B253"
+  },
+  {
+    "Rule": "Glossary of Psi Terminology",
+    "Category": [
+      "Psionics",
+      "Reference"
+    ],
+    "Book": "Basic",
+    "Page": "254",
+    "Link": "B254"
+  },
+  {
+    "Rule": "Psionic Power Modifier (Usually -10%)",
+    "Category": [
+      "Psionics",
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "254",
+    "Link": "B254"
+  },
+  {
+    "Rule": "Psionics (Powers, Abilities, and Talents)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Basic",
+    "Page": "254",
+    "Link": "B254"
+  },
+  {
+    "Rule": "Antipsi, Psi Power (Neutralize, Obscure, Psi Static, Resistant)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "ESP, Psi Power (Danger Sense, Clairsentience, Precognition, Psychometry)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "Gaining New Psi Abilities",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "Pside Effects (Limitations on Psi Abilities)",
+    "Category": [
+      "Psionics",
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "Psionic Talents (5 pts/level, Max 4 Levels)",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "Using Psi Abilities (Resistant to Psionics, Neutralize, Psi Static)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Basic",
+    "Page": "255",
+    "Link": "B255"
+  },
+  {
+    "Rule": "ESP Talent [5 pts/level]",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "PK Talent [5 pts/level]",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "Psionics and Magic (Interaction, Which Is Better?)",
+    "Category": [
+      "Psionics",
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "Psychic Healing Talent [5 pts/level]",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "Psychic Healing, Psi Power (Healing, Metabolism Control, Regeneration)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "Psychokinesis, PK, Psi Power (Telekinesis, Flight, Innate Attack)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "256",
+    "Link": "B256"
+  },
+  {
+    "Rule": "Examples of Psionic Powers",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Other Powers (Creating New Psi and Non-Psi Powers)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Telepathy Talent [5 pts/level]",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Telepathy, Psi Power (Mind Reading, Mind Shield, Telesend, Mind Control)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Teleportation Talent [5 pts/level]",
+    "Category": [
+      "Psionics",
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Teleportation, Psi Power (Jumper, Snatcher, Warp)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "257",
+    "Link": "B257"
+  },
+  {
+    "Rule": "Altering Character Templates",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "258",
+    "Link": "B258"
+  },
+  {
+    "Rule": "Character Templates (Chapter 7 Overview)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "258",
+    "Link": "B258"
+  },
+  {
+    "Rule": "How to Use Character Templates",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "258",
+    "Link": "B258"
+  },
+  {
+    "Rule": "Are Character Templates Character Classes?",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "259",
+    "Link": "B259"
+  },
+  {
+    "Rule": "Combining Character Templates",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "259",
+    "Link": "B259"
+  },
+  {
+    "Rule": "Investigator Template [100 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "259",
+    "Link": "B259"
+  },
+  {
+    "Rule": "Uniqueness (Characters Built on Templates)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "259",
+    "Link": "B259"
+  },
+  {
+    "Rule": "Customization Notes (Character Templates)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "260",
+    "Link": "B260"
+  },
+  {
+    "Rule": "Mage Template [100 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "260",
+    "Link": "B260"
+  },
+  {
+    "Rule": "Racial Templates (Chapter 7 Overview)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "260",
+    "Link": "B260"
+  },
+  {
+    "Rule": "Soldier of Fortune Template [100 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Basic",
+    "Page": "260",
+    "Link": "B260"
+  },
+  {
+    "Rule": "Dragon Racial Template [260 pts]",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "261",
+    "Link": "B261"
+  },
+  {
+    "Rule": "Dwarf Racial Template [35 pts]",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "261",
+    "Link": "B261"
+  },
+  {
+    "Rule": "Felinoid Racial Template [35 pts]",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "261",
+    "Link": "B261"
+  },
+  {
+    "Rule": "How to Use Racial Templates",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "261",
+    "Link": "B261"
+  },
+  {
+    "Rule": "Stacking Templates (Racial Plus Character Templates)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "261",
+    "Link": "B261"
+  },
+  {
     "Rule": "Body of Air Meta-Trait",
     "Category": [
       "Traits"
@@ -9967,6 +11321,26 @@
     "Rule": "Body of Water Meta-Trait",
     "Category": [
       "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "262",
+    "Link": "B262"
+  },
+  {
+    "Rule": "Omitting Racial Traits",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Basic",
+    "Page": "262",
+    "Link": "B262"
+  },
+  {
+    "Rule": "Vampire Racial Template [150 pts]",
+    "Category": [
+      "Templates",
+      "Racial Template"
     ],
     "Book": "Basic",
     "Page": "262",
@@ -49159,7 +50533,7 @@
     "Link": "DFA79"
   },
   {
-    "Rule": "One Minute to Pick a Lock",
+    "Rule": "Lockpicking is a DX based Skill in DFRPG rather than an IQ based Skill",
     "Category": [
       "DFRPG",
       "Skills"
@@ -49169,7 +50543,7 @@
     "Link": "DFA80"
   },
   {
-    "Rule": "Lockpicking is a DX based Skill in DFRPG rather than an IQ based Skill",
+    "Rule": "One Minute to Pick a Lock",
     "Category": [
       "DFRPG",
       "Skills"
@@ -131447,6 +132821,125 @@
     "Link": "P8"
   },
   {
+    "Rule": "Optional Rule: Alternative Abilities",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "11",
+    "Link": "P11"
+  },
+  {
+    "Rule": "Uniqueness (Multiple Copies of the Same Advantage)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "12",
+    "Link": "P12"
+  },
+  {
+    "Rule": "Anti-Powers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "20",
+    "Link": "P20"
+  },
+  {
+    "Rule": "Countermeasures (Power Modifiers)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "20",
+    "Link": "P20"
+  },
+  {
+    "Rule": "Required Disadvantages (Power Modifiers)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "21",
+    "Link": "P21"
+  },
+  {
+    "Rule": "Channeled Energies (Power Modifiers)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "24",
+    "Link": "P24"
+  },
+  {
+    "Rule": "Fickle Forces",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "24",
+    "Link": "P24"
+  },
+  {
+    "Rule": "Quick Reference: Power Modifiers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "25",
+    "Link": "P25"
+  },
+  {
+    "Rule": "Biological Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "26",
+    "Link": "P26"
+  },
+  {
+    "Rule": "Chi Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "26",
+    "Link": "P26"
+  },
+  {
+    "Rule": "Cosmic Power Modifier (+50%)",
+    "Category": [
+      "Powers",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "26",
+    "Link": "P26"
+  },
+  {
+    "Rule": "Divine Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations",
+      "Divinity"
+    ],
+    "Book": "Powers",
+    "Page": "26",
+    "Link": "P26"
+  },
+  {
     "Rule": "Elemental Power Modifier (as it applies to Machines)",
     "Category": [
       "Traits"
@@ -131456,9 +132949,51 @@
     "Link": "P27"
   },
   {
+    "Rule": "Magical Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations",
+      "Magic"
+    ],
+    "Book": "Powers",
+    "Page": "27",
+    "Link": "P27"
+  },
+  {
+    "Rule": "Moral Power Modifier (-20%)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "27",
+    "Link": "P27"
+  },
+  {
+    "Rule": "Nature Power Modifier (-20%)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "28",
+    "Link": "P28"
+  },
+  {
     "Rule": "No Advantage can have Multiple Power Modifiers",
     "Category": [
       "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "28",
+    "Link": "P28"
+  },
+  {
+    "Rule": "Psionic Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations",
+      "Psionics"
     ],
     "Book": "Powers",
     "Page": "28",
@@ -131474,6 +133009,16 @@
     "Link": "P28"
   },
   {
+    "Rule": "Existing Advantages as Talents",
+    "Category": [
+      "Powers",
+      "Talents"
+    ],
+    "Book": "Powers",
+    "Page": "29",
+    "Link": "P29"
+  },
+  {
     "Rule": "Pricing Talents",
     "Category": [
       "Skills",
@@ -131484,6 +133029,94 @@
     "Link": "P29"
   },
   {
+    "Rule": "Super Power Modifier (-10%)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "29",
+    "Link": "P29"
+  },
+  {
+    "Rule": "Adding and Improving Powers in Play",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "34",
+    "Link": "P34"
+  },
+  {
+    "Rule": "Latent Powers (Ability Without Talent, Dormant and Potential Abilities)",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "34",
+    "Link": "P34"
+  },
+  {
+    "Rule": "Learning Powers",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "35",
+    "Link": "P35"
+  },
+  {
+    "Rule": "Awakenings (Trigger Rolls)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "36",
+    "Link": "P36"
+  },
+  {
+    "Rule": "Beneficial Afflictions",
+    "Category": [
+      "Afflictions",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "40",
+    "Link": "P40"
+  },
+  {
+    "Rule": "Optional Rules for Afflictions",
+    "Category": [
+      "Afflictions",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "40",
+    "Link": "P40"
+  },
+  {
+    "Rule": "Projection (Clairsentience, Jumper, and Warp)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "44",
+    "Link": "P44"
+  },
+  {
+    "Rule": "Partially Limited Abilities",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "46",
+    "Link": "P46"
+  },
+  {
     "Rule": "Cannot Hover, Flight Power Limitation (-15%)",
     "Category": [
       "Traits",
@@ -131492,6 +133125,25 @@
     "Book": "Powers",
     "Page": "50",
     "Link": "P50"
+  },
+  {
+    "Rule": "Independent Body Parts",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "52",
+    "Link": "P52"
+  },
+  {
+    "Rule": "Guns as Innate Attacks",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Powers",
+    "Page": "54",
+    "Link": "P54"
   },
   {
     "Rule": "Insubstantiality",
@@ -131521,6 +133173,16 @@
     "Link": "P56"
   },
   {
+    "Rule": "Heavy Lifting Table",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "58",
+    "Link": "P58"
+  },
+  {
     "Rule": "Absorbing Equipment when Shapeshifting",
     "Category": [
       "Traits"
@@ -131537,6 +133199,15 @@
     "Book": "Powers",
     "Page": "75",
     "Link": "P75"
+  },
+  {
+    "Rule": "Optional Rule: Small Size and Combat",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "76",
+    "Link": "P76"
   },
   {
     "Rule": "True Faith with the Turning Enhancement",
@@ -131559,6 +133230,42 @@
     "Link": "P85"
   },
   {
+    "Rule": "Control (Advantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "90",
+    "Link": "P90"
+  },
+  {
+    "Rule": "Create (Advantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "92",
+    "Link": "P92"
+  },
+  {
+    "Rule": "Godlike Control",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "92",
+    "Link": "P92"
+  },
+  {
+    "Rule": "Illusion (Advantage, 25 points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "94",
+    "Link": "P94"
+  },
+  {
     "Rule": "Projecting Illusions",
     "Category": [
       "Traits"
@@ -131566,6 +133273,62 @@
     "Book": "Powers",
     "Page": "94",
     "Link": "P94"
+  },
+  {
+    "Rule": "Leech (Advantage, 25 points + 4 points/level)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "96",
+    "Link": "P96"
+  },
+  {
+    "Rule": "Neutralize (Advantage, 50 points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "97",
+    "Link": "P97"
+  },
+  {
+    "Rule": "Neutralize and Static vs. Non-Powers",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "97",
+    "Link": "P97"
+  },
+  {
+    "Rule": "Static (Advantage, 30 points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "98",
+    "Link": "P98"
+  },
+  {
+    "Rule": "Selecting Modifiers (Basic Set Modifiers Expanded for Powers)",
+    "Category": [
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "99",
+    "Link": "P99"
+  },
+  {
+    "Rule": "Optional Rule: Multiplicative Modifiers",
+    "Category": [
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "102",
+    "Link": "P102"
   },
   {
     "Rule": "Backlash Limitation",
@@ -131577,6 +133340,97 @@
     "Link": "P104"
   },
   {
+    "Rule": "Affects Others (Enhancement, +50% per subject)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "107",
+    "Link": "P107"
+  },
+  {
+    "Rule": "Gadget Limitations and Powers",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "107",
+    "Link": "P107"
+  },
+  {
+    "Rule": "Hard to Use (Limitation, -5% per -3)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "107",
+    "Link": "P107"
+  },
+  {
+    "Rule": "Unreliable Abilities with a Malf. Number",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "107",
+    "Link": "P107"
+  },
+  {
+    "Rule": "Can Carry Objects (Enhancement, +10% to +100%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
+    "Rule": "Erosive (Enhancement, +10%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
+    "Rule": "Force Field (Enhancement, +20%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
+    "Rule": "Game Time (Enhancement, +0%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
+    "Rule": "Independent (Enhancement, +40% or +70%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
+    "Rule": "Long-Range (Enhancement, +50%/level)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "108",
+    "Link": "P108"
+  },
+  {
     "Rule": "Once On, Stays On",
     "Category": [
       "Traits"
@@ -131586,10 +133440,367 @@
     "Link": "P109"
   },
   {
+    "Rule": "Reflexive (Enhancement, +40%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "Reliable (Enhancement, +5% per +1)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "Ricochet (Enhancement, +10%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "Switchable (Enhancement, +10%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "Time-Spanning (Enhancement, +50% or +100%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "Usually On (Enhancement, +5%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "World-Spanning (Enhancement, +50% or +100%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "109",
+    "Link": "P109"
+  },
+  {
+    "Rule": "All-Out (Limitation, -25%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Aspected (Limitation, -20%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Blockable (Limitation, -5% or -10%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Costs Hit Points (Limitation, Variable)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Environmental (Limitation, -5% to -80%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Fickle (Limitation, -20%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "110",
+    "Link": "P110"
+  },
+  {
+    "Rule": "Glamour (Limitation, Variable)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Insubstantial Only (Limitation, -30%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Maximum Duration (Limitation, -0% to -75%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Minimum Duration (Limitation, -0% to -30%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Minimum Range (Limitation, -5% or -10%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Requires Reaction Roll (Limitation, -5%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "111",
+    "Link": "P111"
+  },
+  {
+    "Rule": "Active Defense (Limitation, -40%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Magnetic (Limitation, -50%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Requires (Attribute) Roll (Limitation, -5% or -10%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Requires Concentrate or Ready (Limitation, -15% or -10%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Short-Range (Limitation, -10%/level)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Specific (Limitation, -10% to -80%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Terminal Condition (Limitation, Variable)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Visible (Limitation, -10% or -20%)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "112",
+    "Link": "P112"
+  },
+  {
+    "Rule": "Beam, Breath, and Bolt",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "113",
+    "Link": "P113"
+  },
+  {
+    "Rule": "Special Effects (Functional and Cosmetic)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "113",
+    "Link": "P113"
+  },
+  {
+    "Rule": "Absolutes (Building Abilities)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "117",
+    "Link": "P117"
+  },
+  {
+    "Rule": "Benchmarking Attacks and Defenses",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "117",
+    "Link": "P117"
+  },
+  {
+    "Rule": "Unerring Attacks",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "117",
+    "Link": "P117"
+  },
+  {
+    "Rule": "Disintegration",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
+    "Rule": "Instant-Death Attacks",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
+    "Rule": "Invulnerability",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
+    "Rule": "Petrifaction, Banishment, and Other Permanent Curses",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
+    "Rule": "Stopping Time",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
+    "Rule": "Unstoppable Attacks",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "118",
+    "Link": "P118"
+  },
+  {
     "Rule": "Energy Reserve (Powers)",
     "Category": [
       "Magic",
       "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "119",
+    "Link": "P119"
+  },
+  {
+    "Rule": "Wishes",
+    "Category": [
+      "Powers"
     ],
     "Book": "Powers",
     "Page": "119",
@@ -132037,6 +134248,16 @@
     "Link": "P135"
   },
   {
+    "Rule": "Built-In Firearms (Sample Abilities)",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Powers",
+    "Page": "136",
+    "Link": "P136"
+  },
+  {
     "Rule": "Weather Control Power",
     "Category": [
       "Powers",
@@ -132045,6 +134266,36 @@
     "Book": "Powers",
     "Page": "136",
     "Link": "P136"
+  },
+  {
+    "Rule": "Built-In Firearms Attack Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Powers",
+    "Page": "137",
+    "Link": "P137"
+  },
+  {
+    "Rule": "Arms Control",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Powers",
+    "Page": "138",
+    "Link": "P138"
+  },
+  {
+    "Rule": "Weapon Mounts",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Powers",
+    "Page": "138",
+    "Link": "P138"
   },
   {
     "Rule": "Elemental Attack Table",
@@ -132057,6 +134308,25 @@
     "Link": "P141"
   },
   {
+    "Rule": "Supernatural Attacks (Sample Abilities)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "142",
+    "Link": "P142"
+  },
+  {
+    "Rule": "Armor (Sample Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "145",
+    "Link": "P145"
+  },
+  {
     "Rule": "Poison Attack Table",
     "Category": [
       "Injury",
@@ -132065,6 +134335,25 @@
     "Book": "Powers",
     "Page": "145",
     "Link": "P145"
+  },
+  {
+    "Rule": "Force Fields (Sample Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "146",
+    "Link": "P146"
+  },
+  {
+    "Rule": "Modifying ST-Based Damage",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "146",
+    "Link": "P146"
   },
   {
     "Rule": "Hivemind Mindshare",
@@ -132077,6 +134366,15 @@
   },
   {
     "Rule": "Active vs. Passive Abilities (Powers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "153",
+    "Link": "P153"
+  },
+  {
+    "Rule": "Switchability (Always On, Switchable, and Transient Abilities)",
     "Category": [
       "Traits"
     ],
@@ -132103,6 +134401,34 @@
     "Book": "Powers",
     "Page": "155",
     "Link": "P155"
+  },
+  {
+    "Rule": "Involuntary Deactivation of Abilities",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "155",
+    "Link": "P155"
+  },
+  {
+    "Rule": "Crippled Abilities",
+    "Category": [
+      "Traits",
+      "Injury"
+    ],
+    "Book": "Powers",
+    "Page": "156",
+    "Link": "P156"
+  },
+  {
+    "Rule": "Losing Control of Abilities",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "156",
+    "Link": "P156"
   },
   {
     "Rule": "Additional Time Never Increases Ability Skill Rolls",
@@ -132134,6 +134460,16 @@
     "Link": "P158"
   },
   {
+    "Rule": "The Role of Talent",
+    "Category": [
+      "Powers",
+      "Talents"
+    ],
+    "Book": "Powers",
+    "Page": "158",
+    "Link": "P158"
+  },
+  {
     "Rule": "Abilities and Exertion (Additional FP costs)",
     "Category": [
       "Traits",
@@ -132155,6 +134491,15 @@
   },
   {
     "Rule": "Extra Effort when Using Powers",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "160",
+    "Link": "P160"
+  },
+  {
+    "Rule": "Trading Fatigue for Effect",
     "Category": [
       "Traits"
     ],
@@ -132192,6 +134537,44 @@
     "Link": "P161"
   },
   {
+    "Rule": "Abilities Enhancing Skills",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Powers",
+    "Page": "162",
+    "Link": "P162"
+  },
+  {
+    "Rule": "Power Techniques",
+    "Category": [
+      "Powers",
+      "Techniques"
+    ],
+    "Book": "Powers",
+    "Page": "162",
+    "Link": "P162"
+  },
+  {
+    "Rule": "Detecting Abilities (Obvious and Subtle Effects)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "163",
+    "Link": "P163"
+  },
+  {
+    "Rule": "Collateral Damage",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "165",
+    "Link": "P165"
+  },
+  {
     "Rule": "Coordinated Attacks",
     "Category": [
       "Combat",
@@ -132200,6 +134583,25 @@
     "Book": "Powers",
     "Page": "165",
     "Link": "P165"
+  },
+  {
+    "Rule": "Optional Rule: Ricochets",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "166",
+    "Link": "P166"
+  },
+  {
+    "Rule": "Power Parry",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "167",
+    "Link": "P167"
   },
   {
     "Rule": "Using a Power to Make an Active Dodge",
@@ -132211,10 +134613,66 @@
     "Link": "P167"
   },
   {
+    "Rule": "Power Block",
+    "Category": [
+      "Combat",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "168",
+    "Link": "P168"
+  },
+  {
+    "Rule": "Resisting Abilities (Contested and Uncontested Resistance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "169",
+    "Link": "P169"
+  },
+  {
+    "Rule": "Talent as Resistance",
+    "Category": [
+      "Powers",
+      "Talents"
+    ],
+    "Book": "Powers",
+    "Page": "169",
+    "Link": "P169"
+  },
+  {
+    "Rule": "Trading Fatigue for Resistance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "169",
+    "Link": "P169"
+  },
+  {
+    "Rule": "Creative Uses of Special Effects",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "170",
+    "Link": "P170"
+  },
+  {
     "Rule": "Linking Up to Combine Abilities",
     "Category": [
       "Traits",
       "Attributes"
+    ],
+    "Book": "Powers",
+    "Page": "170",
+    "Link": "P170"
+  },
+  {
+    "Rule": "Stunts (Powers)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Powers",
     "Page": "170",
@@ -132239,6 +134697,34 @@
     "Book": "Powers",
     "Page": "171",
     "Link": "P171"
+  },
+  {
+    "Rule": "Temporary Enhancements",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "172",
+    "Link": "P172"
+  },
+  {
+    "Rule": "Extending Defenses",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "173",
+    "Link": "P173"
+  },
+  {
+    "Rule": "Using Abilities at Default (Moderate, Amplify, Target, Broadcast, Reverse)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "173",
+    "Link": "P173"
   },
   {
     "Rule": "Biological Source Powers",
@@ -132341,6 +134827,37 @@
     "Book": "Powers",
     "Page": "178",
     "Link": "P178"
+  },
+  {
+    "Rule": "Unusual Backgrounds for Powers",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "184",
+    "Link": "P184"
+  },
+  {
+    "Rule": "Power Talents and Cinematic Skills",
+    "Category": [
+      "Powers",
+      "Talents",
+      "Skills"
+    ],
+    "Book": "Powers",
+    "Page": "188",
+    "Link": "P188"
+  },
+  {
+    "Rule": "Plot Points and New Abilities",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "199",
+    "Link": "P199"
   },
   {
     "Rule": "Divine Favor Advantage",
