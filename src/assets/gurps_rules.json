@@ -49169,6 +49169,16 @@
     "Link": "DFA80"
   },
   {
+    "Rule": "Lockpicking is a DX based Skill in DFRPG rather than an IQ based Skill",
+    "Category": [
+      "DFRPG",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy RPG: Adventurers",
+    "Page": "80",
+    "Link": "DFA80"
+  },
+  {
     "Rule": "Reading Spellbook Takes 4 Hours, Speed-Reading to Skim 90 Minutes",
     "Category": [
       "DFRPG",
@@ -59170,6 +59180,96 @@
     "Link": "F139"
   },
   {
+    "Rule": "Carroballista, TL2 (Wheeled Scorpion, Two Mules, Move 1/4, DR 4, $7,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Chakram, TL2 (thr+1 cut, Acc 1, Range x1.5/x2.5, $50, 2 lbs, Bulk -2, Thrown Weapon (Disc))",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Discus, TL2 (thr+2 cr, Acc 2, Range x4/x6, $50, 2 lbs, Bulk -3, Thrown Weapon (Disc))",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Fire Lance, TL3 (1d-1 burn, Reach 3-5, Parry -1U, $50, 5 lbs, ST 9†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Gaff, TL1 (thr-1 cut, Reach 2,3*, Parry 0U, $100, 7 lbs, ST 10†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Oxcart, TL1 (Yoke of Oxen, Teamster, Move 2/2, Load 0.3 tons, $250)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Palanquin, TL1 (Carried by Four Men, Move 2/2, Load 0.1 tons, Occ. 0+1, $160)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Repeating Crossbow, TL2 (thr+2 imp, Acc 4, Range x15/x20, $500, 10.6/0.6, Shots 10(20), ST 9)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Trident, TL2 (thr+3 (0.5) imp, Reach 1, Parry 0U, $40, 5 lbs, ST 10, Spear)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Trident, two-handed, TL2 (thr+4 (0.5) imp, Reach 1,2*, Parry 0, $40, 5 lbs, ST 10†, Spear)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
     "Rule": "Vehicles (Fantasy)",
     "Category": [
       "Vehicles"
@@ -59177,6 +59277,141 @@
     "Book": "Fantasy",
     "Page": "141",
     "Link": "F141"
+  },
+  {
+    "Rule": "Woomera with Spear, TL0 (sw+3 imp, Acc 2, Range x1.5/x2, $40, 4 lbs, ST 7, Bulk -6)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Woomera, Spear Thrower, TL0 ($40, 2 lbs, Two Hands to Ready)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "141",
+    "Link": "F141"
+  },
+  {
+    "Rule": "Crusader Ship, 118 ft. (TL3, Galley, Move 0.1/5, Load 510 tons, Occ. 72+50, $106,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Dhow, 90 ft. (TL3, Lateen Sail, Move 0.2/7, Load 94 tons, Occ. 12, $27,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Drakkar, 150 ft. (TL3, Viking Longship, Move 0.2/5, Occ. 70+70, DR 10, $67,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Eicoseres, 50 ft. (TL1, Galley, 20 Rowers, Move 0.05/4, Occ. 22, $5,900)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Elven Riverboat, 12 ft. (TL1+1, Paddled, Move 0.05/3, Load 0.3 tons, Occ. 2, $6,300)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Elven Sailboat, 12 ft. (TL3+1, Sailboat, Move 1.5/8, Load 1.2 tons, Occ. 3, $8,100)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Elven Sailing Ship, 90 ft. (TL3+1, Scorpion, Move 0.5/9, Load 27 tons, Occ. 14, $108,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Fishing Boat, 10 ft. (TL2, Sailboat, Move 0.2/4, Load 2.2 tons, Occ. 2, $1,200)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Liburnian, 60 ft. (TL2, Galley, 48 Rowers, Move 0.1/4, Occ. 60, $13,400)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Pirate Ship, 75 ft. (TL4, Twelve 9-lb. Cannon, Move 0.03/3, Occ. 43, $110,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Rowboat, 15 ft. (TL3, Six Rowers, Move 0.1/3, Load 0.95 tons, Occ. 6+1, $1,500)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Spanish Galleon, 150 ft. (TL4, 28 Cannon, Move 0.2/7, Load 620 tons, Occ. 80+120, $630,000)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Trireme, 120 ft. (TL2, Three Rows of Oars, Ram, Move 0.1/5, Occ. 186+14, $56,700)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
   },
   {
     "Rule": "Petards (Fantasy) (Jean Luc)",
@@ -140833,6 +141068,598 @@
     "Book": "Pyramid #3/52",
     "Page": "33",
     "Link": "PY52:33"
+  },
+  {
+    "Rule": "Caveman Fundamentals (Prehistoric Characters, Mesolithic TL0)",
+    "Category": [
+      "Templates",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "4",
+    "Link": "PY56:4"
+  },
+  {
+    "Rule": "Caveman Racial Template [-5 pts]",
+    "Category": [
+      "Racial Template",
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "4",
+    "Link": "PY56:4"
+  },
+  {
+    "Rule": "Anachronistic Skill Names (TL0 Skill Renaming)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "5",
+    "Link": "PY56:5"
+  },
+  {
+    "Rule": "Gatherer Template, Caveman [30 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "5",
+    "Link": "PY56:5"
+  },
+  {
+    "Rule": "Hunter Template, Caveman [65 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "5",
+    "Link": "PY56:5"
+  },
+  {
+    "Rule": "Craftsman Talent (TL0 Artificer) [5 pts/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "6",
+    "Link": "PY56:6"
+  },
+  {
+    "Rule": "Craftsman Template, Caveman [55 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "6",
+    "Link": "PY56:6"
+  },
+  {
+    "Rule": "Leader Template, Caveman [60 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "6",
+    "Link": "PY56:6"
+  },
+  {
+    "Rule": "Shaman Template, Caveman [70 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "7",
+    "Link": "PY56:7"
+  },
+  {
+    "Rule": "Shamans (TL0 Ritual Magic and Path Magic Notes)",
+    "Category": [
+      "Magic",
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "7",
+    "Link": "PY56:7"
+  },
+  {
+    "Rule": "Mundane Shaman Lens [-24 pts]",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "8",
+    "Link": "PY56:8"
+  },
+  {
+    "Rule": "Storyteller Template, Caveman [30 pts]",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "8",
+    "Link": "PY56:8"
+  },
+  {
+    "Rule": "Past Presents and Future (Gift Economies, Spheres of Exchange)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "9",
+    "Link": "PY56:9"
+  },
+  {
+    "Rule": "Gift Prestige Value Table (Prestige +0 to +5 by Value vs. Monthly Income)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "10",
+    "Link": "PY56:10"
+  },
+  {
+    "Rule": "Caverns of the Chronomancer (Dungeon Fantasy Adventure, Time Gates)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "12",
+    "Link": "PY56:12"
+  },
+  {
+    "Rule": "Caveman Hunters (Neanderthal NPC Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "14",
+    "Link": "PY56:14"
+  },
+  {
+    "Rule": "Cave Shaman Ika-Loana and Oog the Bear-Hunter (NPC Stats, Cave Bear Form)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "15",
+    "Link": "PY56:15"
+  },
+  {
+    "Rule": "Proto-Dragon King, Tyrannosaurus (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "15",
+    "Link": "PY56:15"
+  },
+  {
+    "Rule": "Primordial Purple Slime (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "16",
+    "Link": "PY56:16"
+  },
+  {
+    "Rule": "Where the Snow Bleeds (Caveman Adventure Outline)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "21",
+    "Link": "PY56:21"
+  },
+  {
+    "Rule": "White Men (Alien-Enslaved Neanderthal Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "24",
+    "Link": "PY56:24"
+  },
+  {
+    "Rule": "The Visitor (Alien Fungoid Monster, 500 HP)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "25",
+    "Link": "PY56:25"
+  },
+  {
+    "Rule": "Prehistoric Plots (Twelve Prehistoric Adventure Ideas)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "26",
+    "Link": "PY56:26"
+  },
+  {
+    "Rule": "Animal Call, Ritual Path Spell (+5 Mimicry for Animal Sounds, 24 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "Bewitched Basketry, Ritual Path Spell (Instant Baskets, 21 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "Bless, Ritual Path Spell (Reroll One Critical Failure, 36 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "Curse, Ritual Path Spell (Next Success Becomes Failure, 15 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "Dowse, Ritual Path Spell (Find Nearest Drinkable Water, 6 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "The Old Ways (Ritual Path Magic for Primitive Settings)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "29",
+    "Link": "PY56:29"
+  },
+  {
+    "Rule": "A Charming Transfer (Giving Charms to Others)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Filling Fruit, Ritual Path Spell (Fruit Equals a Full Meal, 20 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Find Direction, Ritual Path Spell (Best Route Within 100 Miles, 24 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Find Shelter, Ritual Path Spell (Nearest Shelter Within 1 Mile, 12 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Fire Conjuring, Ritual Path Spell (Light a Campfire or Torch, 6 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Fortunate Fields, Ritual Path Spell (+5 vs. Crop Accidents for 3 Months, 192 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Harvesting Hands, Ritual Path Spell (Instantly Harvest Plants, 28 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "30",
+    "Link": "PY56:30"
+  },
+  {
+    "Rule": "Hunter's Benediction, Ritual Path Spell (+2 to Hunting and Foraging, 25 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Identify Plant, Ritual Path Spell (Full Account of a Plant, 2 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Instant Fermentation, Ritual Path Spell (Ages Food or Drink One Month, 16 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Living Lair, Ritual Path Spell (Bound Genius Loci Servant, 105 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Lure, Ritual Path Spell (Draws Game, Extra Foraging Roll, 41 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Palliative, Ritual Path Spell (Noncombat High Pain Threshold, 18 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Perfect Preservation, Ritual Path Spell (Preserves 30 lbs. of Food for a Year, 58 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "31",
+    "Link": "PY56:31"
+  },
+  {
+    "Rule": "Phantom Tiller, Ritual Path Spell (Plows a Field, 30 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Rain Dance, Ritual Path Spell (One-Hour Rainstorm Over 1 Mile, 135 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Restful Rest, Ritual Path Spell (Equal to a Full Night's Sleep, 13 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Revivify, Ritual Path Spell (Raise the Dead at -25 Points, 180 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Sorcerous Skinner, Ritual Path Spell (Instant Field Dressing, 45 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Stoneshaping, Ritual Path Spell (Shape Stone Like Clay, +4, 30 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Strengthen Weapon, Ritual Path Spell (-2 to Breakage Rolls, 8 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "32",
+    "Link": "PY56:32"
+  },
+  {
+    "Rule": "Paleolithic Magic (Limiting Ritual Path Magic in Primitive Settings)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Summon Spirit Dog, Ritual Path Spell (Spirit Watchdog for 12 Hours, 28 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Totem, Ritual Path Spell (Animal Trait Packages, 153 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Vermin Vamoose, Ritual Path Spell (Drives Off Small Creatures, 24 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Vision Quest, Ritual Path Spell (Honest Answer to One Question, 78 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Wishes for Fishes, Ritual Path Spell (+5 to Fishing, 23 Energy)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "33",
+    "Link": "PY56:33"
+  },
+  {
+    "Rule": "Like a Tattoo (Tattooed, Painted, or Scarred Charms)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "34",
+    "Link": "PY56:34"
+  },
+  {
+    "Rule": "The Magic Is in the Leaves (Herb Lore Potions, Herbals, Apothecary)",
+    "Category": [
+      "Magic",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "34",
+    "Link": "PY56:34"
+  },
+  {
+    "Rule": "The Naming of Trees (Fantastic Plant Name Table)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "34",
+    "Link": "PY56:34"
+  },
+  {
+    "Rule": "Discovering a New Skill (Invention, Self-Training, Cinematic Realization)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "38",
+    "Link": "PY56:38"
+  },
+  {
+    "Rule": "Unusual Background (Exclusive Skill) [5 to 50 pts]",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/56",
+    "Page": "38",
+    "Link": "PY56:38"
   },
   {
     "Rule": "Military Uniforms TL8",
