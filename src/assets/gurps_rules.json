@@ -15588,7 +15588,7 @@
     "Link": "B355"
   },
   {
-    "Rule": "Extra Effort",
+    "Rule": "Extra Effort in Combat",
     "Category": [
       "Combat"
     ],
@@ -121868,6 +121868,328 @@
     "Link": "MATG48"
   },
   {
+    "Rule": "Bolognese School History (Dardi, Marozzo, Manciolino, Dall'Agocchie, Viggiani)",
+    "Category": [
+      "Setting",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "4",
+    "Link": "MABS4"
+  },
+  {
+    "Rule": "Spada da Filo vs. Spada da Giocho (Broadsword vs. Broadsword Art)",
+    "Category": [
+      "Combat",
+      "Skills",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "6",
+    "Link": "MABS6"
+  },
+  {
+    "Rule": "Bolognese Sidesword Style (8 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "8",
+    "Link": "MABS8"
+  },
+  {
+    "Rule": "Bolognese Tempo Defenses (Dui Tempi, Contra Tempo, Mezzo Tempo, Primo Tempo)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "9",
+    "Link": "MABS9"
+  },
+  {
+    "Rule": "What Is a Sidesword? (Sidesword Weapon Stats and Skill by Period)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "9",
+    "Link": "MABS9"
+  },
+  {
+    "Rule": "Ripping Cuts and Guardia di Alta (Intimidation from Spada da Giocho)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "10",
+    "Link": "MABS10"
+  },
+  {
+    "Rule": "Shtick (Buckler Swashing) Perk (Intimidation Attempt by Striking Your Buckler)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "10",
+    "Link": "MABS10"
+  },
+  {
+    "Rule": "How to Win a Duel in 30 Days Style (2 points, Broadsword DX/E)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "11",
+    "Link": "MABS11"
+  },
+  {
+    "Rule": "Opera Nova Style (12 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "11",
+    "Link": "MABS11"
+  },
+  {
+    "Rule": "Spada da Giocho and Contemporary HEMA (Book-Trained or Charlatan Fencers)",
+    "Category": [
+      "Styles",
+      "Skills"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "12",
+    "Link": "MABS12"
+  },
+  {
+    "Rule": "Transitional Bolognese Style (5 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "13",
+    "Link": "MABS13"
+  },
+  {
+    "Rule": "A Sword Is a Sword Perk (Use Your Sword Skill with Similar Swords)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "14",
+    "Link": "MABS14"
+  },
+  {
+    "Rule": "Borrowed Force Perk (+1 to Next Attack in a Combination After Foe Parries)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "14",
+    "Link": "MABS14"
+  },
+  {
+    "Rule": "Coda Lunga e Porto di Ferro Perk (Use Opera Nova Weapons at Broadsword-4)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "14",
+    "Link": "MABS14"
+  },
+  {
+    "Rule": "Cut-and-Thrust Polearms Perk (Parry After Swinging an Unbalanced Polearm)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "14",
+    "Link": "MABS14"
+  },
+  {
+    "Rule": "Ripping Cuts Perk (Hypnotic Hands Using a Sword)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "14",
+    "Link": "MABS14"
+  },
+  {
+    "Rule": "Bolognese Combinations (Abbattimento di Spada Sola, Hand to Head, Pommel Rush)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "15",
+    "Link": "MABS15"
+  },
+  {
+    "Rule": "Bolognese Techniques (Deceptive Attacks, Feints, Beats, Ruses, Targeted Attacks)",
+    "Category": [
+      "Techniques",
+      "Combat",
+      "Styles"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "15",
+    "Link": "MABS15"
+  },
+  {
+    "Rule": "Void the Attack Perk (Use Parry to Void a Blow Without Weapon Contact)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "15",
+    "Link": "MABS15"
+  },
+  {
+    "Rule": "Bolognese Swordsman Lenses (Cinematic, Condottiero)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "16",
+    "Link": "MABS16"
+  },
+  {
+    "Rule": "Bolognese Swordsman Template (100 points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "16",
+    "Link": "MABS16"
+  },
+  {
+    "Rule": "The Fencing Master (300-point Character Sheet)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "17",
+    "Link": "MABS17"
+  },
+  {
+    "Rule": "Bolognese Campaigns (Rival Schools, Papal Invasion, Florence and Venice)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "18",
+    "Link": "MABS18"
+  },
+  {
+    "Rule": "Bolognese in Other Settings (Fantasy Styles, Sci-Fi Sword Schools)",
+    "Category": [
+      "Styles",
+      "Setting"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "19",
+    "Link": "MABS19"
+  },
+  {
+    "Rule": "Italian Partisan (Glaive Two-Handed, Spear One-Handed with Rotella)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "20",
+    "Link": "MABS20"
+  },
+  {
+    "Rule": "Spada a Due Mani and Spadone (Treat as Longsword or Thrusting Greatsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "20",
+    "Link": "MABS20"
+  },
+  {
+    "Rule": "Bolognese Daggers (Large Knife, Main-Gauche Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "21",
+    "Link": "MABS21"
+  },
+  {
+    "Rule": "Quillon Strikes (Pummel for Thrust Piercing Damage)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "21",
+    "Link": "MABS21"
+  },
+  {
+    "Rule": "Rotella (Medium Shield, 7 lbs., $130)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "21",
+    "Link": "MABS21"
+  },
+  {
+    "Rule": "Targas and Bucklers (Brochiero, Optional Block Modifiers vs. Cuts and Thrusts)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "21",
+    "Link": "MABS21"
+  },
+  {
+    "Rule": "Bolognese Armor (Full Plate, Helmets, Gauntlets)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "22",
+    "Link": "MABS22"
+  },
+  {
+    "Rule": "Bolognese Cloak (Wrapped Heavy Cloak, Shield Skill, DR 5, HP 20)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "22",
+    "Link": "MABS22"
+  },
+  {
+    "Rule": "Imbraciatura (Light Spiked Kite Shield)",
+    "Category": [
+      "Armor",
+      "Weapons"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "22",
+    "Link": "MABS22"
+  },
+  {
+    "Rule": "Single Gauntlet as a Buckler (Shield (Buckler) Skill, Gauntlet DR, HP 20)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Martial Arts: The Bolognese School",
+    "Page": "22",
+    "Link": "MABS22"
+  },
+  {
     "Rule": "Alquetalle",
     "Category": [
       "Styles"
@@ -137552,7 +137874,7 @@
     "Link": "PU2:8"
   },
   {
-    "Rule": "Sure-Footed Perk (Specialized by Terrain)+A4382",
+    "Rule": "Sure-Footed Perk (Specialized by Terrain)",
     "Category": [
       "Traits"
     ],
@@ -138151,7 +138473,7 @@
     "Link": "PU2:14"
   },
   {
-    "Rule": "High-Heeled Heroine Clothing Schtick Perk",
+    "Rule": "High-Heeled Heroine Clothing Shtick Perk",
     "Category": [
       "Traits",
       "Setting"
@@ -138254,7 +138576,7 @@
     "Link": "PU2:14"
   },
   {
-    "Rule": "Schticks",
+    "Rule": "Sea Legs Perk (+3 to Resist Seasickness)",
     "Category": [
       "Traits"
     ],
@@ -138263,7 +138585,7 @@
     "Link": "PU2:14"
   },
   {
-    "Rule": "Sea Legs Perk (+3 to Resist Seasickness)",
+    "Rule": "Shticks",
     "Category": [
       "Traits"
     ],
@@ -138357,7 +138679,7 @@
     "Link": "PU2:15"
   },
   {
-    "Rule": "Follow-Through Schtick to Intimidate",
+    "Rule": "Follow-Through Shtick to Intimidate",
     "Category": [
       "Traits",
       "Combat"
@@ -140297,6 +140619,2228 @@
     "Link": "PU4:21"
   },
   {
+    "Rule": "Hard vs. Soft Quirks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "4",
+    "Link": "PU6:4"
+  },
+  {
+    "Rule": "Quirky Effects (Guidelines for Fair Quirk Drawbacks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "4",
+    "Link": "PU6:4"
+  },
+  {
+    "Rule": "Valid Quirks (Roleplaying-Only Quirks vs. Mini-Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "4",
+    "Link": "PU6:4"
+  },
+  {
+    "Rule": "Changing Quirks in Play (Empty Quirk Slots, Changing Existing Quirks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "5",
+    "Link": "PU6:5"
+  },
+  {
+    "Rule": "Enforcing Quirks (Docking Bonus Points, Quirks Don't Stack)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "5",
+    "Link": "PU6:5"
+  },
+  {
+    "Rule": "Overlapping Quirks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "5",
+    "Link": "PU6:5"
+  },
+  {
+    "Rule": "Is Five Enough? (Limiting the Number of Quirks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "6",
+    "Link": "PU6:6"
+  },
+  {
+    "Rule": "Afflicting Quirks (Affliction with Disadvantage Enhancement, +1%)",
+    "Category": [
+      "Traits",
+      "Afflictions"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "7",
+    "Link": "PU6:7"
+  },
+  {
+    "Rule": "Buying Off Quirks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "7",
+    "Link": "PU6:7"
+  },
+  {
+    "Rule": "Gaining New Quirks (From Fright Checks, Brainwashing, Withdrawal, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "7",
+    "Link": "PU6:7"
+  },
+  {
+    "Rule": "The Road to Recovery (Buying Off a Disadvantage Down to a Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "7",
+    "Link": "PU6:7"
+  },
+  {
+    "Rule": "Atheist Quirk (-1 Reactions from the Faithful)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "8",
+    "Link": "PU6:8"
+  },
+  {
+    "Rule": "Choosing Quirks (Can't Have Both Quirk-Level and Full Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "8",
+    "Link": "PU6:8"
+  },
+  {
+    "Rule": "Philosophical Quirk (Lives by a Philosophy, Incl. Political)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "8",
+    "Link": "PU6:8"
+  },
+  {
+    "Rule": "Quirky Names (Naming Your Quirks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "8",
+    "Link": "PU6:8"
+  },
+  {
+    "Rule": "Religious Quirk (Observant Faith, +1 to Manipulate You)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "8",
+    "Link": "PU6:8"
+  },
+  {
+    "Rule": "Code of Honor Quirk (Casual, Diluted, Low-Risk Professional, or Narrow)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Disadvantage Embellishment Quirk (One per -5 Points of Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Legalistic Quirk (Quirk-Level Honesty, Obeys the Letter of the Law)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Superstition Quirk (-1 to DX, IQ, Per, and Skills Until Omen Proves True)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Vow Quirk (Trivial Vow)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Willful Ignorance Quirk (Believes a Misconception)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "9",
+    "Link": "PU6:9"
+  },
+  {
+    "Rule": "Appearance Change Quirk (Appearance Drops When Giving In to Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Easily Suppressed Disadvantage (Quirk if Only a 17-18 Forces It)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Extremely Limited Disadvantage (Quirk if Triggered Only Every Few Sessions)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Involuntary Ability Use Quirk (Ability Activates When Giving In)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Absent-Mindedness (Forgets One Particular Thing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Alcoholism (Binges Only in Specific Circumstances)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Amnesia (One Specific Memory Missing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Bad Smell (Scent Some People Dislike)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Bad Temper (Only Over a Specific Sore Point)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Carousing (Enjoys Carousing, Party Animal)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Gambling (Enjoys Gambling, Likes Bets)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Generosity (Generous, Magnanimous)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Spending (Big Spender, Shopaholic)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Vowing (Oath-Taker)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Gluttony (Easily Suppressed or Extremely Limited)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Nightmares (Bad Dreams)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Overconfidence (Easily Suppressed or Extremely Limited)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Pyromania (Firebug, Likes Fire)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Quirk-Level Truthfulness (Easily Suppressed or Extremely Limited)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "10",
+    "Link": "PU6:10"
+  },
+  {
+    "Rule": "Mirror-Image Disadvantages Quirk (Opposite Disadvantages as One Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Mitigated Disadvantage Quirk (Negated by Cheap, Ubiquitous Treatment)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Bloodlust (Only When Seeking Vengeance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Bully (Holds a Grudge)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Callous (Bad with Children or the Elderly)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Compulsive Lying (Only About Time Needed for a Task)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Cowardice (One Narrow Class of Foes or Dangers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Frightens Animals (One Species Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Greed (One Treasure or Form of Payment)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Honesty (Obeys Specific Laws)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Jealousy (One Person or Category Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Kleptomania (Steals One Specific Kind of Item)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Miserliness (One Class of Purchases)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level No Sense of Humor (Only Lowbrow or Highbrow Humor)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Odious Personal Habit (Only in Rare Situations)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Pacifism (Specific Group or Narrow Restriction)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Paranoia (Distrusts a Specific Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Phobia (Tiny Subset of Triggers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Selfish (One Facet of Social Dominance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Sense of Duty (To an Individual, Qualified)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Shyness (Around Attractive Members of One Sex)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Stuttering (Around Attractive Members of One Sex)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Unluckiness (One Specific Sphere)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Quirk-Level Workaholic (Only on the Clock)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "11",
+    "Link": "PU6:11"
+  },
+  {
+    "Rule": "Affected by Magnetism Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Cannot Float Quirk (Always Sinks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Nano-Fever Quirk (Lose FP When Multiple Nanobot Types Operate)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Obvious Quirk (+1 to Others' Sense Rolls, Half Level of Noisy)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Power Quirks (Quirks for Superhuman Powers)",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Pressure Intolerance Quirk (Low-Pressure or High-Pressure)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "12",
+    "Link": "PU6:12"
+  },
+  {
+    "Rule": "Bad Posture Quirk (-1 Sex Appeal, -1 to Impress with Physical Grace)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "13",
+    "Link": "PU6:13"
+  },
+  {
+    "Rule": "Cosmetic Eyeglasses Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "13",
+    "Link": "PU6:13"
+  },
+  {
+    "Rule": "Dead Giveaway Quirk (Habit Betrays Concealment or Identity)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "13",
+    "Link": "PU6:13"
+  },
+  {
+    "Rule": "Dress Codes (Which Clothing Habits Count as Quirks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "13",
+    "Link": "PU6:13"
+  },
+  {
+    "Rule": "Unwelcome Accessory Quirk (Troublesome Built-In Gadget)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "13",
+    "Link": "PU6:13"
+  },
+  {
+    "Rule": "Dishonest Face Quirk (Opposite of Honest Face)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Distinctive Features Quirk (Memorable Face, -1 Disguise and Shadowing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Easily Mistaken Sex Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Epitome Quirk (Ideal Member of a Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Fashion Disaster Quirk (Opposite of Fashion Sense)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Inappropriate Manner Quirk (Aristocratic, Oily, Pushy, Salacious, Scummy, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "14",
+    "Link": "PU6:14"
+  },
+  {
+    "Rule": "Amoral Quirk (Shocking Affectation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Interviews Badly Quirk (-2 to Impress Interviewers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Mind-Numbing Magnetism Quirk (Cheerful, Jovial, Romantic, Talkative, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Missing Disadvantage Quirk (Faithless, Ignoble, Ungentlemanly)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Shocking Affectation Quirk (-1 Reactions from a Small Class, Skimpy Dresser)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Taunting Quirk (Can't Resist Mocking a Specific Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Villain-Worshipper Quirk (Admires a Reviled Person)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "15",
+    "Link": "PU6:15"
+  },
+  {
+    "Rule": "Distinctive Speech Quirk (-2 to Pass as Someone Else When Speaking)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Fast Talker Quirk (Talks Too Fast, -1 to Complex Instructions)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Forbidden Word Quirk (Quirk-Level Cannot Speak)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Inaccessible Idioms Quirk (-1 to Sell Ideas to Outsiders)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Involuntary Utterance Quirk (Verbal Dead Giveaway)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Loud Voice Quirk (Penetrating Voice You Can't Turn Off)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Stereotype Quirk (Clichéd Member of a Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Third Person Quirk (Refers to Self by Name)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Token Quirk (Prized Possession, -1 to IQ, Will, Per if Lost)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "16",
+    "Link": "PU6:16"
+  },
+  {
+    "Rule": "Attentive Quirk (+1 on Lengthy Tasks, -3 to Notice Interruptions)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Broad-Minded Quirk (Quirk-Level Xenophilia)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Careful Quirk (Quirk-Level Cowardice)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Chauvinistic Quirk (Quirk-Level Broad-Based Intolerance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Congenial Quirk (Quirk-Level Chummy)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Cyclothymic Quirk (Quirk-Level Manic-Depressive)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Decisive Quirk (Takes Charge, -1 Reactions from Teammates)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Delusion Quirk (Trivial Delusion)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Delusional Competence Quirk (Believes You Have a Skill You Lack)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "False Memory Quirk (Trivial Fake Memory)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "17",
+    "Link": "PU6:17"
+  },
+  {
+    "Rule": "Determined Quirk (Quirk-Level Stubbornness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Disciplined Quirk (Quirk-Level Pacifism, Docile)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Disorganized Quirk (+1 per Die or +30% Time to Organize Gear)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Distractible Quirk (Quirk-Level Short Attention Span)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Dorky Quirk (Quirk-Level Oblivious)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Dreamer Quirk (-1 on Long Tasks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Dull Quirk (Quirk-Level Hidebound)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Easily Frustrated Quirk (Quirk-Level Low Self-Image)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Easily Influenced Quirk (Born Goon, Cooperative, Credulous, Desirous, Posh, Timid)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "External Mood Influence Quirk (Moods Follow Tides, Seasons, Weather)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "18",
+    "Link": "PU6:18"
+  },
+  {
+    "Rule": "Forgetful Quirk (Forgets Abilities or Equipment)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Glimpses of Clarity Quirk (Quirk-Level Flashbacks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Humble Quirk (Quirk-Level Selfless)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Idealistic Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Imaginative Quirk (Ideas Roll 1d for +1 to -2)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Impatient Quirk (Quirk-Level Impulsiveness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Insensitive Quirk (Quirk-Level Callous)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Layabout Quirk (Quirk-Level Laziness, -10% Pay)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Literal-Minded Quirk (Quirk-Level Clueless)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Methodical Quirk (Must Take Extra Time on Long Tasks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Nostalgic Quirk (Favors the Familiar)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "19",
+    "Link": "PU6:19"
+  },
+  {
+    "Rule": "Nosy Quirk (Quirk-Level Curious)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Odious Personal Habit Quirk (Abrasive, Sarcastic, Smug, Tactless, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Perfectionist Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Personality Change Quirk (Quirk-Level Split Personality)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Proud Quirk (Quirk-Level Selfish)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Responsible Quirk (Quirk-Level Guilt Complex)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Responsive Quirk (Quirk-Level Charitable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Secretive Quirk (Hides Things Out of Habit)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Serious Quirk (Quirk-Level No Sense of Humor)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Staid Quirk (Quirk-Level Incurious)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Suspicious Quirk (Quirk-Level Paranoia)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Uncongenial Quirk (Quirk-Level Loner)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "20",
+    "Link": "PU6:20"
+  },
+  {
+    "Rule": "Extra Drawback Quirk (Subject to an Unused Detrimental Optional Rule)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Meta-Game Quirks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Rules Exclusion Quirk (Barred from an Optional Rule Others Use)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Successful at (Ability) Quirk (Must Buy Success with Character Points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Taboo Traits Quirk (Quirk-Level Cannot Learn)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Unbelievable at (Ability) Quirk (Must Buy Critical Success)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Variable Quirk (Quirk Changes Each Session or Adventure)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "21",
+    "Link": "PU6:21"
+  },
+  {
+    "Rule": "Aches and Pains Quirk (Quirk-Level Chronic Pain)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Allergy Quirk (HT Roll or Sneezing, Coughing, or Itching)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Bowlegged Quirk (-1 Jumping)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Bulky Frame Quirk (-1 to Squeeze Through, Escape, Disguise)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Care Quirk (Quirk-Level Maintenance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Clumsy Runner Quirk (-1 to DX Rolls When Running)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Combat Hesitancy Quirk (Quirk-Level Combat Paralysis)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Dead Weight Quirk (Basic Lift/2 of Encumbrance You Can't Put Down)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Dull Taste or Smell Quirk (Quirk-Level No Sense of Smell/Taste)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Easily Winded Quirk (Lesser Unfit, +1 FP for Vigorous Activity)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Fatigues Easily Under Loads Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "High Rejection Threshold Quirk (Implants and Transplants Reject)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "22",
+    "Link": "PU6:22"
+  },
+  {
+    "Rule": "Hungry Quirk (Quirk-Level Increased Consumption)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Limited Colorblindness Quirk (Quirk-Level Colorblindness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Limited Hearing Loss Quirk (Quirk-Level Hard of Hearing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Minor Handicap Quirk (Quirk-Level Physical Disadvantage, e.g., Bum Knee)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Missing Teeth Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Missing Toes Quirk (-5 to Fine Tasks with Feet)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Neutered or Sexless Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Overweight Quirk (-1 Disguise, +1 Swimming, +1 vs. Knockback)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Pain-Sensitive Quirk (Quirk-Level Low Pain Threshold)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "23",
+    "Link": "PU6:23"
+  },
+  {
+    "Rule": "Acceleration Weakness Quirk (-3 HT vs. Acceleration)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Photosensitivity Quirk (-1 vs. Dazzling, Extra -1 Vision in Bright Light)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Poor Night Vision Quirk (Quirk-Level Night Blindness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Restless Sleeper Quirk (Quirk-Level Light Sleeper)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Shaky Hands Quirk (Quirk-Level Ham-Fisted)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Sleep of the Dead Quirk (Deep Sleeper, but -4 to Wake)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Sleeptalker Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Sleepyhead Quirk (Half Level of Extra Sleep)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Slightly Unusual Biochemistry Quirk (Drugs Fail on a 6)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Slow Reflexes Quirk (-1 Basic Speed for Turn Order)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Sunburns Easily Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Susceptible to (Item) Quirk (Quirk-Level Susceptible)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "24",
+    "Link": "PU6:24"
+  },
+  {
+    "Rule": "Admiration Quirk (Crush, Hero Worship)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Nervous Stomach Quirk (-3 HT vs. Rich Food and Strong Drink)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Substance Intolerance Quirk (-2 HT vs. One Drug)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Temperature Intolerance Quirk (Cold Intolerance, Heat Intolerance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Tests Positive for (Condition) Quirk (Quirk-Level Social Disease)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Thin Skull Quirk (Skull DR 1)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Tiny Hands Quirk (-1 ST for Weapon Minimum ST)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Tone-Deaf Quirk (-4 to Play by Ear or Tune)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Twitchy Quirk (DX Roll or Startle When Surprised)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "25",
+    "Link": "PU6:25"
+  },
+  {
+    "Rule": "Alternative Sexuality Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Dislike Quirk (Quirk-Level Phobia or Squeamish)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Intolerance Quirk (Quirk-Level Intolerance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Like Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Preferred Looks Quirk (Sucker for Redheads, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Preferred Tactics Quirk (Favors a Particular Combat Move)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "26",
+    "Link": "PU6:26"
+  },
+  {
+    "Rule": "Collector Quirk (Quirk-Level Compulsive Behavior)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "27",
+    "Link": "PU6:27"
+  },
+  {
+    "Rule": "Compulsion Quirk (Very Minor Compulsive Behavior)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "27",
+    "Link": "PU6:27"
+  },
+  {
+    "Rule": "Self-Imposed Limit Quirk (Dislikes Haste, Won't Carry a Load, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "27",
+    "Link": "PU6:27"
+  },
+  {
+    "Rule": "Soft Spot Quirk (Sympathy for a Specific Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "27",
+    "Link": "PU6:27"
+  },
+  {
+    "Rule": "Daily Ritual Quirk (Half-Hour Less Study Time per Day)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Eavesdropper Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Expensive Habit Quirk (Pays Double for One Category of Things)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Flirtatious Quirk (Quirk-Level Lecherousness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Hedonist Quirk (Epicure, Sensualist, Sybarite)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Hoarder Quirk (Stockpiles Ammo, Food, or Fuel)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Ill-Advised Hobby Quirk (Record-Keeper, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "28",
+    "Link": "PU6:28"
+  },
+  {
+    "Rule": "Alcohol Intolerance Quirk (-2 HT on Drinking Rolls)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Alcohol-Related Quirks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Former Alcoholic Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Friendly Drunk Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Horrible Hangovers Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Minor Addiction Quirk (Quirk-Level Addiction)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Minor Alcoholism Quirk (Hits the Bottle, Lush)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Obsession Quirk (Minor Goal, Quirk-Level Obsession)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Sleepy Drinker Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "29",
+    "Link": "PU6:29"
+  },
+  {
+    "Rule": "Overcautious Habit Quirk (Carries Backup Weapons, Clean Freak, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "30",
+    "Link": "PU6:30"
+  },
+  {
+    "Rule": "Practical Joker Quirk (Quirk-Level Trickster)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "30",
+    "Link": "PU6:30"
+  },
+  {
+    "Rule": "Risk-Taking Behavior Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "30",
+    "Link": "PU6:30"
+  },
+  {
+    "Rule": "Tattletale Quirk (Quirk-Level Honesty, Trivial Things Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "30",
+    "Link": "PU6:30"
+  },
+  {
+    "Rule": "Trademark Quirk (Quirk-Level Trademark)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "30",
+    "Link": "PU6:30"
+  },
+  {
+    "Rule": "Can't Read Music Quirk",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Cognition Quirks (Can Compensate with Extra Time)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Incompetence Quirk (Can't Learn One Skill, Default at -4)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Lazy Skill Quirk (Skill Based on a Lower Attribute)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Math-Shy Quirk (Quirk-Level Innumerate)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Mild Dyslexia Quirk (Quirk-Level Dyslexia)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Overspecialization Quirk (General Skill Defaults at -5)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Symbol-Shy Quirk (Quirk-Level Non-Iconographic)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "31",
+    "Link": "PU6:31"
+  },
+  {
+    "Rule": "Checkered Past Quirk (Old Acquaintances Come Calling)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "32",
+    "Link": "PU6:32"
+  },
+  {
+    "Rule": "Complicated Quirk (Busy, Complex Personal Life)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "32",
+    "Link": "PU6:32"
+  },
+  {
+    "Rule": "Favor Owed Quirk (One-Off Obligation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "32",
+    "Link": "PU6:32"
+  },
+  {
+    "Rule": "Grudge Quirk (Chilly Terms with a Medium-Sized Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "32",
+    "Link": "PU6:32"
+  },
+  {
+    "Rule": "Show-Off Quirk (No Positive Task Modifiers for One Skill)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "32",
+    "Link": "PU6:32"
+  },
+  {
+    "Rule": "Can Be Turned By True Faith Quirk (Quirk-Level Dread)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Dual Identity Quirk (Quirk-Level Secret Identity)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Hated by (Group) Quirk (Quirk-Level Social Stigma)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Positive Secret Quirk (Hides Something Admirable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Pretense Quirk (Calculated Face-Saving Facade)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Red Tape Quirk (Denied One Social Privilege)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Secret Powers Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Trivial Reputation Quirk (-1 Reactions from a Specialized Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "Trivial Secret Quirk (Quirk-Level Secret)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "33",
+    "Link": "PU6:33"
+  },
+  {
+    "Rule": "College Incompetence Quirk (Can't Learn One College of Spells)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Damned Quirk (Cannot Be Resurrected)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
     "Rule": "Name Bound (Power-Ups)",
     "Category": [
       "Traits"
@@ -140304,6 +142848,95 @@
     "Book": "Power-Ups 6: Quirks",
     "Page": "34",
     "Link": "PU6:34"
+  },
+  {
+    "Rule": "Residual Personality Quirk (Quirk-Level Split Personality for Shapeshifters)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Restricted Casting Style Quirk",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Rule of 15 Quirk (Rule of 16 Applies One Level Sooner)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Spell Signature Quirk (Supernatural Dead Giveaway)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Spell Susceptibility Quirk (-5 to Resist One Spell)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Supernatural Dislike Quirk (Quirk-Level Dread or Revulsion)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Supernatural Features Quirk (Quirk-Level Supernatural Features)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Trivial Destiny Quirk (One Inconvenient Critical Failure)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "34",
+    "Link": "PU6:34"
+  },
+  {
+    "Rule": "Quirk-Level Disadvantages Index",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 6: Quirks",
+    "Page": "35",
+    "Link": "PU6:35"
   },
   {
     "Rule": "Accessibility (Power-Ups)",
