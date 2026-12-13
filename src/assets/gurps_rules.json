@@ -137056,7 +137056,61 @@
     "Link": "PU2:4"
   },
   {
+    "Rule": "Classic Features Perk (Count as +1 Appearance to Admirers of Your Look)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
     "Rule": "Combat Perks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
+    "Rule": "Forgettable Face Perk (+1 Shadowing in Crowds, -1 for Others to Recognize You)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
+    "Rule": "Honest Face Perk (Seem Trustworthy, +1 Acting to Act Innocent)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
+    "Rule": "Passing Appearance Perk (Looks Don't Trigger Bias, incl. Androgynous)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
+    "Rule": "Perk Special Properties (* Cinematic, † Specialized, ‡ Leveled)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "4",
+    "Link": "PU2:4"
+  },
+  {
+    "Rule": "Photogenic Perk (+1 Appearance in Still Photos)",
     "Category": [
       "Traits"
     ],
@@ -137083,9 +137137,129 @@
     "Link": "PU2:5"
   },
   {
+    "Rule": "Akimbo Perk (Open Doors, Reload with Both Hands Full of Weapons)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Armor Familiarity Perk (Ignore -1/Level Encumbrance for Judo, Karate, Fencing)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Armorer's Gift Perk (Fast Firearm Assembly, +2 to Clear Malfunctions)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Biting Mastery Perk (Bite with Karate and Add Its Damage Bonus)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Clinch Perk (Grapple Using Boxing, Brawling, or Karate Skill)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Combat Vaulting Perk (Use Pole Weapon to Aid Acrobatics and Jumping)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Cotton Stomach Perk (Parry Punches or Kicks with Your Torso)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Dirty Fighting Perk (+1 to Dirty Tricks)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Drunken Fighting Perk (Intoxication DX Penalty Becomes a Bonus in Combat)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Dual Ready Perk (Draw Two Weapons with One Ready Maneuver)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Exotic Weapon Training Perk (Ignore a Weapon's Built-In Skill Penalty)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
     "Rule": "Focused Fury Perk",
     "Category": [
       "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "5",
+    "Link": "PU2:5"
+  },
+  {
+    "Rule": "Form Mastery Perk (Switch Weapon Skills Freely During Your Turn)",
+    "Category": [
+      "Traits",
+      "Combat"
     ],
     "Book": "Power-Ups 2: Perks",
     "Page": "5",
@@ -137103,9 +137277,199 @@
     "Link": "PU2:6"
   },
   {
+    "Rule": "Ground Guard Perk (+1 in Grappling Contests While on the Ground)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Huge Weapons Perk (+1 SM or ST to Use Oversized or Heavy Weapons)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Improvised Weapons Perk (Ignore Skill Penalties for Improvised Weapons)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Iron Body Parts Perk (Iron Arms, Hands, Legs, Neck)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Naval Training Perk (Ignore Bad Footing Penalties on Ships)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Neck Control Perk (+1 to Strike a Foe You Have Grappled)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "One-Armed Bandit Perk (Fire Lever- or Pump-Action Long Arm One-Handed)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Pants-Positive Safety Perk (Carry Loaded Gun in Waistband Safely)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Peg-Leg Fighting Perk (Sideslip Instead of Retreat When Lame)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
+    "Rule": "Pistol-Fist Perk (Pistol-Whip and Parry with Firearms Skill)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "6",
+    "Link": "PU2:6"
+  },
+  {
     "Rule": "Crossbow Finesse Perk",
     "Category": [
       "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "High-Heeled Hurt Perk (Kick with High Heels for Large Piercing Damage)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Power Grappling Perk (Use ST Instead of DX for Grappling Rolls)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Quick-Sheathe Perk (Fast-Draw Roll to Stow a Weapon Faster)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Quick-Swap Perk (Swap Weapons Between Hands as a Free Action)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Rapid Retraction Perk (+1 to Avoid Limb Traps After a Parry)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Razor Kicks Perk (Kick with Blade Between Toes for Cutting Damage)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Reach Mastery Perk (Change Weapon Reach as a Free Action)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Sacrificial Parry Perk (Parry an Attack on an Adjacent Ally)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Secret Styles Perk (Shout Move Names for -1 to Foe's Defense or +1 to Yours)",
+    "Category": [
+      "Traits",
+      "Combat"
     ],
     "Book": "Power-Ups 2: Perks",
     "Page": "7",
@@ -137130,6 +137494,16 @@
     "Link": "PU2:7"
   },
   {
+    "Rule": "Special Setup Perk (Alternate Setup for a Technique)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
     "Rule": "Strongbow Perk",
     "Category": [
       "Traits"
@@ -137137,6 +137511,36 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "7",
     "Link": "PU2:7"
+  },
+  {
+    "Rule": "Style Familiarity Perk (Access to a Fighting Style's Perks and Techniques)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "7",
+    "Link": "PU2:7"
+  },
+  {
+    "Rule": "Better (Gear) Perk (Access to Slightly Superior Equipment)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
+  },
+  {
+    "Rule": "Cheaper (Gear) Perk (10% to 40% Discount on a Category of Gear)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
   },
   {
     "Rule": "Equipment Perks",
@@ -137157,6 +137561,76 @@
     "Link": "PU2:8"
   },
   {
+    "Rule": "Teamwork Perk (Form Up and Fight as a Coordinated Squad)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
+  },
+  {
+    "Rule": "Trademark Move Perk (+1 to a Specific, Pre-Written Combat Move)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
+  },
+  {
+    "Rule": "Unarmed Parry Perk (Use Melee Weapon Parry Barehanded)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
+  },
+  {
+    "Rule": "Weapon Adaptation Perk (Use One Weapon Skill for Another Weapon Class)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "8",
+    "Link": "PU2:8"
+  },
+  {
+    "Rule": "Doodad Perk (Produce a Trivial Everyday Item Once per Session)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Equipment Bond Perk (+1 Skill with Your Personal Equipment)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Exotic Equipment Training Perk (Ignore Hard-to-Use Gear Penalty)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
     "Rule": "Exotic Perks",
     "Category": [
       "Traits"
@@ -137166,7 +137640,220 @@
     "Link": "PU2:9"
   },
   {
+    "Rule": "Intuitive Repairman Perk (Repair One Personal Item with IQ)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Suit Familiarity Perk (Ignore Environment Suit DX Penalties)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Supersuit Perk (Costume Survives Your Superhuman Abilities)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Weapon Bond Perk (+1 Skill with Your Personal Weapon)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "9",
+    "Link": "PU2:9"
+  },
+  {
+    "Rule": "Accessory Perk (Built-In Gadget or Tool)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Air Jet Perk (Project a Weak Stream of Air)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Burrower Perk (Dig with Your Body as if with a Shovel)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Climbing Line Perk (Generate a Climbing Line or Web at Will)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Cross-Species Surrogacy Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Extreme Sexual Dimorphism Perk (+1 Sex Appeal, Easier to Identify)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Feathers Perk (Shed Water, No Sunburn)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Fur Perk (Unusual Background for DR, Spines, Temperature Tolerance)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Generator Perk (Produce Direct Electrical Current)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Ignition Perk (Light Flammable Objects by Touch)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Illumination Perk (Emit Light Like a Flashlight or Torch)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "10",
+    "Link": "PU2:10"
+  },
+  {
+    "Rule": "Immunity to (Specific Hazard) Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Immunity to (Specific Poison) Perk",
+    "Category": [
+      "Traits",
+      "Poison"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Limited Camouflage Perk (+2 Camouflage and Stealth in One Terrain)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Long Fingers/Thumbs Perk (x4 Wounding on Eye Strikes)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
     "Rule": "No Degeneration in Zero-G Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "No Visible Damage Perk (Don't Look Wounded, Requires Unkillable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Parthenogenesis Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Perfume Perk (+1 Reactions from Pleasant Natural Scent)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "11",
+    "Link": "PU2:11"
+  },
+  {
+    "Rule": "Periscope Perk (See Over Obstacles and Around Corners)",
     "Category": [
       "Traits"
     ],
@@ -137184,6 +137871,42 @@
     "Link": "PU2:11"
   },
   {
+    "Rule": "Accent Perk (Speak with a Practiced Accent Without Rolling)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Autotrance Perk (Enter a Trance at Will, +2 to Contact Spirits)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Call of the Wild Perk (Ignore -5 Penalties Handling Wild Animals)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Controllable Disadvantage Perk (Mental)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
     "Rule": "Mental Perks",
     "Category": [
       "Traits"
@@ -137191,6 +137914,196 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "12",
     "Link": "PU2:12"
+  },
+  {
+    "Rule": "Racial Gifts Perk (Access to Optional Racial Advantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Reproductive Control Perk (Fertility Control or Reabsorption)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Rinse Perk (Moisten Body to Negate Fire, Acid, Contact Effects)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Sanitized Metabolism Perk (-1 to Track by Scent, +1 Reactions in Close Quarters)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Scales Perk (No Sunburn, Unusual Background for DR 1-5)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Striking Surface Perk (+1 Punch and Kick Damage from Hard Skin)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "12",
+    "Link": "PU2:12"
+  },
+  {
+    "Rule": "Acceleration Tolerance Perk (+3 HT vs. High Acceleration)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Alcohol Tolerance Perk (+2 to HT Rolls Related to Drinking)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Carrier Perk (Undetectably Carry and Spread a Disease)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Compact Frame Perk (Ball Up to Reduce SM by 1, +1 Escape)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Controllable Disadvantage Perk (Physical)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Deep Sleeper Perk (Sleep Anywhere, No Ill Effects from Poor Sleep)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Eye for Distance Perk (Gauge Distances Accurately Without Tools)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Focused (Task) Perk (+3 to One Lengthy Task, -5 to Everything Else)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Good with (Animal) Perk (Animal Empathy for One Species)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Good with (Social Group) Perk (Sensitivity for One Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Headhunter Perk (+2 to Find Hirelings)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Job Hunter Perk (+2 to Find a Job)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "One-Way Fluency Perk (Understand or Speak a Language Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "One-Way Literacy Perk (Read or Write a Language Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Patience of Job Perk (Ignore -2 for Physical Nuisances on Long Tasks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
   },
   {
     "Rule": "Physical Perks",
@@ -137202,10 +138115,139 @@
     "Link": "PU2:13"
   },
   {
+    "Rule": "Rule of 15 Perk (Fright Checks Fail Only on 15+)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "13",
+    "Link": "PU2:13"
+  },
+  {
+    "Rule": "Cloaked Shtick Perk (Cape or Coat Never Hinders You)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Clothing Shticks (Cloaked, Looks Good in Uniform, Masked, Skintight)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Extended Hearing Perk (Barely Hear Ultrasonic or Subsonic Sounds)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
     "Rule": "High-Heeled Heroine Clothing Schtick Perk",
     "Category": [
       "Traits",
       "Setting"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Immunity to (Specific Disease) Perk",
+    "Category": [
+      "Traits",
+      "Medical"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Looks Good in Uniform Shtick Perk (+1 Reactions in Service Uniform)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Low Rejection Threshold Perk (Implants and Transplants Always Take)",
+    "Category": [
+      "Traits",
+      "Medical"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Masked Shtick Perk (Small Mask Makes You Unrecognizable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Natural Pockets Perk (One Level of Payload)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "No Hangover Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Penetrating Voice Perk (Others +3 to Hear You Over Noise)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Resistant to (Specific Poison) Perk (+3 to Resist One Poison)",
+    "Category": [
+      "Traits",
+      "Poison"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Robust (Sense) Perk (Robust Hearing, Robust Vision)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Sartorial Integrity Shtick Perk (Clothes Never Torn or Dirty)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Power-Ups 2: Perks",
     "Page": "14",
@@ -137219,6 +138261,90 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "14",
     "Link": "PU2:14"
+  },
+  {
+    "Rule": "Sea Legs Perk (+3 to Resist Seasickness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Skintight Shtick Perk (Wear a Costume Under Clothes Unseen)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "14",
+    "Link": "PU2:14"
+  },
+  {
+    "Rule": "Attribute Substitution Perk (Base a Skill on a Different Attribute)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Back to the Wall Procedure Perk (Always Seated Facing Exits with Cover)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Combat Shticks (Flourish, Follow-Through, Twirl)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Convincing Nod Influence Shtick (Fast-Talk Past Guards with a Nod)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Disarming Smile Influence Shtick (Diplomacy with a Smile and Shrug)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Energizer Procedure Perk (Batteries Recharged Between Scenes)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Fearsome Stare Influence Shtick (Intimidation Without a Word)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
   },
   {
     "Rule": "Flourish Combat Perk to Intimidate",
@@ -137235,6 +138361,81 @@
     "Category": [
       "Traits",
       "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Full Tank Procedure Perk (Vehicles Always Fueled and Reloaded)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Gangster Swagger Influence Shtick (Streetwise Through Your Walk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Haughty Sneer Influence Shtick (Savoir-Faire with a Look)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Influence Shticks (Use an Influence Skill Without Conversation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Last Man Out Procedure Perk (You Always Locked the Door)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Off-Screen Reload Procedure Perk (Weapons Reloaded Between Scenes)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "On Alert Procedure Perk (Gear Always Packed and Ready)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Sexy Pose Influence Shtick (Sex Appeal Without Approaching)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Power-Ups 2: Perks",
     "Page": "15",
@@ -137259,6 +138460,36 @@
     "Link": "PU2:15"
   },
   {
+    "Rule": "Twirl Shtick Perk (Offer Weapon Hilt-First, Then Ready It Instantly)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "15",
+    "Link": "PU2:15"
+  },
+  {
+    "Rule": "Background Knowledge Perk (Defaults for Locale- or Job-Specific Skills)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Cross-Trained Perk (No Unfamiliarity Penalties for a Skill's Equipment)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
     "Rule": "Cutting Edge Training Perk",
     "Category": [
       "Traits"
@@ -137266,6 +138497,133 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "16",
     "Link": "PU2:16"
+  },
+  {
+    "Rule": "Dabbler Perk (Eight Related Skills at Default+1)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Efficient Perk (Ignore -2 for Haste with One Skill)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Hands-Free Perk (Perform a Skill Without Using Hands)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Hyper-Specialization Perk (+5 to an Extremely Narrow Specialty)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "No Nuisance Rolls Perk (Skip Routine Rolls with Skill 16+)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Off-Hand Training Perk (Ignore -4 Off-Hand Penalty for One Skill)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Swinging Perk (Swing on Vines or Lines Without Repeated Rolls)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Transporter Perk (Move Vehicle Through Friendly Territory Without Rolls)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "16",
+    "Link": "PU2:16"
+  },
+  {
+    "Rule": "Base Perk (Hidden Base of Operations)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Brotherhood Perk (A Group of Potential Foes Leaves You Alone)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Citizenship Perk (Additional Citizenship)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "One-Task Wonder Perk (One Trick with a Skill You Don't Know)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Skill Adaptation Perk (Borrow Techniques or Uses from a Related Skill)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
   },
   {
     "Rule": "Social Perks",
@@ -137276,6 +138634,167 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "17",
     "Link": "PU2:17"
+  },
+  {
+    "Rule": "Technique Adaptation Perk (Transfer a Technique to Other Skills)",
+    "Category": [
+      "Traits",
+      "Techniques"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Technique Mastery Perk (Raise a Technique's Maximum Level)",
+    "Category": [
+      "Traits",
+      "Techniques"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Unusual Posture Perk (Avoid Posture Penalties for One Task)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "17",
+    "Link": "PU2:17"
+  },
+  {
+    "Rule": "Courtesy Title Perk (Honorary Rank, Status, or Title)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Disposable Identity Perk (One-Use Alternate Identity)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Friend Perk (1-Point Claim to Hospitality, +3 to Requests)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "License Perk (Professional License with Social Benefits)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Office Perk (Minor Civil Office with Real Authority)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Permit Perk (Legal Permit for a Restricted Class of Gear)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Pet Perk (Small Ordinary Pet)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Trivial Reputation Perk (+1 Reactions from a Specialized Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Vehicle Perk (Anonymous Backup Civilian Vehicle)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "18",
+    "Link": "PU2:18"
+  },
+  {
+    "Rule": "Charms Perk (Waive Prerequisites for One Spell)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
+    "Rule": "Chi Resistance Perk (+3 to Resist a Specific Chi Ability)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
+    "Rule": "Covenant of Rest Perk (Can't Be Raised, Reanimated, or Possessed After Death)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
+    "Rule": "Dramatic Death Perk (Seconds of Dying Action Before Death)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
+    "Rule": "Magical School Familiarity Perk (Benefits with One Magical School)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
   },
   {
     "Rule": "Named Possession, Item Earns Enchantment Points when Used in Heroic Ways",
@@ -137296,6 +138815,26 @@
     "Link": "PU2:19"
   },
   {
+    "Rule": "Purpose Perk (+1 to Rolls in Pursuit of a Trivial Goal)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
+    "Rule": "Rest in Pieces Perk (Those You Slay Can't Be Raised)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "19",
+    "Link": "PU2:19"
+  },
+  {
     "Rule": "Supernatural Perks",
     "Category": [
       "Traits"
@@ -137305,6 +138844,74 @@
     "Link": "PU2:19"
   },
   {
+    "Rule": "Extra Option Perk (Personal Access to an Unused Optional Rule)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "Rule of 17 (Skill) Perk (Rule of 16 Kicks In One Level Later)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "Rules Exemption Perk (Personal Exemption from a Detrimental Optional Rule)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "School, Style, or Template Adaptation Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "Secret Knowledge Perk (Access to a Rare or Untaught Skill)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "Spirit Contract Perk (Contract with a Spirit for Spellcasting)",
+    "Category": [
+      "Traits",
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
+    "Rule": "Trivial Destiny Perk (One Guaranteed Critical Success)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "20",
+    "Link": "PU2:20"
+  },
+  {
     "Rule": "Unusual Background Perks",
     "Category": [
       "Traits"
@@ -137312,6 +138919,35 @@
     "Book": "Power-Ups 2: Perks",
     "Page": "20",
     "Link": "PU2:20"
+  },
+  {
+    "Rule": "Special Exercises Perk (Exceed Racial Limits on Attributes or Traits)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "21",
+    "Link": "PU2:21"
+  },
+  {
+    "Rule": "Unique Technique Perk (Use a Technique Otherwise Forbidden)",
+    "Category": [
+      "Traits",
+      "Techniques"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "21",
+    "Link": "PU2:21"
+  },
+  {
+    "Rule": "Unusual Training Perk (Cinematic Skill Under Believable Conditions)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Power-Ups 2: Perks",
+    "Page": "21",
+    "Link": "PU2:21"
   },
   {
     "Rule": "Cost of Talents (Number of Skills vs Point Cost)",
