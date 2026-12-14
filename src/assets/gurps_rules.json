@@ -24086,6 +24086,62 @@
     "Link": "BC29"
   },
   {
+    "Rule": "Lost in the Desert (Tracking, Navigation, Daily Desert Survival Rolls)",
+    "Category": [
+      "Environment",
+      "Skills"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "10",
+    "Link": "CEA10"
+  },
+  {
+    "Rule": "Sandstorm (Spotting the Storm, Sandstorm Effects Table)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "10",
+    "Link": "CEA10"
+  },
+  {
+    "Rule": "Ayun Stockade (Prison Escape: Holdout, Cell Grates, Bribing Guards)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "14",
+    "Link": "CEA14"
+  },
+  {
+    "Rule": "Generic Fighters I, II, and III (64- to 78-Point NPC Warriors)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "14",
+    "Link": "CEA14"
+  },
+  {
+    "Rule": "Ayuni Trade Pidgin (Pidgin Language Capped at Broken)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "15",
+    "Link": "CEA15"
+  },
+  {
+    "Rule": "Lion (Creature Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Caravan to Ein Arris",
+    "Page": "20",
+    "Link": "CEA20"
+  },
+  {
     "Rule": "Search Modifier by City Population",
     "Category": [
       "Setting"
@@ -34661,6 +34717,85 @@
     "Link": "DF18:4"
   },
   {
+    "Rule": "Power Item Value Special Cases (Blessed Gear, Cosmic Artifacts, Extraordinary Craftsmanship)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "4",
+    "Link": "DF18:4"
+  },
+  {
+    "Rule": "Priceless Artifacts as Power Items (Assigning FP Capacity)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "5",
+    "Link": "DF18:5"
+  },
+  {
+    "Rule": "What Can Be a Power Item (Sets, Consumables, Insubstantial Items)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "5",
+    "Link": "DF18:5"
+  },
+  {
+    "Rule": "Adding Value to Power Items (Commissioned Work, DIY Gems and Plating)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "6",
+    "Link": "DF18:6"
+  },
+  {
+    "Rule": "Power Items Table (Item Value to FP Capacity)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "6",
+    "Link": "DF18:6"
+  },
+  {
+    "Rule": "Swaps and Losses (Removing Gems, Losing Power Item Value)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "6",
+    "Link": "DF18:6"
+  },
+  {
+    "Rule": "Caster Power Items (Demonological, Magical, Necromantic, Sacred)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "7",
+    "Link": "DF18:7"
+  },
+  {
+    "Rule": "Power Item Detailed Costs (Optional Powerstone-Based Formula)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "7",
+    "Link": "DF18:7"
+  },
+  {
     "Rule": "Power Item Types",
     "Category": [
       "Weapons",
@@ -34669,6 +34804,54 @@
     "Book": "Dungeon Fantasy 18",
     "Page": "7",
     "Link": "DF18:7"
+  },
+  {
+    "Rule": "Psionic Power Items",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "7",
+    "Link": "DF18:7"
+  },
+  {
+    "Rule": "Endurance Items (FP Reserve for Extra Effort, $1,000 Surcharge)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "8",
+    "Link": "DF18:8"
+  },
+  {
+    "Rule": "Heroic Power Items (Heroic Archer, Trained by a Master, Weapon Master)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "8",
+    "Link": "DF18:8"
+  },
+  {
+    "Rule": "Multiple Power Items of Different Kinds (One Object, One Reserve)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "8",
+    "Link": "DF18:8"
+  },
+  {
+    "Rule": "Scholarly Power Items",
+    "Category": [
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "8",
+    "Link": "DF18:8"
   },
   {
     "Rule": "Power Item Usage",
@@ -34681,6 +34864,66 @@
     "Link": "DF18:9"
   },
   {
+    "Rule": "Active Recharging of Power Items ($5/FP in Town)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "10",
+    "Link": "DF18:10"
+  },
+  {
+    "Rule": "Bonding with a Replacement Power Item (Will Roll, Starts at 0 FP)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "10",
+    "Link": "DF18:10"
+  },
+  {
+    "Rule": "Passive Recharging of Power Items (1 FP per Day)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "10",
+    "Link": "DF18:10"
+  },
+  {
+    "Rule": "Supercharging Power Items (Up to Double Capacity, $70/FP)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "10",
+    "Link": "DF18:10"
+  },
+  {
+    "Rule": "Extra Power Items (Power-Up, Variable Cost)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "11",
+    "Link": "DF18:11"
+  },
+  {
+    "Rule": "Lending, Borrowing, and Stealing Power Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "11",
+    "Link": "DF18:11"
+  },
+  {
     "Rule": "Power Item Power-Ups",
     "Category": [
       "Weapons"
@@ -34688,6 +34931,46 @@
     "Book": "Dungeon Fantasy 18",
     "Page": "11",
     "Link": "DF18:11"
+  },
+  {
+    "Rule": "Unlinking and Memory of Power Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "11",
+    "Link": "DF18:11"
+  },
+  {
+    "Rule": "Better Power Items Perk (+50% Value for FP Capacity)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "12",
+    "Link": "DF18:12"
+  },
+  {
+    "Rule": "Passively Rechargeable Caster Items Perk",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "12",
+    "Link": "DF18:12"
+  },
+  {
+    "Rule": "Power Item Control (Optional GM Limits on Power Items)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 18",
+    "Page": "12",
+    "Link": "DF18:12"
   },
   {
     "Rule": "Power Item Recharger Advantage",
@@ -36595,6 +36878,93 @@
     "Link": "DF20:22"
   },
   {
+    "Rule": "What Are Gates? (Gate Origins and Closing Gates)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "3",
+    "Link": "DF22:3"
+  },
+  {
+    "Rule": "Gate Types (Teleportation, Interdimensional, and Time Portals)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "4",
+    "Link": "DF22:4"
+  },
+  {
+    "Rule": "Arranging Gates (Hub-and-Spoke, City of Gates, Megadungeon, Nexus of Worlds)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "5",
+    "Link": "DF22:5"
+  },
+  {
+    "Rule": "Gate Hopping and Hybrid Campaigns (Portal Item, Mobile Base)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "5",
+    "Link": "DF22:5"
+  },
+  {
+    "Rule": "Gate Placement and Why Go In? (Reasons to Enter Gates)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "6",
+    "Link": "DF22:6"
+  },
+  {
+    "Rule": "Gates and Traits (Absolute Direction, Cultural Adaptability, Hero, Wealth)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "6",
+    "Link": "DF22:6"
+  },
+  {
+    "Rule": "Gate Traffic Flows (One-Way and Two-Way Gates)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "7",
+    "Link": "DF22:7"
+  },
+  {
+    "Rule": "Anti-Magic Gates",
+    "Category": [
+      "Magic",
+      "Hazard"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "8",
+    "Link": "DF22:8"
+  },
+  {
+    "Rule": "Damaging Gates (Burning, Corrosion, Toxic)",
+    "Category": [
+      "Magic",
+      "Hazard"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "8",
+    "Link": "DF22:8"
+  },
+  {
     "Rule": "Gates and Magic",
     "Category": [
       "Magic",
@@ -36603,6 +36973,308 @@
     "Book": "Dungeon Fantasy 22",
     "Page": "8",
     "Link": "DF22:8"
+  },
+  {
+    "Rule": "Password Gates",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "8",
+    "Link": "DF22:8"
+  },
+  {
+    "Rule": "Unreliable Gates (Gate Appearance Rolls, Temporary Gates)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "8",
+    "Link": "DF22:8"
+  },
+  {
+    "Rule": "Islands in the Clouds (Sample Gate Destination)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "9",
+    "Link": "DF22:9"
+  },
+  {
+    "Rule": "Olympus (Sample Gate Destination)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "9",
+    "Link": "DF22:9"
+  },
+  {
+    "Rule": "Ape World, Simia (Sample Gate Destination)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "10",
+    "Link": "DF22:10"
+  },
+  {
+    "Rule": "Jester Gates (Silly but Lethal Gate Destinations)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 22",
+    "Page": "10",
+    "Link": "DF22:10"
+  },
+  {
+    "Rule": "Gaining a Title",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "4",
+    "Link": "DF23:4"
+  },
+  {
+    "Rule": "Other Skill Bonuses (Rank and Status Add to Social Skills in Official Capacity)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "4",
+    "Link": "DF23:4"
+  },
+  {
+    "Rule": "Rank (Guild and Order Rank Benefits for Delvers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "4",
+    "Link": "DF23:4"
+  },
+  {
+    "Rule": "Rank and Status for Delvers (Choose One, No Cost of Living)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "4",
+    "Link": "DF23:4"
+  },
+  {
+    "Rule": "Status (Status Benefits by Level for Delvers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "4",
+    "Link": "DF23:4"
+  },
+  {
+    "Rule": "Followers (Retainers and Goons Allowed by Rank/Status)",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "5",
+    "Link": "DF23:5"
+  },
+  {
+    "Rule": "Starting with a Title",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "5",
+    "Link": "DF23:5"
+  },
+  {
+    "Rule": "Titles Require Money (Promotion Cost Table)",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "5",
+    "Link": "DF23:5"
+  },
+  {
+    "Rule": "Titles Require Personal Power (Minimum Points by Rank/Status)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "5",
+    "Link": "DF23:5"
+  },
+  {
+    "Rule": "Wealth to Match! (Raising Wealth with Rank or Status)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "5",
+    "Link": "DF23:5"
+  },
+  {
+    "Rule": "Social Adventures (Mass Combat Elements, Stronghold Defense Bonus)",
+    "Category": [
+      "Setting",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "6",
+    "Link": "DF23:6"
+  },
+  {
+    "Rule": "Strongholds (Cost, Benefits, and Security)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "6",
+    "Link": "DF23:6"
+  },
+  {
+    "Rule": "Terrifying Foes (Horror-Fantasy Monsters and Fright Check Modifiers)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "6",
+    "Link": "DF23:6"
+  },
+  {
+    "Rule": "Embracing Fear (Fright Checks in Horror-Fantasy)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "7",
+    "Link": "DF23:7"
+  },
+  {
+    "Rule": "Life Is Cheap(er) (Enforcing Healing Rules, Limiting Resurrection)",
+    "Category": [
+      "Injury",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "7",
+    "Link": "DF23:7"
+  },
+  {
+    "Rule": "Sinister Magic (Horror-Fantasy Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "7",
+    "Link": "DF23:7"
+  },
+  {
+    "Rule": "Dark Themes (Questionable Quests, Disturbing Dungeons, Horrific Hazards)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "8",
+    "Link": "DF23:8"
+  },
+  {
+    "Rule": "Playing with Fire (Guns in Dungeon Fantasy)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "8",
+    "Link": "DF23:8"
+  },
+  {
+    "Rule": "Alchemists & Arquebuses (TL3-4 Guns Without High TL)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
+    "Rule": "Ammunition Control (Limiting Ammo for Guns)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
+    "Rule": "Existence, Not Competence (Defaults for Using Unfamiliar Guns)",
+    "Category": [
+      "Weapons",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
+    "Rule": "Expense of High-Tech Weapons (Cost Multiplier by TL Table)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
+    "Rule": "High TL in Dungeon Fantasy (5 Points per TL)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
+    "Rule": "Other Tech (High-Tech Gear in Dungeon Fantasy)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "10",
+    "Link": "DF23:10"
+  },
+  {
+    "Rule": "Roleplaying Ignorance (Players Abusing Modern Knowledge)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "10",
+    "Link": "DF23:10"
+  },
+  {
+    "Rule": "Techno-Dungeons (Monsters, Magic, Tricks and Traps, Treasures)",
+    "Category": [
+      "Setting",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "10",
+    "Link": "DF23:10"
   },
   {
     "Rule": "Gauge Potential",
@@ -39590,6 +40262,504 @@
     "Book": "Dungeon Fantasy 9",
     "Page": "37",
     "Link": "DF9:37"
+  },
+  {
+    "Rule": "Desert Terrain (Visibility, Hiding +1 to Camouflage and Stealth, +2 to Tracking)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "9",
+    "Link": "DFA1:9"
+  },
+  {
+    "Rule": "N (Scaling Encounters to Party Size and Point Total)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "10",
+    "Link": "DFA1:10"
+  },
+  {
+    "Rule": "Random Encounter Table (Desert Wilderness)",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "10",
+    "Link": "DFA1:10"
+  },
+  {
+    "Rule": "Wandering Monster Table (Desert Orc Horde)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "10",
+    "Link": "DFA1:10"
+  },
+  {
+    "Rule": "Wandering Adventurer Table (Rival Parties)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "11",
+    "Link": "DFA1:11"
+  },
+  {
+    "Rule": "Hollow Ground (Hidden Pits, Foot Injury)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "12",
+    "Link": "DFA1:12"
+  },
+  {
+    "Rule": "Hostile Terrain Table (Desert)",
+    "Category": [
+      "Reference",
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "12",
+    "Link": "DFA1:12"
+  },
+  {
+    "Rule": "Knife Grass (Cutting Damage to Legs, Burning Grass)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "12",
+    "Link": "DFA1:12"
+  },
+  {
+    "Rule": "Oasis (Foraging and Encounters)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "13",
+    "Link": "DFA1:13"
+  },
+  {
+    "Rule": "Sandstorm (Travel, Navigation, Knockdown, and Vision Penalties)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "13",
+    "Link": "DFA1:13"
+  },
+  {
+    "Rule": "Wilderness Battle Maps (Contours, Rocks, Water, Palm Trees)",
+    "Category": [
+      "Combat",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "13",
+    "Link": "DFA1:13"
+  },
+  {
+    "Rule": "Wind Spirit Oracle (Fright Check, One Question per Visitor)",
+    "Category": [
+      "Spirits",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "22",
+    "Link": "DFA1:22"
+  },
+  {
+    "Rule": "Mirror of the Fire Demon (Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "29",
+    "Link": "DFA1:29"
+  },
+  {
+    "Rule": "Clever Rivals and Tough Rivals (Playing Rival Adventurer Parties)",
+    "Category": [
+      "NPCs",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "30",
+    "Link": "DFA1:30"
+  },
+  {
+    "Rule": "The Aristocrat (Aylassa, 300-Point High Elf Swashbuckler)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "33",
+    "Link": "DFA1:33"
+  },
+  {
+    "Rule": "The Dark Artist (Gygga-Khyak, 270-Point Dark One Demonologist)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "34",
+    "Link": "DFA1:34"
+  },
+  {
+    "Rule": "The Exceptional Thief (Mirko the Fingers, 270-Point Gnome Thief)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "34",
+    "Link": "DFA1:34"
+  },
+  {
+    "Rule": "The High Priestess (Lunthilde, 300-Point Cleric-Holy Warrior)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "35",
+    "Link": "DFA1:35"
+  },
+  {
+    "Rule": "The Holy Warrior (Kelmak God-Marked, 255-Point Holy Warrior)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "36",
+    "Link": "DFA1:36"
+  },
+  {
+    "Rule": "The Lizard King (Ssa Sshuq, 265-Point Lizard Man Barbarian)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "37",
+    "Link": "DFA1:37"
+  },
+  {
+    "Rule": "The Mage (Rodique de Passan, 300-Point Wizard-Scholar)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "37",
+    "Link": "DFA1:37"
+  },
+  {
+    "Rule": "The Master of the Elements (Gav of Oldwater, 255-Point Druid)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "38",
+    "Link": "DFA1:38"
+  },
+  {
+    "Rule": "The Master of the Empty Hand (Banchi Du-Jao, 250-Point Martial Artist)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "39",
+    "Link": "DFA1:39"
+  },
+  {
+    "Rule": "The Mechanic (Erdobert Rockhand, 265-Point Dwarf Artificer)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "39",
+    "Link": "DFA1:39"
+  },
+  {
+    "Rule": "The Noble Knight (Sir Henryk, 265-Point Knight)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "40",
+    "Link": "DFA1:40"
+  },
+  {
+    "Rule": "The Outdoorsman (Shomari, 300-Point Scout-Barbarian)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "41",
+    "Link": "DFA1:41"
+  },
+  {
+    "Rule": "Basic Archer (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "42",
+    "Link": "DFA1:42"
+  },
+  {
+    "Rule": "Basic Barbarian (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "42",
+    "Link": "DFA1:42"
+  },
+  {
+    "Rule": "Basic Dwarf Warrior (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "42",
+    "Link": "DFA1:42"
+  },
+  {
+    "Rule": "Dangerous Henchthings (Upgrading Henchmen to Rival Templates)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "42",
+    "Link": "DFA1:42"
+  },
+  {
+    "Rule": "Artillery Mage (Henchman)",
+    "Category": [
+      "NPCs",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "43",
+    "Link": "DFA1:43"
+  },
+  {
+    "Rule": "Basic Warrior (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "43",
+    "Link": "DFA1:43"
+  },
+  {
+    "Rule": "Healing Cleric (Henchman)",
+    "Category": [
+      "NPCs",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "43",
+    "Link": "DFA1:43"
+  },
+  {
+    "Rule": "Karateka (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "43",
+    "Link": "DFA1:43"
+  },
+  {
+    "Rule": "Basic Thief (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "44",
+    "Link": "DFA1:44"
+  },
+  {
+    "Rule": "Support Cleric (Henchman)",
+    "Category": [
+      "NPCs",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "44",
+    "Link": "DFA1:44"
+  },
+  {
+    "Rule": "Support Mage (Henchman)",
+    "Category": [
+      "NPCs",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "44",
+    "Link": "DFA1:44"
+  },
+  {
+    "Rule": "Angry Sands (Desert Elemental)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "45",
+    "Link": "DFA1:45"
+  },
+  {
+    "Rule": "Bounding Turtles, Greater and Lesser",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "45",
+    "Link": "DFA1:45"
+  },
+  {
+    "Rule": "Burrowing Serpent",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "45",
+    "Link": "DFA1:45"
+  },
+  {
+    "Rule": "Pixie Thief (Henchman)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "45",
+    "Link": "DFA1:45"
+  },
+  {
+    "Rule": "Dehydrated Horde Zombie",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Dire Vulture",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Flame Servant Demon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Flame Wasps (Swarm)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Nest Scorpion (Swarm)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Ogre (Horde Heavy Trooper)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "46",
+    "Link": "DFA1:46"
+  },
+  {
+    "Rule": "Orc Sergeant",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "47",
+    "Link": "DFA1:47"
+  },
+  {
+    "Rule": "Orc Shaman",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "47",
+    "Link": "DFA1:47"
+  },
+  {
+    "Rule": "Orc Soldiers, Common and Tough",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "47",
+    "Link": "DFA1:47"
+  },
+  {
+    "Rule": "Skeletons, Regular and Large (Desert Horde)",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "48",
+    "Link": "DFA1:48"
+  },
+  {
+    "Rule": "Speeding Blade (Clockwork Demon Construct)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "48",
+    "Link": "DFA1:48"
+  },
+  {
+    "Rule": "Monster Treasure Table (Orc Loot, Dire Vulture Nests)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Adventure 1: Mirror of the Fire Demon",
+    "Page": "49",
+    "Link": "DFA1:49"
   },
   {
     "Rule": "Dungeon Fantasy Career Guide (Index to Every DF Profession, Lens, Power-Up and Loadout)",
@@ -59485,6 +60655,452 @@
     "Link": "DFT24"
   },
   {
+    "Rule": "Caverntown Tolls and Loot Tax (Shaft Toll, Gate Fee, 1d% Treasure Tax)",
+    "Category": [
+      "Setting",
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "6",
+    "Link": "DFSC6"
+  },
+  {
+    "Rule": "Caverntown Magical Energies (Light Spells +5, Darkness Spells -5, Gate Magic Hazards)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "9",
+    "Link": "DFSC9"
+  },
+  {
+    "Rule": "Caverntown Wildlife (Sideways, Sunbats, Tripvines)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "12",
+    "Link": "DFSC12"
+  },
+  {
+    "Rule": "Organization Effective Skill (12 General, 15 Expertise, 18 Fully Mobilized)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "13",
+    "Link": "DFSC13"
+  },
+  {
+    "Rule": "Mayor Petunia Widgery (350-Point Gnome Artificer)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "14",
+    "Link": "DFSC14"
+  },
+  {
+    "Rule": "Competent Watchman (Town Watch Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "15",
+    "Link": "DFSC15"
+  },
+  {
+    "Rule": "Grand Mistress Geneviève Romée (350-Point Holy Warrior)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "16",
+    "Link": "DFSC16"
+  },
+  {
+    "Rule": "Mstitel, Sword of Saint Angelina",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "16",
+    "Link": "DFSC16"
+  },
+  {
+    "Rule": "Great Golems (Stone Golem Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "17",
+    "Link": "DFSC17"
+  },
+  {
+    "Rule": "Great Druid Carbonado Vibes (425-Point Earth-Infused Druid)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "18",
+    "Link": "DFSC18"
+  },
+  {
+    "Rule": "Stella Marcia Zonio-Goldhaus (275-Point Merchant)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "20",
+    "Link": "DFSC20"
+  },
+  {
+    "Rule": "Master Bard Sivel (500-Point Celestial Bard)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "22",
+    "Link": "DFSC22"
+  },
+  {
+    "Rule": "Local Laws (Crimes and Punishments in Town)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "25",
+    "Link": "DFSC25"
+  },
+  {
+    "Rule": "Urban Dangers (Getting Lost and Getting Into Trouble in Town)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "25",
+    "Link": "DFSC25"
+  },
+  {
+    "Rule": "Gaming Arrest and Punishment (Death Penalty Alternatives)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "26",
+    "Link": "DFSC26"
+  },
+  {
+    "Rule": "Deputy Delver (Serving on the Town Watch)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "27",
+    "Link": "DFSC27"
+  },
+  {
+    "Rule": "Warrior Codes (Carrying Arms in Town, Self-Defense, Legal Dueling)",
+    "Category": [
+      "Setting",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "27",
+    "Link": "DFSC27"
+  },
+  {
+    "Rule": "Claiming Hospitality in Caverntown (Profession Modifiers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "28",
+    "Link": "DFSC28"
+  },
+  {
+    "Rule": "Settling Down (Buying a Home, $10,000 per Resident, Live-In Staff)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "28",
+    "Link": "DFSC28"
+  },
+  {
+    "Rule": "Social Traits in a Town-Based Campaign (Claim to Hospitality, Reputation, Status)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "28",
+    "Link": "DFSC28"
+  },
+  {
+    "Rule": "Making Outdoorsmen Useful Underground (Skills for Subterranean Campaigns)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "29",
+    "Link": "DFSC29"
+  },
+  {
+    "Rule": "Survival (Subterranean) Specialty",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "29",
+    "Link": "DFSC29"
+  },
+  {
+    "Rule": "Random Urban Events Table",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "30",
+    "Link": "DFSC30"
+  },
+  {
+    "Rule": "Underground Druids (Advantages, Abilities, and Spells for Subterranean Campaigns)",
+    "Category": [
+      "Character Creation",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "31",
+    "Link": "DFSC31"
+  },
+  {
+    "Rule": "Tunnel Travel (Navigation, Foraging, Camping, Tracking Underground)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "32",
+    "Link": "DFSC32"
+  },
+  {
+    "Rule": "Tunnels Are Dark (Light Sources Underground)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "32",
+    "Link": "DFSC32"
+  },
+  {
+    "Rule": "Dungeons Around Caverntown (Dante's Paradise, Hell's Oubliette, The Hive, etc.)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "33",
+    "Link": "DFSC33"
+  },
+  {
+    "Rule": "Tunnel Hazards (Falling Rocks, Sinkholes, Lava)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "33",
+    "Link": "DFSC33"
+  },
+  {
+    "Rule": "Tunnels Are Narrow (Weapon Reach Penalty in Tunnels)",
+    "Category": [
+      "Combat",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "33",
+    "Link": "DFSC33"
+  },
+  {
+    "Rule": "Wandering Monsters Table (Underground Tunnels)",
+    "Category": [
+      "Reference",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "34",
+    "Link": "DFSC34"
+  },
+  {
+    "Rule": "C-Notes (Caverntown Paper Currency)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "36",
+    "Link": "DFSC36"
+  },
+  {
+    "Rule": "Selling Loot in Caverntown (Scrap, Maps and Treatises, Monster Parts)",
+    "Category": [
+      "Treasure",
+      "Resources"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "36",
+    "Link": "DFSC36"
+  },
+  {
+    "Rule": "Buying Clothing, Jewelry, and Tattoos (Availability and Prices)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "37",
+    "Link": "DFSC37"
+  },
+  {
+    "Rule": "Weapon Availability (Roll by Cost Factor, Order Wait Times)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "38",
+    "Link": "DFSC38"
+  },
+  {
+    "Rule": "Armor Availability and Custom-Order Wait Times",
+    "Category": [
+      "Armor",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "39",
+    "Link": "DFSC39"
+  },
+  {
+    "Rule": "Local Specialties (Special-Order Gear Sold at List Price)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "40",
+    "Link": "DFSC40"
+  },
+  {
+    "Rule": "Magic Item Availability (Potions, Scrolls, Enchanted Items)",
+    "Category": [
+      "Gear",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "41",
+    "Link": "DFSC41"
+  },
+  {
+    "Rule": "Rolling Your Own (Crafting and Brewing Between Adventures)",
+    "Category": [
+      "Crafting"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "41",
+    "Link": "DFSC41"
+  },
+  {
+    "Rule": "Special Orders (Availability Rolls for Unusual Gear)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "41",
+    "Link": "DFSC41"
+  },
+  {
+    "Rule": "What the Cat Dragged In (Random Treasure for Sale in Town)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "41",
+    "Link": "DFSC41"
+  },
+  {
+    "Rule": "Bespoke Enchantment (Commissioning Magic Items, Time and Cost)",
+    "Category": [
+      "Services",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "43",
+    "Link": "DFSC43"
+  },
+  {
+    "Rule": "Red-Eye and Shaft Draught (Caverntown Drinks)",
+    "Category": [
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "43",
+    "Link": "DFSC43"
+  },
+  {
+    "Rule": "Healing Services (Temple Prices, Curse Removal, Resurrection $15,000)",
+    "Category": [
+      "Services",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "44",
+    "Link": "DFSC44"
+  },
+  {
+    "Rule": "Spellcasting Services (Prices per Casting, Black Magic)",
+    "Category": [
+      "Services",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "44",
+    "Link": "DFSC44"
+  },
+  {
+    "Rule": "Henchmen Availability Modifiers by Type",
+    "Category": [
+      "NPCs",
+      "Services"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "45",
+    "Link": "DFSC45"
+  },
+  {
+    "Rule": "Repairs and Refits (Repair Costs, Armor Refitting, Upgrades)",
+    "Category": [
+      "Services",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "46",
+    "Link": "DFSC46"
+  },
+  {
+    "Rule": "Training (Finding Teachers by Profession)",
+    "Category": [
+      "Services",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Setting: Caverntown",
+    "Page": "46",
+    "Link": "DFSC46"
+  },
+  {
     "Rule": "Glow-Fungus",
     "Category": [
       "Setting",
@@ -62244,6 +63860,33 @@
     "Link": "FFWF25"
   },
   {
+    "Rule": "Methods of Travel to Portal Realms (Gates, Tunnels, Transitions, Mirrors, Dreams)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "6",
+    "Link": "FPR6"
+  },
+  {
+    "Rule": "Sample Portal Realms (The Barrens, Gerontomachia, Seihou)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "9",
+    "Link": "FPR9"
+  },
+  {
+    "Rule": "Portal Realms as Timelines (Infinite Worlds Myth and Weird Parallels)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "12",
+    "Link": "FPR12"
+  },
+  {
     "Rule": "Cultural Adaptability Advantage",
     "Category": [
       "Traits"
@@ -62253,9 +63896,130 @@
     "Link": "FPR13"
   },
   {
+    "Rule": "Reference Society (Defining Traits for Travelers Between Worlds)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "13",
+    "Link": "FPR13"
+  },
+  {
+    "Rule": "Zero-Point Features (Social Traits Left Behind in a Portal Realm)",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "13",
+    "Link": "FPR13"
+  },
+  {
+    "Rule": "Blessed (The King's Two Bodies, Bond with the Land, 10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "14",
+    "Link": "FPR14"
+  },
+  {
+    "Rule": "Meta-Traits for Travelers from Earth",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "14",
+    "Link": "FPR14"
+  },
+  {
+    "Rule": "Advanced Learning Perk (Book-Learned Skill Despite Uneducated)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "15",
+    "Link": "FPR15"
+  },
+  {
+    "Rule": "Destiny (Heritage) Variant",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "15",
+    "Link": "FPR15"
+  },
+  {
+    "Rule": "No Mundane Background Advantage (10 pts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "15",
+    "Link": "FPR15"
+  },
+  {
+    "Rule": "Possession (Portal Realm Host Variant, Zero-Point Feature)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "15",
+    "Link": "FPR15"
+  },
+  {
+    "Rule": "Weapon Adaptation Perk (Portal Realms, Incl. Crossbow to Guns)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "15",
+    "Link": "FPR15"
+  },
+  {
+    "Rule": "Social Stigma (Minor and Uneducated) for Child Characters",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "17",
+    "Link": "FPR17"
+  },
+  {
     "Rule": "Child (Fantasy Portal Realms)",
     "Category": [
       "Templates"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "18",
+    "Link": "FPR18"
+  },
+  {
+    "Rule": "Connoisseur New Specialties (Arms and Armor, Clothing, Cuisine, Horses, Jewelry, Rare Books)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "18",
+    "Link": "FPR18"
+  },
+  {
+    "Rule": "Current Affairs in Fantasy Settings (-1 per Week Out of Touch)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "18",
+    "Link": "FPR18"
+  },
+  {
+    "Rule": "Law (Comparative) Specialty",
+    "Category": [
+      "Skills"
     ],
     "Book": "Fantasy Portal Realms",
     "Page": "18",
@@ -62325,6 +64089,55 @@
     "Link": "FPR21"
   },
   {
+    "Rule": "Wealth-Based Method (Starting Wealth for Portal Travelers Table)",
+    "Category": [
+      "Reference",
+      "Resources"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "22",
+    "Link": "FPR22"
+  },
+  {
+    "Rule": "Earth Gear in Low-Tech Realms (Fine Steel Blades, Firearms, Electronics, Medical Supplies)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "23",
+    "Link": "FPR23"
+  },
+  {
+    "Rule": "Possessions? What Possessions? (Dead Broke Variant, Not Dead Broke Potential Advantage)",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "23",
+    "Link": "FPR23"
+  },
+  {
+    "Rule": "Possessions-Based Method (Valuing Earth Gear in a Portal Realm)",
+    "Category": [
+      "Resources",
+      "Gear"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "23",
+    "Link": "FPR23"
+  },
+  {
+    "Rule": "Cool Advanced Weapons (+1 to Hit, +1 Damage, +1 HT, Double HP)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "24",
+    "Link": "FPR24"
+  },
+  {
     "Rule": "Precious Metals by the Pound",
     "Category": [
       "Gear"
@@ -62332,6 +64145,143 @@
     "Book": "Fantasy Portal Realms",
     "Page": "24",
     "Link": "FPR24"
+  },
+  {
+    "Rule": "Transport Through Portals (Vehicles and Pack Animals)",
+    "Category": [
+      "Vehicles",
+      "Gear"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "24",
+    "Link": "FPR24"
+  },
+  {
+    "Rule": "Navigation in Unfamiliar Lands (Landmarks, Dead Reckoning, Celestial Navigation)",
+    "Category": [
+      "Skills",
+      "Environment"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "25",
+    "Link": "FPR25"
+  },
+  {
+    "Rule": "Good and Bad Places (Random Location Favorability Table)",
+    "Category": [
+      "Reference",
+      "Environment"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "26",
+    "Link": "FPR26"
+  },
+  {
+    "Rule": "Mapping Unknown Terrain (Surveying and Cartography Rolls)",
+    "Category": [
+      "Skills",
+      "Environment"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "26",
+    "Link": "FPR26"
+  },
+  {
+    "Rule": "The Elements (Cold, Heat, Drought, Wetness, Altitude, Snow Blindness)",
+    "Category": [
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "26",
+    "Link": "FPR26"
+  },
+  {
+    "Rule": "Talking Animals and Emblematic Traits",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "27",
+    "Link": "FPR27"
+  },
+  {
+    "Rule": "Cultural Familiarity by Immersion and Anthropology Rolls",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "28",
+    "Link": "FPR28"
+  },
+  {
+    "Rule": "Learning a Language by Immersion (1 Point per 50 Days)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "28",
+    "Link": "FPR28"
+  },
+  {
+    "Rule": "Licit and Illicit Magic (Spell Legality Classes)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "28",
+    "Link": "FPR28"
+  },
+  {
+    "Rule": "Combat Experience Options (Combat Sport Is Combat, Montages, Weapon Superiority)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "29",
+    "Link": "FPR29"
+  },
+  {
+    "Rule": "Law and Theology in Unfamiliar Cultures",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "29",
+    "Link": "FPR29"
+  },
+  {
+    "Rule": "Telegraphic Attack for Untrained Fighters (Portal Realms)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "29",
+    "Link": "FPR29"
+  },
+  {
+    "Rule": "Learning Magic (Mundane Background Buy-Off Rates)",
+    "Category": [
+      "Magic",
+      "Character Points"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "30",
+    "Link": "FPR30"
+  },
+  {
+    "Rule": "Learning Mana-Based Spells from Scratch (Familiarity, Default Casting, Symbol Drawing)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "30",
+    "Link": "FPR30"
   },
   {
     "Rule": "Monthly Training Rolls",
@@ -62344,6 +64294,15 @@
     "Link": "FPR30"
   },
   {
+    "Rule": "Inventing Rituals in Path/Book Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "31",
+    "Link": "FPR31"
+  },
+  {
     "Rule": "Inventing Spells in Mana-Based Magic",
     "Category": [
       "Magic",
@@ -62354,6 +64313,25 @@
     "Link": "FPR31"
   },
   {
+    "Rule": "Learning Path/Book Magic as a Traveler",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "31",
+    "Link": "FPR31"
+  },
+  {
+    "Rule": "Interworld Trade",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "32",
+    "Link": "FPR32"
+  },
+  {
     "Rule": "Learning Magic as Powers",
     "Category": [
       "Magic",
@@ -62362,6 +64340,25 @@
     "Book": "Fantasy Portal Realms",
     "Page": "32",
     "Link": "FPR32"
+  },
+  {
+    "Rule": "Learning Ritual Path Magic as a Traveler",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "32",
+    "Link": "FPR32"
+  },
+  {
+    "Rule": "Shopping List (Earth Trade Goods for Portal Realms)",
+    "Category": [
+      "Gear",
+      "Resources"
+    ],
+    "Book": "Fantasy Portal Realms",
+    "Page": "33",
+    "Link": "FPR33"
   },
   {
     "Rule": "Hot-Air Balloons",
@@ -62617,6 +64614,16 @@
     "Link": "FT1:34"
   },
   {
+    "Rule": "Cost Factor (CF) for Weapon Modifiers",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "4",
+    "Link": "FT2:4"
+  },
+  {
     "Rule": "Full-Metal Weapons",
     "Category": [
       "Weapons"
@@ -62635,11 +64642,86 @@
     "Link": "FT2:5"
   },
   {
+    "Rule": "Enchanted Full-Metal Weapons",
+    "Category": [
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "5",
+    "Link": "FT2:5"
+  },
+  {
+    "Rule": "What Metal? (Weapon Metals by TL, Solid-Silver Weapons)",
+    "Category": [
+      "Weapons",
+      "Material"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "5",
+    "Link": "FT2:5"
+  },
+  {
+    "Rule": "Double-Ended Attack Technique (Buy Off -4 Dual-Weapon Attack)",
+    "Category": [
+      "Techniques",
+      "Combat"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Halberd (sw+4 cut, Reach 1,2, Parry 0, $540, 16 lbs, ST 14†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Horse-Cutter (sw+4 cut, Reach 1,2, Parry 0, $540, 12 lbs, ST 13†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Naginata or Glaive (sw+2 cut, Reach 1,2, Parry 0, $500, 8 lbs, ST 11†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Pollaxe (sw+4 cr, Reach 1,2, Parry 0, $540, 16 lbs, ST 14†, Polearm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
     "Rule": "Double-Ended Weapon Fighting",
     "Category": [
       "Weapons",
       "Skills",
       "Techniques",
+      "Traits"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Weapon Training Perk (Ignore -2 to Skill)",
+    "Category": [
       "Traits"
     ],
     "Book": "Fantasy Tech 2",
@@ -62658,6 +64740,160 @@
     "Link": "FT2:6"
   },
   {
+    "Rule": "Enchanted Double-Ended Weapons (Flaming and Icy Ends)",
+    "Category": [
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "6",
+    "Link": "FT2:6"
+  },
+  {
+    "Rule": "Double-Ended Axe, Heavy (sw+4 cut, Reach 1,2, Parry 0, $500, 12 lbs, ST 13†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Axe, Light (sw+3 cut, Reach 1,2, Parry 0, $450, 8 lbs, ST 12†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Dao (sw+4 cut, Reach 1,2, Parry +1, $1,700, 14 lbs, ST 13†, Staff)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Falchion, Heavy (sw+4 cut, Reach 1,2, Parry +1, $1,550, 13 lbs, ST 13†, Staff)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Falchion, Light (sw+3 cut, Reach 1,2, Parry +1, $1,100, 10 lbs, ST 12†, Staff)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Flail, Heavy (sw+4 cr, Reach 1,2, Parry 0, $500, 12 lbs, ST 14†, 2H Flail)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Flail, Light (sw+3 cr, Reach 1,2, Parry 0, $460, 8 lbs, ST 12†, 2H Flail)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Mace (sw+4 cr, Reach 1,2, Parry 0, $400, 12 lbs, ST 13†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Maul (sw+5 cr, Reach 1,2, Parry 0, $460, 20 lbs, ST 15†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Sickle (sw+1 cut, Reach 1,2, Parry 0, $380, 6 lbs, ST 11†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Slashing Spear (thr+4 imp, Reach 1,2, Parry 0, $480, 8 lbs, ST 11†, Spear)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Sword, Long (sw+3 cut, Reach 1,2, Parry +1, $1,500, 10 lbs, ST 12†, Staff)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Sword, Short (sw+2 cut, Reach 1,2, Parry +1, $1,100, 8 lbs, ST 11†, Staff)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Double-Ended Warhammer (sw+4 imp, Reach 1,2, Parry 0, $500, 10 lbs, ST 12†, 2H Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Other Double-Ended Weapons? (Creating New Double-Ended Weapons)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "7",
+    "Link": "FT2:7"
+  },
+  {
+    "Rule": "Giant Sword Perk (Leveled, Offsets Giant Sword Skill Penalty)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "8",
+    "Link": "FT2:8"
+  },
+  {
     "Rule": "Giant Swords",
     "Category": [
       "Weapons"
@@ -62667,6 +64903,90 @@
     "Link": "FT2:8"
   },
   {
+    "Rule": "Lighter Giant Swords (Orichalcum and Fantastic Alloys)",
+    "Category": [
+      "Weapons",
+      "Material"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "8",
+    "Link": "FT2:8"
+  },
+  {
+    "Rule": "Other Giant Weapons? (Scaling Giant Axes and Other Weapons)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "8",
+    "Link": "FT2:8"
+  },
+  {
+    "Rule": "Absurd Rapier Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Absurd Rapier, TL4 (sw+1 cut, Reach 1-3, Parry 0U, $1,500, 4.5 lbs, ST 11, Broadsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Double-Wide Sword, TL3 (sw+11 cut, Reach 1,2, Parry 0, $16,500, 86 lbs, ST 42†, -3 to Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Giant Sword Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Gigantic Sword, TL3 (sw+5 cut, Reach 1-3, Parry 0, $3,000, 16 lbs, ST 18†, -1 to Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Godlike Sword, TL3 (sw+11 cut, Reach 2-5, Parry 0, $16,500, 86 lbs, ST 42†, -3 to Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Insane Rapier, TL4 (sw+1 cut, Reach 3-5, Parry 0U, $2,500, 7.5 lbs, ST 14, Broadsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
     "Rule": "Rapiers that are Absurd",
     "Category": [
       "Weapons"
@@ -62674,6 +64994,53 @@
     "Book": "Fantasy Tech 2",
     "Page": "9",
     "Link": "FT2:9"
+  },
+  {
+    "Rule": "Really Absurd Rapier, TL4 (sw+1 cut, Reach 2-4, Parry 0U, $2,000, 6 lbs, ST 13, Broadsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Titanic Sword, TL3 (sw+8 cut, Reach 2-4, Parry 0, $8,400, 44 lbs, ST 30†, -2 to Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Wide Sword, TL3 (sw+8 cut, Reach 1,2, Parry 0, $8,400, 44 lbs, ST 30†, -2 to Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "9",
+    "Link": "FT2:9"
+  },
+  {
+    "Rule": "Elixirs and Serpent's Fangs",
+    "Category": [
+      "Weapons",
+      "Alchemy"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "10",
+    "Link": "FT2:10"
+  },
+  {
+    "Rule": "Enchanted Serpent's Fangs (Hideaway Poison Reservoir)",
+    "Category": [
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "10",
+    "Link": "FT2:10"
   },
   {
     "Rule": "Multi-Blades",
@@ -62694,9 +65061,66 @@
     "Link": "FT2:10"
   },
   {
+    "Rule": "Enchanted Multi-Blades",
+    "Category": [
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "11",
+    "Link": "FT2:11"
+  },
+  {
+    "Rule": "Multi-Headed Weapon Training Perk (Leveled)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "11",
+    "Link": "FT2:11"
+  },
+  {
+    "Rule": "Other Multiple Weapons? (Multi-Headed Flails and Maces)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "11",
+    "Link": "FT2:11"
+  },
+  {
+    "Rule": "Poisoned Multi-Blades",
+    "Category": [
+      "Weapons",
+      "Poison"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "11",
+    "Link": "FT2:11"
+  },
+  {
+    "Rule": "Broken Quicksilver Swords",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "12",
+    "Link": "FT2:12"
+  },
+  {
     "Rule": "Diabolical Whips",
     "Category": [
       "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "12",
+    "Link": "FT2:12"
+  },
+  {
+    "Rule": "Enchanted Quicksilver Swords",
+    "Category": [
+      "Weapons",
+      "Magic"
     ],
     "Book": "Fantasy Tech 2",
     "Page": "12",
@@ -62710,6 +65134,98 @@
     "Book": "Fantasy Tech 2",
     "Page": "12",
     "Link": "FT2:12"
+  },
+  {
+    "Rule": "Barbed Weapon Modifier (Diabolical Whips, +3 CF)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 1-yard, TL3^ (sw-1 cr, Reach 1, Parry 0, $200, 2 lbs, ST 8, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 2-yard, TL3^ (sw cr, Reach 1,2, Parry 0, $700, 4 lbs, ST 11, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 3-yard, TL3^ (sw+1 cr, Reach 1-3, Parry 0, $1,350, 6 lbs, ST 12, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 4-yard, TL3^ (sw+2 cr, Reach 1-4, Parry 0, $2,000, 8 lbs, ST 13, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 5-yard, TL3^ (sw+3 cr, Reach 1-5, Parry 0, $2,750, 10 lbs, ST 14, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 6-yard, TL3^ (sw+4 cr, Reach 1-6, Parry 0, $3,600, 12 lbs, ST 15, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Diabolical Whip, 7-yard, TL3^ (sw+5 cr, Reach 1-7, Parry 0, $4,550, 14 lbs, ST 16, Whip)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
+  },
+  {
+    "Rule": "Enchanted Diabolical Whips",
+    "Category": [
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Fantasy Tech 2",
+    "Page": "13",
+    "Link": "FT2:13"
   },
   {
     "Rule": "Finding Your Animal",
