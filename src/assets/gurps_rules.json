@@ -143470,6 +143470,341 @@
     "Link": "PU8:19"
   },
   {
+    "Rule": "Cheaper ST (ST Cost by Campaign Tech Level)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "4",
+    "Link": "PU9:4"
+  },
+  {
+    "Rule": "Non-Uniform Attribute Progressions (Third Edition Attribute Cost Table)",
+    "Category": [
+      "Attributes",
+      "Reference"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "6",
+    "Link": "PU9:6"
+  },
+  {
+    "Rule": "Repricing Talents When Attribute Costs Change (Talent Cost Formulas)",
+    "Category": [
+      "Attributes",
+      "Talents"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "9",
+    "Link": "PU9:9"
+  },
+  {
+    "Rule": "Attribute Costs and Advantages (Rescaling Acute Senses, Lifting ST, Fearlessness, etc.)",
+    "Category": [
+      "Attributes",
+      "Traits"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "11",
+    "Link": "PU9:11"
+  },
+  {
+    "Rule": "Hit Points Reformulated (HP Based on HT or Other Formulas)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "16",
+    "Link": "PU9:16"
+  },
+  {
+    "Rule": "Perception Reformulated (Per = (IQ + HT)/2, HT, or DX)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "17",
+    "Link": "PU9:17"
+  },
+  {
+    "Rule": "Will Reformulated (Will = (IQ + 10)/2, etc.)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "17",
+    "Link": "PU9:17"
+  },
+  {
+    "Rule": "Basic Speed Reformulated (DX/2, OODA (DX + Per)/4, etc.)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "18",
+    "Link": "PU9:18"
+  },
+  {
+    "Rule": "Fatigue Points Reformulated (FP Based on ST, IQ, or Will)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "18",
+    "Link": "PU9:18"
+  },
+  {
+    "Rule": "Basic Move Reformulated (Basic Move = (DX + HT)/4, HT/2, or DX/2)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "19",
+    "Link": "PU9:19"
+  },
+  {
+    "Rule": "Independent Hit Points (Start at 10)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "20",
+    "Link": "PU9:20"
+  },
+  {
+    "Rule": "Independent Perception (Starts at 10)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "21",
+    "Link": "PU9:21"
+  },
+  {
+    "Rule": "Independent Will (Starts at 10)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "21",
+    "Link": "PU9:21"
+  },
+  {
+    "Rule": "Independent Fatigue Points (Start at 10)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "22",
+    "Link": "PU9:22"
+  },
+  {
+    "Rule": "Setting Limits on Attributes and Secondary Characteristics",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "22",
+    "Link": "PU9:22"
+  },
+  {
+    "Rule": "Independent Basic Move (Starts at 5)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "23",
+    "Link": "PU9:23"
+  },
+  {
+    "Rule": "Independent Basic Speed (Starts at 5.00)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "23",
+    "Link": "PU9:23"
+  },
+  {
+    "Rule": "Promoting Advantages to Attributes",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "23",
+    "Link": "PU9:23"
+  },
+  {
+    "Rule": "Acute Senses as Attributes (Vision, Hearing, Taste/Smell, Touch)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "24",
+    "Link": "PU9:24"
+  },
+  {
+    "Rule": "Charisma as an Attribute",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "25",
+    "Link": "PU9:25"
+  },
+  {
+    "Rule": "Magery as an Attribute",
+    "Category": [
+      "Attributes",
+      "Magic"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "25",
+    "Link": "PU9:25"
+  },
+  {
+    "Rule": "External Social Attributes (Status, Wealth, Social Standing)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "26",
+    "Link": "PU9:26"
+  },
+  {
+    "Rule": "Wealth Attribute Cost Table",
+    "Category": [
+      "Attributes",
+      "Reference"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "26",
+    "Link": "PU9:26"
+  },
+  {
+    "Rule": "Power Talents as Attributes (Chi)",
+    "Category": [
+      "Attributes",
+      "Talents"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "27",
+    "Link": "PU9:27"
+  },
+  {
+    "Rule": "Talents as Attributes (Animal Empathy, Empathy, Faith)",
+    "Category": [
+      "Attributes",
+      "Talents"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "27",
+    "Link": "PU9:27"
+  },
+  {
+    "Rule": "Dividing Up Existing Scores (New Attribute Cost Table)",
+    "Category": [
+      "Attributes",
+      "Reference"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "28",
+    "Link": "PU9:28"
+  },
+  {
+    "Rule": "Stun Points (Optional Rule for Supers and Cinematic Action)",
+    "Category": [
+      "Combat",
+      "Injury"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "30",
+    "Link": "PU9:30"
+  },
+  {
+    "Rule": "Dividing Up Fatigue Points (Heroic Reserves, Energy Reserve, Chi Points, etc.)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "31",
+    "Link": "PU9:31"
+  },
+  {
+    "Rule": "New Resources (Sanity Points, Blood Points, Resource Points)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "36",
+    "Link": "PU9:36"
+  },
+  {
+    "Rule": "Doing Away with Attributes",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "37",
+    "Link": "PU9:37"
+  },
+  {
+    "Rule": "Filling the Gaps (Rolls Against a Missing Attribute)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "39",
+    "Link": "PU9:39"
+  },
+  {
+    "Rule": "Contingency Competence Perk (+1 per Level to a Missing Attribute)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "40",
+    "Link": "PU9:40"
+  },
+  {
+    "Rule": "Improbable Incompetence Quirk (-3 to a Missing Attribute)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "40",
+    "Link": "PU9:40"
+  },
+  {
+    "Rule": "N/A Attributes (Zero vs. Irrelevant)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "40",
+    "Link": "PU9:40"
+  },
+  {
+    "Rule": "Skill Contributions to Attribute Cost Table",
+    "Category": [
+      "Attributes",
+      "Reference"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "43",
+    "Link": "PU9:43"
+  },
+  {
+    "Rule": "Separating Skills from Attributes (Relative Skill Levels Only)",
+    "Category": [
+      "Attributes",
+      "Skills"
+    ],
+    "Book": "Power-Ups 9: Alternate Attributes",
+    "Page": "44",
+    "Link": "PU9:44"
+  },
+  {
     "Rule": "Defining Psionic Powers Abilities and PMs",
     "Category": [
       "Attributes",
@@ -161799,6 +162134,882 @@
     "Book": "Template Toolkit 4: Spirits",
     "Page": "51",
     "Link": "TT4:51"
+  },
+  {
+    "Rule": "Pointless Templates (Archetypes, Abilities, Heroic Flaws, Wildcards)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "4",
+    "Link": "TT5:4"
+  },
+  {
+    "Rule": "Points and Pointless? (Mixing Point-Built and Pointless Characters)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "4",
+    "Link": "TT5:4"
+  },
+  {
+    "Rule": "Archetypes (Choosing Archetypes: Agile, Brainy, Brawny, Versatile)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "5",
+    "Link": "TT5:5"
+  },
+  {
+    "Rule": "Allocating the Archetype Budget",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "6",
+    "Link": "TT5:6"
+  },
+  {
+    "Rule": "Archetype Budget (Power Level/2 - 25)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "6",
+    "Link": "TT5:6"
+  },
+  {
+    "Rule": "Extended Archetypes (Advantages and Disadvantages in Archetypes)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "7",
+    "Link": "TT5:7"
+  },
+  {
+    "Rule": "Sample Archetypes, Heroic-but-Realistic Campaign (50-Point Archetypes)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "7",
+    "Link": "TT5:7"
+  },
+  {
+    "Rule": "Sample Archetypes, Larger-than-Life Campaign (100-Point Archetypes)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "7",
+    "Link": "TT5:7"
+  },
+  {
+    "Rule": "Archetypes Refined (Assertive, Intellectual, Athlete, Skirmisher, Slugger, etc.)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "8",
+    "Link": "TT5:8"
+  },
+  {
+    "Rule": "Abilities (What an Ability Can Include)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "9",
+    "Link": "TT5:9"
+  },
+  {
+    "Rule": "Ability Prerequisites",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "10",
+    "Link": "TT5:10"
+  },
+  {
+    "Rule": "Ability Pricing (Minor 10, Major 20, Greater 50 Points)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "10",
+    "Link": "TT5:10"
+  },
+  {
+    "Rule": "Building Abilities to Budget (Grouping, Destiny to the Rescue, Fudging)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "10",
+    "Link": "TT5:10"
+  },
+  {
+    "Rule": "Ability Levels",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "11",
+    "Link": "TT5:11"
+  },
+  {
+    "Rule": "Ability Names",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "11",
+    "Link": "TT5:11"
+  },
+  {
+    "Rule": "Fiat Abilities (Unusual Backgrounds, Wildcard Enablers, Monstrous Feats, Rewards)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "12",
+    "Link": "TT5:12"
+  },
+  {
+    "Rule": "Sample Minor Abilities (Alertness, Catfall, Charm, Fitness, Strong, Toughness, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "13",
+    "Link": "TT5:13"
+  },
+  {
+    "Rule": "Sample Major Abilities (Coordinated, Lucky, Smart, Weapon Master, Wizardry, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "14",
+    "Link": "TT5:14"
+  },
+  {
+    "Rule": "Skill Focus Ability (+3 to One Skill When Using Any Wildcard)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "14",
+    "Link": "TT5:14"
+  },
+  {
+    "Rule": "Sample Greater Abilities (Clairsentience, Mind Control, Quick Gadgeteer, Telepathy)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "15",
+    "Link": "TT5:15"
+  },
+  {
+    "Rule": "Antisocial Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "16",
+    "Link": "TT5:16"
+  },
+  {
+    "Rule": "Avaricious Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "16",
+    "Link": "TT5:16"
+  },
+  {
+    "Rule": "Heroic Flaws (Invoking Flaws with Destiny Points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "16",
+    "Link": "TT5:16"
+  },
+  {
+    "Rule": "Cantankerous Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Close-Minded Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Cocky Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Cursed Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Dark Soul Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Dutiful Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Extremist Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Foreigner Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Geeky Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "Overlapping Flaws and Opposing Flaws",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "17",
+    "Link": "TT5:17"
+  },
+  {
+    "Rule": "\"Hard\" Disadvantages for Pointless Characters",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Hard-Boiled Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Honorable Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Inquisitive Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Loyal Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Malevolent Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Naïve Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Natural-Born Killer Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Nervous Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Obsessed Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Simplified Flaws (Standard Disadvantages as Heroic Flaws)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "18",
+    "Link": "TT5:18"
+  },
+  {
+    "Rule": "Outgoing Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Primitive Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Religious Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Saintly Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Scummy Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Self-Important Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Self-Indulgent Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Socially Awkward Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Timid Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Troublemaker Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Unstable Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Untrusting Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Volatile Heroic Flaw",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "19",
+    "Link": "TT5:19"
+  },
+  {
+    "Rule": "Optional Rule: All Tasks Are Average (Wildcard Level 0 at Attribute-5)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "20",
+    "Link": "TT5:20"
+  },
+  {
+    "Rule": "Optional Rule: Anybody Can Do That",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "20",
+    "Link": "TT5:20"
+  },
+  {
+    "Rule": "Wildcard Level Table (Skill Roll, Wildcard Bonus, Half Bonus)",
+    "Category": [
+      "Skills",
+      "Reference"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "20",
+    "Link": "TT5:20"
+  },
+  {
+    "Rule": "Wildcards (Pointless Wildcard Rules)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "20",
+    "Link": "TT5:20"
+  },
+  {
+    "Rule": "Deciding on Wildcards (Wildcard Lists from Other GURPS Books)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "21",
+    "Link": "TT5:21"
+  },
+  {
+    "Rule": "Several Applicable Wildcards (Add Levels for Skill Roll)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "21",
+    "Link": "TT5:21"
+  },
+  {
+    "Rule": "Combat Wildcards (Basic Combat!, Hurled!)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "22",
+    "Link": "TT5:22"
+  },
+  {
+    "Rule": "Recurring Themes (Suggested List of 20 Wildcards)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "22",
+    "Link": "TT5:22"
+  },
+  {
+    "Rule": "Crafting Wildcards (Inventor!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "23",
+    "Link": "TT5:23"
+  },
+  {
+    "Rule": "Environmental Wildcards (Dungeoneering!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "23",
+    "Link": "TT5:23"
+  },
+  {
+    "Rule": "General Wildcards (Fast Hands!, Mobility!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "24",
+    "Link": "TT5:24"
+  },
+  {
+    "Rule": "Intellectual Wildcards (Sage!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "25",
+    "Link": "TT5:25"
+  },
+  {
+    "Rule": "Power Wildcards (Chi Control!, Magical College!)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "25",
+    "Link": "TT5:25"
+  },
+  {
+    "Rule": "Professional Wildcards (Healer!, Sea Dog!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "26",
+    "Link": "TT5:26"
+  },
+  {
+    "Rule": "Social Wildcards (Con-Man!, Socialize!)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "26",
+    "Link": "TT5:26"
+  },
+  {
+    "Rule": "Supernatural Wildcards (Arcane Lore!)",
+    "Category": [
+      "Skills",
+      "Supernatural"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "26",
+    "Link": "TT5:26"
+  },
+  {
+    "Rule": "Destiny Points (Destiny Point Limit, Earning and Spending DP)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "27",
+    "Link": "TT5:27"
+  },
+  {
+    "Rule": "Pointless Play (Running a Pointless Campaign)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "28",
+    "Link": "TT5:28"
+  },
+  {
+    "Rule": "Number of Heroic Flaws",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "29",
+    "Link": "TT5:29"
+  },
+  {
+    "Rule": "Power Level and Elements (Nominal Point Cost of Each Element)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "29",
+    "Link": "TT5:29"
+  },
+  {
+    "Rule": "Number of Ability Slots",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "30",
+    "Link": "TT5:30"
+  },
+  {
+    "Rule": "Number of Wildcard Levels",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "30",
+    "Link": "TT5:30"
+  },
+  {
+    "Rule": "Allies in Pointless Campaigns",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "31",
+    "Link": "TT5:31"
+  },
+  {
+    "Rule": "Nonhumans in Pointless Campaigns (Racial Templates)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "31",
+    "Link": "TT5:31"
+  },
+  {
+    "Rule": "Optional Rule: Exchanges (Trading Ability Slots, Wildcard Levels, Money)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "31",
+    "Link": "TT5:31"
+  },
+  {
+    "Rule": "Campaign-Specific Elements (Arbitrary Archetypes and Abilities)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "32",
+    "Link": "TT5:32"
+  },
+  {
+    "Rule": "Counting Cornerstones (Ignoring Power Level)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "33",
+    "Link": "TT5:33"
+  },
+  {
+    "Rule": "Whimsical Wildcards (Wildcards Without Skill Lists)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "33",
+    "Link": "TT5:33"
+  },
+  {
+    "Rule": "Archetype Changes in Play",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "34",
+    "Link": "TT5:34"
+  },
+  {
+    "Rule": "Development in Play (Earning Ability Slots, Wildcard Levels, Experience Points)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "34",
+    "Link": "TT5:34"
+  },
+  {
+    "Rule": "Saving Up and Spending Ability Slots and Wildcard Levels",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "35",
+    "Link": "TT5:35"
+  },
+  {
+    "Rule": "Setbacks (Lasting Problems Gained in Play)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "35",
+    "Link": "TT5:35"
+  },
+  {
+    "Rule": "Commando Archetypes (Generalist, Hotshot, Rough 'n' Ready, Technical Expert)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "36",
+    "Link": "TT5:36"
+  },
+  {
+    "Rule": "Pointless Example Campaign (What's the Point of War?, Modern Commandos)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "36",
+    "Link": "TT5:36"
+  },
+  {
+    "Rule": "Commando Wildcards (Athletics!, Light Weapons!, Operations!, etc.)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "38",
+    "Link": "TT5:38"
+  },
+  {
+    "Rule": "Pointless Character Sheets (Writing Things Down)",
+    "Category": [
+      "Character Creation",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "40",
+    "Link": "TT5:40"
+  },
+  {
+    "Rule": "Lieutenant Stone and Sergeant Shutz (Sample Pointless Characters)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "Template Toolkit 5: Quick and Pointless",
+    "Page": "41",
+    "Link": "TT5:41"
   },
   {
     "Rule": "Ley Lines",
