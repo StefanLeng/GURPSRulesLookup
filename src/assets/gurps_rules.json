@@ -2746,6 +2746,337 @@
     "Link": "ATE2:36"
   },
   {
+    "Rule": "Lingua Francas, Trade Languages, and Lost Cultures (+2 to History)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "3",
+    "Link": "AA3"
+  },
+  {
+    "Rule": "Block Print Charms (Thief-Go-Away and Protective Paper Charms)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "5",
+    "Link": "AA5"
+  },
+  {
+    "Rule": "Coyote Helm (Summons Dancing Lesser Coyote)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "7",
+    "Link": "AA7"
+  },
+  {
+    "Rule": "Guruka's Bandits (Mountain Bandit Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "7",
+    "Link": "AA7"
+  },
+  {
+    "Rule": "Draw Together Shards, Making and Breaking College",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "9",
+    "Link": "AA9"
+  },
+  {
+    "Rule": "Essum's Barge (Fallen Star Pilot's Celestial Barge)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "9",
+    "Link": "AA9"
+  },
+  {
+    "Rule": "Fabulous Pavilion (Orb Containing a Dream-Visited Land)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "11",
+    "Link": "AA11"
+  },
+  {
+    "Rule": "Fabulous Pavilion Advisors (Priest, Administrator or Scholar, General NPC Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "13",
+    "Link": "AA13"
+  },
+  {
+    "Rule": "Gross of Pickled Privates (Reliquary of 144 Half-Living Eunuch Advisors)",
+    "Category": [
+      "Treasure",
+      "Undead"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "13",
+    "Link": "AA13"
+  },
+  {
+    "Rule": "Hippaya (Helpful Doll, Animated Clay Figure)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "15",
+    "Link": "AA15"
+  },
+  {
+    "Rule": "Immobilizing Kitty (Lap-Sitting Mind Control Cat, Will-4 to Resist)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "16",
+    "Link": "AA16"
+  },
+  {
+    "Rule": "Abhorrent Spells (Imp Face, Mouth-Goes-Away, Despoil Seed, Mark of Thieves)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "17",
+    "Link": "AA17"
+  },
+  {
+    "Rule": "Knock-Down Blocks (Siege Demolition by Enchanted Model)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "18",
+    "Link": "AA18"
+  },
+  {
+    "Rule": "Lunar Boots (Wearer Exists Only Under the Moon)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "18",
+    "Link": "AA18"
+  },
+  {
+    "Rule": "Mice, Mounted (Lich's Animated Taxidermy Mice)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "19",
+    "Link": "AA19"
+  },
+  {
+    "Rule": "Narmud Market Circus (Traveling Performers)",
+    "Category": [
+      "Setting",
+      "NPCs"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "20",
+    "Link": "AA20"
+  },
+  {
+    "Rule": "Oat Cake Kit (Endless Provisions Boon)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "23",
+    "Link": "AA23"
+  },
+  {
+    "Rule": "Primordial Grove (Life-Aspected High Mana, Will Roll or -4 to IQ Skills)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "23",
+    "Link": "AA23"
+  },
+  {
+    "Rule": "Balm of Celestial Quintessence (Heals 4 HP, Draws Out Poison)",
+    "Category": [
+      "Alchemy",
+      "Medical"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "25",
+    "Link": "AA25"
+  },
+  {
+    "Rule": "Celestial Quintessence (Fixing Quintessence with Alchemy)",
+    "Category": [
+      "Alchemy",
+      "Material"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "25",
+    "Link": "AA25"
+  },
+  {
+    "Rule": "Random Benches (Reappearing Marble Benches, Mouth Boxes)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "25",
+    "Link": "AA25"
+  },
+  {
+    "Rule": "Mouth and Ear Boxes (Paired Communication Enchantment)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "26",
+    "Link": "AA26"
+  },
+  {
+    "Rule": "Shortcut Signposts (Paired Posts Opening a Pocket-Universe Trail)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "26",
+    "Link": "AA26"
+  },
+  {
+    "Rule": "True Friend (Very Fine Dagger, Quick Draw and Defending Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "27",
+    "Link": "AA27"
+  },
+  {
+    "Rule": "Unbelievably Old Beer (Teek Ar-Ham's Beer, Will Roll per Mug)",
+    "Category": [
+      "Treasure",
+      "Consumables"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "28",
+    "Link": "AA28"
+  },
+  {
+    "Rule": "Vanderlan's Weapons Table (Throwing Disc, Shame Hurler, Kar Fon Dagger, Show Swords)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "30",
+    "Link": "AA30"
+  },
+  {
+    "Rule": "Wolf Scroll (Shifting Wolf-Hide Rune Scroll)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "31",
+    "Link": "AA31"
+  },
+  {
+    "Rule": "Xao-Qui Necks (Linso Kukko Practice Neck Dummies)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "32",
+    "Link": "AA32"
+  },
+  {
+    "Rule": "Swift End (Hard)",
+    "Category": [
+      "Techniques"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "33",
+    "Link": "AA33"
+  },
+  {
+    "Rule": "Yurt-Button Vest (Buttons Become Expanding Yurts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "33",
+    "Link": "AA33"
+  },
+  {
+    "Rule": "Zokkee's Papyrus Companies (Paper Soldiers: Archer, Spearman, Swordsman, Officer)",
+    "Category": [
+      "NPCs",
+      "Treasure"
+    ],
+    "Book": "Alphabet Arcane",
+    "Page": "34",
+    "Link": "AA34"
+  },
+  {
+    "Rule": "Condor Boy (Legend of the Youthful Hero and the Court of Twilight)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Alphabet Arcane: Lost Serifs",
+    "Page": "3",
+    "Link": "AALS3"
+  },
+  {
+    "Rule": "Lost Paradise of Lesser Coyote and the Drummer (Will-4 Despair)",
+    "Category": [
+      "Setting",
+      "Divinity"
+    ],
+    "Book": "Alphabet Arcane: Lost Serifs",
+    "Page": "4",
+    "Link": "AALS4"
+  },
+  {
+    "Rule": "Fabulous Pavilion Pocket Universe (Labyrinth Exit, Food-Making Wand, 4 FP)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Alphabet Arcane: Lost Serifs",
+    "Page": "5",
+    "Link": "AALS5"
+  },
+  {
     "Rule": "Banestorm Spells",
     "Category": [
       "Setting",
@@ -19709,7 +20040,7 @@
     "Link": "B456"
   },
   {
-    "Rule": "Chimpanzee and Gorilla",
+    "Rule": "Chimpanzee",
     "Category": [
       "Creatures"
     ],
@@ -19718,7 +20049,34 @@
     "Link": "B456"
   },
   {
-    "Rule": "Deer, Dogs, Falcons, Sharks",
+    "Rule": "Gorilla",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "456",
+    "Link": "B456"
+  },
+  {
+    "Rule": "Deer",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "457",
+    "Link": "B457"
+  },
+  {
+    "Rule": "Dogs",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "457",
+    "Link": "B457"
+  },
+  {
+    "Rule": "Falcons",
     "Category": [
       "Creatures"
     ],
@@ -19728,6 +20086,15 @@
   },
   {
     "Rule": "Individualizing Animals",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "457",
+    "Link": "B457"
+  },
+  {
+    "Rule": "Sharks",
     "Category": [
       "Creatures"
     ],
@@ -19754,7 +20121,7 @@
     "Link": "B458"
   },
   {
-    "Rule": "Python (Quick Stat Block in Basic)",
+    "Rule": "Pythons",
     "Category": [
       "Creatures"
     ],
@@ -19763,7 +20130,25 @@
     "Link": "B458"
   },
   {
-    "Rule": "Snakes, Wild Boars, Wolves",
+    "Rule": "Snakes",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "458",
+    "Link": "B458"
+  },
+  {
+    "Rule": "Wild Boars",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "458",
+    "Link": "B458"
+  },
+  {
+    "Rule": "Wolves",
     "Category": [
       "Creatures"
     ],
@@ -19782,7 +20167,16 @@
     "Link": "B459"
   },
   {
-    "Rule": "Camels, Donkeys, Horses, Mules",
+    "Rule": "Camels",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "459",
+    "Link": "B459"
+  },
+  {
+    "Rule": "Horses, Donkeys, Mules",
     "Category": [
       "Mounts"
     ],
@@ -19810,7 +20204,7 @@
     "Link": "B459"
   },
   {
-    "Rule": "Basilisk, Gryphon",
+    "Rule": "Basilisk",
     "Category": [
       "Creatures"
     ],
@@ -19828,6 +20222,16 @@
     "Link": "B460"
   },
   {
+    "Rule": "Elephants",
+    "Category": [
+      "Mounts",
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "460",
+    "Link": "B460"
+  },
+  {
     "Rule": "Fantasy Monsters",
     "Category": [
       "Creatures"
@@ -19837,7 +20241,46 @@
     "Link": "B460"
   },
   {
-    "Rule": "Pony, Race Horse, Saddle Horse, Elephants, Oxen",
+    "Rule": "Gryphon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "460",
+    "Link": "B460"
+  },
+  {
+    "Rule": "Oxen",
+    "Category": [
+      "Mounts",
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "460",
+    "Link": "B460"
+  },
+  {
+    "Rule": "Pony",
+    "Category": [
+      "Mounts",
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "460",
+    "Link": "B460"
+  },
+  {
+    "Rule": "Race Horse",
+    "Category": [
+      "Mounts",
+      "Creatures"
+    ],
+    "Book": "Basic",
+    "Page": "460",
+    "Link": "B460"
+  },
+  {
+    "Rule": "Saddle Horse",
     "Category": [
       "Mounts",
       "Creatures"
@@ -36878,6 +37321,92 @@
     "Link": "DF20:22"
   },
   {
+    "Rule": "Megadungeon (Definition: Size, Cumulative Play, Diverse Challenge Levels)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "3",
+    "Link": "DF21:3"
+  },
+  {
+    "Rule": "Megadungeon Terms (Danger Pocket, Faction, Keyed Area, Mythic Underworld)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "4",
+    "Link": "DF21:4"
+  },
+  {
+    "Rule": "Megadungeon Gates (Teleportation and Interdimensional Portals)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "5",
+    "Link": "DF21:5"
+  },
+  {
+    "Rule": "Monster Encounter Table (Fodder, Worthy, Boss by Dungeon Level)",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "6",
+    "Link": "DF21:6"
+  },
+  {
+    "Rule": "Stocking and Restocking a Megadungeon (1d Room Contents Roll)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "6",
+    "Link": "DF21:6"
+  },
+  {
+    "Rule": "Treasure Value Table (Treasure Level by Monster and Dungeon Level)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "6",
+    "Link": "DF21:6"
+  },
+  {
+    "Rule": "Spells of Concern (Megadungeon Limits on Shape Earth, Wizard Eye, Seek Spells, etc.)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "8",
+    "Link": "DF21:8"
+  },
+  {
+    "Rule": "Countering Magic (Medium-Range Magic, Magic-Resistant Stone, Magic Immunity)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "10",
+    "Link": "DF21:10"
+  },
+  {
+    "Rule": "Megadungeon Experience Point Awards (Required Loot Table)",
+    "Category": [
+      "Character Points",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 21",
+    "Page": "10",
+    "Link": "DF21:10"
+  },
+  {
     "Rule": "What Are Gates? (Gate Origins and Closing Gates)",
     "Category": [
       "Magic",
@@ -37249,6 +37778,17 @@
     "Link": "DF23:9"
   },
   {
+    "Rule": "Reveal Function Spell can Help Delvers use Guns",
+    "Category": [
+      "Weapons",
+      "Skills",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 23",
+    "Page": "9",
+    "Link": "DF23:9"
+  },
+  {
     "Rule": "Other Tech (High-Tech Gear in Dungeon Fantasy)",
     "Category": [
       "Gear"
@@ -37449,7 +37989,7 @@
     "Link": "DF24:31"
   },
   {
-    "Rule": "Cat-Folk, Coleopteran, Corpse-Eater",
+    "Rule": "Cat-Folk",
     "Category": [
       "Creatures"
     ],
@@ -37458,7 +37998,34 @@
     "Link": "DF3:5"
   },
   {
-    "Rule": "Dark Ones, Dwarves, Elves",
+    "Rule": "Coleopteran",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "5",
+    "Link": "DF3:5"
+  },
+  {
+    "Rule": "Corpse-Eater",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "5",
+    "Link": "DF3:5"
+  },
+  {
+    "Rule": "Dark Ones",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
+    "Rule": "Dwarves",
     "Category": [
       "Creatures"
     ],
@@ -37476,7 +38043,61 @@
     "Link": "DF3:6"
   },
   {
-    "Rule": "Half-Elf, High Elf, Mountain Elf, Sea Elf, Shadow Elf, Winged Elf",
+    "Rule": "Elves",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
+    "Rule": "Half-Elf",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
+  },
+  {
+    "Rule": "High Elf",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
+  },
+  {
+    "Rule": "Mountain Elf",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
+  },
+  {
+    "Rule": "Sea Elf",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
+  },
+  {
+    "Rule": "Shadow Elf",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
+  },
+  {
+    "Rule": "Winged Elf",
     "Category": [
       "Creatures"
     ],
@@ -37496,6 +38117,15 @@
     "Link": "DF3:7"
   },
   {
+    "Rule": "Faun",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "8",
+    "Link": "DF3:8"
+  },
+  {
     "Rule": "Tiny Tools, Sizing Gear for Smaller SMs",
     "Category": [
       "Gear"
@@ -37505,7 +38135,7 @@
     "Link": "DF3:8"
   },
   {
-    "Rule": "Wood Elf, Faun",
+    "Rule": "Wood Elf",
     "Category": [
       "Creatures"
     ],
@@ -37523,7 +38153,7 @@
     "Link": "DF3:9"
   },
   {
-    "Rule": "Leprechaun, Nymph, Pixie",
+    "Rule": "Leprechaun",
     "Category": [
       "Creatures"
     ],
@@ -37532,7 +38162,25 @@
     "Link": "DF3:9"
   },
   {
-    "Rule": "Gnome, Goblin, Half-Orc",
+    "Rule": "Nymph",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "9",
+    "Link": "DF3:9"
+  },
+  {
+    "Rule": "Pixie",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "9",
+    "Link": "DF3:9"
+  },
+  {
+    "Rule": "Gnome",
     "Category": [
       "Creatures"
     ],
@@ -37541,7 +38189,34 @@
     "Link": "DF3:10"
   },
   {
-    "Rule": "Hobgoblin, Orc",
+    "Rule": "Goblin",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "10",
+    "Link": "DF3:10"
+  },
+  {
+    "Rule": "Half-Orc",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "10",
+    "Link": "DF3:10"
+  },
+  {
+    "Rule": "Hobgoblin",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "11",
+    "Link": "DF3:11"
+  },
+  {
+    "Rule": "Orc",
     "Category": [
       "Creatures"
     ],
@@ -37568,13 +38243,40 @@
     "Link": "DF3:13"
   },
   {
-    "Rule": "Halfling, Minotaur, Ogre",
+    "Rule": "Halfling",
     "Category": [
       "Creatures"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "14",
     "Link": "DF3:14"
+  },
+  {
+    "Rule": "Minotaur",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "14",
+    "Link": "DF3:14"
+  },
+  {
+    "Rule": "Ogre",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "14",
+    "Link": "DF3:14"
+  },
+  {
+    "Rule": "Dragon-Blooded, Reptilian",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "15",
+    "Link": "DF3:15"
   },
   {
     "Rule": "Half-Ogre",
@@ -37586,7 +38288,7 @@
     "Link": "DF3:15"
   },
   {
-    "Rule": "Reptilian (Dragon-Blooded, Lizard Man)",
+    "Rule": "Lizard Man, Reptilian",
     "Category": [
       "Creatures"
     ],
@@ -37595,7 +38297,16 @@
     "Link": "DF3:15"
   },
   {
-    "Rule": "Troll, Wildman",
+    "Rule": "Troll",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "16",
+    "Link": "DF3:16"
+  },
+  {
+    "Rule": "Wildman",
     "Category": [
       "Creatures"
     ],
@@ -49937,6 +50648,475 @@
     "Book": "Dungeon Fantasy Denizens Thieves",
     "Page": "38",
     "Link": "DFDT38"
+  },
+  {
+    "Rule": "N (Scaling Encounters to Party Size and Point Total)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "3",
+    "Link": "DFE1:3"
+  },
+  {
+    "Rule": "Looting (Search Rolls with Cumulative Modifier)",
+    "Category": [
+      "Treasure",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "9",
+    "Link": "DFE1:9"
+  },
+  {
+    "Rule": "Treasure Table (Monastery General, Armory, Library)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "9",
+    "Link": "DFE1:9"
+  },
+  {
+    "Rule": "Enhanced Esoteric Knowledge (Manual Knowledge Type, Teaches Advantages, +5 CF)",
+    "Category": [
+      "Treasure",
+      "Enhancements"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "10",
+    "Link": "DFE1:10"
+  },
+  {
+    "Rule": "Handbooks and Fragments (Reconstructing Martial-Arts Handbooks)",
+    "Category": [
+      "Treasure",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "10",
+    "Link": "DFE1:10"
+  },
+  {
+    "Rule": "Pagoda of Worlds (Six-Level Portal Tower, Jade Trigram Keys)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "10",
+    "Link": "DFE1:10"
+  },
+  {
+    "Rule": "Fireball Demon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "14",
+    "Link": "DFE1:14"
+  },
+  {
+    "Rule": "Gilded Zombie",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "14",
+    "Link": "DFE1:14"
+  },
+  {
+    "Rule": "Hopping Ghost",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "15",
+    "Link": "DFE1:15"
+  },
+  {
+    "Rule": "Monster Table (Pagoda Wilderness and Monastery)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "15",
+    "Link": "DFE1:15"
+  },
+  {
+    "Rule": "Flying Ghost (Hopping Ghost Variant)",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "16",
+    "Link": "DFE1:16"
+  },
+  {
+    "Rule": "Rabid Demon Dog (Contagious Madness Bite)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "16",
+    "Link": "DFE1:16"
+  },
+  {
+    "Rule": "Sage Statue (Animated Golden Statue)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "16",
+    "Link": "DFE1:16"
+  },
+  {
+    "Rule": "Sweeping Void (Interstellar Chill, Elder Thing)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 1: The Pagoda of Worlds",
+    "Page": "16",
+    "Link": "DFE1:16"
+  },
+  {
+    "Rule": "The Room (Pocket-Dimension Dungeon of 30-Foot Square Chambers)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "3",
+    "Link": "DFE2:3"
+  },
+  {
+    "Rule": "Room Portals (Will+1 vs. 16 to Resist, Body Sense on Arrival, Scry Gate at -10)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "5",
+    "Link": "DFE2:5"
+  },
+  {
+    "Rule": "Room Lighting and Exits (Darkness Penalties, Number and Type of Exits)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "6",
+    "Link": "DFE2:6"
+  },
+  {
+    "Rule": "Walls, Floor, and Ceiling Table (Random Room Surfaces)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "6",
+    "Link": "DFE2:6"
+  },
+  {
+    "Rule": "Destinations and Random Destinations Tables (Where Room Portals Lead)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "7",
+    "Link": "DFE2:7"
+  },
+  {
+    "Rule": "Supernatural Environment (Exhausting Mana, Cumulative -1 to Spells)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Encounters 2: The Room",
+    "Page": "7",
+    "Link": "DFE2:7"
+  },
+  {
+    "Rule": "Carnival of Madness (Supernatural Traveling Circus, Sneaking Up at Will vs. 20)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "4",
+    "Link": "DFE3:4"
+  },
+  {
+    "Rule": "Carnival Ground Rules (Never Sleeps, Paranormal Nexus, No Wandering Monsters)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "5",
+    "Link": "DFE3:5"
+  },
+  {
+    "Rule": "Feats of Skill (Carnival Contests, Escalating Rounds and Prizes)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "5",
+    "Link": "DFE3:5"
+  },
+  {
+    "Rule": "Feats of Strength (Mighty Lifts, Ring the Bell)",
+    "Category": [
+      "Activities",
+      "Attributes"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "6",
+    "Link": "DFE3:6"
+  },
+  {
+    "Rule": "Riddling (Carnival Riddle Contests)",
+    "Category": [
+      "Activities",
+      "Puzzles"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "6",
+    "Link": "DFE3:6"
+  },
+  {
+    "Rule": "Tokens (Carnival Currency)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "6",
+    "Link": "DFE3:6"
+  },
+  {
+    "Rule": "Unarmed Combat (Carnival Bout Against Your Exact Double)",
+    "Category": [
+      "Activities",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "6",
+    "Link": "DFE3:6"
+  },
+  {
+    "Rule": "Carnival Clowns (Terror, Cumulative Fright Checks)",
+    "Category": [
+      "NPCs",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "7",
+    "Link": "DFE3:7"
+  },
+  {
+    "Rule": "Carnival Food and Trick or Treat (Meals for Tokens, Performing for Food)",
+    "Category": [
+      "Activities",
+      "Services"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "7",
+    "Link": "DFE3:7"
+  },
+  {
+    "Rule": "Death-Defying Feats (Tipping Performers to Refresh Luck)",
+    "Category": [
+      "Activities",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "7",
+    "Link": "DFE3:7"
+  },
+  {
+    "Rule": "Fortuneteller's Tent (Any Information Spell up to 25 Energy)",
+    "Category": [
+      "Services",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "7",
+    "Link": "DFE3:7"
+  },
+  {
+    "Rule": "Wandering Hands (Carnival Pickpocket Theft Checks)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "7",
+    "Link": "DFE3:7"
+  },
+  {
+    "Rule": "Freak Show and House of Horrors (Ten Escalating Fright Checks)",
+    "Category": [
+      "Activities",
+      "Afflictions"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "8",
+    "Link": "DFE3:8"
+  },
+  {
+    "Rule": "Illusionist Show (Free Focused Wild Talent Use)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "8",
+    "Link": "DFE3:8"
+  },
+  {
+    "Rule": "Minstrels (Tipping for Protection, Enthrallment at Skill 20)",
+    "Category": [
+      "Services",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "8",
+    "Link": "DFE3:8"
+  },
+  {
+    "Rule": "The Menagerie (Pit Fights Against Monsters for Tokens)",
+    "Category": [
+      "Combat",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "8",
+    "Link": "DFE3:8"
+  },
+  {
+    "Rule": "Cashing Out (Carnival Prizes, 1 Token per $25 Value)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "9",
+    "Link": "DFE3:9"
+  },
+  {
+    "Rule": "Madness (Power Talent)",
+    "Category": [
+      "Talents",
+      "Powers"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "9",
+    "Link": "DFE3:9"
+  },
+  {
+    "Rule": "Ringmaster (Carnival Boss, Dementation and Terrifying Gaze)",
+    "Category": [
+      "NPCs",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "9",
+    "Link": "DFE3:9"
+  },
+  {
+    "Rule": "Sinister Clown (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "9",
+    "Link": "DFE3:9"
+  },
+  {
+    "Rule": "Not Quite Enough (Gambling for Carnival Tokens)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "10",
+    "Link": "DFE3:10"
+  },
+  {
+    "Rule": "Horrific Clown",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Encounters 3: The Carnival of Madness",
+    "Page": "11",
+    "Link": "DFE3:11"
+  },
+  {
+    "Rule": "Hlífborg Fortifications (Ditch, Earthen Wall, and Gate DR and HP)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "3",
+    "Link": "DFE4:3"
+  },
+  {
+    "Rule": "Hlífborg Ring Fort (Iron Age Border Fortress and Town)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "3",
+    "Link": "DFE4:3"
+  },
+  {
+    "Rule": "Hlífborg Nobles (Herra Vegard and the Three Riddars)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "7",
+    "Link": "DFE4:7"
+  },
+  {
+    "Rule": "Hlífborg Garrison (Huskarls, Professional Soldiers, Militia)",
+    "Category": [
+      "NPCs",
+      "Military Elements"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "8",
+    "Link": "DFE4:8"
+  },
+  {
+    "Rule": "Healing à la Carte (Fort Healer Rates and Wait Times)",
+    "Category": [
+      "Services",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "9",
+    "Link": "DFE4:9"
+  },
+  {
+    "Rule": "Hlífborg as Town (Bargains, Special Orders, Sponsorship, Weapons and Armor)",
+    "Category": [
+      "Services",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Encounters 4: Ring Fort",
+    "Page": "10",
+    "Link": "DFE4:10"
   },
   {
     "Rule": "Armor Enchantment Table",
@@ -106899,6 +108079,258 @@
     "Link": "LTIA20"
   },
   {
+    "Rule": "Animal Urn (Tirsopi Cremation Urns with Hidden Gems)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "3",
+    "Link": "MGA3"
+  },
+  {
+    "Rule": "Bed of Dreams (Dream Manipulation, Brainwashing-4 vs. Dreaming)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "3",
+    "Link": "MGA3"
+  },
+  {
+    "Rule": "Clyde's Dilemma (Dynamic Class Light Shuttle, Deck Layout)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "4",
+    "Link": "MGA4"
+  },
+  {
+    "Rule": "Dictator in a Box (Kit for Seizing Political Power)",
+    "Category": [
+      "Gear",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "5",
+    "Link": "MGA5"
+  },
+  {
+    "Rule": "Ephemeral Gifts (Self-Destroying Dardiradad Trinkets)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "5",
+    "Link": "MGA5"
+  },
+  {
+    "Rule": "Forsaken Zoo (Kiradle Live-Prey Automat)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "6",
+    "Link": "MGA6"
+  },
+  {
+    "Rule": "Godmaker (Pocket-Universe Generator Ring)",
+    "Category": [
+      "Space",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "6",
+    "Link": "MGA6"
+  },
+  {
+    "Rule": "Hab Seed (Self-Building Space Habitat)",
+    "Category": [
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "7",
+    "Link": "MGA7"
+  },
+  {
+    "Rule": "Inheritance Stick (Hyliph Data Store, DR 15)",
+    "Category": [
+      "Electronics",
+      "Treasure"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "7",
+    "Link": "MGA7"
+  },
+  {
+    "Rule": "Jan's Error (Soul Posts, Uploaded Minds of Plain Simplicity)",
+    "Category": [
+      "Electronics",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "7",
+    "Link": "MGA7"
+  },
+  {
+    "Rule": "King Rapid Blue (Comic Books Hiding Intelligence Notes)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "8",
+    "Link": "MGA8"
+  },
+  {
+    "Rule": "Larry Prin's Army of Darkness Revue (Traveling Gene-Tailored Animal Show)",
+    "Category": [
+      "Creatures",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "9",
+    "Link": "MGA9"
+  },
+  {
+    "Rule": "Million-World Globe (Display of 50,000 Worlds)",
+    "Category": [
+      "Electronics",
+      "Treasure"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "9",
+    "Link": "MGA9"
+  },
+  {
+    "Rule": "Ni'er Derelict (Ancient Treasure Ship, Packing Elements)",
+    "Category": [
+      "Space",
+      "Treasure"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "10",
+    "Link": "MGA10"
+  },
+  {
+    "Rule": "Orange Symphony (Addictive Music, Ecstasy and Epilepsy Seizures)",
+    "Category": [
+      "Afflictions",
+      "Hazard"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "10",
+    "Link": "MGA10"
+  },
+  {
+    "Rule": "Paper-Maché Pods (Movie-Prop Alien Seed Pods)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "10",
+    "Link": "MGA10"
+  },
+  {
+    "Rule": "QBF (Gene-Tailored Exotic Pets)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "11",
+    "Link": "MGA11"
+  },
+  {
+    "Rule": "Romer Guts Garden (Stolen Alien Anatomy Monument)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "11",
+    "Link": "MGA11"
+  },
+  {
+    "Rule": "Salamander Tap (R'Viss AI Communication Device)",
+    "Category": [
+      "Electronics",
+      "Space"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "11",
+    "Link": "MGA11"
+  },
+  {
+    "Rule": "Taleteller (Storytelling AI Mannequin and Throne, DR 15)",
+    "Category": [
+      "Electronics",
+      "Treasure"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "12",
+    "Link": "MGA12"
+  },
+  {
+    "Rule": "Unused Portion (Terraforming Nanites, Plague-Like Discovery Mode)",
+    "Category": [
+      "Hazard",
+      "Space"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "12",
+    "Link": "MGA12"
+  },
+  {
+    "Rule": "Valuable Prizes (Waste Sacks with Winning Sweepstakes Tickets)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "13",
+    "Link": "MGA13"
+  },
+  {
+    "Rule": "Wilbur (Talking Husky Psychological Weapon)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "13",
+    "Link": "MGA13"
+  },
+  {
+    "Rule": "Xylophone Rats (Head-Knocking Pest Rats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "13",
+    "Link": "MGA13"
+  },
+  {
+    "Rule": "Yalow's Cache (Legendary Mothballed Mercenary Arsenal)",
+    "Category": [
+      "Weapons",
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "14",
+    "Link": "MGA14"
+  },
+  {
+    "Rule": "Zero-Zero-Zero Deed (Center-of-the-Universe Con)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "MacGuffin Alphabet",
+    "Page": "14",
+    "Link": "MGA14"
+  },
+  {
     "Rule": "Mana Levels (Magic)",
     "Category": [
       "Magic",
@@ -155117,6 +156549,15 @@
     "Link": "PDFC6"
   },
   {
+    "Rule": "Justiciar! (Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "7",
+    "Link": "PDFC7"
+  },
+  {
     "Rule": "Mystic Knight, DF PC Class",
     "Category": [
       "Templates"
@@ -155172,6 +156613,15 @@
     "Link": "PDFC11"
   },
   {
+    "Rule": "Vayadu, the Hidden Lord (God of Shadows and Secrets)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "12",
+    "Link": "PDFC12"
+  },
+  {
     "Rule": "New Learned Prayers, Minor Blessings",
     "Category": [
       "Divinity"
@@ -155217,6 +156667,16 @@
     "Link": "PDFC15"
   },
   {
+    "Rule": "Capturing Monsters Alive (Monster Slavers)",
+    "Category": [
+      "Combat",
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "18",
+    "Link": "PDFC18"
+  },
+  {
     "Rule": "Monster Slaver",
     "Category": [
       "Templates"
@@ -155224,6 +156684,126 @@
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "18",
     "Link": "PDFC18"
+  },
+  {
+    "Rule": "Slaving Parties and Tools of the Trade (Monster Slavers)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "19",
+    "Link": "PDFC19"
+  },
+  {
+    "Rule": "Market for Monster Slaves (Who to Enslave)",
+    "Category": [
+      "Creatures",
+      "Resources"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "20",
+    "Link": "PDFC20"
+  },
+  {
+    "Rule": "Selling Monster Slaves",
+    "Category": [
+      "Resources"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "21",
+    "Link": "PDFC21"
+  },
+  {
+    "Rule": "Claim to Hospitality (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "22",
+    "Link": "PDFC22"
+  },
+  {
+    "Rule": "Criminal Record? (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "23",
+    "Link": "PDFC23"
+  },
+  {
+    "Rule": "Legal Enforcement Powers and Legal Immunity (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "23",
+    "Link": "PDFC23"
+  },
+  {
+    "Rule": "Rank (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "23",
+    "Link": "PDFC23"
+  },
+  {
+    "Rule": "Reputation (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "23",
+    "Link": "PDFC23"
+  },
+  {
+    "Rule": "Professional Discounts (Traits for Town)",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "24",
+    "Link": "PDFC24"
+  },
+  {
+    "Rule": "Status (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "24",
+    "Link": "PDFC24"
+  },
+  {
+    "Rule": "A Monster's Life for Me (Town Traits for Monstrous Delvers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "25",
+    "Link": "PDFC25"
+  },
+  {
+    "Rule": "Tenure (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "25",
+    "Link": "PDFC25"
+  },
+  {
+    "Rule": "Who Gets What? (Town Traits by Profession)",
+    "Category": [
+      "Traits",
+      "Professions"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "25",
+    "Link": "PDFC25"
   },
   {
     "Rule": "Combat Perks",
@@ -155270,6 +156850,15 @@
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "28",
     "Link": "PDFC28"
+  },
+  {
+    "Rule": "General Combat Power-Ups (Killer Hair, Peerless Slayer Training, Two-Weapon Mastery, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "29",
+    "Link": "PDFC29"
   },
   {
     "Rule": "Barbarian Power-Ups",
@@ -155409,6 +156998,51 @@
     "Link": "PDFC42"
   },
   {
+    "Rule": "Claim to Hospitality, Mundane Boon (Just Rewards)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "44",
+    "Link": "PDFC44"
+  },
+  {
+    "Rule": "Hero, Mundane Boon (5 pts/level)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "45",
+    "Link": "PDFC45"
+  },
+  {
+    "Rule": "Items of Power, Mundane Boon (Variable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "45",
+    "Link": "PDFC45"
+  },
+  {
+    "Rule": "Let Me Adjust That For You, Mundane Boon (1 pt/item)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "45",
+    "Link": "PDFC45"
+  },
+  {
+    "Rule": "Riches, Mundane Boon (Variable)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "45",
+    "Link": "PDFC45"
+  },
+  {
     "Rule": "Gifts Given to PCs (Dwarven Riches, Elven Training, Dragon Sigil, etc.)",
     "Category": [
       "Traits"
@@ -155416,6 +157050,261 @@
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "46",
     "Link": "PDFC46"
+  },
+  {
+    "Rule": "Burning Faith, Divine Reward (3 or 5 pts)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "49",
+    "Link": "PDFC49"
+  },
+  {
+    "Rule": "Debt of Death, Divine Reward (25 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Fair-Weather Friend, Divine Reward (9 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Faith Moves Mountains, Divine Reward (5 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Fear Not the Night, Divine Reward (4 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Healing Hands, Divine Reward (9 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Holy Haste, Divine Reward (3 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "50",
+    "Link": "PDFC50"
+  },
+  {
+    "Rule": "Look of Love, Divine Reward (Variable)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Master of the Hunt, Divine Reward (5 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Righteous Repair, Divine Reward (22 pts)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Saint of the City, Divine Reward (5 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Savior of the Harvest, Divine Reward (1 pt/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Sea Servant, Divine Reward (9 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Sunlit Soul, Divine Reward (6 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "51",
+    "Link": "PDFC51"
+  },
+  {
+    "Rule": "Black Sheep (Characters Who Refuse Rewards)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "52",
+    "Link": "PDFC52"
+  },
+  {
+    "Rule": "Destiny, Rare Gift (5 pts/level)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "52",
+    "Link": "PDFC52"
+  },
+  {
+    "Rule": "Psychic Awakening, Rare Gift (10 pts)",
+    "Category": [
+      "Traits",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "52",
+    "Link": "PDFC52"
+  },
+  {
+    "Rule": "War-Bringer, Divine Reward (5 pts/level)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "52",
+    "Link": "PDFC52"
+  },
+  {
+    "Rule": "Gods of Order and Morality (Clerics of Order and Chaos)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "53",
+    "Link": "PDFC53"
+  },
+  {
+    "Rule": "New Divine Servitor Lenses (Elemental, Fae) and Elements (Primal, Faerie)",
+    "Category": [
+      "Lens",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "54",
+    "Link": "PDFC54"
+  },
+  {
+    "Rule": "Order Spells (Priests of Order)",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "55",
+    "Link": "PDFC55"
+  },
+  {
+    "Rule": "Gods of Chaos and Morality",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "56",
+    "Link": "PDFC56"
+  },
+  {
+    "Rule": "Unholy Warriors of Order (Wield the Sword of Order)",
+    "Category": [
+      "Divinity",
+      "Lens"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "56",
+    "Link": "PDFC56"
+  },
+  {
+    "Rule": "Chaos Druid (Power Modifier -15%)",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "57",
+    "Link": "PDFC57"
+  },
+  {
+    "Rule": "Elder Gods of Chaos",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "57",
+    "Link": "PDFC57"
+  },
+  {
+    "Rule": "Chaos Spells (Priests of Chaos)",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "58",
+    "Link": "PDFC58"
   },
   {
     "Rule": "Sorcerer, PC Class",
@@ -155507,9 +157396,38 @@
     "Link": "PDFC65"
   },
   {
+    "Rule": "Stealthy Spellcasting (First Resistance)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "65",
+    "Link": "PDFC65"
+  },
+  {
+    "Rule": "First Resistance Spell List and Ranks (Novice to Double-Banded)",
+    "Category": [
+      "Magic",
+      "Organizations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "66",
+    "Link": "PDFC66"
+  },
+  {
     "Rule": "Elemental Influence (Druidic), and Magery (Life Force)",
     "Category": [
       "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "69",
+    "Link": "PDFC69"
+  },
+  {
+    "Rule": "Magical Talents for Wilderness Spellcasters",
+    "Category": [
+      "Talents",
       "Magic"
     ],
     "Book": "Pyramid Dungeon Fantasy Collected",
@@ -155578,6 +157496,35 @@
     "Link": "PDFC73"
   },
   {
+    "Rule": "Routes (Travel From Town to the Wilderness)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "74",
+    "Link": "PDFC74"
+  },
+  {
+    "Rule": "Revised Hostile Terrain Table",
+    "Category": [
+      "Reference",
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "75",
+    "Link": "PDFC75"
+  },
+  {
+    "Rule": "Wilderness Encounters and the Hidden Fortress",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "75",
+    "Link": "PDFC75"
+  },
+  {
     "Rule": "Cold-Weather Loadouts, Kits",
     "Category": [
       "Gear",
@@ -155615,9 +157562,37 @@
     "Link": "PDFC78"
   },
   {
+    "Rule": "Simplified Ingredients (Dungeon Brewing)",
+    "Category": [
+      "Skills",
+      "Gear"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "78",
+    "Link": "PDFC78"
+  },
+  {
     "Rule": "Alchemist",
     "Category": [
       "Templates"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "79",
+    "Link": "PDFC79"
+  },
+  {
+    "Rule": "Brewing Results and Other Types of Brews",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "79",
+    "Link": "PDFC79"
+  },
+  {
+    "Rule": "Off-Camera Brewing",
+    "Category": [
+      "Skills"
     ],
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "79",
@@ -155824,6 +157799,15 @@
     "Link": "PDFC90"
   },
   {
+    "Rule": "Spell Costs and Limiting Access to Essential Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "91",
+    "Link": "PDFC91"
+  },
+  {
     "Rule": "Essential Air Spells (Lightning, Phlogiston damage)",
     "Category": [
       "Magic"
@@ -155878,6 +157862,234 @@
     "Link": "PDFC97"
   },
   {
+    "Rule": "Aegis, Mythical Artifact",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "98",
+    "Link": "PDFC98"
+  },
+  {
+    "Rule": "Coir Cethar Chuin, Mythical Artifact",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "99",
+    "Link": "PDFC99"
+  },
+  {
+    "Rule": "Golden Fleece, Mythical Artifact",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "99",
+    "Link": "PDFC99"
+  },
+  {
+    "Rule": "Helm of Hades, Mythical Artifact",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "99",
+    "Link": "PDFC99"
+  },
+  {
+    "Rule": "Necklace of Skulls, Mythical Artifact",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "100",
+    "Link": "PDFC100"
+  },
+  {
+    "Rule": "Nothung, Mythical Artifact",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "100",
+    "Link": "PDFC100"
+  },
+  {
+    "Rule": "Tezcatlipoca's Smoking Mirror, Mythical Artifact",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "101",
+    "Link": "PDFC101"
+  },
+  {
+    "Rule": "A Familiar Path (What Is a Familiar, Kinds of Familiars)",
+    "Category": [
+      "Creatures",
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "102",
+    "Link": "PDFC102"
+  },
+  {
+    "Rule": "Familiar and Familiar Master Meta-Traits, Summon Familiar",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "103",
+    "Link": "PDFC103"
+  },
+  {
+    "Rule": "Bonded Abilities for Familiars (Arcane Boost, Mana Collector)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "104",
+    "Link": "PDFC104"
+  },
+  {
+    "Rule": "Bonded Abilities for Masters (Conduit, Draw Energy, Steady Magic, etc.)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "104",
+    "Link": "PDFC104"
+  },
+  {
+    "Rule": "General Bonded Abilities (Deep Bond, Psychic Link, Scry Familiar, Sense Familiar)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "105",
+    "Link": "PDFC105"
+  },
+  {
+    "Rule": "Weird Familiars",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "106",
+    "Link": "PDFC106"
+  },
+  {
+    "Rule": "Existing Traits for Familiars (Ally, DR, Energy Reserve Modifiers)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "107",
+    "Link": "PDFC107"
+  },
+  {
+    "Rule": "Squirrelzilla and Herb (Familiar Example)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "108",
+    "Link": "PDFC108"
+  },
+  {
+    "Rule": "Familiar Variant Modifiers (Vulnerable, Can Be Abducted, Unique)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "109",
+    "Link": "PDFC109"
+  },
+  {
+    "Rule": "Gryphon's Shaft (Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "110",
+    "Link": "PDFC110"
+  },
+  {
+    "Rule": "Reaper (Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "110",
+    "Link": "PDFC110"
+  },
+  {
+    "Rule": "Lovely Orb of Tymoa (Artifact)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "111",
+    "Link": "PDFC111"
+  },
+  {
+    "Rule": "Soul Drum of Niklos Thunderhand (Artifact)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "111",
+    "Link": "PDFC111"
+  },
+  {
+    "Rule": "A Bottle of White Death (Artifact)",
+    "Category": [
+      "Treasure",
+      "Poison"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "112",
+    "Link": "PDFC112"
+  },
+  {
+    "Rule": "Jared's Potion of Immortality (Artifact)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "112",
+    "Link": "PDFC112"
+  },
+  {
+    "Rule": "The Dryad's Spear (Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "112",
+    "Link": "PDFC112"
+  },
+  {
+    "Rule": "Fire Witch's Umbrella (Artifact)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "113",
+    "Link": "PDFC113"
+  },
+  {
     "Rule": "Alchemical Amulets and Alchemical Talismans",
     "Category": [
       "Magic"
@@ -155885,6 +158097,25 @@
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "114",
     "Link": "PDFC114"
+  },
+  {
+    "Rule": "Elder Gods and Morality (Cultists of the Elder Gods)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "116",
+    "Link": "PDFC116"
+  },
+  {
+    "Rule": "Elder Servitor and Thing From Beyond Lens",
+    "Category": [
+      "Lens",
+      "Divinity"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "117",
+    "Link": "PDFC117"
   },
   {
     "Rule": "Elder Cleric Lens",
@@ -155922,6 +158153,375 @@
     "Book": "Pyramid Dungeon Fantasy Collected",
     "Page": "120",
     "Link": "PDFC120"
+  },
+  {
+    "Rule": "Horde Ninja Tactics",
+    "Category": [
+      "Combat",
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "121",
+    "Link": "PDFC121"
+  },
+  {
+    "Rule": "Determining Offensive Rating (CER)",
+    "Category": [
+      "Creatures",
+      "Calculations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "122",
+    "Link": "PDFC122"
+  },
+  {
+    "Rule": "It's a Threat! (Combat Effectiveness Rating, CER)",
+    "Category": [
+      "Creatures",
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "122",
+    "Link": "PDFC122"
+  },
+  {
+    "Rule": "Determining Protective Rating (CER)",
+    "Category": [
+      "Creatures",
+      "Calculations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "123",
+    "Link": "PDFC123"
+  },
+  {
+    "Rule": "CER-Affecting Gear and Monstrous Threats",
+    "Category": [
+      "Creatures",
+      "Calculations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "124",
+    "Link": "PDFC124"
+  },
+  {
+    "Rule": "Hazardous Threats and Threat Class (Traps, Using the Ratings)",
+    "Category": [
+      "Traps",
+      "Calculations"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "125",
+    "Link": "PDFC125"
+  },
+  {
+    "Rule": "Situational Modifiers to CER",
+    "Category": [
+      "Calculations",
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "126",
+    "Link": "PDFC126"
+  },
+  {
+    "Rule": "Dungeon Fantasy Threats (CER Ratings for Published Monsters)",
+    "Category": [
+      "Reference",
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "127",
+    "Link": "PDFC127"
+  },
+  {
+    "Rule": "Boneflower",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "128",
+    "Link": "PDFC128"
+  },
+  {
+    "Rule": "Astral Ghost",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "129",
+    "Link": "PDFC129"
+  },
+  {
+    "Rule": "Astral Spider",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "129",
+    "Link": "PDFC129"
+  },
+  {
+    "Rule": "Brainworms and Brainworm Fever",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "130",
+    "Link": "PDFC130"
+  },
+  {
+    "Rule": "Chaos Ooze",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "130",
+    "Link": "PDFC130"
+  },
+  {
+    "Rule": "Tentacles!",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "131",
+    "Link": "PDFC131"
+  },
+  {
+    "Rule": "Void Wyrm",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "131",
+    "Link": "PDFC131"
+  },
+  {
+    "Rule": "Psionic Monster Prefixes (Astral, Psionic)",
+    "Category": [
+      "Creatures",
+      "Psionics"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "132",
+    "Link": "PDFC132"
+  },
+  {
+    "Rule": "The Golden Geniza of Ezkali (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "134",
+    "Link": "PDFC134"
+  },
+  {
+    "Rule": "The Philosophical Apparatus (Golden Geniza)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "134",
+    "Link": "PDFC134"
+  },
+  {
+    "Rule": "Golden Geniza Rooms (Spike Corridor, Sea Monster Room, Bridge, Demon Room)",
+    "Category": [
+      "Traps",
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "136",
+    "Link": "PDFC136"
+  },
+  {
+    "Rule": "Caverns of the Chronomancer (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "143",
+    "Link": "PDFC143"
+  },
+  {
+    "Rule": "Caveman Hunters",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "145",
+    "Link": "PDFC145"
+  },
+  {
+    "Rule": "Cave Shaman Ika-Loana",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "146",
+    "Link": "PDFC146"
+  },
+  {
+    "Rule": "Proto-Dragon King (Tyrannosaurus)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "146",
+    "Link": "PDFC146"
+  },
+  {
+    "Rule": "Oog the Bear-Hunter (and Cave Bear Form)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "147",
+    "Link": "PDFC147"
+  },
+  {
+    "Rule": "Primordial Purple Slime",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "147",
+    "Link": "PDFC147"
+  },
+  {
+    "Rule": "Dark of the Woods (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "151",
+    "Link": "PDFC151"
+  },
+  {
+    "Rule": "Swyngate Manor Residents and Villagers (Dark of the Woods)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "154",
+    "Link": "PDFC154"
+  },
+  {
+    "Rule": "Gog and Magog (Goblin Cave Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "157",
+    "Link": "PDFC157"
+  },
+  {
+    "Rule": "Garguk Groundling",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "159",
+    "Link": "PDFC159"
+  },
+  {
+    "Rule": "The One Who Eats",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "159",
+    "Link": "PDFC159"
+  },
+  {
+    "Rule": "Garguk Hound-Rider",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "160",
+    "Link": "PDFC160"
+  },
+  {
+    "Rule": "Gramm, Garguk Warlock",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "160",
+    "Link": "PDFC160"
+  },
+  {
+    "Rule": "Garguk Hell-Hounds",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "161",
+    "Link": "PDFC161"
+  },
+  {
+    "Rule": "Shiirith the Mother",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "161",
+    "Link": "PDFC161"
+  },
+  {
+    "Rule": "Mother's Favorite (Skrixid)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "162",
+    "Link": "PDFC162"
+  },
+  {
+    "Rule": "Skrixid Skitterer",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "162",
+    "Link": "PDFC162"
+  },
+  {
+    "Rule": "Giant Riding Spider (Skrixid)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "163",
+    "Link": "PDFC163"
+  },
+  {
+    "Rule": "Skrixid Spider-Rider",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "163",
+    "Link": "PDFC163"
+  },
+  {
+    "Rule": "Spider Swarm (Skrixid)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Fantasy Collected",
+    "Page": "163",
+    "Link": "PDFC163"
   },
   {
     "Rule": "Shield Essentials (Active Defense, Cover, Offensive Action)",
