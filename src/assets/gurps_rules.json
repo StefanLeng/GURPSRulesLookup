@@ -22008,10 +22008,30 @@
     "Link": "BT20"
   },
   {
+    "Rule": "Forced-Growth Tanks and Chronowombs",
+    "Category": [
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "21",
+    "Link": "BT21"
+  },
+  {
     "Rule": "Cloning Rules",
     "Category": [
       "Crafting",
       "Setting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "22",
+    "Link": "BT22"
+  },
+  {
+    "Rule": "Stem Cells (Cloning from Embryonic Cells, Uses)",
+    "Category": [
+      "Medical",
+      "Crafting"
     ],
     "Book": "Bio-Tech",
     "Page": "22",
@@ -22028,6 +22048,16 @@
     "Link": "BT24"
   },
   {
+    "Rule": "Forensic Equipment (Suitcase Forensics Lab, Luminol, Ninhydrin)",
+    "Category": [
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "25",
+    "Link": "BT25"
+  },
+  {
     "Rule": "Artificial Life (Tissue Engineering/Mimicking Biology)",
     "Category": [
       "Crafting",
@@ -22036,6 +22066,16 @@
     "Book": "Bio-Tech",
     "Page": "26",
     "Link": "BT26"
+  },
+  {
+    "Rule": "Lifebanks and Genome Libraries",
+    "Category": [
+      "Setting",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "27",
+    "Link": "BT27"
   },
   {
     "Rule": "Biomaterials and Biotronics",
@@ -22048,6 +22088,33 @@
     "Link": "BT28"
   },
   {
+    "Rule": "Accelerate Pregnancy, Body Control College",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "30",
+    "Link": "BT30"
+  },
+  {
+    "Rule": "Alter Nanovirus, Technology College",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "30",
+    "Link": "BT30"
+  },
+  {
+    "Rule": "Analyze Heredity, Knowledge College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "30",
+    "Link": "BT30"
+  },
+  {
     "Rule": "Variant Biotech (Magical Biotech)",
     "Category": [
       "Magic",
@@ -22058,9 +22125,126 @@
     "Link": "BT30"
   },
   {
+    "Rule": "Create Chimera, Enchantment College (VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "31",
+    "Link": "BT31"
+  },
+  {
+    "Rule": "Divination (Genomancy), Knowledge College (Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "31",
+    "Link": "BT31"
+  },
+  {
+    "Rule": "Ease Labor, Body Control and Healing Colleges",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "31",
+    "Link": "BT31"
+  },
+  {
+    "Rule": "Hellspawn, Necromancy College (Resisted by Mother's Will)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Manipulate DNA, Technology College (VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Remove Fetus, Body Control, Healing, and Movement Colleges",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Sense Disease, Healing College (Information, Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Sense Nano, Technology College (Information, Area)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Sequence DNA, Technology College (VH, Information)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Spellgraft, Enchantment College (VH)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Transfer Pregnancy, Body Control and Movement Colleges (Resisted by HT)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "32",
+    "Link": "BT32"
+  },
+  {
+    "Rule": "Biotech Development Pathways (Slow Nanotech, Slow Gengineering)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "33",
+    "Link": "BT33"
+  },
+  {
     "Rule": "Steampunk Biotech",
     "Category": [
       "Setting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "33",
+    "Link": "BT33"
+  },
+  {
+    "Rule": "Warp Fetus, Body Control College (Resisted by Mother's HT)",
+    "Category": [
+      "Spells"
     ],
     "Book": "Bio-Tech",
     "Page": "33",
@@ -22074,6 +22258,16 @@
     "Book": "Bio-Tech",
     "Page": "35",
     "Link": "BT35"
+  },
+  {
+    "Rule": "Alien Hybrids and Fantastic Hybrids",
+    "Category": [
+      "Setting",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "38",
+    "Link": "BT38"
   },
   {
     "Rule": "Designing Variant Humans (Gengineering Guidelines)",
@@ -22252,6 +22446,16 @@
     "Link": "BT61"
   },
   {
+    "Rule": "Linked Traits (Gengineering)",
+    "Category": [
+      "Traits",
+      "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "62",
+    "Link": "BT62"
+  },
+  {
     "Rule": "Size Modification (Gengineering)",
     "Category": [
       "Traits",
@@ -22260,6 +22464,36 @@
     "Book": "Bio-Tech",
     "Page": "62",
     "Link": "BT62"
+  },
+  {
+    "Rule": "Miniature Attributes Table (Miniature Humans)",
+    "Category": [
+      "Reference",
+      "Attributes"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "63",
+    "Link": "BT63"
+  },
+  {
+    "Rule": "Genefixing (Correcting Genetic Defects)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "64",
+    "Link": "BT64"
+  },
+  {
+    "Rule": "Giant Attributes Table (Giant Humans)",
+    "Category": [
+      "Reference",
+      "Attributes"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "64",
+    "Link": "BT64"
   },
   {
     "Rule": "Life's Price Tag (Racial Template Costs)",
@@ -22349,6 +22583,16 @@
     "Book": "Bio-Tech",
     "Page": "67",
     "Link": "BT67"
+  },
+  {
+    "Rule": "Brownie Racial Template (TL9)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "68",
+    "Link": "BT68"
   },
   {
     "Rule": "Diana Racial Template (TL9)",
@@ -22450,6 +22694,16 @@
     "Link": "BT71"
   },
   {
+    "Rule": "Selkie Racial Template (TL9)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "71",
+    "Link": "BT71"
+  },
+  {
     "Rule": "Spacer Racial Template (TL9)",
     "Category": [
       "Templates",
@@ -22468,6 +22722,16 @@
     "Book": "Bio-Tech",
     "Page": "71",
     "Link": "BT71"
+  },
+  {
+    "Rule": "Chronos Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "72",
+    "Link": "BT72"
   },
   {
     "Rule": "Eros Racial Template (TL10)",
@@ -22500,6 +22764,46 @@
     "Link": "BT73"
   },
   {
+    "Rule": "Lepus Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "74",
+    "Link": "BT74"
+  },
+  {
+    "Rule": "Ranger Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "74",
+    "Link": "BT74"
+  },
+  {
+    "Rule": "Spartan Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "74",
+    "Link": "BT74"
+  },
+  {
+    "Rule": "Tek-Rat Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "74",
+    "Link": "BT74"
+  },
+  {
     "Rule": "Biological Control (Gengineered Pest Control)",
     "Category": [
       "Setting",
@@ -22530,6 +22834,26 @@
     "Link": "BT78"
   },
   {
+    "Rule": "Crop Modifications (Nutricrops, Nif Plants, Chimera Plants, Manna)",
+    "Category": [
+      "Crafting",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "79",
+    "Link": "BT79"
+  },
+  {
+    "Rule": "Rapid-Growth Plants (Residential Trees, World Trees, Blood Roses)",
+    "Category": [
+      "Setting",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "80",
+    "Link": "BT80"
+  },
+  {
     "Rule": "Gengineered Fungi",
     "Category": [
       "Crafting",
@@ -22551,6 +22875,16 @@
     "Link": "BT82"
   },
   {
+    "Rule": "Sample Insect Agents (Insect Director, Smart Mosquito, Smart Bug)",
+    "Category": [
+      "Creatures",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "83",
+    "Link": "BT83"
+  },
+  {
     "Rule": "Gengineered Animals (Levels of Sapience Biomodified Animals)",
     "Category": [
       "Crafting",
@@ -22559,6 +22893,174 @@
     "Book": "Bio-Tech",
     "Page": "84",
     "Link": "BT84"
+  },
+  {
+    "Rule": "Animal Modifications (Intelligence, Manipulators, Voice Box, Posture)",
+    "Category": [
+      "Crafting",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "86",
+    "Link": "BT86"
+  },
+  {
+    "Rule": "Doolittle Dolphin Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "89",
+    "Link": "BT89"
+  },
+  {
+    "Rule": "Gengineered Animal Cost Table (Racial IQ and Dollar Cost)",
+    "Category": [
+      "Reference",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "89",
+    "Link": "BT89"
+  },
+  {
+    "Rule": "Jagrilla Hound Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "89",
+    "Link": "BT89"
+  },
+  {
+    "Rule": "K-10 Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "90",
+    "Link": "BT90"
+  },
+  {
+    "Rule": "Monkey Plus Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "90",
+    "Link": "BT90"
+  },
+  {
+    "Rule": "Neo-Coon Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "90",
+    "Link": "BT90"
+  },
+  {
+    "Rule": "Neo-Horse Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "91",
+    "Link": "BT91"
+  },
+  {
+    "Rule": "Octosap Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "91",
+    "Link": "BT91"
+  },
+  {
+    "Rule": "Space Cat Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "91",
+    "Link": "BT91"
+  },
+  {
+    "Rule": "Ganesh Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "92",
+    "Link": "BT92"
+  },
+  {
+    "Rule": "Neo-Gorilla Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "92",
+    "Link": "BT92"
+  },
+  {
+    "Rule": "Neo-Pinniped Uplift Racial Template (TL10)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "92",
+    "Link": "BT92"
+  },
+  {
+    "Rule": "Industrial and Research Animals (Lab Mice, Cleaning Eels, Construction Coral, Bio-Bombs)",
+    "Category": [
+      "Creatures",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "93",
+    "Link": "BT93"
+  },
+  {
+    "Rule": "Neo-Vampire Bat (TL9)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "93",
+    "Link": "BT93"
+  },
+  {
+    "Rule": "Pharm Goat (TL8)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "93",
+    "Link": "BT93"
+  },
+  {
+    "Rule": "Ursamorph Uplift Racial Template (TL11)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "93",
+    "Link": "BT93"
   },
   {
     "Rule": "Symbiotic Parasites",
@@ -22591,10 +23093,40 @@
     "Link": "BT96"
   },
   {
+    "Rule": "Sample Biogadgets (Biofilter Canteen, Fleshbed, Skullcat, Squidpack)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "96",
+    "Link": "BT96"
+  },
+  {
+    "Rule": "Voidshark (Sample Bioship, TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Templates"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "99",
+    "Link": "BT99"
+  },
+  {
     "Rule": "Biobuildings and Planet-Sized Organisms",
     "Category": [
       "Setting",
       "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "101",
+    "Link": "BT101"
+  },
+  {
+    "Rule": "Sapient Building Racial Template (TL12)",
+    "Category": [
+      "Templates",
+      "Setting"
     ],
     "Book": "Bio-Tech",
     "Page": "101",
@@ -22609,6 +23141,35 @@
     "Book": "Bio-Tech",
     "Page": "104",
     "Link": "BT104"
+  },
+  {
+    "Rule": "Purchasing Microorganisms",
+    "Category": [
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "105",
+    "Link": "BT105"
+  },
+  {
+    "Rule": "Bioelectronics (Living Chips, Cellular Batteries, Bioswitching Electronics)",
+    "Category": [
+      "Electronics"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "109",
+    "Link": "BT109"
+  },
+  {
+    "Rule": "Terraforming with Microbes (Changing the Atmosphere, Oxygen and Soil)",
+    "Category": [
+      "Environment",
+      "Space"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "109",
+    "Link": "BT109"
   },
   {
     "Rule": "Zoogloeal Organisms (Biofilms/Giant Blobs)",
@@ -22629,6 +23190,36 @@
     "Book": "Bio-Tech",
     "Page": "112",
     "Link": "BT112"
+  },
+  {
+    "Rule": "Biological Agents (Anthrax, Botulinum Toxin, Bubonic Plague, Ebola, Influenza, Tularemia)",
+    "Category": [
+      "Afflictions",
+      "Hazard"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "113",
+    "Link": "BT113"
+  },
+  {
+    "Rule": "Germ Delivery (Area, Food and Water Contamination, Insect Vectors)",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "116",
+    "Link": "BT116"
+  },
+  {
+    "Rule": "Oedipus-5 (Sample Designer Bacterium, TL9)",
+    "Category": [
+      "Afflictions",
+      "Hazard"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "116",
+    "Link": "BT116"
   },
   {
     "Rule": "Anti-Material Bacteria",
@@ -22693,6 +23284,26 @@
     "Link": "BT123"
   },
   {
+    "Rule": "Bleeding and Bandages",
+    "Category": [
+      "Injury",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "124",
+    "Link": "BT124"
+  },
+  {
+    "Rule": "First Aid Equipment (Crash Kit, Defibrillator, Trach Kit, Smart Bandages)",
+    "Category": [
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "124",
+    "Link": "BT124"
+  },
+  {
     "Rule": "Medical Diagnosis Flowchart",
     "Category": [
       "Reference",
@@ -22702,6 +23313,36 @@
     "Book": "Bio-Tech",
     "Page": "125",
     "Link": "BT125"
+  },
+  {
+    "Rule": "Shock (Medical Condition)",
+    "Category": [
+      "Injury",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "125",
+    "Link": "BT125"
+  },
+  {
+    "Rule": "Vital Signs and Basic Examination (Stethoscope, Sphygmomanometer)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "126",
+    "Link": "BT126"
+  },
+  {
+    "Rule": "Exploratory Surgery",
+    "Category": [
+      "Medical",
+      "Skills"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "127",
+    "Link": "BT127"
   },
   {
     "Rule": "Laboratory Tests (Diagnosis Bonus)",
@@ -22746,6 +23387,46 @@
     "Link": "BT130"
   },
   {
+    "Rule": "Infection and Antisepsis",
+    "Category": [
+      "Injury",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "132",
+    "Link": "BT132"
+  },
+  {
+    "Rule": "Cell Regeneration, Reattachers, and Chrysalis Machine",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "133",
+    "Link": "BT133"
+  },
+  {
+    "Rule": "Do You Have Insurance? (Medical Costs)",
+    "Category": [
+      "Medical",
+      "Services"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "134",
+    "Link": "BT134"
+  },
+  {
+    "Rule": "Magical, Psionic, and Super Healing (Combining with Medicine)",
+    "Category": [
+      "Medical",
+      "Magic"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "134",
+    "Link": "BT134"
+  },
+  {
     "Rule": "Anesthesia Rules",
     "Category": [
       "Injury",
@@ -22767,6 +23448,16 @@
     "Book": "Bio-Tech",
     "Page": "135",
     "Link": "BT135"
+  },
+  {
+    "Rule": "Life Support Equipment (Iron Lung, Heart-Lung Machine, Ventilator, Emergency Support Unit)",
+    "Category": [
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "136",
+    "Link": "BT136"
   },
   {
     "Rule": "Surgical Procedures and Recovery",
@@ -22791,10 +23482,30 @@
     "Link": "BT137"
   },
   {
+    "Rule": "Cinematic Surgery",
+    "Category": [
+      "Medical",
+      "Skills"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "138",
+    "Link": "BT138"
+  },
+  {
     "Rule": "Surgery Rules (General Modifiers Table)",
     "Category": [
       "Reference",
       "Skills",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "138",
+    "Link": "BT138"
+  },
+  {
+    "Rule": "Surgical Equipment (Instruments, Operating Theater, Surgical Robot, Automed)",
+    "Category": [
+      "Gear",
       "Medical"
     ],
     "Book": "Bio-Tech",
@@ -22842,6 +23553,15 @@
     "Link": "BT142"
   },
   {
+    "Rule": "Types of Transplants (Organ, Limb, Face, Head and Brain)",
+    "Category": [
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "142",
+    "Link": "BT142"
+  },
+  {
     "Rule": "Neurological Procedures",
     "Category": [
       "Injury",
@@ -22853,6 +23573,16 @@
     "Link": "BT143"
   },
   {
+    "Rule": "Brain Scanning (TL10)",
+    "Category": [
+      "Medical",
+      "Electronics"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "144",
+    "Link": "BT144"
+  },
+  {
     "Rule": "Cryonic Preservation Rules",
     "Category": [
       "Setting",
@@ -22862,6 +23592,25 @@
     "Book": "Bio-Tech",
     "Page": "144",
     "Link": "BT144"
+  },
+  {
+    "Rule": "Cryonic Equipment (Cryopreservation Unit, Cryocase, Neuropreservation)",
+    "Category": [
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "145",
+    "Link": "BT145"
+  },
+  {
+    "Rule": "Cryonic Revival (TL9)",
+    "Category": [
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "146",
+    "Link": "BT146"
   },
   {
     "Rule": "Suspended Animation Rules",
@@ -22879,6 +23628,16 @@
     "Category": [
       "Setting",
       "Injury",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "147",
+    "Link": "BT147"
+  },
+  {
+    "Rule": "Suspended Animation Equipment (Hibernation Chamber, Stasis Capsule, Brain Pod, Stasis Web)",
+    "Category": [
+      "Gear",
       "Medical"
     ],
     "Book": "Bio-Tech",
@@ -22907,6 +23666,726 @@
     "Link": "BT148"
   },
   {
+    "Rule": "Abortifacients",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Acetaminophen (Painkiller, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Analgine (Painkiller, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Anesthetic Drugs",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Aspirin (Painkiller, TL6)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "General Rules for Drugs",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Narcotic Painkillers (Painkiller, TL5/6)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Painaway (Painkiller, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "149",
+    "Link": "BT149"
+  },
+  {
+    "Rule": "Antiallergens",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Broad-Spectrum Antibiotic (Antibiotic, TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Drug Allergies",
+    "Category": [
+      "Medical",
+      "Afflictions"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Genericillin (Antibiotic, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Penicillin (Antibiotic, TL6)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Sulfanilamide (Antibiotic, TL6)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "150",
+    "Link": "BT150"
+  },
+  {
+    "Rule": "Enzyme-Blocking Drugs (TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "151",
+    "Link": "BT151"
+  },
+  {
+    "Rule": "Hypercoagulin (Healing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "151",
+    "Link": "BT151"
+  },
+  {
+    "Rule": "Interferon (Therapeutic Drug, TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "151",
+    "Link": "BT151"
+  },
+  {
+    "Rule": "Ursaline (Healing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "151",
+    "Link": "BT151"
+  },
+  {
+    "Rule": "Antirad (Healing Drug, TL9/10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Ascepaline (Healing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Chloral Hydrate (Sedative, TL5)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Flunitrazepam (Sedative, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Modafinil (Stimulant, TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Revive Capsules (Stimulant, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Smelling Salts (Stimulant, TL5)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Superstim (Stimulant, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Wideawake (Stimulant, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "152",
+    "Link": "BT152"
+  },
+  {
+    "Rule": "Arsenic (Toxic Compound, TL5)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Calomel (Toxic Compound, TL5)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Cheap Drugs",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Quinine (Toxic Compound, TL5)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Storage and Handling of Drugs and Nano",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Tartar Emetic (Toxic Compound, TL5)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "153",
+    "Link": "BT153"
+  },
+  {
+    "Rule": "Anabolic Steroids (Capability-Enhancing Drug, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "154",
+    "Link": "BT154"
+  },
+  {
+    "Rule": "Erythropoietin (Capability-Enhancing Drug, TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "154",
+    "Link": "BT154"
+  },
+  {
+    "Rule": "Growth Hormone (Capability-Enhancing Drug, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "154",
+    "Link": "BT154"
+  },
+  {
+    "Rule": "Nootropic Drugs (TL8)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "154",
+    "Link": "BT154"
+  },
+  {
+    "Rule": "Adders (Capability-Enhancing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "155",
+    "Link": "BT155"
+  },
+  {
+    "Rule": "Bone Stimulation (Capability-Enhancing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "155",
+    "Link": "BT155"
+  },
+  {
+    "Rule": "Mnemosin (Capability-Enhancing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "155",
+    "Link": "BT155"
+  },
+  {
+    "Rule": "Peter Pan Process (Capability-Enhancing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "155",
+    "Link": "BT155"
+  },
+  {
+    "Rule": "Basic (Capability-Enhancing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "156",
+    "Link": "BT156"
+  },
+  {
+    "Rule": "Hypoxyline (Capability-Enhancing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "156",
+    "Link": "BT156"
+  },
+  {
+    "Rule": "NERV (Capability-Enhancing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "156",
+    "Link": "BT156"
+  },
+  {
+    "Rule": "Super-Steroids (Capability-Enhancing Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "156",
+    "Link": "BT156"
+  },
+  {
+    "Rule": "Tempo (Capability-Enhancing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "156",
+    "Link": "BT156"
+  },
+  {
+    "Rule": "\"Truth Serum\" (Espionage Drug, TL6)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Anti-Sed (Espionage Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Aware (Espionage Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Crediline (Espionage Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Dimethyl Sulfoxide (Espionage Drug, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Gravanol (Capability-Enhancing Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Lethe (Espionage Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Neurovine (Espionage Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Oral Contraceptive Pills (Lifestyle Drug, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Torpine (Espionage Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Vitamins (Lifestyle Drug, TL7)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "157",
+    "Link": "BT157"
+  },
+  {
+    "Rule": "Aphrozine (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Deep-Sleep (Lifestyle Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Genetically Targeted Pheromones (Lifestyle Drug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Male Contraceptive Pills (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Melatan (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Musk (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Sex Pheromones (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Sobriety Pill (Lifestyle Drug, TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "158",
+    "Link": "BT158"
+  },
+  {
+    "Rule": "Insenium (Longevity Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "159",
+    "Link": "BT159"
+  },
+  {
+    "Rule": "Life Extension Drugs (TL9)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "159",
+    "Link": "BT159"
+  },
+  {
+    "Rule": "Longevity Drugs (TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "159",
+    "Link": "BT159"
+  },
+  {
+    "Rule": "Name That Drug! (Naming Drugs)",
+    "Category": [
+      "Medical",
+      "Setting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "159",
+    "Link": "BT159"
+  },
+  {
+    "Rule": "Stasine (Longevity Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "159",
+    "Link": "BT159"
+  },
+  {
+    "Rule": "Blocker (Pharmacogenomic Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
+    "Rule": "Boosters (Pharmacogenomic Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
     "Rule": "Designing Drugs Rules",
     "Category": [
       "Crafting",
@@ -22917,6 +24396,96 @@
     "Link": "BT160"
   },
   {
+    "Rule": "Muffler (Pharmacogenomic Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
+    "Rule": "Pharmacogenomic Drugs (Genetically Targeted Toxins and Boosters)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
+    "Rule": "Psi Drugs",
+    "Category": [
+      "Medical",
+      "Psionics"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
+    "Rule": "Window (Pharmacogenomic Drug, TL^)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "160",
+    "Link": "BT160"
+  },
+  {
+    "Rule": "Antitox (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "161",
+    "Link": "BT161"
+  },
+  {
+    "Rule": "Atman (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "161",
+    "Link": "BT161"
+  },
+  {
+    "Rule": "BodyHeat (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "161",
+    "Link": "BT161"
+  },
+  {
+    "Rule": "Designing Nanodrugs",
+    "Category": [
+      "Medical",
+      "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "161",
+    "Link": "BT161"
+  },
+  {
+    "Rule": "Magical and Mystical Drugs",
+    "Category": [
+      "Medical",
+      "Magic"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "161",
+    "Link": "BT161"
+  },
+  {
     "Rule": "Nanodrugs Rules",
     "Category": [
       "Gear",
@@ -22925,6 +24494,126 @@
     "Book": "Bio-Tech",
     "Page": "161",
     "Link": "BT161"
+  },
+  {
+    "Rule": "Destruct Nano (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Focus (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Hepaclean (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Morlock (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Programmable Immune Machines (Nanodrug, TL11)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Tailored Immune Machines (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Transformational Nano",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Verazene (Nanodrug, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "162",
+    "Link": "BT162"
+  },
+  {
+    "Rule": "Disassembly Nanovirus (Transformational Nano, TL12)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "163",
+    "Link": "BT163"
+  },
+  {
+    "Rule": "Reanimation (Transformational Nano, TL12)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "163",
+    "Link": "BT163"
+  },
+  {
+    "Rule": "Reassembly (Transformational Nano, TL12)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "163",
+    "Link": "BT163"
+  },
+  {
+    "Rule": "Designing Nanosymbionts",
+    "Category": [
+      "Medical",
+      "Crafting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "164",
+    "Link": "BT164"
   },
   {
     "Rule": "Nanosymbiont Examples (Panimmunity/Brain Boosters/Respirocytes)",
@@ -22944,6 +24633,166 @@
     "Book": "Bio-Tech",
     "Page": "164",
     "Link": "BT164"
+  },
+  {
+    "Rule": "Temporary and Permanent Nanosymbionts",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "164",
+    "Link": "BT164"
+  },
+  {
+    "Rule": "Artery Cleaners (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Blood Cops (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Carcinophages (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Guardians (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Lung Cleaners (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Microgravity Biochemistry (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Nano-Bacteriophages (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Pore Cleaners (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "165",
+    "Link": "BT165"
+  },
+  {
+    "Rule": "Cell Communion (Nanosymbiont, TL12)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "Cell Surgeons (Nanosymbiont, TL11)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "DNA Repair (Nanosymbiont, TL11)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "Electroreceptors (Nanosymbiont, TL11)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "Metabolic Regulators (Nanosymbiont, TL11)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "Tooth Cleaners (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
+  },
+  {
+    "Rule": "Virus Hunters (Nanosymbiont, TL10)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "166",
+    "Link": "BT166"
   },
   {
     "Rule": "Drug and Nano Delivery Methods",
@@ -23001,6 +24850,61 @@
     "Link": "BT169"
   },
   {
+    "Rule": "Bodysculpting: Disguised Appearance",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "169",
+    "Link": "BT169"
+  },
+  {
+    "Rule": "Bodysculpting: Eyesight Correction",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "169",
+    "Link": "BT169"
+  },
+  {
+    "Rule": "Bodysculpting: Hair Transplant",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "169",
+    "Link": "BT169"
+  },
+  {
+    "Rule": "Bodysculpting: Altered Bulk",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "170",
+    "Link": "BT170"
+  },
+  {
+    "Rule": "Bodysculpting: Extreme Sexual Dimorphism",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "170",
+    "Link": "BT170"
+  },
+  {
     "Rule": "Bodysculpting: Sex Change Options",
     "Category": [
       "Traits",
@@ -23034,6 +24938,17 @@
     "Link": "BT171"
   },
   {
+    "Rule": "Bodysculpting: Eros Plus",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "171",
+    "Link": "BT171"
+  },
+  {
     "Rule": "Bodysculpting: Fingerprint Removal",
     "Category": [
       "Gear",
@@ -23045,7 +24960,40 @@
     "Link": "BT171"
   },
   {
+    "Rule": "Bodysculpting: Hair Graft",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "171",
+    "Link": "BT171"
+  },
+  {
     "Rule": "Bodysculpting: Jointwork (Enhanced Joints)",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "172",
+    "Link": "BT172"
+  },
+  {
+    "Rule": "Bodysculpting: Muscle Graft",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "172",
+    "Link": "BT172"
+  },
+  {
+    "Rule": "Bodysculpting: Testicle Tuck",
     "Category": [
       "Traits",
       "Gear",
@@ -23089,11 +25037,33 @@
     "Link": "BT173"
   },
   {
+    "Rule": "Biomod Transplants: Eye Upgrade",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "173",
+    "Link": "BT173"
+  },
+  {
     "Rule": "Biomod Transplants: Xenostriker Grafts (Natural Weapons)",
     "Category": [
       "Traits",
       "Gear",
       "Weapons",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "173",
+    "Link": "BT173"
+  },
+  {
+    "Rule": "Bodysculpting: Hermaphromorphic Surgery",
+    "Category": [
+      "Traits",
+      "Gear",
       "Medical"
     ],
     "Book": "Bio-Tech",
@@ -23112,7 +25082,29 @@
     "Link": "BT173"
   },
   {
+    "Rule": "Biomod Transplants: Bio-Booster",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "174",
+    "Link": "BT174"
+  },
+  {
     "Rule": "Biomod Transplants: Boosted Heart",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "174",
+    "Link": "BT174"
+  },
+  {
+    "Rule": "Biomod Transplants: Cold-Adaptive Fur",
     "Category": [
       "Traits",
       "Gear",
@@ -23156,6 +25148,17 @@
     "Link": "BT174"
   },
   {
+    "Rule": "Biomod Transplants: Androwomb",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "175",
+    "Link": "BT175"
+  },
+  {
     "Rule": "Biomod Transplants: Auxiliary Heart",
     "Category": [
       "Traits",
@@ -23178,6 +25181,94 @@
     "Link": "BT175"
   },
   {
+    "Rule": "Biomod Transplants: Perfume Glands",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "175",
+    "Link": "BT175"
+  },
+  {
+    "Rule": "Biomod Transplants: Skeleton Tongue",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "175",
+    "Link": "BT175"
+  },
+  {
+    "Rule": "Biomod Transplants: Spleen Augmentation",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "175",
+    "Link": "BT175"
+  },
+  {
+    "Rule": "Biomod Transplants: Muscle Reinforcement",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "176",
+    "Link": "BT176"
+  },
+  {
+    "Rule": "Biomod Transplants: Neural Augmentation",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "176",
+    "Link": "BT176"
+  },
+  {
+    "Rule": "Biomod Transplants: Pheromone Glands",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "176",
+    "Link": "BT176"
+  },
+  {
+    "Rule": "Biomod Transplants: Thin Atmosphere Lungs",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "176",
+    "Link": "BT176"
+  },
+  {
+    "Rule": "Biomod Transplants: Sensa-Skin Grafts",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "177",
+    "Link": "BT177"
+  },
+  {
     "Rule": "Polykeratin Grafts",
     "Category": [
       "Traits",
@@ -23193,6 +25284,38 @@
     "Category": [
       "Traits",
       "Armor",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "177",
+    "Link": "BT177"
+  },
+  {
+    "Rule": "Polykeratin Grafts: Arm Blade",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "177",
+    "Link": "BT177"
+  },
+  {
+    "Rule": "Polykeratin Grafts: Battle Jaw",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "177",
+    "Link": "BT177"
+  },
+  {
+    "Rule": "Polykeratin Grafts: Polykeratin Disguise",
+    "Category": [
+      "Traits",
       "Gear"
     ],
     "Book": "Bio-Tech",
@@ -23233,6 +25356,16 @@
     "Link": "BT178"
   },
   {
+    "Rule": "Polykeratin Grafts: Quadragraft",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "178",
+    "Link": "BT178"
+  },
+  {
     "Rule": "Xenotransplants",
     "Category": [
       "Traits",
@@ -23245,6 +25378,16 @@
   },
   {
     "Rule": "Neuromods",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "179",
+    "Link": "BT179"
+  },
+  {
+    "Rule": "Neuromods: Brain Tissue Graft",
     "Category": [
       "Traits",
       "Gear"
@@ -23275,7 +25418,27 @@
     "Link": "BT179"
   },
   {
+    "Rule": "Neuromods: Prefrontal Lobotomy",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "179",
+    "Link": "BT179"
+  },
+  {
     "Rule": "Neuromods: Myelin Replacement (Nerve Booster)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "180",
+    "Link": "BT180"
+  },
+  {
+    "Rule": "Neuromods: Psychosurgery (Nanotherapy)",
     "Category": [
       "Traits",
       "Gear"
@@ -23336,6 +25499,28 @@
     "Link": "BT182"
   },
   {
+    "Rule": "Genetic Surgery Biomods: Cancer Elimination",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "182",
+    "Link": "BT182"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Emotional Regulator",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "182",
+    "Link": "BT182"
+  },
+  {
     "Rule": "Genetic Surgery Biomods: Metabolic Reset",
     "Category": [
       "Traits",
@@ -23345,6 +25530,82 @@
     "Book": "Bio-Tech",
     "Page": "182",
     "Link": "BT182"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Mutation Repair",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "182",
+    "Link": "BT182"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Radiation Damage Repair",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "182",
+    "Link": "BT182"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Angiogenesis",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "183",
+    "Link": "BT183"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Corrective Gamete Production",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "183",
+    "Link": "BT183"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Genetic Vaccination",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "183",
+    "Link": "BT183"
+  },
+  {
+    "Rule": "The Genetics of Aging (DNA Damage, Telomere Length)",
+    "Category": [
+      "Medical",
+      "Setting"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "183",
+    "Link": "BT183"
+  },
+  {
+    "Rule": "Genetic Surgery Biomods: Alternate Gamete Production",
+    "Category": [
+      "Traits",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "184",
+    "Link": "BT184"
   },
   {
     "Rule": "Genetic Surgery Biomods: Body Part Regrowth",
@@ -23379,6 +25640,36 @@
     "Link": "BT185"
   },
   {
+    "Rule": "Proteus Nanovirus: Birth-Control Virus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "185",
+    "Link": "BT185"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Cosmetic Virus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "185",
+    "Link": "BT185"
+  },
+  {
+    "Rule": "Proteus Nanovirus: High-Biotech Fur",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "185",
+    "Link": "BT185"
+  },
+  {
     "Rule": "Proteus Nanovirus: Types and Options",
     "Category": [
       "Traits",
@@ -23387,6 +25678,56 @@
     "Book": "Bio-Tech",
     "Page": "185",
     "Link": "BT185"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Biotronic Virus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "186",
+    "Link": "BT186"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Methuselah Program",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "186",
+    "Link": "BT186"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Nerve Boosters",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "186",
+    "Link": "BT186"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Neurovirus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "186",
+    "Link": "BT186"
+  },
+  {
+    "Rule": "Proteus Nanovirus: Skin Transformation Virus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "186",
+    "Link": "BT186"
   },
   {
     "Rule": "Metamorphosis Virus Rules",
@@ -23408,6 +25749,126 @@
     "Book": "Bio-Tech",
     "Page": "187",
     "Link": "BT187"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Aquaskin",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "188",
+    "Link": "BT188"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Chloramorphosis",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "188",
+    "Link": "BT188"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Merging Virus",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "188",
+    "Link": "BT188"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Necromorphosis",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "188",
+    "Link": "BT188"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Skeletal Strengthening",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "189",
+    "Link": "BT189"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Smart Cardiovascular Net",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "189",
+    "Link": "BT189"
+  },
+  {
+    "Rule": "Metamorphosis Virus: Solarskin",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "189",
+    "Link": "BT189"
+  },
+  {
+    "Rule": "Proteus Virus Options (Accelerated Nanovirus, Clinical Metamorphosis)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "190",
+    "Link": "BT190"
+  },
+  {
+    "Rule": "Nanowarfare",
+    "Category": [
+      "Weapons",
+      "Hazard"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "191",
+    "Link": "BT191"
+  },
+  {
+    "Rule": "Black Clinics",
+    "Category": [
+      "Medical",
+      "Services"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "194",
+    "Link": "BT194"
+  },
+  {
+    "Rule": "Trade in Body Parts (Cadavers and Live Organs)",
+    "Category": [
+      "Medical",
+      "Services"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "194",
+    "Link": "BT194"
+  },
+  {
+    "Rule": "Black Market Organs",
+    "Category": [
+      "Medical",
+      "Services"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "195",
+    "Link": "BT195"
   },
   {
     "Rule": "Genetic Testing (Biotech Society Rules)",
@@ -23594,6 +26055,15 @@
     "Link": "BT207"
   },
   {
+    "Rule": "Posthuman Clothing",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "207",
+    "Link": "BT207"
+  },
+  {
     "Rule": "Physician Template",
     "Category": [
       "Templates",
@@ -23658,6 +26128,16 @@
     "Book": "Bio-Tech",
     "Page": "208",
     "Link": "BT208"
+  },
+  {
+    "Rule": "Bio-Tech Jobs (Lab Assistant, Surrogate Mother, Test Subject)",
+    "Category": [
+      "Professions",
+      "Resources"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "210",
+    "Link": "BT210"
   },
   {
     "Rule": "Senior Citizen Template",
@@ -23794,6 +26274,16 @@
     "Link": "BT213"
   },
   {
+    "Rule": "Medicine! (Wildcard Skill)",
+    "Category": [
+      "Skills",
+      "Medical"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "214",
+    "Link": "BT214"
+  },
+  {
     "Rule": "Switchable Enhancement (+10%)",
     "Category": [
       "Traits"
@@ -23822,6 +26312,15 @@
     "Link": "BT215"
   },
   {
+    "Rule": "Switchable Body Parts",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "215",
+    "Link": "BT215"
+  },
+  {
     "Rule": "Unsupported Strength Limitation (-25%)",
     "Category": [
       "Traits"
@@ -23840,6 +26339,16 @@
     "Link": "BT217"
   },
   {
+    "Rule": "Anthropithekos Racial Template",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "219",
+    "Link": "BT219"
+  },
+  {
     "Rule": "Draconis Campaign Setting",
     "Category": [
       "Setting"
@@ -23847,6 +26356,25 @@
     "Book": "Bio-Tech",
     "Page": "224",
     "Link": "BT224"
+  },
+  {
+    "Rule": "Bioshuttle (Draconis Living Spacecraft)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "226",
+    "Link": "BT226"
+  },
+  {
+    "Rule": "Webgun",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Bio-Tech",
+    "Page": "227",
+    "Link": "BT227"
   },
   {
     "Rule": "The Chicago Outfit",
