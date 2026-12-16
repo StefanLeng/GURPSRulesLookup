@@ -154276,6 +154276,829 @@
     "Link": "PY4-1:9"
   },
   {
+    "Rule": "Aulos, City in the Sky (Flying City Setting)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "5",
+    "Link": "PYDC5"
+  },
+  {
+    "Rule": "Riding Gryphon (Aulos)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "7",
+    "Link": "PYDC7"
+  },
+  {
+    "Rule": "Aulos Local Specialties (Windproof Aulos Fabric, Flying Mounts for Sale)",
+    "Category": [
+      "Gear",
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "8",
+    "Link": "PYDC8"
+  },
+  {
+    "Rule": "Impractical Magic (Aulos Crystals as Power Reserves)",
+    "Category": [
+      "Magic",
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "9",
+    "Link": "PYDC9"
+  },
+  {
+    "Rule": "Caerceol (Mist Elf Castle Setting)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "12",
+    "Link": "PYDC12"
+  },
+  {
+    "Rule": "Caerceol Mist Elves (High Elf Variant)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "16",
+    "Link": "PYDC16"
+  },
+  {
+    "Rule": "The Goblin Market (Faerie Market, Prices Paid in Odd Objects)",
+    "Category": [
+      "Setting",
+      "Gear"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "19",
+    "Link": "PYDC19"
+  },
+  {
+    "Rule": "Kunruk Above/Kunruk Below (Dwarven Pilgrimage City)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "22",
+    "Link": "PYDC22"
+  },
+  {
+    "Rule": "Shopping in Kunruk (Religious Goods, Temple Healing)",
+    "Category": [
+      "Gear",
+      "Services"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "25",
+    "Link": "PYDC25"
+  },
+  {
+    "Rule": "Holy Vapors (Sacred Visions in Kunruk)",
+    "Category": [
+      "Supernatural",
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "26",
+    "Link": "PYDC26"
+  },
+  {
+    "Rule": "Saroo (City on a Living Island)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "28",
+    "Link": "PYDC28"
+  },
+  {
+    "Rule": "The Saroo (Living Island Creature)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "29",
+    "Link": "PYDC29"
+  },
+  {
+    "Rule": "Tanir Aesayya (Elven Forest City)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "34",
+    "Link": "PYDC34"
+  },
+  {
+    "Rule": "Tanir Aesayya Local Specialties (Elven Gear at 10% Off, Spells at $4 per Energy)",
+    "Category": [
+      "Gear",
+      "Services"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "38",
+    "Link": "PYDC38"
+  },
+  {
+    "Rule": "The Triple City of Amadan (Portal-Linked Trade City)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "39",
+    "Link": "PYDC39"
+  },
+  {
+    "Rule": "The Toll (Portal Transformation Side Effect)",
+    "Category": [
+      "Supernatural"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "41",
+    "Link": "PYDC41"
+  },
+  {
+    "Rule": "Amadan Local Specialties (No-Delay Special Orders)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "43",
+    "Link": "PYDC43"
+  },
+  {
+    "Rule": "Uxuloth, City of the Dead (Undead City Setting)",
+    "Category": [
+      "Setting",
+      "Undead"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "45",
+    "Link": "PYDC45"
+  },
+  {
+    "Rule": "Uxuloth Local Specialties (Buying Magic Items, Lifebane)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "48",
+    "Link": "PYDC48"
+  },
+  {
+    "Rule": "The Wellsprings of Creation (Fantasy World Setting)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "51",
+    "Link": "PYDC51"
+  },
+  {
+    "Rule": "Wellsprings of Creation Cosmology (Pocket Dimensions, Elemental and Divine Realms)",
+    "Category": [
+      "Setting",
+      "Supernatural"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "56",
+    "Link": "PYDC56"
+  },
+  {
+    "Rule": "Alaba the Serpent-Priestess (236-Point NPC, GURPS and DFRPG Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "62",
+    "Link": "PYDC62"
+  },
+  {
+    "Rule": "Tkarsh (336-Point Orc Warlord)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "65",
+    "Link": "PYDC65"
+  },
+  {
+    "Rule": "Gerash al-Nabil (289-Point NPC, Tkarsh's Band)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "66",
+    "Link": "PYDC66"
+  },
+  {
+    "Rule": "Ruk (297-Point NPC, Tkarsh's Band)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "66",
+    "Link": "PYDC66"
+  },
+  {
+    "Rule": "Ashak (299-Point NPC, Tkarsh's Band)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "67",
+    "Link": "PYDC67"
+  },
+  {
+    "Rule": "The Cursed Sword of Hsima",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "69",
+    "Link": "PYDC69"
+  },
+  {
+    "Rule": "Cursed Rings of José Von Lee (Handsome Bloke, Peeping Tom, Virility, etc.)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "70",
+    "Link": "PYDC70"
+  },
+  {
+    "Rule": "Chaos and Ritual (Kinds of Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "72",
+    "Link": "PYDC72"
+  },
+  {
+    "Rule": "Rites (New Skill, DX or IQ/Very Hard)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "73",
+    "Link": "PYDC73"
+  },
+  {
+    "Rule": "Rote Magic and Learned Magic (Chaos and Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "73",
+    "Link": "PYDC73"
+  },
+  {
+    "Rule": "Chaos Magic (Chaos Jet, Chaos Shielding, Raw Chaos)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "74",
+    "Link": "PYDC74"
+  },
+  {
+    "Rule": "Chaotic Side Effects Table",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "75",
+    "Link": "PYDC75"
+  },
+  {
+    "Rule": "Chaos Mage Lens (+60 Points)",
+    "Category": [
+      "Lens",
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "76",
+    "Link": "PYDC76"
+  },
+  {
+    "Rule": "Epic Fatigue: Going Into Debt (Casting Beyond FP)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "76",
+    "Link": "PYDC76"
+  },
+  {
+    "Rule": "Magic Ingredients Revisited (Using Spell Ingredients)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "77",
+    "Link": "PYDC77"
+  },
+  {
+    "Rule": "Spell Ingredients List (by College)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "78",
+    "Link": "PYDC78"
+  },
+  {
+    "Rule": "Spellcasting Without Materials",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "78",
+    "Link": "PYDC78"
+  },
+  {
+    "Rule": "Spell Ingredients and Incantations, Exceptional Materials",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "80",
+    "Link": "PYDC80"
+  },
+  {
+    "Rule": "Coursing Wolves (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "81",
+    "Link": "PYDC81"
+  },
+  {
+    "Rule": "Getting and Keeping Exotic Riding Animals",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "81",
+    "Link": "PYDC81"
+  },
+  {
+    "Rule": "Giant Eagles (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "82",
+    "Link": "PYDC82"
+  },
+  {
+    "Rule": "Grand Caiman (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "82",
+    "Link": "PYDC82"
+  },
+  {
+    "Rule": "Great Bears (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "82",
+    "Link": "PYDC82"
+  },
+  {
+    "Rule": "War Tigers (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "82",
+    "Link": "PYDC82"
+  },
+  {
+    "Rule": "Domestic Triceratops (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "83",
+    "Link": "PYDC83"
+  },
+  {
+    "Rule": "Hill Turtle (Riding Animal)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "83",
+    "Link": "PYDC83"
+  },
+  {
+    "Rule": "Riding Animal Table",
+    "Category": [
+      "Reference",
+      "Mounts"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "83",
+    "Link": "PYDC83"
+  },
+  {
+    "Rule": "Wandering Caravan Table",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "84",
+    "Link": "PYDC84"
+  },
+  {
+    "Rule": "Peddler (62-Point NPC)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "85",
+    "Link": "PYDC85"
+  },
+  {
+    "Rule": "Tree-Folk (50-Point Racial Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "86",
+    "Link": "PYDC86"
+  },
+  {
+    "Rule": "Telekineticist (Tree-Folk Delver Option)",
+    "Category": [
+      "Templates",
+      "Powers"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "87",
+    "Link": "PYDC87"
+  },
+  {
+    "Rule": "Those Who Pray (Designing Medieval Clerical Characters)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "88",
+    "Link": "PYDC88"
+  },
+  {
+    "Rule": "Clerical Investment, Secular or Regular (Special Limitation)",
+    "Category": [
+      "Limitations",
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "89",
+    "Link": "PYDC89"
+  },
+  {
+    "Rule": "Clerical Lenses and Medieval Education",
+    "Category": [
+      "Lens"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "89",
+    "Link": "PYDC89"
+  },
+  {
+    "Rule": "Religious Rank Table",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "90",
+    "Link": "PYDC90"
+  },
+  {
+    "Rule": "The Church as Guild",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "90",
+    "Link": "PYDC90"
+  },
+  {
+    "Rule": "Fighting Order Ranks",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "91",
+    "Link": "PYDC91"
+  },
+  {
+    "Rule": "Monk (60-Point Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "92",
+    "Link": "PYDC92"
+  },
+  {
+    "Rule": "Priest (65-Point Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "92",
+    "Link": "PYDC92"
+  },
+  {
+    "Rule": "Brother Owain, Infirmarian of Shrewsbury (125-Point NPC)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "93",
+    "Link": "PYDC93"
+  },
+  {
+    "Rule": "Warrior Monk (60-Point Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "93",
+    "Link": "PYDC93"
+  },
+  {
+    "Rule": "Archdeacon Hugh of Lincoln (255-Point NPC)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "94",
+    "Link": "PYDC94"
+  },
+  {
+    "Rule": "The Labyrinth of Five Essences (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "97",
+    "Link": "PYDC97"
+  },
+  {
+    "Rule": "Talismans of the Five Essences (Shadow, Stone, Water, Wind, Wood)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "98",
+    "Link": "PYDC98"
+  },
+  {
+    "Rule": "Air Elementals (Labyrinth of Five Essences)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "99",
+    "Link": "PYDC99"
+  },
+  {
+    "Rule": "Earth Elementals (Labyrinth of Five Essences)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "100",
+    "Link": "PYDC100"
+  },
+  {
+    "Rule": "Fire Bees",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "100",
+    "Link": "PYDC100"
+  },
+  {
+    "Rule": "The Blind Bear",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "100",
+    "Link": "PYDC100"
+  },
+  {
+    "Rule": "The Demon Prince",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "100",
+    "Link": "PYDC100"
+  },
+  {
+    "Rule": "Bad Trees",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "101",
+    "Link": "PYDC101"
+  },
+  {
+    "Rule": "Leech Snakes",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "101",
+    "Link": "PYDC101"
+  },
+  {
+    "Rule": "Orcs (Labyrinth of Five Essences)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "101",
+    "Link": "PYDC101"
+  },
+  {
+    "Rule": "Trapper Vines",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "101",
+    "Link": "PYDC101"
+  },
+  {
+    "Rule": "The Search for Ed (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "104",
+    "Link": "PYDC104"
+  },
+  {
+    "Rule": "Petty Goblins and Petty Goblin Variants",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "110",
+    "Link": "PYDC110"
+  },
+  {
+    "Rule": "Stone Troll",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "110",
+    "Link": "PYDC110"
+  },
+  {
+    "Rule": "Swamp Troll",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "110",
+    "Link": "PYDC110"
+  },
+  {
+    "Rule": "Hexagonal Colloid",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "111",
+    "Link": "PYDC111"
+  },
+  {
+    "Rule": "Horrible Spiders (Swarm, Small Spider, Large Spider)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "111",
+    "Link": "PYDC111"
+  },
+  {
+    "Rule": "Spider Queen",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "111",
+    "Link": "PYDC111"
+  },
+  {
+    "Rule": "Dead Philosopher",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "112",
+    "Link": "PYDC112"
+  },
+  {
+    "Rule": "Undead Warrior",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "112",
+    "Link": "PYDC112"
+  },
+  {
+    "Rule": "Dragon (The Search for Ed)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "113",
+    "Link": "PYDC113"
+  },
+  {
+    "Rule": "Joe the Barbarian and Marge the Barbarian (NPCs)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "113",
+    "Link": "PYDC113"
+  },
+  {
+    "Rule": "The Torturer's Apprentice (Adventure)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "117",
+    "Link": "PYDC117"
+  },
+  {
+    "Rule": "Torturer's Apprentice Characters (Emir Khudseen Bey, Festus Magister, Yasmin, Yusif)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "123",
+    "Link": "PYDC123"
+  },
+  {
+    "Rule": "Eunuch Guard and Halvavin Assassin",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid Dungeon Collection",
+    "Page": "124",
+    "Link": "PYDC124"
+  },
+  {
     "Rule": "Justiciar, DF PC Class",
     "Category": [
       "Templates"
