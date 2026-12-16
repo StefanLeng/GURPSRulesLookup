@@ -40762,6 +40762,412 @@
     "Link": "DFA1:49"
   },
   {
+    "Rule": "N (Scaling Encounters to Party Size and Point Total)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "4",
+    "Link": "DFA2:4"
+  },
+  {
+    "Rule": "Six-Petal Swamp Flower (Herbal Poison Remedy)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "8",
+    "Link": "DFA2:8"
+  },
+  {
+    "Rule": "Alarm Traps (Falling Debris Alarm)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "12",
+    "Link": "DFA2:12"
+  },
+  {
+    "Rule": "Cowl of Ahten-Ahten (Healing Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "18",
+    "Link": "DFA2:18"
+  },
+  {
+    "Rule": "Wandering Patrol Table (Lizard Cult)",
+    "Category": [
+      "Reference",
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "18",
+    "Link": "DFA2:18"
+  },
+  {
+    "Rule": "Book Subject Table (Draconic Metal Books)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "19",
+    "Link": "DFA2:19"
+  },
+  {
+    "Rule": "Dragon's Breath Table (Acid, Cold, Fire, Lightning, Poison Spray)",
+    "Category": [
+      "Reference",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "19",
+    "Link": "DFA2:19"
+  },
+  {
+    "Rule": "Greater Treasure Table (Weapons, Armor, Jewelry, Enchanted Items)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "19",
+    "Link": "DFA2:19"
+  },
+  {
+    "Rule": "Lesser Treasure Table (Coins and Jewelry Fragments)",
+    "Category": [
+      "Reference",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "19",
+    "Link": "DFA2:19"
+  },
+  {
+    "Rule": "Sanctity Brazier (Raises Sanctity One Level)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "22",
+    "Link": "DFA2:22"
+  },
+  {
+    "Rule": "Wandering Monster Table (Dragon Queen's Court)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "23",
+    "Link": "DFA2:23"
+  },
+  {
+    "Rule": "Dragon-Blooded Magician",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "29",
+    "Link": "DFA2:29"
+  },
+  {
+    "Rule": "Dragon-Blooded Priest",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "29",
+    "Link": "DFA2:29"
+  },
+  {
+    "Rule": "Hatchling Dragon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "30",
+    "Link": "DFA2:30"
+  },
+  {
+    "Rule": "Lizard-Man Brute",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "30",
+    "Link": "DFA2:30"
+  },
+  {
+    "Rule": "Lizard-Man Warrior",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "30",
+    "Link": "DFA2:30"
+  },
+  {
+    "Rule": "Dragon Magic (Sample Spell Sets for Dragons)",
+    "Category": [
+      "Creatures",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "31",
+    "Link": "DFA2:31"
+  },
+  {
+    "Rule": "Medium Dragon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "31",
+    "Link": "DFA2:31"
+  },
+  {
+    "Rule": "Small Dragon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "31",
+    "Link": "DFA2:31"
+  },
+  {
+    "Rule": "Kunukut and Yansolsi (Medium Dragon Cult Leaders)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "32",
+    "Link": "DFA2:32"
+  },
+  {
+    "Rule": "Vestitius Longtail (Dragon King, Large Dragon)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "33",
+    "Link": "DFA2:33"
+  },
+  {
+    "Rule": "Ataban the Sharp (Ghostly Dragon Queen)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "34",
+    "Link": "DFA2:34"
+  },
+  {
+    "Rule": "Curtain Spider",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "35",
+    "Link": "DFA2:35"
+  },
+  {
+    "Rule": "Howling Ghost",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "35",
+    "Link": "DFA2:35"
+  },
+  {
+    "Rule": "Well Beast (Blind Sea Serpent)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 2: Tomb of the Dragon King",
+    "Page": "35",
+    "Link": "DFA2:35"
+  },
+  {
+    "Rule": "Atoep Environment (Thin Air Ceiling, 0°F Cold, Druidic Magic at -10)",
+    "Category": [
+      "Environment",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "5",
+    "Link": "DFA3:5"
+  },
+  {
+    "Rule": "Living Membrane Doors (Opening Spirals, DR and HP)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "5",
+    "Link": "DFA3:5"
+  },
+  {
+    "Rule": "Vampire Chambers (Grappling, Blood-Draining Wall Veins)",
+    "Category": [
+      "Hazard",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "5",
+    "Link": "DFA3:5"
+  },
+  {
+    "Rule": "Immune Responses (Antibodies, Corrosive Surfaces, Fever, Flooding, Swelling, Toxic Gas)",
+    "Category": [
+      "Hazard",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "6",
+    "Link": "DFA3:6"
+  },
+  {
+    "Rule": "N (Scaling Encounters to Party Size and Point Total)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "8",
+    "Link": "DFA3:8"
+  },
+  {
+    "Rule": "Random Monster Table (Atoep)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "9",
+    "Link": "DFA3:9"
+  },
+  {
+    "Rule": "Sky Ship (Star-Sailing Boat)",
+    "Category": [
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "9",
+    "Link": "DFA3:9"
+  },
+  {
+    "Rule": "Cleansing Crabs (Swarm)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "10",
+    "Link": "DFA3:10"
+  },
+  {
+    "Rule": "Cultist (Atoep Death Cultist)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "10",
+    "Link": "DFA3:10"
+  },
+  {
+    "Rule": "Double Devourer",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Adventure 3: Deep Night and the Star",
+    "Page": "10",
+    "Link": "DFA3:10"
+  },
+  {
+    "Rule": "From a Sinking Ship (Mini-Dungeon: Cursed Ship, Skeleton Crew)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "3",
+    "Link": "DFA4:3"
+  },
+  {
+    "Rule": "The Blasphemed Shrine (Mini-Dungeon: Demon-Occupied Temple)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "5",
+    "Link": "DFA4:5"
+  },
+  {
+    "Rule": "A Cold Day In (Mini-Dungeon: Glacial Cave and Frost Dragon's Lair)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "7",
+    "Link": "DFA4:7"
+  },
+  {
+    "Rule": "Glacial Cave Hazards (Icy Footing, Falling Icicles from Heat Damage)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "7",
+    "Link": "DFA4:7"
+  },
+  {
+    "Rule": "All Along the Watchtower (Mini-Dungeon: Infiltrating a Signal Tower)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "9",
+    "Link": "DFA4:9"
+  },
+  {
+    "Rule": "Lava (8d+2 Burning per Second, Cooling with Water Spells)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "11",
+    "Link": "DFA4:11"
+  },
+  {
+    "Rule": "The Floor Is Lava (Mini-Dungeon: Lava Cave with Rock Mites)",
+    "Category": [
+      "Encounters",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Adventure 4: Two-Page Dungeons",
+    "Page": "11",
+    "Link": "DFA4:11"
+  },
+  {
     "Rule": "Dungeon Fantasy Career Guide (Index to Every DF Profession, Lens, Power-Up and Loadout)",
     "Category": [
       "Templates",
@@ -61277,6 +61683,185 @@
     "Book": "Dungeon Fantasy Treasures 1",
     "Page": "11",
     "Link": "DFT1:11"
+  },
+  {
+    "Rule": "Infernal Zones (Healing Spells -1 to -3, Fire Spells +1 to +3, Druidic Magic Penalty)",
+    "Category": [
+      "DFRPG",
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "4",
+    "Link": "DFDDW4"
+  },
+  {
+    "Rule": "Diabolite (Hellfire Stone, Tripled Earth Spell Costs)",
+    "Category": [
+      "DFRPG",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "5",
+    "Link": "DFDDW5"
+  },
+  {
+    "Rule": "Hell's Gate (Hellfire Portal, 6d Burning)",
+    "Category": [
+      "DFRPG",
+      "Hazard",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "5",
+    "Link": "DFDDW5"
+  },
+  {
+    "Rule": "Skull Mines (Buried Demonic Flame Trap)",
+    "Category": [
+      "DFRPG",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "5",
+    "Link": "DFDDW5"
+  },
+  {
+    "Rule": "Dæmonet (Demon-Powered Cannon)",
+    "Category": [
+      "DFRPG",
+      "Weapons",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "6",
+    "Link": "DFDDW6"
+  },
+  {
+    "Rule": "All-Purpose Workbench (Evil Altar and Universal Tool Set)",
+    "Category": [
+      "DFRPG",
+      "Gear",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "7",
+    "Link": "DFDDW7"
+  },
+  {
+    "Rule": "Demonic Door (Demon-Summoning Portal)",
+    "Category": [
+      "DFRPG",
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "7",
+    "Link": "DFDDW7"
+  },
+  {
+    "Rule": "Gremlin Engine (Curse-Releasing Infernal Machine)",
+    "Category": [
+      "DFRPG",
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "8",
+    "Link": "DFDDW8"
+  },
+  {
+    "Rule": "Malevolent Mirror (Evil-Revealing Fright Check)",
+    "Category": [
+      "DFRPG",
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "8",
+    "Link": "DFDDW8"
+  },
+  {
+    "Rule": "Soul-Harvester (Soul-Eating Sarcophagus)",
+    "Category": [
+      "DFRPG",
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "8",
+    "Link": "DFDDW8"
+  },
+  {
+    "Rule": "Appraising Hell (Selling Evil Artifacts)",
+    "Category": [
+      "DFRPG",
+      "Treasure",
+      "Resources"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "11",
+    "Link": "DFDDW11"
+  },
+  {
+    "Rule": "Bonus Character Points (Old-School Awards for Deeds)",
+    "Category": [
+      "DFRPG",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "12",
+    "Link": "DFDDW12"
+  },
+  {
+    "Rule": "Demon Watchmen",
+    "Category": [
+      "DFRPG",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "13",
+    "Link": "DFDDW13"
+  },
+  {
+    "Rule": "Demonic Artificer (Evil Spellcasting and Crafting Talent)",
+    "Category": [
+      "DFRPG",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "13",
+    "Link": "DFDDW13"
+  },
+  {
+    "Rule": "Demon-Shaper (Demonic Artificer NPC)",
+    "Category": [
+      "DFRPG",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "13",
+    "Link": "DFDDW13"
+  },
+  {
+    "Rule": "Belzébuth (Black Housecat)",
+    "Category": [
+      "DFRPG",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "14",
+    "Link": "DFDDW14"
+  },
+  {
+    "Rule": "Dirt Devil (Filth Demon)",
+    "Category": [
+      "DFRPG",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy: The Devil's Workshop",
+    "Page": "14",
+    "Link": "DFDDW14"
   },
   {
     "Rule": "Magic Aspected Locations and Items",
@@ -152176,6 +152761,543 @@
     "Book": "Pyramid #3/82",
     "Page": "13",
     "Link": "PY82:13"
+  },
+  {
+    "Rule": "Champion Archetypes, Pointless (Sage, Scout, Slayer, Hunter-of-All-Trades)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "4",
+    "Link": "PY83:4"
+  },
+  {
+    "Rule": "Pointless Monster Hunting (Point-Free Character Creation for Monster Hunters)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "4",
+    "Link": "PY83:4"
+  },
+  {
+    "Rule": "Aptitudes, Pointless (Primary, Secondary, and Tertiary Trait Choices)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "5",
+    "Link": "PY83:5"
+  },
+  {
+    "Rule": "Inhuman Options (Pointless Monster Hunting)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "6",
+    "Link": "PY83:6"
+  },
+  {
+    "Rule": "Backers and Patrons (Pointless Monster Hunting)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "7",
+    "Link": "PY83:7"
+  },
+  {
+    "Rule": "Bioenhancement and Mysticism Aptitudes (Pointless Monster Hunting)",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "7",
+    "Link": "PY83:7"
+  },
+  {
+    "Rule": "Psionic Aptitudes (ESP, Psychokinesis, Telepathy, Teleportation, Pointless)",
+    "Category": [
+      "Traits",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "8",
+    "Link": "PY83:8"
+  },
+  {
+    "Rule": "Exchanges (Trading Aptitudes, Foibles, and Wildcards, Optional Rule)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "9",
+    "Link": "PY83:9"
+  },
+  {
+    "Rule": "Foibles (Pointless Monster Hunting Weaknesses)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "9",
+    "Link": "PY83:9"
+  },
+  {
+    "Rule": "Virtues (Pointless Monster Hunting)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "10",
+    "Link": "PY83:10"
+  },
+  {
+    "Rule": "Wildcards (Pointless Monster Hunting Skill Replacements, Wildcard List)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "11",
+    "Link": "PY83:11"
+  },
+  {
+    "Rule": "Destiny Points and Destiny Point Limit (Pointless Monster Hunting)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "15",
+    "Link": "PY83:15"
+  },
+  {
+    "Rule": "Improvement in Play (Pointless Monster Hunting)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "15",
+    "Link": "PY83:15"
+  },
+  {
+    "Rule": "Knowing Your Own Strength (Logarithmic ST, Logarithmic Basic Lift)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "16",
+    "Link": "PY83:16"
+  },
+  {
+    "Rule": "Realistic Attribute Caps (Unusual Background, Peak Attribute)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "16",
+    "Link": "PY83:16"
+  },
+  {
+    "Rule": "Rescaled Damage (Logarithmic Swing and Thrust Damage)",
+    "Category": [
+      "Attributes",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "16",
+    "Link": "PY83:16"
+  },
+  {
+    "Rule": "Revised Strength Table (Logarithmic ST, BL, and Damage)",
+    "Category": [
+      "Reference",
+      "Attributes"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "17",
+    "Link": "PY83:17"
+  },
+  {
+    "Rule": "Small Strength, Rule of 10s, and Fractional Damage (Logarithmic ST)",
+    "Category": [
+      "Attributes",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "17",
+    "Link": "PY83:17"
+  },
+  {
+    "Rule": "Pricing Revised Strength and ST Caps",
+    "Category": [
+      "Attributes",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "18",
+    "Link": "PY83:18"
+  },
+  {
+    "Rule": "Strength and Machines (Converting Minimum ST and Vehicle ST)",
+    "Category": [
+      "Attributes",
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "18",
+    "Link": "PY83:18"
+  },
+  {
+    "Rule": "Weight-Based Hit Points (Logarithmic ST)",
+    "Category": [
+      "Attributes",
+      "Injury"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "18",
+    "Link": "PY83:18"
+  },
+  {
+    "Rule": "Assigning ST (Times Human Strength for Creatures and Vehicles)",
+    "Category": [
+      "Attributes",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "19",
+    "Link": "PY83:19"
+  },
+  {
+    "Rule": "Strength Rolls (Logarithmic ST)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "19",
+    "Link": "PY83:19"
+  },
+  {
+    "Rule": "Basing Perception on Health (Per from HT)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "21",
+    "Link": "PY83:21"
+  },
+  {
+    "Rule": "Expanding Per-Based Skills",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "22",
+    "Link": "PY83:22"
+  },
+  {
+    "Rule": "HT-Based Perception Cost Options (Raise HT Cost, Lower IQ Cost, Keep Costs the Same)",
+    "Category": [
+      "Attributes",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "22",
+    "Link": "PY83:22"
+  },
+  {
+    "Rule": "Speed-Based Skills (Basing Combat Skills on Basic Speed)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "23",
+    "Link": "PY83:23"
+  },
+  {
+    "Rule": "Building the Pack (Total Weight and Total Equipment Value)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "24",
+    "Link": "PY83:24"
+  },
+  {
+    "Rule": "Schrödinger's Backpack (Backpack of Holding, Undefined Gear)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "24",
+    "Link": "PY83:24"
+  },
+  {
+    "Rule": "Rummaging Around (Time and Space, Other Skills, Failed Rolls and Retries)",
+    "Category": [
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "25",
+    "Link": "PY83:25"
+  },
+  {
+    "Rule": "Rummaging Modifier Table (Schrödinger's Backpack)",
+    "Category": [
+      "Reference",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "25",
+    "Link": "PY83:25"
+  },
+  {
+    "Rule": "Specialized Packs (Schrödinger's Backpack)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "25",
+    "Link": "PY83:25"
+  },
+  {
+    "Rule": "Mental Control Points and Training Bonus Table (Technical Possession)",
+    "Category": [
+      "Reference",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "27",
+    "Link": "PY83:27"
+  },
+  {
+    "Rule": "Possessions Under Control (Technical Possession Rules)",
+    "Category": [
+      "Supernatural",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "27",
+    "Link": "PY83:27"
+  },
+  {
+    "Rule": "Trained Will (Technical Possession)",
+    "Category": [
+      "Attributes",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "27",
+    "Link": "PY83:27"
+  },
+  {
+    "Rule": "Multiple Possessors, Contagion, Sympathy, and the Power of Names",
+    "Category": [
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "28",
+    "Link": "PY83:28"
+  },
+  {
+    "Rule": "Spending Mental Control Points (Technical Possession)",
+    "Category": [
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "28",
+    "Link": "PY83:28"
+  },
+  {
+    "Rule": "Technical Possession (Attack Sequence, Cost of Possession)",
+    "Category": [
+      "Supernatural",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "28",
+    "Link": "PY83:28"
+  },
+  {
+    "Rule": "Advantages and New Modifiers for Technical Possession",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "29",
+    "Link": "PY83:29"
+  },
+  {
+    "Rule": "Exorcisms and Multiple Possessions (Technical Possession)",
+    "Category": [
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "29",
+    "Link": "PY83:29"
+  },
+  {
+    "Rule": "Painful Possession (Special Limitation, Technical Possession)",
+    "Category": [
+      "Limitations",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "29",
+    "Link": "PY83:29"
+  },
+  {
+    "Rule": "Licensed Exorcist Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "30",
+    "Link": "PY83:30"
+  },
+  {
+    "Rule": "Disadvantages for Technical Possession",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "31",
+    "Link": "PY83:31"
+  },
+  {
+    "Rule": "Eavesdropping, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "32",
+    "Link": "PY83:32"
+  },
+  {
+    "Rule": "Enervation, Possession Technique (Average)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "32",
+    "Link": "PY83:32"
+  },
+  {
+    "Rule": "Pulling Your Weight (Complementary Skills in Possession)",
+    "Category": [
+      "Skills",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "32",
+    "Link": "PY83:32"
+  },
+  {
+    "Rule": "Skills for Technical Possession (Dreaming, Mind Block, Religious Ritual, etc.)",
+    "Category": [
+      "Skills",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "32",
+    "Link": "PY83:32"
+  },
+  {
+    "Rule": "Feint, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Inquisition, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Mental Contact, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Possession, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Stagger, Possession Technique (Average)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Steal Possession, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "Terrorize, Possession Technique (Hard)",
+    "Category": [
+      "Techniques",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "33",
+    "Link": "PY83:33"
+  },
+  {
+    "Rule": "A Different Side of Dice (Nontransitive Dice Options)",
+    "Category": [
+      "Calculations"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "34",
+    "Link": "PY83:34"
+  },
+  {
+    "Rule": "Mooks and Masterminds, Dice With Destiny (Nontransitive Dice)",
+    "Category": [
+      "Calculations",
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/83",
+    "Page": "35",
+    "Link": "PY83:35"
   },
   {
     "Rule": "Havens and Hells (Dungeon Fantasy Setting, Respawning Heroes, No Money)",
