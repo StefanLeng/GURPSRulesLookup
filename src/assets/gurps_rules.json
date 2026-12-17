@@ -103922,6 +103922,24 @@
     "Link": "LTC2:29"
   },
   {
+    "Rule": "To Sneak Past a Guard Dog Downwind, QCoS Stealth vs. Dog's Hearing",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Low Tech Companion 2",
+    "Page": "29",
+    "Link": "LTC2:29"
+  },
+  {
+    "Rule": "To Sneak Past a Guard Dog Upwind, QCoS Stealth vs. Dog's Smell",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Low Tech Companion 2",
+    "Page": "29",
+    "Link": "LTC2:29"
+  },
+  {
     "Rule": "Motte and Bailey (TL2)",
     "Category": [
       "Combat"
@@ -110859,6 +110877,25 @@
     "Link": "MGA14"
   },
   {
+    "Rule": "Glossary of Magical Terms",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "5",
+    "Link": "M5"
+  },
+  {
+    "Rule": "Finding a Teacher (Learning Magic)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Magic",
+    "Page": "6",
+    "Link": "M6"
+  },
+  {
     "Rule": "Mana Levels (Magic)",
     "Category": [
       "Magic",
@@ -110869,10 +110906,57 @@
     "Link": "M6"
   },
   {
+    "Rule": "Sensing Mana",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Magic",
+    "Page": "6",
+    "Link": "M6"
+  },
+  {
+    "Rule": "Spell Prerequisites",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "6",
+    "Link": "M6"
+  },
+  {
+    "Rule": "Caster and Subject (Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "7",
+    "Link": "M7"
+  },
+  {
+    "Rule": "Critical Spell Failure Table",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "7",
+    "Link": "M7"
+  },
+  {
     "Rule": "Distraction and Injury While Spellcasting",
     "Category": [
       "Magic",
       "Injury"
+    ],
+    "Book": "Magic",
+    "Page": "7",
+    "Link": "M7"
+  },
+  {
+    "Rule": "Time Required to Cast Spells",
+    "Category": [
+      "Magic"
     ],
     "Book": "Magic",
     "Page": "7",
@@ -110888,6 +110972,15 @@
     "Link": "M7"
   },
   {
+    "Rule": "Energy Cost for Spells (Skill-Based Cost Reduction)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "8",
+    "Link": "M8"
+  },
+  {
     "Rule": "Magic Rituals by Spell Skill Level",
     "Category": [
       "Magic",
@@ -110896,6 +110989,33 @@
     "Book": "Magic",
     "Page": "8",
     "Link": "M8"
+  },
+  {
+    "Rule": "Optional Rule: Magic Ingredients",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "8",
+    "Link": "M8"
+  },
+  {
+    "Rule": "Duration of Spells and Maintaining Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "9",
+    "Link": "M9"
+  },
+  {
+    "Rule": "Limits on Effect (Magery and Effect)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "9",
+    "Link": "M9"
   },
   {
     "Rule": "Magery Exceeding Usual Limit in Casting",
@@ -110943,6 +111063,15 @@
     "Link": "M9"
   },
   {
+    "Rule": "Secret Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "9",
+    "Link": "M9"
+  },
+  {
     "Rule": "Canceling Spells",
     "Category": [
       "Magic"
@@ -110953,6 +111082,51 @@
   },
   {
     "Rule": "Casting Spells While Maintaining Other Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "10",
+    "Link": "M10"
+  },
+  {
+    "Rule": "Changing Maintained Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "10",
+    "Link": "M10"
+  },
+  {
+    "Rule": "Concentration and Maintenance of Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "10",
+    "Link": "M10"
+  },
+  {
+    "Rule": "High Skill and Cost to Maintain Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "10",
+    "Link": "M10"
+  },
+  {
+    "Rule": "One Try (Retrying Failed Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "10",
+    "Link": "M10"
+  },
+  {
+    "Rule": "Spell Duration Types",
     "Category": [
       "Magic"
     ],
@@ -110989,6 +111163,15 @@
   },
   {
     "Rule": "Calculating Distance to an Area Effect is to the Nearest Edge, not Center",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "11",
+    "Link": "M11"
+  },
+  {
+    "Rule": "Colleges of Magic",
     "Category": [
       "Magic"
     ],
@@ -111152,6 +111335,16 @@
     "Link": "M13"
   },
   {
+    "Rule": "Area Spells on a Battle Map",
+    "Category": [
+      "Magic",
+      "Combat"
+    ],
+    "Book": "Magic",
+    "Page": "13",
+    "Link": "M13"
+  },
+  {
     "Rule": "Casting a Blocking Spell Ruins any Other Spell You Were Concentrating on",
     "Category": [
       "Magic"
@@ -111246,6 +111439,15 @@
     "Link": "M14"
   },
   {
+    "Rule": "Enchantment Spells (Spell Class)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "14",
+    "Link": "M14"
+  },
+  {
     "Rule": "Inventing New Spells",
     "Category": [
       "Magic"
@@ -111263,6 +111465,34 @@
     "Book": "Magic",
     "Page": "14",
     "Link": "M14"
+  },
+  {
+    "Rule": "Special Spells (Spell Class)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "14",
+    "Link": "M14"
+  },
+  {
+    "Rule": "Designing Wizard Characters",
+    "Category": [
+      "Magic",
+      "Character Creation"
+    ],
+    "Book": "Magic",
+    "Page": "15",
+    "Link": "M15"
+  },
+  {
+    "Rule": "Player-Created Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "15",
+    "Link": "M15"
   },
   {
     "Rule": "Enchanting an Item Requires 15+ Skill in the Enchant Spell and the Specific Spell Enchantment",
@@ -111283,6 +111513,16 @@
     "Book": "Magic",
     "Page": "16",
     "Link": "M16"
+  },
+  {
+    "Rule": "Controlling PC Enchantment",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "17",
+    "Link": "M17"
   },
   {
     "Rule": "Only One Powerstone can be Used at Once",
@@ -111315,7 +111555,47 @@
     "Link": "M17"
   },
   {
+    "Rule": "Success Rolls for Enchanting",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "17",
+    "Link": "M17"
+  },
+  {
+    "Rule": "Enchantments Without Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "18",
+    "Link": "M18"
+  },
+  {
+    "Rule": "Enchantments Without Spells",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "18",
+    "Link": "M18"
+  },
+  {
     "Rule": "Interruptions During Slow and Sure Method Enchanting",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "18",
+    "Link": "M18"
+  },
+  {
+    "Rule": "Multiply Enchanted Items",
     "Category": [
       "Magic",
       "Gear"
@@ -111335,6 +111615,26 @@
     "Link": "M18"
   },
   {
+    "Rule": "\"Always On\" Magic Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "19",
+    "Link": "M19"
+  },
+  {
+    "Rule": "Identifying Magical Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "19",
+    "Link": "M19"
+  },
+  {
     "Rule": "Using and Controlling Magic Items",
     "Category": [
       "Magic",
@@ -111345,6 +111645,16 @@
     "Link": "M19"
   },
   {
+    "Rule": "Buying Magic Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "20",
+    "Link": "M20"
+  },
+  {
     "Rule": "Powerstone Costs",
     "Category": [
       "Reference",
@@ -111353,6 +111663,45 @@
     "Book": "Magic",
     "Page": "20",
     "Link": "M20"
+  },
+  {
+    "Rule": "Economics and Enchantment (The Business of Enchantment)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "21",
+    "Link": "M21"
+  },
+  {
+    "Rule": "Second-Hand Enchantments",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "21",
+    "Link": "M21"
+  },
+  {
+    "Rule": "Selling Magic Items",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "21",
+    "Link": "M21"
+  },
+  {
+    "Rule": "Spell Descriptions (How to Read Spell Entries)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "22",
+    "Link": "M22"
   },
   {
     "Rule": "Air Spell College",
@@ -111617,6 +111966,16 @@
     "Link": "M29"
   },
   {
+    "Rule": "Hybrids (Animal Spells)",
+    "Category": [
+      "Magic",
+      "Creatures"
+    ],
+    "Book": "Magic",
+    "Page": "29",
+    "Link": "M29"
+  },
+  {
     "Rule": "Animal Control, Animal College",
     "Category": [
       "Spells"
@@ -111656,6 +112015,16 @@
     "Rule": "Master, Animal College",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "30",
+    "Link": "M30"
+  },
+  {
+    "Rule": "Sample Animal Control Energy Costs",
+    "Category": [
+      "Reference",
+      "Magic"
     ],
     "Book": "Magic",
     "Page": "30",
@@ -112913,6 +113282,16 @@
     "Link": "M55"
   },
   {
+    "Rule": "Small Earth Elemental",
+    "Category": [
+      "Magic",
+      "Creatures"
+    ],
+    "Book": "Magic",
+    "Page": "55",
+    "Link": "M55"
+  },
+  {
     "Rule": "Enchant Spell and Temporary Enchantment Spell",
     "Category": [
       "Magic"
@@ -113230,6 +113609,16 @@
     "Link": "M62"
   },
   {
+    "Rule": "Weapon Enchantments",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Magic",
+    "Page": "62",
+    "Link": "M62"
+  },
+  {
     "Rule": "Dancing Weapon, Enchantment College",
     "Category": [
       "Spells"
@@ -113357,6 +113746,16 @@
     "Link": "M65"
   },
   {
+    "Rule": "Armor Enchantments",
+    "Category": [
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Magic",
+    "Page": "66",
+    "Link": "M66"
+  },
+  {
     "Rule": "Blank Spell Arrow, Enchantment College",
     "Category": [
       "Spells"
@@ -113438,6 +113837,16 @@
     "Link": "M68"
   },
   {
+    "Rule": "Limiting Enchantments",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "68",
+    "Link": "M68"
+  },
+  {
     "Rule": "Name, Enchantment College",
     "Category": [
       "Spells"
@@ -113472,6 +113881,26 @@
     "Book": "Magic",
     "Page": "69",
     "Link": "M69"
+  },
+  {
+    "Rule": "Wizardly Tools (Enchantments)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "69",
+    "Link": "M69"
+  },
+  {
+    "Rule": "Dedicated, Exclusive, and One-College Powerstones",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "70",
+    "Link": "M70"
   },
   {
     "Rule": "Homunculus in a Bottle Enchantment, Spirit of a Wizard",
@@ -113550,6 +113979,16 @@
     "Rule": "Crystal Ball, Enchantment College",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "71",
+    "Link": "M71"
+  },
+  {
+    "Rule": "Devotional Enchantment",
+    "Category": [
+      "Magic",
+      "Divinity"
     ],
     "Book": "Magic",
     "Page": "71",
@@ -113847,6 +114286,16 @@
     "Rule": "Burning Touch, Fire College",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "76",
+    "Link": "M76"
+  },
+  {
+    "Rule": "Small Fire Elemental",
+    "Category": [
+      "Magic",
+      "Creatures"
     ],
     "Book": "Magic",
     "Page": "76",
@@ -114629,6 +115078,15 @@
     "Link": "M95"
   },
   {
+    "Rule": "Scary Illusions",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "95",
+    "Link": "M95"
+  },
+  {
     "Rule": "Simple Illusion, Illusion College",
     "Category": [
       "Spells"
@@ -115176,6 +115634,15 @@
     "Book": "Magic",
     "Page": "107",
     "Link": "M107"
+  },
+  {
+    "Rule": "Divination and Standard Divinations",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "108",
+    "Link": "M108"
   },
   {
     "Rule": "Divination, Knowledge College",
@@ -116152,6 +116619,15 @@
     "Link": "M130"
   },
   {
+    "Rule": "Linking Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "130",
+    "Link": "M130"
+  },
+  {
     "Rule": "Suspend Magery, Meta-Spell College",
     "Category": [
       "Spells"
@@ -117070,6 +117546,17 @@
     "Link": "M150"
   },
   {
+    "Rule": "Skull-Spirit Template (224 Points)",
+    "Category": [
+      "Magic",
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Magic",
+    "Page": "150",
+    "Link": "M150"
+  },
+  {
     "Rule": "Steal Energy, Necromancy College",
     "Category": [
       "Spells"
@@ -117320,6 +117807,15 @@
     "Rule": "Banish, Necromancy College",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "156",
+    "Link": "M156"
+  },
+  {
+    "Rule": "Black Magic",
+    "Category": [
+      "Magic"
     ],
     "Book": "Magic",
     "Page": "156",
@@ -117773,6 +118269,16 @@
     "Rule": "Plant Form Other, Plant College",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "165",
+    "Link": "M165"
+  },
+  {
+    "Rule": "Plant Meta-Traits",
+    "Category": [
+      "Traits",
+      "Magic"
     ],
     "Book": "Magic",
     "Page": "165",
@@ -118679,6 +119185,16 @@
     "Link": "M183"
   },
   {
+    "Rule": "Body of Plastic Meta-Trait",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Magic",
+    "Page": "183",
+    "Link": "M183"
+  },
+  {
     "Rule": "Body of Plastic, Technology College",
     "Category": [
       "Spells"
@@ -119111,6 +119627,16 @@
     "Link": "M191"
   },
   {
+    "Rule": "Small Water Elemental",
+    "Category": [
+      "Magic",
+      "Creatures"
+    ],
+    "Book": "Magic",
+    "Page": "191",
+    "Link": "M191"
+  },
+  {
     "Rule": "Steam Jet, Water College",
     "Category": [
       "Spells"
@@ -119222,6 +119748,16 @@
     "Rule": "Current, Weather and Water Colleges",
     "Category": [
       "Spells"
+    ],
+    "Book": "Magic",
+    "Page": "194",
+    "Link": "M194"
+  },
+  {
+    "Rule": "The Beaufort Scale (Wind Speeds)",
+    "Category": [
+      "Reference",
+      "Environment"
     ],
     "Book": "Magic",
     "Page": "194",
@@ -119446,6 +119982,89 @@
     "Link": "M198"
   },
   {
+    "Rule": "Clerical Magic (Clerical Spells, Sanctity, Power Investiture)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Magic",
+    "Page": "199",
+    "Link": "M199"
+  },
+  {
+    "Rule": "\"Holy\" Spells",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Magic",
+    "Page": "200",
+    "Link": "M200"
+  },
+  {
+    "Rule": "Alternate Prerequisites (Shortening Chains, Advantage-Based Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "200",
+    "Link": "M200"
+  },
+  {
+    "Rule": "Other Ritual Idioms",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "200",
+    "Link": "M200"
+  },
+  {
+    "Rule": "Ritual Magic (Alternative Magic System)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "200",
+    "Link": "M200"
+  },
+  {
+    "Rule": "Improvisational Magic (Magery and Improvised Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "201",
+    "Link": "M201"
+  },
+  {
+    "Rule": "Renaming Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "201",
+    "Link": "M201"
+  },
+  {
+    "Rule": "Wild Talents (Improvised Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "201",
+    "Link": "M201"
+  },
+  {
+    "Rule": "Spell Defaults",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "202",
+    "Link": "M202"
+  },
+  {
     "Rule": "Syntactic Magic System",
     "Category": [
       "Magic"
@@ -119453,6 +120072,60 @@
     "Book": "Magic",
     "Page": "202",
     "Link": "M202"
+  },
+  {
+    "Rule": "Syntactic Magic: Spell and Word Parameters",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "202",
+    "Link": "M202"
+  },
+  {
+    "Rule": "Wildcard Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "202",
+    "Link": "M202"
+  },
+  {
+    "Rule": "Cantrips and Words of Power (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "203",
+    "Link": "M203"
+  },
+  {
+    "Rule": "Syntactic Magic Verbs and Nouns",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "204",
+    "Link": "M204"
+  },
+  {
+    "Rule": "Syntactic Magic: Transform and Linking Syntactic Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "204",
+    "Link": "M204"
+  },
+  {
+    "Rule": "A Syntactic Spell: Waterproofing",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "205",
+    "Link": "M205"
   },
   {
     "Rule": "Symbolic and Runic Magic System",
@@ -119464,6 +120137,35 @@
     "Link": "M205"
   },
   {
+    "Rule": "Symbol Casting Alternatives (Parchment, Inscriptions, Finger Tracing, Tokens)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "207",
+    "Link": "M207"
+  },
+  {
+    "Rule": "The Futhark Runes (Symbol Magic Table)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "208",
+    "Link": "M208"
+  },
+  {
+    "Rule": "The Ogham Alphabet (Symbol Magic Table)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "209",
+    "Link": "M209"
+  },
+  {
     "Rule": "Alchemy (Magic)",
     "Category": [
       "Magic",
@@ -119472,6 +120174,870 @@
     "Book": "Magic",
     "Page": "210",
     "Link": "M210"
+  },
+  {
+    "Rule": "Making Alchemical Items",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "210",
+    "Link": "M210"
+  },
+  {
+    "Rule": "Alchemical Formulas and Secrets",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Alchemical Laboratories",
+    "Category": [
+      "Alchemy",
+      "Gear"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Gadgeteer Alchemists",
+    "Category": [
+      "Magic",
+      "Professions"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Herb Lore Skill",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Other Alchemist Abilities",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Wizard Alchemists",
+    "Category": [
+      "Magic",
+      "Professions"
+    ],
+    "Book": "Magic",
+    "Page": "211",
+    "Link": "M211"
+  },
+  {
+    "Rule": "Detection and Analysis of Elixirs (Simple Chemistry)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Magic",
+    "Page": "212",
+    "Link": "M212"
+  },
+  {
+    "Rule": "Inventing New Elixirs",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "212",
+    "Link": "M212"
+  },
+  {
+    "Rule": "Using Alchemical Items",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Magic",
+    "Page": "212",
+    "Link": "M212"
+  },
+  {
+    "Rule": "Beast-Speech Elixir (Animal Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Bird Control Elixir (Animal Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Dragonslaying Elixir (Animal Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Elixir Cost and Availability",
+    "Category": [
+      "Alchemy",
+      "Resources"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Elixirs and Magic Resistance",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Forms of Elixir (Potion, Ointment, Pastille, Powder)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Magic",
+    "Page": "213",
+    "Link": "M213"
+  },
+  {
+    "Rule": "Aging Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Battle Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Endurance Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Fetching and Carrying Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Horsemanship Elixir (Animal Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Invulnerability Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Leadership Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Speed Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Stealth Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Strength Elixir (Combat Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "214",
+    "Link": "M214"
+  },
+  {
+    "Rule": "Death Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Fear Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Foolishness Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Frustration Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Hatred Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Jealousy Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Lecherousness Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Madness Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Odium Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Self-Love Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Unluckiness Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Weakness Elixir (Hostile Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "215",
+    "Link": "M215"
+  },
+  {
+    "Rule": "Attractiveness Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Fire Resistance Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Flight Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Gambling Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Invisibility Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Luck Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Magic Resistance Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Pain Resistance Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Transformation Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "True Sight Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Water Breathing Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Water-Walking Elixir (Magical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "216",
+    "Link": "M216"
+  },
+  {
+    "Rule": "Alchemical Antidote (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Awakening Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Eternal Rest Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Fertility Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Healing Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Health Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Hybridization Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Lichdom Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Long Slumber Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Reanimation Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "217",
+    "Link": "M217"
+  },
+  {
+    "Rule": "Charisma Elixir (Mental Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Foresight Elixir (Mental Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Hardheartedness Elixir (Mental Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Popular Elixirs",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Regeneration Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Resurrection Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Sleep Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Tranquility Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Universal Antidote Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Youth Elixir (Medical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "218",
+    "Link": "M218"
+  },
+  {
+    "Rule": "Craftsmanship Elixir (Skills and Physical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Drunkenness Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Forgetfulness Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Friendship Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Gullibility Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Hearing Elixir (Skills and Physical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Keen Sight Elixir (Skills and Physical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Love Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Memory Elixir (Mental Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Music Elixir (Skills and Physical Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Truth Elixir (Mental Control Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Wisdom Elixir (Mental Elixir)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Magic",
+    "Page": "219",
+    "Link": "M219"
+  },
+  {
+    "Rule": "Alchemical Charms",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Magic",
+    "Page": "220",
+    "Link": "M220"
+  },
+  {
+    "Rule": "Alkahest (Universal Solvent)",
+    "Category": [
+      "Alchemy",
+      "Material"
+    ],
+    "Book": "Magic",
+    "Page": "220",
+    "Link": "M220"
+  },
+  {
+    "Rule": "Homunculus (Alchemical Preparation)",
+    "Category": [
+      "Alchemy",
+      "Creatures"
+    ],
+    "Book": "Magic",
+    "Page": "221",
+    "Link": "M221"
+  },
+  {
+    "Rule": "Philosophers' Stone",
+    "Category": [
+      "Alchemy",
+      "Treasure"
+    ],
+    "Book": "Magic",
+    "Page": "221",
+    "Link": "M221"
+  },
+  {
+    "Rule": "Magically Potent Materials",
+    "Category": [
+      "Alchemy",
+      "Material"
+    ],
+    "Book": "Magic",
+    "Page": "222",
+    "Link": "M222"
   },
   {
     "Rule": "Magic Spells List",
@@ -167111,6 +168677,741 @@
     "Link": "SS1:68"
   },
   {
+    "Rule": "Transhuman Space Glossary (Spacecraft Terms)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "4",
+    "Link": "SS8:4"
+  },
+  {
+    "Rule": "Armor Equivalents Table (Transhuman Spacecraft)",
+    "Category": [
+      "Reference",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "5",
+    "Link": "SS8:5"
+  },
+  {
+    "Rule": "Spacecraft Hulls (Smaller and Larger Systems)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "5",
+    "Link": "SS8:5"
+  },
+  {
+    "Rule": "Tech Level of Transhuman Spacecraft",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "5",
+    "Link": "SS8:5"
+  },
+  {
+    "Rule": "Converting Existing Vessels (Spacecraft of the Solar System to Spaceships)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "6",
+    "Link": "SS8:6"
+  },
+  {
+    "Rule": "Space Drive Table (Transhuman Space Drives)",
+    "Category": [
+      "Reference",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "7",
+    "Link": "SS8:7"
+  },
+  {
+    "Rule": "Design Features (Biomechanical, Methane and Ammonia Reaction Mass)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "8",
+    "Link": "SS8:8"
+  },
+  {
+    "Rule": "Fission Air-Ram (TL7) and Fission Air-Ram Table",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "8",
+    "Link": "SS8:8"
+  },
+  {
+    "Rule": "Laser Rocket (TL9) and Laser Rocket Table",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "8",
+    "Link": "SS8:8"
+  },
+  {
+    "Rule": "Combat Scales (Transhuman Space Ship Combat)",
+    "Category": [
+      "Combat",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "9",
+    "Link": "SS8:9"
+  },
+  {
+    "Rule": "Design Switches (Advanced Computers, Exposed Radiators)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "9",
+    "Link": "SS8:9"
+  },
+  {
+    "Rule": "Telescoping Robot Arms (Spacecraft System)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "9",
+    "Link": "SS8:9"
+  },
+  {
+    "Rule": "Travel in the Solar System (Gas Giant Rotation Speed Table)",
+    "Category": [
+      "Space",
+      "Reference"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "9",
+    "Link": "SS8:9"
+  },
+  {
+    "Rule": "X-Ray Laser Munitions (TL10)",
+    "Category": [
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "9",
+    "Link": "SS8:9"
+  },
+  {
+    "Rule": "Economic Considerations (Fuel and Reaction Mass Costs)",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "10",
+    "Link": "SS8:10"
+  },
+  {
+    "Rule": "Radiation Hazards and Radiation Protection Table (Spacecraft)",
+    "Category": [
+      "Space",
+      "Hazard",
+      "Reference"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "10",
+    "Link": "SS8:10"
+  },
+  {
+    "Rule": "Kupu-Kupu-Class AKV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "11",
+    "Link": "SS8:11"
+  },
+  {
+    "Rule": "Spacecraft Statistics Abbreviations",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "11",
+    "Link": "SS8:11"
+  },
+  {
+    "Rule": "Rajasi-Class AKV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "12",
+    "Link": "SS8:12"
+  },
+  {
+    "Rule": "SIM-7 Predator-Class AKV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "12",
+    "Link": "SS8:12"
+  },
+  {
+    "Rule": "Shepard-Class DSOV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "13",
+    "Link": "SS8:13"
+  },
+  {
+    "Rule": "Zhengyang-Class AKV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "13",
+    "Link": "SS8:13"
+  },
+  {
+    "Rule": "Mojave-Class ESV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "14",
+    "Link": "SS8:14"
+  },
+  {
+    "Rule": "Thule-Class DSOV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "14",
+    "Link": "SS8:14"
+  },
+  {
+    "Rule": "Chronos-Class TAV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "15",
+    "Link": "SS8:15"
+  },
+  {
+    "Rule": "Sunlance-Class ESV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "15",
+    "Link": "SS8:15"
+  },
+  {
+    "Rule": "Diaoche-Class TCAV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "16",
+    "Link": "SS8:16"
+  },
+  {
+    "Rule": "Eurofighter Tempest TCAV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "16",
+    "Link": "SS8:16"
+  },
+  {
+    "Rule": "Mercury-Class HLV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "17",
+    "Link": "SS8:17"
+  },
+  {
+    "Rule": "Molniya-Class Ballistic Ramjet TAV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "17",
+    "Link": "SS8:17"
+  },
+  {
+    "Rule": "Pegasus-Class TAV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "18",
+    "Link": "SS8:18"
+  },
+  {
+    "Rule": "SATV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "18",
+    "Link": "SS8:18"
+  },
+  {
+    "Rule": "Lewis-Class HSTV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "19",
+    "Link": "SS8:19"
+  },
+  {
+    "Rule": "Parus-Class HSTV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "19",
+    "Link": "SS8:19"
+  },
+  {
+    "Rule": "Spokane-Class HSTV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "20",
+    "Link": "SS8:20"
+  },
+  {
+    "Rule": "Zhongguang-Class HSTV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "20",
+    "Link": "SS8:20"
+  },
+  {
+    "Rule": "AC-425 Seminole-Class MAV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "21",
+    "Link": "SS8:21"
+  },
+  {
+    "Rule": "MAV-IIB Puma (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "21",
+    "Link": "SS8:21"
+  },
+  {
+    "Rule": "Bumblebee Work Pod (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "22",
+    "Link": "SS8:22"
+  },
+  {
+    "Rule": "Kagoshima-Class OTV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "22",
+    "Link": "SS8:22"
+  },
+  {
+    "Rule": "Schaffer-Class OTV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "23",
+    "Link": "SS8:23"
+  },
+  {
+    "Rule": "Steptoe-Class Debris Recovery Vehicle (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "23",
+    "Link": "SS8:23"
+  },
+  {
+    "Rule": "Tahmas-Class Interstation Transport Pod (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "24",
+    "Link": "SS8:24"
+  },
+  {
+    "Rule": "Usagi-Class \"Hopper\" Lunar Transit Vehicle (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "24",
+    "Link": "SS8:24"
+  },
+  {
+    "Rule": "Meizi-Class PSV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "25",
+    "Link": "SS8:25"
+  },
+  {
+    "Rule": "Mochi-Class PSV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "25",
+    "Link": "SS8:25"
+  },
+  {
+    "Rule": "DCS-4 Grizzly-Class SCV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "26",
+    "Link": "SS8:26"
+  },
+  {
+    "Rule": "Gang Lung-Class SCV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "26",
+    "Link": "SS8:26"
+  },
+  {
+    "Rule": "Avskèrmar SDP (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "27",
+    "Link": "SS8:27"
+  },
+  {
+    "Rule": "Shengzi-Class SCV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "27",
+    "Link": "SS8:27"
+  },
+  {
+    "Rule": "Barricade-Class SDP (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "28",
+    "Link": "SS8:28"
+  },
+  {
+    "Rule": "Shanzi-Class SDP (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "28",
+    "Link": "SS8:28"
+  },
+  {
+    "Rule": "DFS-3C Archangel-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "29",
+    "Link": "SS8:29"
+  },
+  {
+    "Rule": "Königsberg-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "30",
+    "Link": "SS8:30"
+  },
+  {
+    "Rule": "LSDV-5 Hermann Oberth-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "30",
+    "Link": "SS8:30"
+  },
+  {
+    "Rule": "Riguang-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "31",
+    "Link": "SS8:31"
+  },
+  {
+    "Rule": "Salahudin Samboja-Class Unmanned SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "31",
+    "Link": "SS8:31"
+  },
+  {
+    "Rule": "SDV-90 Resolution- and Gram-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "32",
+    "Link": "SS8:32"
+  },
+  {
+    "Rule": "Xingzhai-Class SDV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "32",
+    "Link": "SS8:32"
+  },
+  {
+    "Rule": "Asteroid Base (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "33",
+    "Link": "SS8:33"
+  },
+  {
+    "Rule": "Cynosure-Class Station (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "34",
+    "Link": "SS8:34"
+  },
+  {
+    "Rule": "Omnistar-Class Space Platform (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "34",
+    "Link": "SS8:34"
+  },
+  {
+    "Rule": "Von Braun-Class Station (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "35",
+    "Link": "SS8:35"
+  },
+  {
+    "Rule": "Vulcan-Class Station (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "35",
+    "Link": "SS8:35"
+  },
+  {
+    "Rule": "Ernst Opik-Class (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "36",
+    "Link": "SS8:36"
+  },
+  {
+    "Rule": "Nadezhda Bioship (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "36",
+    "Link": "SS8:36"
+  },
+  {
+    "Rule": "SEM-23B Peregrine Remote Survey Vehicle (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "37",
+    "Link": "SS8:37"
+  },
+  {
+    "Rule": "Solaris (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "37",
+    "Link": "SS8:37"
+  },
+  {
+    "Rule": "X-92 AKV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "37",
+    "Link": "SS8:37"
+  },
+  {
+    "Rule": "Golub-Class USV (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "38",
+    "Link": "SS8:38"
+  },
+  {
+    "Rule": "Mudlark-Class USV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "39",
+    "Link": "SS8:39"
+  },
+  {
+    "Rule": "Sudbury-Class USV (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "39",
+    "Link": "SS8:39"
+  },
+  {
+    "Rule": "Alternate Settings (Cyber Space 2100, Red Star White Star, Transhuman Stars, Interstellar)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "Spaceships 8: Transhuman Spacecraft",
+    "Page": "40",
+    "Link": "SS8:40"
+  },
+  {
     "Rule": "Steampunk Tech Level (TL5+1)",
     "Category": [
       "Setting"
@@ -177360,6 +179661,3067 @@
     "Book": "Thaumatology: Urban Magics",
     "Page": "16",
     "Link": "TUM16"
+  },
+  {
+    "Rule": "Genotype/Model Appearance (Racial Appearance vs. Humans)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "4",
+    "Link": "THSBB4"
+  },
+  {
+    "Rule": "Genotype/Model Reputations",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "5",
+    "Link": "THSBB5"
+  },
+  {
+    "Rule": "Pheromone Effects (Vomeronasal Organ)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "5",
+    "Link": "THSBB5"
+  },
+  {
+    "Rule": "Build-Related Disadvantages (Parahumans and Bioroids)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Extreme Sexual Dimorphism (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Feathers (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Parthenogenesis (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Passing Appearance (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Scales (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "The Bioshell Lens",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "6",
+    "Link": "THSBB6"
+  },
+  {
+    "Rule": "Bioroid IQ",
+    "Category": [
+      "Attributes",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "7",
+    "Link": "THSBB7"
+  },
+  {
+    "Rule": "Cannot Jump and Thin Frame (Quirks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "7",
+    "Link": "THSBB7"
+  },
+  {
+    "Rule": "Compulsive Counting (Compulsive Behavior)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "7",
+    "Link": "THSBB7"
+  },
+  {
+    "Rule": "Short Arms (Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "7",
+    "Link": "THSBB7"
+  },
+  {
+    "Rule": "Short Legs (Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "7",
+    "Link": "THSBB7"
+  },
+  {
+    "Rule": "Active VNO Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "8",
+    "Link": "THSBB8"
+  },
+  {
+    "Rule": "Features (Reflective Eyes, Taboo Traits Aggressiveness and Fixed IQ, Unaffected by SAD)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "8",
+    "Link": "THSBB8"
+  },
+  {
+    "Rule": "Perfume Glands Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "9",
+    "Link": "THSBB9"
+  },
+  {
+    "Rule": "Pheromone Control Meta-Trait",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "9",
+    "Link": "THSBB9"
+  },
+  {
+    "Rule": "Pheromone Control Options (No, Limited, Moderate, Strong Pheromones)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "9",
+    "Link": "THSBB9"
+  },
+  {
+    "Rule": "Arctic Aquamorph Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "11",
+    "Link": "THSBB11"
+  },
+  {
+    "Rule": "Ariadne Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "11",
+    "Link": "THSBB11"
+  },
+  {
+    "Rule": "Avatar Racial Template (Male and Female)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "11",
+    "Link": "THSBB11"
+  },
+  {
+    "Rule": "Brownie Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "12",
+    "Link": "THSBB12"
+  },
+  {
+    "Rule": "Chiroptian Racial Template (Camazotz Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "12",
+    "Link": "THSBB12"
+  },
+  {
+    "Rule": "Drylander Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "12",
+    "Link": "THSBB12"
+  },
+  {
+    "Rule": "Kumo Racial Template (Freefall Design)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "12",
+    "Link": "THSBB12"
+  },
+  {
+    "Rule": "Han Alpha Variant Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "13",
+    "Link": "THSBB13"
+  },
+  {
+    "Rule": "Herakles Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "13",
+    "Link": "THSBB13"
+  },
+  {
+    "Rule": "Proto-Tennin Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "13",
+    "Link": "THSBB13"
+  },
+  {
+    "Rule": "Tennin II (\"Anu\") Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "13",
+    "Link": "THSBB13"
+  },
+  {
+    "Rule": "Tennin III Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "13",
+    "Link": "THSBB13"
+  },
+  {
+    "Rule": "Kouros Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "14",
+    "Link": "THSBB14"
+  },
+  {
+    "Rule": "MacLarren Clone Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "14",
+    "Link": "THSBB14"
+  },
+  {
+    "Rule": "Mahatma Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "14",
+    "Link": "THSBB14"
+  },
+  {
+    "Rule": "Mars Adapt (\"Red Bear\") Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "14",
+    "Link": "THSBB14"
+  },
+  {
+    "Rule": "Misha Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "14",
+    "Link": "THSBB14"
+  },
+  {
+    "Rule": "Germline Improvement Modification (\"Pre-Alpha\") Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "15",
+    "Link": "THSBB15"
+  },
+  {
+    "Rule": "J7-S53 Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "15",
+    "Link": "THSBB15"
+  },
+  {
+    "Rule": "Pandora Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "15",
+    "Link": "THSBB15"
+  },
+  {
+    "Rule": "Methuselah Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "16",
+    "Link": "THSBB16"
+  },
+  {
+    "Rule": "Purushagor Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "16",
+    "Link": "THSBB16"
+  },
+  {
+    "Rule": "Ranger Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "16",
+    "Link": "THSBB16"
+  },
+  {
+    "Rule": "Salud Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "16",
+    "Link": "THSBB16"
+  },
+  {
+    "Rule": "Guardian Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "17",
+    "Link": "THSBB17"
+  },
+  {
+    "Rule": "Hamas Racial Template (Beta)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "17",
+    "Link": "THSBB17"
+  },
+  {
+    "Rule": "Helot Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "18",
+    "Link": "THSBB18"
+  },
+  {
+    "Rule": "Istislaam Racial Template (Beta)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "18",
+    "Link": "THSBB18"
+  },
+  {
+    "Rule": "Utopia Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "18",
+    "Link": "THSBB18"
+  },
+  {
+    "Rule": "Zhiminde Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "18",
+    "Link": "THSBB18"
+  },
+  {
+    "Rule": "Gillmorph Racial Template (Bioshell Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "19",
+    "Link": "THSBB19"
+  },
+  {
+    "Rule": "Nemo Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "19",
+    "Link": "THSBB19"
+  },
+  {
+    "Rule": "Busr Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "20",
+    "Link": "THSBB20"
+  },
+  {
+    "Rule": "Chronos Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "20",
+    "Link": "THSBB20"
+  },
+  {
+    "Rule": "Purushmachh Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "20",
+    "Link": "THSBB20"
+  },
+  {
+    "Rule": "Seawolf Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "20",
+    "Link": "THSBB20"
+  },
+  {
+    "Rule": "Snow Viper Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "20",
+    "Link": "THSBB20"
+  },
+  {
+    "Rule": "Bioroids and Gender",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "21",
+    "Link": "THSBB21"
+  },
+  {
+    "Rule": "Clarke-1 Vac Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "21",
+    "Link": "THSBB21"
+  },
+  {
+    "Rule": "Europan Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "22",
+    "Link": "THSBB22"
+  },
+  {
+    "Rule": "Hamlin Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "22",
+    "Link": "THSBB22"
+  },
+  {
+    "Rule": "Algonaut Racial Template (Omokage Labs, Bioshell and Free Variants)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "23",
+    "Link": "THSBB23"
+  },
+  {
+    "Rule": "Hecate Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "23",
+    "Link": "THSBB23"
+  },
+  {
+    "Rule": "Houri Racial Template (Scheherazade Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "23",
+    "Link": "THSBB23"
+  },
+  {
+    "Rule": "May-I Racial Template (ZR-12)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "23",
+    "Link": "THSBB23"
+  },
+  {
+    "Rule": "Bingmayong Racial Template (Omokage Labs)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "24",
+    "Link": "THSBB24"
+  },
+  {
+    "Rule": "Elf Kitten Racial Template (Omokage Labs)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "24",
+    "Link": "THSBB24"
+  },
+  {
+    "Rule": "Leonardo Racial Template (Omokage Labs)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "24",
+    "Link": "THSBB24"
+  },
+  {
+    "Rule": "Nonhumanoid Bioroids",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "25",
+    "Link": "THSBB25"
+  },
+  {
+    "Rule": "Rodosha Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "25",
+    "Link": "THSBB25"
+  },
+  {
+    "Rule": "Spartan Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "26",
+    "Link": "THSBB26"
+  },
+  {
+    "Rule": "Tiaoqi Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "26",
+    "Link": "THSBB26"
+  },
+  {
+    "Rule": "Titan Wrestler Racial Template (Bigger Daddy, Thunder Lizard Bioshells)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "26",
+    "Link": "THSBB26"
+  },
+  {
+    "Rule": "Budget Model Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "27",
+    "Link": "THSBB27"
+  },
+  {
+    "Rule": "Eros Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "27",
+    "Link": "THSBB27"
+  },
+  {
+    "Rule": "Girl/Boy Next Door Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "27",
+    "Link": "THSBB27"
+  },
+  {
+    "Rule": "Huli Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "27",
+    "Link": "THSBB27"
+  },
+  {
+    "Rule": "Nyame Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "27",
+    "Link": "THSBB27"
+  },
+  {
+    "Rule": "Submissa Racial Template (Triad Pleasure Model)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "28",
+    "Link": "THSBB28"
+  },
+  {
+    "Rule": "Valkyrie Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "28",
+    "Link": "THSBB28"
+  },
+  {
+    "Rule": "Void Flyer Racial Template (Void Soldier, ZR-23 Lenses)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "28",
+    "Link": "THSBB28"
+  },
+  {
+    "Rule": "Xenocop Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "28",
+    "Link": "THSBB28"
+  },
+  {
+    "Rule": "Doolittle Dolphin Uplift Racial Template (Delphís Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "29",
+    "Link": "THSBB29"
+  },
+  {
+    "Rule": "Ganesh Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "30",
+    "Link": "THSBB30"
+  },
+  {
+    "Rule": "Monkey Plus Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "30",
+    "Link": "THSBB30"
+  },
+  {
+    "Rule": "Neo-Pinniped Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "30",
+    "Link": "THSBB30"
+  },
+  {
+    "Rule": "Rat King Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "30",
+    "Link": "THSBB30"
+  },
+  {
+    "Rule": "War-Dop \"D-Model\" Uplift Racial Template (E-Model Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Bioroid Bazaar",
+    "Page": "31",
+    "Link": "THSBB31"
+  },
+  {
+    "Rule": "Waves and 4e Tech Levels (Third, Fourth, and Fifth Wave)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "6",
+    "Link": "THSCT6"
+  },
+  {
+    "Rule": "Crossing Waves (Visiting Up, Visiting Down)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "7",
+    "Link": "THSCT7"
+  },
+  {
+    "Rule": "Gritty vs. Cinematic (Transhuman Space)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "13",
+    "Link": "THSCT13"
+  },
+  {
+    "Rule": "Mutable Point Totals",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "17",
+    "Link": "THSCT17"
+  },
+  {
+    "Rule": "Space Travel Costs and Medical Requirements (2100)",
+    "Category": [
+      "Space",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "23",
+    "Link": "THSCT23"
+  },
+  {
+    "Rule": "Disadvantage Limits (Transhuman Space)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "34",
+    "Link": "THSCT34"
+  },
+  {
+    "Rule": "Tech Level and Languages in 2100",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "34",
+    "Link": "THSCT34"
+  },
+  {
+    "Rule": "Vehicle ST and Other Attributes (Vehicles and Cybershells as Characters, HT, Handling, SR)",
+    "Category": [
+      "Vehicles",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "34",
+    "Link": "THSCT34"
+  },
+  {
+    "Rule": "Character Point Levels (Transhuman Space)",
+    "Category": [
+      "Character Points",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "35",
+    "Link": "THSCT35"
+  },
+  {
+    "Rule": "Cultural Familiarity in 2100",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "35",
+    "Link": "THSCT35"
+  },
+  {
+    "Rule": "Fifth Wave Characters (Bonus Points for Biomods and Allies)",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "36",
+    "Link": "THSCT36"
+  },
+  {
+    "Rule": "Wealth, Status, and Cost of Living (Transhuman Space)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "36",
+    "Link": "THSCT36"
+  },
+  {
+    "Rule": "Transhuman Space Status Table",
+    "Category": [
+      "Reference",
+      "Resources"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "37",
+    "Link": "THSCT37"
+  },
+  {
+    "Rule": "Deleted and Changed Advantages (3e to 4e Transhuman Space)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "38",
+    "Link": "THSCT38"
+  },
+  {
+    "Rule": "What Cost of Living Gets You in 2100",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "38",
+    "Link": "THSCT38"
+  },
+  {
+    "Rule": "Damage Resistance Enhancements (Laminate +10%, Electromagnetic +20%)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "39",
+    "Link": "THSCT39"
+  },
+  {
+    "Rule": "Extra Life for Infomorph Backups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "39",
+    "Link": "THSCT39"
+  },
+  {
+    "Rule": "Vessel Cybershells (Spare Bodies as Ally Minion and Puppet)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "39",
+    "Link": "THSCT39"
+  },
+  {
+    "Rule": "Born Spacer (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Computer Wizard (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Full Memory Access (Possession Enhancement, +10%)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Limited Integration (Modular Abilities Limitation, -20%)",
+    "Category": [
+      "Limitations",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Memetics (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Natural Diver (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Pop Culture Maven (Talent)",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "40",
+    "Link": "THSCT40"
+  },
+  {
+    "Rule": "Cable Jack (Telecommunication)",
+    "Category": [
+      "Traits",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "Deleted and Changed Disadvantages (3e to 4e Transhuman Space)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "Includes Air and Air Only (Reduced Consumption Enhancements, Suffocation Table)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "Reliable (Visualization Enhancement)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "Reproductive Control and No Degeneration in Zero-G (Perks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "Secure and Sensie (Telecommunication Enhancements)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "41",
+    "Link": "THSCT41"
+  },
+  {
+    "Rule": "No Legs (Portable) Disadvantage",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "42",
+    "Link": "THSCT42"
+  },
+  {
+    "Rule": "Bioroid Body Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Bioroid Social Stigmas and Wealth",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Concealed Bioroid Body Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Cybershell Body Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Mars-Adapted Meta-Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Taboo Traits (Genetic Defects, Mental Instability, Physical Changes, Self-Awareness)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "43",
+    "Link": "THSCT43"
+  },
+  {
+    "Rule": "Deleted and Changed Skills (3e to 4e Transhuman Space)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "44",
+    "Link": "THSCT44"
+  },
+  {
+    "Rule": "Early Maturation (Feature)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "44",
+    "Link": "THSCT44"
+  },
+  {
+    "Rule": "Low-Pressure Lungs (Feature)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "44",
+    "Link": "THSCT44"
+  },
+  {
+    "Rule": "Brain Hacking (Editing Ghosts and Shadows)",
+    "Category": [
+      "Skills",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "45",
+    "Link": "THSCT45"
+  },
+  {
+    "Rule": "Computer Intrusion Under 4e (Without Computer Hacking)",
+    "Category": [
+      "Skills",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "46",
+    "Link": "THSCT46"
+  },
+  {
+    "Rule": "Expert Skills (Arachnoxenology, Memetics, Oceanography, Terraforming)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "46",
+    "Link": "THSCT46"
+  },
+  {
+    "Rule": "Memetics! (Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "46",
+    "Link": "THSCT46"
+  },
+  {
+    "Rule": "Psychology Specialties (Human, Bioroid, AI)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "46",
+    "Link": "THSCT46"
+  },
+  {
+    "Rule": "Memetic Operations (Artifact and Population Analysis, Countermemetics, Deprogramming)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "47",
+    "Link": "THSCT47"
+  },
+  {
+    "Rule": "Alpha Upgrade Racial Template (Olympian Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Aquamorph Racial Template (Sea Shepherd Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Felicia Racial Template (Felicia II Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Floater Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Genefixed Human Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Ishtar Upgrade Racial Template (Siduri Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Metanoia-Series Upgrade Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "48",
+    "Link": "THSCT48"
+  },
+  {
+    "Rule": "Astropus Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "49",
+    "Link": "THSCT49"
+  },
+  {
+    "Rule": "Tennin Racial Template (Wu Tsao and ZR-5 Variants)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "49",
+    "Link": "THSCT49"
+  },
+  {
+    "Rule": "Tianyi Racial Template (Incubus Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "49",
+    "Link": "THSCT49"
+  },
+  {
+    "Rule": "Yousheng Racial Template (Viking and ZR-3 Variants)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "49",
+    "Link": "THSCT49"
+  },
+  {
+    "Rule": "Ziusudra Racial Template (Nyx Variant)",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "49",
+    "Link": "THSCT49"
+  },
+  {
+    "Rule": "K-10A Postcanine Uplift Racial Template",
+    "Category": [
+      "Templates",
+      "Racial Template"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "50",
+    "Link": "THSCT50"
+  },
+  {
+    "Rule": "Minimal Software Template (Spare-Body Housekeeping Program)",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "50",
+    "Link": "THSCT50"
+  },
+  {
+    "Rule": "Nonsapient AI (NAI) Template",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "50",
+    "Link": "THSCT50"
+  },
+  {
+    "Rule": "IQ 0 in GURPS (Mindless Beings)",
+    "Category": [
+      "Attributes",
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "51",
+    "Link": "THSCT51"
+  },
+  {
+    "Rule": "Low-Sapient AI (LAI) Template",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "51",
+    "Link": "THSCT51"
+  },
+  {
+    "Rule": "AI Variants (Emergent, Gestalt, Gypsy, Orphan, Rogue)",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "52",
+    "Link": "THSCT52"
+  },
+  {
+    "Rule": "Machine Empathy (Advantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "52",
+    "Link": "THSCT52"
+  },
+  {
+    "Rule": "Sapient AI (SAI) Template (Citizen AI Variant)",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "52",
+    "Link": "THSCT52"
+  },
+  {
+    "Rule": "Terminology: Sapience (GURPS vs. Transhuman Space)",
+    "Category": [
+      "Attributes",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "52",
+    "Link": "THSCT52"
+  },
+  {
+    "Rule": "Bush Robot Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "53",
+    "Link": "THSCT53"
+  },
+  {
+    "Rule": "Ghost Mind Emulation Template (Fragment Variant)",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "53",
+    "Link": "THSCT53"
+  },
+  {
+    "Rule": "Shadow Mind Emulation Template",
+    "Category": [
+      "Templates",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "53",
+    "Link": "THSCT53"
+  },
+  {
+    "Rule": "Buzzbot Cybershell Template (Newshawk and Wotatech Combat Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "54",
+    "Link": "THSCT54"
+  },
+  {
+    "Rule": "Cryobot Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "54",
+    "Link": "THSCT54"
+  },
+  {
+    "Rule": "Cyberdoc Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "54",
+    "Link": "THSCT54"
+  },
+  {
+    "Rule": "Cyberdoll Cybershell Template (Clockwork Souls and Infiltration Android Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "55",
+    "Link": "THSCT55"
+  },
+  {
+    "Rule": "Humaniform Cybershell Template (Motion Capture Mannequin Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "55",
+    "Link": "THSCT55"
+  },
+  {
+    "Rule": "Microframe, Mainframe, and Macroframe Cybershell Template (Wanderbox Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "55",
+    "Link": "THSCT55"
+  },
+  {
+    "Rule": "Mobile Helmet Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "56",
+    "Link": "THSCT56"
+  },
+  {
+    "Rule": "Polypede Cybershell Template (Spider, Rolling Hoop, Tunneling Worm, Work Arm)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "56",
+    "Link": "THSCT56"
+  },
+  {
+    "Rule": "RATS Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "56",
+    "Link": "THSCT56"
+  },
+  {
+    "Rule": "Snakebot Cybershell Template (Combat Naga Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "57",
+    "Link": "THSCT57"
+  },
+  {
+    "Rule": "UCAV Cybershell Template",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "57",
+    "Link": "THSCT57"
+  },
+  {
+    "Rule": "Virtual Interface Implant Cybershell Template (Military-Grade and Puppeteer Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "57",
+    "Link": "THSCT57"
+  },
+  {
+    "Rule": "Volkspider Cybershell Template (Domestibot, Securibot, Tech-Spider Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "58",
+    "Link": "THSCT58"
+  },
+  {
+    "Rule": "Wearable Virtual Interface Cybershell Template (Full Helmet, Printed DVI, Ruggedized)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "58",
+    "Link": "THSCT58"
+  },
+  {
+    "Rule": "Bioshell Template (Intrusion Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "59",
+    "Link": "THSCT59"
+  },
+  {
+    "Rule": "Converting Existing Campaigns (3e to 4e Transhuman Space)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "59",
+    "Link": "THSCT59"
+  },
+  {
+    "Rule": "AI Prices (Trained AI Costs)",
+    "Category": [
+      "Software",
+      "Resources"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "60",
+    "Link": "THSCT60"
+  },
+  {
+    "Rule": "Legality Class Conversion (3e to 4e)",
+    "Category": [
+      "Gear",
+      "Reference"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "60",
+    "Link": "THSCT60"
+  },
+  {
+    "Rule": "Skill Sets (Software Skills, Complexity and Cost)",
+    "Category": [
+      "Software",
+      "Skills"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "60",
+    "Link": "THSCT60"
+  },
+  {
+    "Rule": "Communications Implants (Implant Communicator, Implant Jack, Slinks, Augmented Sensory Link)",
+    "Category": [
+      "Electronics",
+      "Gear"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "61",
+    "Link": "THSCT61"
+  },
+  {
+    "Rule": "Sensors (Anti-Glare, Infrared, Low-Light, Multiview, Teleview)",
+    "Category": [
+      "Electronics",
+      "Gear"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "61",
+    "Link": "THSCT61"
+  },
+  {
+    "Rule": "Transhuman Space Weapon Tables",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "62",
+    "Link": "THSCT62"
+  },
+  {
+    "Rule": "Laser Effects (Transhuman Space Lasers)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "63",
+    "Link": "THSCT63"
+  },
+  {
+    "Rule": "MADS Effects (Microwave Agony Beams)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "63",
+    "Link": "THSCT63"
+  },
+  {
+    "Rule": "Stun Weapons (Electrolasers, Shock Glove)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "63",
+    "Link": "THSCT63"
+  },
+  {
+    "Rule": "Battlesuits (Shenyang H-23, Vosper-Babbage Centurion)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "64",
+    "Link": "THSCT64"
+  },
+  {
+    "Rule": "Biomods (4e Conversions)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "64",
+    "Link": "THSCT64"
+  },
+  {
+    "Rule": "Cardiac Stress (Limitation)",
+    "Category": [
+      "Limitations",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "64",
+    "Link": "THSCT64"
+  },
+  {
+    "Rule": "Weapon and Ammunition Options (Smartgrip, Homing, Gestalt, HEMP, SEFOP)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "64",
+    "Link": "THSCT64"
+  },
+  {
+    "Rule": "Nanodrugs (4e Conversions, Inducible Traits)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "65",
+    "Link": "THSCT65"
+  },
+  {
+    "Rule": "Nanosymbionts (4e Conversions)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "66",
+    "Link": "THSCT66"
+  },
+  {
+    "Rule": "Proteus Nanovirus (4e Conversions)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "66",
+    "Link": "THSCT66"
+  },
+  {
+    "Rule": "Bioship Template",
+    "Category": [
+      "Templates",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "67",
+    "Link": "THSCT67"
+  },
+  {
+    "Rule": "Spacecraft (Using 3e Transhuman Space Ship Rules in 4e)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "67",
+    "Link": "THSCT67"
+  },
+  {
+    "Rule": "Vehicle Conversion and Transhuman Space Vehicle Table",
+    "Category": [
+      "Vehicles",
+      "Reference"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "67",
+    "Link": "THSCT67"
+  },
+  {
+    "Rule": "Charlesfoster-M (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "68",
+    "Link": "THSCT68"
+  },
+  {
+    "Rule": "Cortez-Ghao \"Faraday\" (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "68",
+    "Link": "THSCT68"
+  },
+  {
+    "Rule": "EDI \"Bhisti\" (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "68",
+    "Link": "THSCT68"
+  },
+  {
+    "Rule": "GenTech BR-Secretarial (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "69",
+    "Link": "THSCT69"
+  },
+  {
+    "Rule": "Janssen-Nord \"Parker\" (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "69",
+    "Link": "THSCT69"
+  },
+  {
+    "Rule": "Newshawk/7-6 (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "69",
+    "Link": "THSCT69"
+  },
+  {
+    "Rule": "Rosario-Klein P55-J (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "69",
+    "Link": "THSCT69"
+  },
+  {
+    "Rule": "Tenzan THI-200bis (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "70",
+    "Link": "THSCT70"
+  },
+  {
+    "Rule": "Wotatech Hugin (Off-the-Shelf AI Ally)",
+    "Category": [
+      "NPCs",
+      "Software"
+    ],
+    "Book": "Transhuman Space: Changing Times",
+    "Page": "70",
+    "Link": "THSCT70"
+  },
+  {
+    "Rule": "Martial Arts Advantages in 2100 (Enhanced Time Sense, Gunslinger, Striker, Modular Abilities)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "10",
+    "Link": "THSMA10"
+  },
+  {
+    "Rule": "Style Familiarity (Transhuman Space)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "11",
+    "Link": "THSMA11"
+  },
+  {
+    "Rule": "Army of One (Cinematic Style Perk)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "12",
+    "Link": "THSMA12"
+  },
+  {
+    "Rule": "Cinematic Elements (Cinematic Martial Arts in Transhuman Space)",
+    "Category": [
+      "Styles",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "12",
+    "Link": "THSMA12"
+  },
+  {
+    "Rule": "Cookie Cutter (Cinematic Style Perk)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "12",
+    "Link": "THSMA12"
+  },
+  {
+    "Rule": "Style Perks in 2100 (Armorer's Gift, Combat Jumping, Free-Fall Roll)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "12",
+    "Link": "THSMA12"
+  },
+  {
+    "Rule": "Cool Under Fire (Style Perk)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "13",
+    "Link": "THSMA13"
+  },
+  {
+    "Rule": "Lower Arm Blindside (Style Perk)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "13",
+    "Link": "THSMA13"
+  },
+  {
+    "Rule": "Martial Arts Disadvantages in 2100 (Bestial, Stress Atavism, Code of Honor, Ham-Fisted)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "13",
+    "Link": "THSMA13"
+  },
+  {
+    "Rule": "Martial Arts Skills in 2100 (Artillery, Expert Skill, Fast-Draw, Games, Group Performance)",
+    "Category": [
+      "Skills",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "14",
+    "Link": "THSMA14"
+  },
+  {
+    "Rule": "Retreating in 3D (Zero-G Combat)",
+    "Category": [
+      "Combat",
+      "Space"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "14",
+    "Link": "THSMA14"
+  },
+  {
+    "Rule": "Comms Multitasking (Average Technique)",
+    "Category": [
+      "Techniques"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "15",
+    "Link": "THSMA15"
+  },
+  {
+    "Rule": "Limpet Mine Attachment (Average Technique)",
+    "Category": [
+      "Techniques"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "15",
+    "Link": "THSMA15"
+  },
+  {
+    "Rule": "Nonhuman Physiology (Hit Locations, Cinematic Skills, Defensive Features)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "15",
+    "Link": "THSMA15"
+  },
+  {
+    "Rule": "Legal Concerns (Trademarked and Copyrighted Styles)",
+    "Category": [
+      "Styles",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "19",
+    "Link": "THSMA19"
+  },
+  {
+    "Rule": "Martial Arts Off Earth",
+    "Category": [
+      "Styles",
+      "Space"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "20",
+    "Link": "THSMA20"
+  },
+  {
+    "Rule": "New Style Lenses (Bodyguard, Free Fall)",
+    "Category": [
+      "Styles",
+      "Lens"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "20",
+    "Link": "THSMA20"
+  },
+  {
+    "Rule": "Finding a Teacher in 2100 (Pure VR Courses, AI Tutors, Trained in VR)",
+    "Category": [
+      "Styles",
+      "Skills"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "21",
+    "Link": "THSMA21"
+  },
+  {
+    "Rule": "ARC-P Martial Arts Style (4 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "22",
+    "Link": "THSMA22"
+  },
+  {
+    "Rule": "Bantu Boxing (Bantujutsu) Martial Arts Style (3 or 6 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "22",
+    "Link": "THSMA22"
+  },
+  {
+    "Rule": "Battledress Training Martial Arts Style (5 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "23",
+    "Link": "THSMA23"
+  },
+  {
+    "Rule": "Cocerdelmi Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "24",
+    "Link": "THSMA24"
+  },
+  {
+    "Rule": "Countermech Training Martial Arts Style (4 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "24",
+    "Link": "THSMA24"
+  },
+  {
+    "Rule": "Il Ballo di Salute Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "25",
+    "Link": "THSMA25"
+  },
+  {
+    "Rule": "Freefighting Martial Arts Style (5 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "26",
+    "Link": "THSMA26"
+  },
+  {
+    "Rule": "Hishôjutsu (\"Flight Art\") Martial Arts Style (5 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "26",
+    "Link": "THSMA26"
+  },
+  {
+    "Rule": "Margaretian Karate Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "26",
+    "Link": "THSMA26"
+  },
+  {
+    "Rule": "Althasian Iffjurr-Laur Martial Arts Style (4 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "27",
+    "Link": "THSMA27"
+  },
+  {
+    "Rule": "Furusiyya-Prime Martial Arts Style (5 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "27",
+    "Link": "THSMA27"
+  },
+  {
+    "Rule": "League Combat Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "27",
+    "Link": "THSMA27"
+  },
+  {
+    "Rule": "Martian Swordplay Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "28",
+    "Link": "THSMA28"
+  },
+  {
+    "Rule": "Military Zero-G Martial Arts Style (7 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "28",
+    "Link": "THSMA28"
+  },
+  {
+    "Rule": "Remote Sniping Martial Arts Style (8 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "29",
+    "Link": "THSMA29"
+  },
+  {
+    "Rule": "Sact Martial Arts Style (6 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "30",
+    "Link": "THSMA30"
+  },
+  {
+    "Rule": "Shan Chuan (Killer Fist Kung Fu) Martial Arts Style (3 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "30",
+    "Link": "THSMA30"
+  },
+  {
+    "Rule": "Rival Martian Styles",
+    "Category": [
+      "Styles",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "31",
+    "Link": "THSMA31"
+  },
+  {
+    "Rule": "Zhua Martial Arts Style (4 points)",
+    "Category": [
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "31",
+    "Link": "THSMA31"
+  },
+  {
+    "Rule": "Boomsticks (Spacer Boomstick, Panzerstick, Burnstick)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "32",
+    "Link": "THSMA32"
+  },
+  {
+    "Rule": "Electric Stun Wands",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "33",
+    "Link": "THSMA33"
+  },
+  {
+    "Rule": "Limpet Mines and Limpet Mine Dispenser",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "33",
+    "Link": "THSMA33"
+  },
+  {
+    "Rule": "Martial Arts and GURPS Ultra-Tech",
+    "Category": [
+      "Styles",
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "33",
+    "Link": "THSMA33"
+  },
+  {
+    "Rule": "Armor and Training Gear (TL10 Sparring Gear)",
+    "Category": [
+      "Armor",
+      "Gear"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "34",
+    "Link": "THSMA34"
+  },
+  {
+    "Rule": "Melee Weapons Table (Martial Arts 2100)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "34",
+    "Link": "THSMA34"
+  },
+  {
+    "Rule": "Riot Shields (Medium Police Shield, Large Riot Shield, Shield Table)",
+    "Category": [
+      "Armor",
+      "Reference"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "34",
+    "Link": "THSMA34"
+  },
+  {
+    "Rule": "Superfine Blades",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "34",
+    "Link": "THSMA34"
+  },
+  {
+    "Rule": "Brawl-Aide (Combat Software)",
+    "Category": [
+      "Software",
+      "Combat"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "35",
+    "Link": "THSMA35"
+  },
+  {
+    "Rule": "RefSoft (Combat Sports Software)",
+    "Category": [
+      "Software"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "35",
+    "Link": "THSMA35"
+  },
+  {
+    "Rule": "Recreating Lost Styles",
+    "Category": [
+      "Styles",
+      "Setting"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "36",
+    "Link": "THSMA36"
+  },
+  {
+    "Rule": "Style Analysis and Style Scanner (Software)",
+    "Category": [
+      "Software",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "36",
+    "Link": "THSMA36"
+  },
+  {
+    "Rule": "Style Trainer (Software)",
+    "Category": [
+      "Software",
+      "Styles"
+    ],
+    "Book": "Transhuman Space: Martial Arts 2100",
+    "Page": "37",
+    "Link": "THSMA37"
+  },
+  {
+    "Rule": "Cybertool Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "4",
+    "Link": "THSST4"
+  },
+  {
+    "Rule": "Acid-Resistant (Sealed Enhancement, +40%)",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Arm Modifications (Cybershell Arms, Short, Weak, Extra-Flexible)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Extra Wheels (Advantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Short Legs (Disadvantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Sonar Comm (Telecommunication Variant)",
+    "Category": [
+      "Traits",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Super Jump (Bouncing Only, -50%)",
+    "Category": [
+      "Limitations",
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "5",
+    "Link": "THSST5"
+  },
+  {
+    "Rule": "Boatbot Cybershell (DPV Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "6",
+    "Link": "THSST6"
+  },
+  {
+    "Rule": "Reporter's Vest Cybershell (Police Vest Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "6",
+    "Link": "THSST6"
+  },
+  {
+    "Rule": "\"C-Brown\" Gardener Shell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "7",
+    "Link": "THSST7"
+  },
+  {
+    "Rule": "Reprogrammable (Exposed Controls) Disadvantage (Very Easy Activation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "7",
+    "Link": "THSST7"
+  },
+  {
+    "Rule": "Ro-Ped Cybershell (Battery, Liquid Crystal Skin, All-Terrain Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "8",
+    "Link": "THSST8"
+  },
+  {
+    "Rule": "Ro-Ped as a Vehicle (Vehicle Stats)",
+    "Category": [
+      "Vehicles",
+      "Reference"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "9",
+    "Link": "THSST9"
+  },
+  {
+    "Rule": "Shakoosh Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "9",
+    "Link": "THSST9"
+  },
+  {
+    "Rule": "Swarmdozer Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "10",
+    "Link": "THSST10"
+  },
+  {
+    "Rule": "The Robotic House (Housecomps and Domestic Cybershells)",
+    "Category": [
+      "Setting",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "10",
+    "Link": "THSST10"
+  },
+  {
+    "Rule": "Beobachter Data Collection Unit Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "11",
+    "Link": "THSST11"
+  },
+  {
+    "Rule": "Idmon Explorer Aquabot Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "11",
+    "Link": "THSST11"
+  },
+  {
+    "Rule": "Stormchaser Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "11",
+    "Link": "THSST11"
+  },
+  {
+    "Rule": "Cyberdog Cybershell (Custom, Speed, Extra Weaponry Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "12",
+    "Link": "THSST12"
+  },
+  {
+    "Rule": "Cyberdolphin Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "13",
+    "Link": "THSST13"
+  },
+  {
+    "Rule": "High Arcadian Centaur Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "13",
+    "Link": "THSST13"
+  },
+  {
+    "Rule": "Medusa Cybershell (Gorgon II)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "14",
+    "Link": "THSST14"
+  },
+  {
+    "Rule": "Mini-Snakebot Cybershell (Nehebkau, Maintenance Snake Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "14",
+    "Link": "THSST14"
+  },
+  {
+    "Rule": "Safari Shell (Gazelle)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "15",
+    "Link": "THSST15"
+  },
+  {
+    "Rule": "Safari Shell (Vulture, Survey Shell Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "15",
+    "Link": "THSST15"
+  },
+  {
+    "Rule": "Treeshell Cybershell (CSM-4 Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "16",
+    "Link": "THSST16"
+  },
+  {
+    "Rule": "Afrit Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "17",
+    "Link": "THSST17"
+  },
+  {
+    "Rule": "Amphibious RATS Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "17",
+    "Link": "THSST17"
+  },
+  {
+    "Rule": "Ghola Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "17",
+    "Link": "THSST17"
+  },
+  {
+    "Rule": "J-56 Ying Transatmospheric UCAV Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "18",
+    "Link": "THSST18"
+  },
+  {
+    "Rule": "Jump RATS Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "18",
+    "Link": "THSST18"
+  },
+  {
+    "Rule": "Jungle RATS Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "18",
+    "Link": "THSST18"
+  },
+  {
+    "Rule": "MCS-52 Cybershell (MCS-52H, Hacha 2c Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "19",
+    "Link": "THSST19"
+  },
+  {
+    "Rule": "MCS-64 Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "19",
+    "Link": "THSST19"
+  },
+  {
+    "Rule": "Medevac Shell (Villaret)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "20",
+    "Link": "THSST20"
+  },
+  {
+    "Rule": "Mini Scout-RATS Cybershell (Kaeru)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "20",
+    "Link": "THSST20"
+  },
+  {
+    "Rule": "Mini-UCAV Cybershell (Titan Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "21",
+    "Link": "THSST21"
+  },
+  {
+    "Rule": "Seeker Missile Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "21",
+    "Link": "THSST21"
+  },
+  {
+    "Rule": "Smart Torpedo Cybershell (Hicks Mk 92)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "21",
+    "Link": "THSST21"
+  },
+  {
+    "Rule": "Wingbot Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "22",
+    "Link": "THSST22"
+  },
+  {
+    "Rule": "Aerorover Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "23",
+    "Link": "THSST23"
+  },
+  {
+    "Rule": "Baikal Cryobot Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "23",
+    "Link": "THSST23"
+  },
+  {
+    "Rule": "Endymion Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "23",
+    "Link": "THSST23"
+  },
+  {
+    "Rule": "Gas Giant Aerobot Cybershell (Zeus-3, Tuxing, TWX Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "24",
+    "Link": "THSST24"
+  },
+  {
+    "Rule": "Herzberg Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "24",
+    "Link": "THSST24"
+  },
+  {
+    "Rule": "Microgravity RATS Cybershell (Titan RATS Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "24",
+    "Link": "THSST24"
+  },
+  {
+    "Rule": "Mining Worm Cybershell (Armored Variant)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "25",
+    "Link": "THSST25"
+  },
+  {
+    "Rule": "Service Nanosat Cybershell (Dust-Buster, Sabotage Variants)",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "25",
+    "Link": "THSST25"
+  },
+  {
+    "Rule": "Tumbleweed Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "26",
+    "Link": "THSST26"
+  },
+  {
+    "Rule": "Venus-Capable Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "26",
+    "Link": "THSST26"
+  },
+  {
+    "Rule": "Zero-G Stevedore Cybershell",
+    "Category": [
+      "Templates",
+      "Electronics"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "26",
+    "Link": "THSST26"
+  },
+  {
+    "Rule": "Calamarine Bioshell (Squid)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "27",
+    "Link": "THSST27"
+  },
+  {
+    "Rule": "Cetapod Bioshell (Humpback Whale)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "28",
+    "Link": "THSST28"
+  },
+  {
+    "Rule": "Crocshell Bioshell (Crocodile)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "28",
+    "Link": "THSST28"
+  },
+  {
+    "Rule": "Monitor Monitor Bioshell (Komodo Dragon)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "28",
+    "Link": "THSST28"
+  },
+  {
+    "Rule": "Sentient Snacks Bioshell (Animal Snack Variant)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "29",
+    "Link": "THSST29"
+  },
+  {
+    "Rule": "Spionfisch Bioshell (Bonito, Tuna Variants)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "30",
+    "Link": "THSST30"
+  },
+  {
+    "Rule": "Taniwha Bioshell (Killer Whale)",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "30",
+    "Link": "THSST30"
+  },
+  {
+    "Rule": "Warshark Bioshell",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Transhuman Space: Shell-Tech",
+    "Page": "30",
+    "Link": "THSST30"
   },
   {
     "Rule": "Ages of Technology Overview (TL9-TL12)",
