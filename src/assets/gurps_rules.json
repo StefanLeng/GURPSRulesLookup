@@ -18306,7 +18306,7 @@
     "Link": "B407"
   },
   {
-    "Rule": "Firing Upward and Downward",
+    "Rule": "Firing or Shooting Upward and Downward (For Bows, Crossbows, Slings, Spears, Guns etc.)",
     "Category": [
       "Combat"
     ],
@@ -18335,6 +18335,24 @@
   },
   {
     "Rule": "Ranged Combat at Different Heights",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "407",
+    "Link": "B407"
+  },
+  {
+    "Rule": "Shooting Downward: Reduce Distance to Target by Half Elevation",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "407",
+    "Link": "B407"
+  },
+  {
+    "Rule": "Shooting Upward: Increase Distance to Target by Elevation",
     "Category": [
       "Combat"
     ],
@@ -39177,6 +39195,125 @@
     "Link": "DF19:30"
   },
   {
+    "Rule": "Getting Stuff Cheap (Scrounging, Crafting with Armoury, Brewing Potions and Poisons)",
+    "Category": [
+      "Gear",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "3",
+    "Link": "DF2:3"
+  },
+  {
+    "Rule": "Bargain Hunting, Black Market and Shoplifting (Buying Gear Below List Price)",
+    "Category": [
+      "Gear",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "4",
+    "Link": "DF2:4"
+  },
+  {
+    "Rule": "Finding a Quest (Rumors, Starving, Advertising, Research Details)",
+    "Category": [
+      "Activities",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "4",
+    "Link": "DF2:4"
+  },
+  {
+    "Rule": "Finding a Sponsor (Equipment Allowance, Owing a 200% Return)",
+    "Category": [
+      "Activities",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "4",
+    "Link": "DF2:4"
+  },
+  {
+    "Rule": "Scoring Extra Cash (Dredging, Busking, Gambling, Pickpocketing, Debasing Coin)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "4",
+    "Link": "DF2:4"
+  },
+  {
+    "Rule": "Scum and Villainy (Social Stigma (Criminal Record) in Dungeon Fantasy)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "4",
+    "Link": "DF2:4"
+  },
+  {
+    "Rule": "Camping and Posting Watches (Wilderness and Dungeon Camps)",
+    "Category": [
+      "Activities",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Foraging (Fishing, Naturalist or Survival to Halve Rations)",
+    "Category": [
+      "Activities",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Getting There Quickly (Travel Time, Missed Meals, Navigation, Forced March)",
+    "Category": [
+      "Activities",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Sleeping in Armor",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Tracking a Trail to the Dungeon",
+    "Category": [
+      "Skills",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Hidden Doors (Secret Doors and Concealed Doors)",
+    "Category": [
+      "Mechanism",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "6",
+    "Link": "DF2:6"
+  },
+  {
     "Rule": "Light Sources and Their Radii",
     "Category": [
       "Gear"
@@ -39184,6 +39321,35 @@
     "Book": "Dungeon Fantasy 2",
     "Page": "6",
     "Link": "DF2:6"
+  },
+  {
+    "Rule": "Mapping the Dungeon (Mapper, Cartography Roll)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "6",
+    "Link": "DF2:6"
+  },
+  {
+    "Rule": "Marching Order",
+    "Category": [
+      "Activities",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "6",
+    "Link": "DF2:6"
+  },
+  {
+    "Rule": "\"...With Spikes\" (Extra Penalties for Nastier Obstacles)",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "7",
+    "Link": "DF2:7"
   },
   {
     "Rule": "Dungeon Parkour",
@@ -39196,6 +39362,46 @@
     "Link": "DF2:7"
   },
   {
+    "Rule": "Scouting Ahead (Sneaking, Information Gathering, Dogging)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "7",
+    "Link": "DF2:7"
+  },
+  {
+    "Rule": "Signaling (Gesture, Mimicry, Body Language)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "7",
+    "Link": "DF2:7"
+  },
+  {
+    "Rule": "Breaking Down Doors, Forced Entry",
+    "Category": [
+      "Activities",
+      "Skills",
+      "Physical Act"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "8",
+    "Link": "DF2:8"
+  },
+  {
+    "Rule": "Bridging Hazards (Ladders, Lines, Water Hazards)",
+    "Category": [
+      "Physical Act",
+      "Environment"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "8",
+    "Link": "DF2:8"
+  },
+  {
     "Rule": "Finding Disarming and Rearming Traps",
     "Category": [
       "Activities",
@@ -39204,6 +39410,106 @@
     "Book": "Dungeon Fantasy 2",
     "Page": "8",
     "Link": "DF2:8"
+  },
+  {
+    "Rule": "Muscling Through (Bashing, Forcing, Bending and Lifting Barriers)",
+    "Category": [
+      "Physical Act",
+      "Mechanism"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "8",
+    "Link": "DF2:8"
+  },
+  {
+    "Rule": "Picking Locks (Lockpicking Modifiers for Tools and Lock Quality)",
+    "Category": [
+      "Skills",
+      "Mechanism"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "8",
+    "Link": "DF2:8"
+  },
+  {
+    "Rule": "Curses 101 (Detecting, Analyzing, Cleansing and Treating Curses)",
+    "Category": [
+      "Supernatural",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "9",
+    "Link": "DF2:9"
+  },
+  {
+    "Rule": "Dangerous Stuff (Gunk, Potions as Gunk, Evil Runes)",
+    "Category": [
+      "Traps",
+      "Hazard"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "9",
+    "Link": "DF2:9"
+  },
+  {
+    "Rule": "Recognizing Monsters (Heraldry, Hidden Lore, Naturalist, Occultism, Thaumatology)",
+    "Category": [
+      "Creatures",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "9",
+    "Link": "DF2:9"
+  },
+  {
+    "Rule": "Tricks (Non-Mechanical Traps, Illusions, Magic Portals)",
+    "Category": [
+      "Traps",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "9",
+    "Link": "DF2:9"
+  },
+  {
+    "Rule": "\"Good (Three-Headed) Doggie!\" (Getting Past Animals Without Killing Them)",
+    "Category": [
+      "Creatures",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "10",
+    "Link": "DF2:10"
+  },
+  {
+    "Rule": "Exploiting Weaknesses (Higher Purpose, Supernatural Flaws, Turning Undead, Vitals)",
+    "Category": [
+      "Combat",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "10",
+    "Link": "DF2:10"
+  },
+  {
+    "Rule": "Negotiation with Monsters (Making Deals, Language, Skeevy Bastards)",
+    "Category": [
+      "Creatures",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "10",
+    "Link": "DF2:10"
+  },
+  {
+    "Rule": "Trickery (Fooling Monsters to Avoid a Fight or Gain Surprise)",
+    "Category": [
+      "Creatures",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "10",
+    "Link": "DF2:10"
   },
   {
     "Rule": "Backstabbing",
@@ -39219,6 +39525,56 @@
     "Category": [
       "Skills",
       "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "11",
+    "Link": "DF2:11"
+  },
+  {
+    "Rule": "Medic! (Combat-Speed Bandaging at -10)",
+    "Category": [
+      "Medical",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "11",
+    "Link": "DF2:11"
+  },
+  {
+    "Rule": "No \"I\" in \"Teamwork\" (Helpers, Covering for Unskilled Allies, Combining ST)",
+    "Category": [
+      "Skills",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "11",
+    "Link": "DF2:11"
+  },
+  {
+    "Rule": "Observation, Strategy Roll to Learn the Enemy's Plan",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "11",
+    "Link": "DF2:11"
+  },
+  {
+    "Rule": "Playing Dead (Feigning Death with Acting)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "11",
+    "Link": "DF2:11"
+  },
+  {
+    "Rule": "Recognizing Magic in Combat (Thaumatology)",
+    "Category": [
+      "Magic",
+      "Skills"
     ],
     "Book": "Dungeon Fantasy 2",
     "Page": "11",
@@ -39274,6 +39630,46 @@
     "Link": "DF2:12"
   },
   {
+    "Rule": "Prisoners (Tying Up Captives, Interrogation, Searching)",
+    "Category": [
+      "Activities",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "12",
+    "Link": "DF2:12"
+  },
+  {
+    "Rule": "Setting Hasty Traps for an Ambush (Caltrops, Trip-Ropes, Stake Pits)",
+    "Category": [
+      "Traps",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "12",
+    "Link": "DF2:12"
+  },
+  {
+    "Rule": "Speed is Armor! (Acrobatic Evade, Acrobatic Stand)",
+    "Category": [
+      "Combat",
+      "Physical Act"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "12",
+    "Link": "DF2:12"
+  },
+  {
+    "Rule": "Taunt and Bluster (Drawing a Monster's Attacks, Intimidation)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "12",
+    "Link": "DF2:12"
+  },
+  {
     "Rule": "Tumbling with Move",
     "Category": [
       "Combat",
@@ -39282,6 +39678,16 @@
     "Book": "Dungeon Fantasy 2",
     "Page": "12",
     "Link": "DF2:12"
+  },
+  {
+    "Rule": "Cracking Chests and Vaults (Trapped Locks)",
+    "Category": [
+      "Traps",
+      "Mechanism"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "13",
+    "Link": "DF2:13"
   },
   {
     "Rule": "Extracting Useful Venom or Monster Bits",
@@ -39302,6 +39708,35 @@
     "Book": "Dungeon Fantasy 2",
     "Page": "13",
     "Link": "DF2:13"
+  },
+  {
+    "Rule": "Patching Up (Bandaging, Bleeding, Horrible Grubs, Weird Afflictions)",
+    "Category": [
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "13",
+    "Link": "DF2:13"
+  },
+  {
+    "Rule": "Searching the Bodies",
+    "Category": [
+      "Activities",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "13",
+    "Link": "DF2:13"
+  },
+  {
+    "Rule": "Coin Values (Copper Farthing, Silver Penny, Gold Piece, Value per Pound)",
+    "Category": [
+      "Currency",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "14",
+    "Link": "DF2:14"
   },
   {
     "Rule": "Haggling while Selling Loot",
@@ -39332,20 +39767,98 @@
     "Link": "DF2:14"
   },
   {
-    "Rule": "Breaking Down Doors Forced Entry",
+    "Rule": "Keepers and Fixer-Uppers (Splitting Loot, Refitting Found Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "14",
+    "Link": "DF2:14"
+  },
+  {
+    "Rule": "Naturally Occurring Money (Identifying Ore with Prospecting)",
+    "Category": [
+      "Treasure",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "14",
+    "Link": "DF2:14"
+  },
+  {
+    "Rule": "Selling Loot (Percentage of Value by Wealth Level)",
+    "Category": [
+      "Treasure",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "14",
+    "Link": "DF2:14"
+  },
+  {
+    "Rule": "Last Ditch (Seeking Guidance, Praying for Aid, Altars and Shrines)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "15",
+    "Link": "DF2:15"
+  },
+  {
+    "Rule": "Scrap (Selling Junk from the Dungeon)",
+    "Category": [
+      "Treasure",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "15",
+    "Link": "DF2:15"
+  },
+  {
+    "Rule": "Selling Loot on the Black Market or to the Temple",
+    "Category": [
+      "Treasure",
+      "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "15",
+    "Link": "DF2:15"
+  },
+  {
+    "Rule": "Selling the Tale (Maps, Ballads, Epics and Learned Works)",
     "Category": [
       "Activities",
-      "Skills",
-      "Physical Act"
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "15",
+    "Link": "DF2:15"
+  },
+  {
+    "Rule": "Dungeon Maps (Scale, Stone Wall DR and HP, Multiple Levels)",
+    "Category": [
+      "Setting",
+      "Mechanism"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "17",
+    "Link": "DF2:17"
+  },
+  {
+    "Rule": "Door Table with DR and HP",
+    "Category": [
+      "Mechanism"
     ],
     "Book": "Dungeon Fantasy 2",
     "Page": "18",
     "Link": "DF2:18"
   },
   {
-    "Rule": "Door Table with DR and HP",
+    "Rule": "Gunk Damage to Gear (HT of Equipment vs. Rust and Rot)",
     "Category": [
-      "Mechanism"
+      "Gear",
+      "Hazard"
     ],
     "Book": "Dungeon Fantasy 2",
     "Page": "18",
@@ -39370,6 +39883,55 @@
     "Link": "DF2:18"
   },
   {
+    "Rule": "Falling Damage Table (1 to 100 Yards)",
+    "Category": [
+      "Reference",
+      "Injury"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "19",
+    "Link": "DF2:19"
+  },
+  {
+    "Rule": "Pits of Death (Spiked, Acid and Lava Pits)",
+    "Category": [
+      "Hazard",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "19",
+    "Link": "DF2:19"
+  },
+  {
+    "Rule": "Special Features (Altars, Enchanted Fountains, Mana, Sanctity, Statues)",
+    "Category": [
+      "Setting",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "19",
+    "Link": "DF2:19"
+  },
+  {
+    "Rule": "Sample Traps (Concealed Crossbow, Frozen Runes, Illusion-Covered Pit)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "20",
+    "Link": "DF2:20"
+  },
+  {
+    "Rule": "Wandering Monsters and Set Encounters (Encounter Odds and Frequency)",
+    "Category": [
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "20",
+    "Link": "DF2:20"
+  },
+  {
     "Rule": "Acid Spider",
     "Category": [
       "Creatures"
@@ -39380,6 +39942,15 @@
   },
   {
     "Rule": "as-Sharak (Cursed, bipedal, elemental sorcerer cat-men)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "21",
+    "Link": "DF2:21"
+  },
+  {
+    "Rule": "Creating Monsters (Monster Stat Block Format, Monster Classes)",
     "Category": [
       "Creatures"
     ],
@@ -39540,6 +40111,25 @@
     "Book": "Dungeon Fantasy 2",
     "Page": "26",
     "Link": "DF2:26"
+  },
+  {
+    "Rule": "Combat Rules for Dungeon Fantasy (Trademark Moves, Dumb Monsters, \"And Stay Down!\")",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "27",
+    "Link": "DF2:27"
+  },
+  {
+    "Rule": "Playing Hard to Get (Chest and Strongbox DR and HP, Troves)",
+    "Category": [
+      "Treasure",
+      "Mechanism"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "29",
+    "Link": "DF2:29"
   },
   {
     "Rule": "Demon-Slayer Advantages",
@@ -40517,9 +41107,29 @@
     "Link": "DF24:31"
   },
   {
+    "Rule": "Affording Racial Templates (Advantage Allowances, Skimping, Overlap)",
+    "Category": [
+      "Character Points",
+      "Racial Template"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "4",
+    "Link": "DF3:4"
+  },
+  {
     "Rule": "Cat-Folk",
     "Category": [
       "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "5",
+    "Link": "DF3:5"
+  },
+  {
+    "Rule": "Choice and Marginal Professions (Which Races Suit Which Templates)",
+    "Category": [
+      "Racial Template",
+      "Professions"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "5",
@@ -40544,6 +41154,25 @@
     "Link": "DF3:5"
   },
   {
+    "Rule": "Better Power Items (Dark One Perk, Artifacts Worth 50% More as Power Items)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
+    "Rule": "Brotherhood of Ghouls (Corpse-Eater Perk, Ignored by Zombies and Ghouls)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
     "Rule": "Dark Ones",
     "Category": [
       "Creatures"
@@ -40553,9 +41182,29 @@
     "Link": "DF3:6"
   },
   {
+    "Rule": "Dwarven Gear (Dwarf Perk, 10% off Dwarven Gear)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
     "Rule": "Dwarves",
     "Category": [
       "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
+    "Rule": "Elder Gift (Dark One and Elder-Spawn Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "6",
@@ -40578,6 +41227,26 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "6",
     "Link": "DF3:6"
+  },
+  {
+    "Rule": "Pickaxe Penchant (Dwarf Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "6",
+    "Link": "DF3:6"
+  },
+  {
+    "Rule": "Forest Guardian (Elf Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "7",
+    "Link": "DF3:7"
   },
   {
     "Rule": "Half-Elf",
@@ -40690,6 +41359,16 @@
     "Link": "DF3:9"
   },
   {
+    "Rule": "Leprechaun Charms (Perk, Cast One Spell Without Prerequisites)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "9",
+    "Link": "DF3:9"
+  },
+  {
     "Rule": "Nymph",
     "Category": [
       "Creatures"
@@ -40706,6 +41385,34 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "9",
     "Link": "DF3:9"
+  },
+  {
+    "Rule": "Pixie Shot (Pixie Perk, 50% off Nonmagical Blade Venom)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "9",
+    "Link": "DF3:9"
+  },
+  {
+    "Rule": "Stony (Gargoyle Perk, +2 to Impersonate a Statue)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "9",
+    "Link": "DF3:9"
+  },
+  {
+    "Rule": "Giant Weapons (Gnome and Halfling Perk, Ignore Penalty for Human-Sized Weapons)",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "10",
+    "Link": "DF3:10"
   },
   {
     "Rule": "Gnome",
@@ -40735,6 +41442,26 @@
     "Link": "DF3:10"
   },
   {
+    "Rule": "Widget-Worker (Gnome Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "10",
+    "Link": "DF3:10"
+  },
+  {
+    "Rule": "Almost Monster (Racial Appearance, Odious Habits and Social Stigma Penalties in Town)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "11",
+    "Link": "DF3:11"
+  },
+  {
     "Rule": "Hobgoblin",
     "Category": [
       "Creatures"
@@ -40751,6 +41478,25 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "11",
     "Link": "DF3:11"
+  },
+  {
+    "Rule": "Racial Social Stigmas (Half-Breed, Infernal, Savage, Monster)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "11",
+    "Link": "DF3:11"
+  },
+  {
+    "Rule": "Celestial Nimbus and Divine Gifts (Celestial Perks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "12",
+    "Link": "DF3:12"
   },
   {
     "Rule": "Half-Spirits (Celestial, Elder-Spawn, Infernal)",
@@ -40771,9 +41517,28 @@
     "Link": "DF3:13"
   },
   {
+    "Rule": "Infernal Gifts (Infernal Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "13",
+    "Link": "DF3:13"
+  },
+  {
     "Rule": "Halfling",
     "Category": [
       "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "14",
+    "Link": "DF3:14"
+  },
+  {
+    "Rule": "Halfling Marksmanship (Halfling Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "14",
@@ -40796,6 +41561,16 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "14",
     "Link": "DF3:14"
+  },
+  {
+    "Rule": "Born Biter (Reptilian Feature, Bite Doubles as a Grapple, Worry)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "15",
+    "Link": "DF3:15"
   },
   {
     "Rule": "Dragon-Blooded, Reptilian",
@@ -40825,6 +41600,24 @@
     "Link": "DF3:15"
   },
   {
+    "Rule": "Call of the Wild (Wildman Perk, No Penalty with Giant or Dire Animals)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "16",
+    "Link": "DF3:16"
+  },
+  {
+    "Rule": "Night-Adapted Vision (Troll Feature)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "16",
+    "Link": "DF3:16"
+  },
+  {
     "Rule": "Troll",
     "Category": [
       "Creatures"
@@ -40843,6 +41636,26 @@
     "Link": "DF3:16"
   },
   {
+    "Rule": "Mixing Professions (Affording Lenses at Character Creation, Adding Lenses in Play)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "17",
+    "Link": "DF3:17"
+  },
+  {
+    "Rule": "Niche Protection (Mixed Professions and Party Roles)",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "17",
+    "Link": "DF3:17"
+  },
+  {
     "Rule": "Bardic Skills, Chi Skills",
     "Category": [
       "Skills"
@@ -40850,6 +41663,146 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "18",
     "Link": "DF3:18"
+  },
+  {
+    "Rule": "Interpreting Lenses (Choice and Marginal Lenses, Taking Two or More Lenses)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "18",
+    "Link": "DF3:18"
+  },
+  {
+    "Rule": "Saving Points on Multiple Lenses",
+    "Category": [
+      "Lens",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "18",
+    "Link": "DF3:18"
+  },
+  {
+    "Rule": "Barbarian-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "19",
+    "Link": "DF3:19"
+  },
+  {
+    "Rule": "Barbarian-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "20",
+    "Link": "DF3:20"
+  },
+  {
+    "Rule": "Barbarian-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "20",
+    "Link": "DF3:20"
+  },
+  {
+    "Rule": "Barbarian-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "20",
+    "Link": "DF3:20"
+  },
+  {
+    "Rule": "Bard-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "20",
+    "Link": "DF3:20"
+  },
+  {
+    "Rule": "Bard-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "20",
+    "Link": "DF3:20"
   },
   {
     "Rule": "Bardic Magery, Bard-Song Talent",
@@ -40862,6 +41815,166 @@
     "Link": "DF3:20"
   },
   {
+    "Rule": "Bard-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "21",
+    "Link": "DF3:21"
+  },
+  {
+    "Rule": "Bard-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "22",
+    "Link": "DF3:22"
+  },
+  {
+    "Rule": "Cleric-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "23",
+    "Link": "DF3:23"
+  },
+  {
+    "Rule": "Cleric-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "23",
+    "Link": "DF3:23"
+  },
+  {
+    "Rule": "Cleric-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "23",
+    "Link": "DF3:23"
+  },
+  {
     "Rule": "Evil Cleric (PC Class)",
     "Category": [
       "Templates"
@@ -40869,6 +41982,56 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "23",
     "Link": "DF3:23"
+  },
+  {
+    "Rule": "Cleric-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "24",
+    "Link": "DF3:24"
+  },
+  {
+    "Rule": "Cleric-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "24",
+    "Link": "DF3:24"
+  },
+  {
+    "Rule": "Druid-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "24",
+    "Link": "DF3:24"
+  },
+  {
+    "Rule": "Druid-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "24",
+    "Link": "DF3:24"
+  },
+  {
+    "Rule": "Druid-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "24",
+    "Link": "DF3:24"
   },
   {
     "Rule": "Evil Cleric Spells (Dungeon Fantasy)",
@@ -40880,6 +42043,156 @@
     "Link": "DF3:24"
   },
   {
+    "Rule": "Druid-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Druid-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "25",
+    "Link": "DF3:25"
+  },
+  {
+    "Rule": "Holy Warrior-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "26",
+    "Link": "DF3:26"
+  },
+  {
+    "Rule": "Holy Warrior-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "26",
+    "Link": "DF3:26"
+  },
+  {
+    "Rule": "Holy Warrior-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "26",
+    "Link": "DF3:26"
+  },
+  {
+    "Rule": "Holy Warrior-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "26",
+    "Link": "DF3:26"
+  },
+  {
+    "Rule": "Holy Warrior-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "27",
+    "Link": "DF3:27"
+  },
+  {
+    "Rule": "Holy Warrior-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "27",
+    "Link": "DF3:27"
+  },
+  {
+    "Rule": "Holy Warrior-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "27",
+    "Link": "DF3:27"
+  },
+  {
+    "Rule": "Holy Warrior-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "27",
+    "Link": "DF3:27"
+  },
+  {
     "Rule": "Unholy Warrior",
     "Category": [
       "Templates"
@@ -40887,6 +42200,680 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "27",
     "Link": "DF3:27"
+  },
+  {
+    "Rule": "Holy Warrior-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Holy Warrior-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "28",
+    "Link": "DF3:28"
+  },
+  {
+    "Rule": "Knight-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Knight-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Knight-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Knight-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Knight-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Martial Artist-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Martial Artist-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "29",
+    "Link": "DF3:29"
+  },
+  {
+    "Rule": "Martial Artist-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "30",
+    "Link": "DF3:30"
+  },
+  {
+    "Rule": "Martial Artist-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "30",
+    "Link": "DF3:30"
+  },
+  {
+    "Rule": "Martial Artist-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "30",
+    "Link": "DF3:30"
+  },
+  {
+    "Rule": "Martial Artist-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "30",
+    "Link": "DF3:30"
+  },
+  {
+    "Rule": "Martial Artist-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "30",
+    "Link": "DF3:30"
+  },
+  {
+    "Rule": "Martial Artist-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Martial Artist-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Martial Artist-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Scout-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Scout-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Scout-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "31",
+    "Link": "DF3:31"
+  },
+  {
+    "Rule": "Scout-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Scout-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "32",
+    "Link": "DF3:32"
+  },
+  {
+    "Rule": "Swashbuckler-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "33",
+    "Link": "DF3:33"
+  },
+  {
+    "Rule": "Swashbuckler-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "33",
+    "Link": "DF3:33"
+  },
+  {
+    "Rule": "Swashbuckler-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "33",
+    "Link": "DF3:33"
+  },
+  {
+    "Rule": "Swashbuckler-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "33",
+    "Link": "DF3:33"
+  },
+  {
+    "Rule": "Swashbuckler-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "33",
+    "Link": "DF3:33"
+  },
+  {
+    "Rule": "Swashbuckler-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Swashbuckler-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Swashbuckler-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Swashbuckler-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Swashbuckler-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Thief-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "34",
+    "Link": "DF3:34"
+  },
+  {
+    "Rule": "Thief-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "35",
+    "Link": "DF3:35"
+  },
+  {
+    "Rule": "Thief-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Thief-Wizard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Wizard-Barbarian Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Wizard-Bard Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Wizard-Cleric Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Wizard-Druid Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "36",
+    "Link": "DF3:36"
+  },
+  {
+    "Rule": "Wizard-Holy Warrior Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Wizard-Knight Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Wizard-Martial Artist Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Wizard-Scout Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Wizard-Swashbuckler Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Wizard-Thief Lens",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "37",
+    "Link": "DF3:37"
+  },
+  {
+    "Rule": "Barbarian Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
+  },
+  {
+    "Rule": "Bard Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
+  },
+  {
+    "Rule": "Cleric Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
+  },
+  {
+    "Rule": "Druid Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
+  },
+  {
+    "Rule": "Holy Warrior Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
+  },
+  {
+    "Rule": "Power-Ups (High-Level Options for a Starting Profession)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "38",
+    "Link": "DF3:38"
   },
   {
     "Rule": "Energy Reserve Limited to Type",
@@ -40897,6 +42884,70 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "39",
     "Link": "DF3:39"
+  },
+  {
+    "Rule": "Knight Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Martial Artist Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Scout Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Swashbuckler Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Thief Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Wizard Power-Ups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "39",
+    "Link": "DF3:39"
+  },
+  {
+    "Rule": "Mind Blast (Psionic Ability, Stun or Knock Out by Quick Contest of Will)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "40",
+    "Link": "DF3:40"
   },
   {
     "Rule": "Mortal Foe",
@@ -40917,6 +42968,26 @@
     "Link": "DF3:40"
   },
   {
+    "Rule": "Dread Touch (Unholy Ability, 1d Toxic Bypassing DR)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "41",
+    "Link": "DF3:41"
+  },
+  {
+    "Rule": "Psi Talent and Psi Skills (Dungeon Fantasy 3)",
+    "Category": [
+      "Psionics",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "41",
+    "Link": "DF3:41"
+  },
+  {
     "Rule": "Spell-Archery (Dungeon Fantasy)",
     "Category": [
       "Traits"
@@ -40935,6 +43006,17 @@
     "Link": "DF3:41"
   },
   {
+    "Rule": "Unholiness (Unholy Might Talent, 5/level)",
+    "Category": [
+      "Traits",
+      "Talents",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "41",
+    "Link": "DF3:41"
+  },
+  {
     "Rule": "UnHoly Might, Unholy Might Power Modifier (Dungeon Fantasy)",
     "Category": [
       "Traits"
@@ -40942,6 +43024,35 @@
     "Book": "Dungeon Fantasy 3",
     "Page": "41",
     "Link": "DF3:41"
+  },
+  {
+    "Rule": "Adding New Abilities (What Delvers Can Buy in Play)",
+    "Category": [
+      "Character Points",
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "42",
+    "Link": "DF3:42"
+  },
+  {
+    "Rule": "Advancement, Old-School Experience Awards (Battle, Impressive Feats, Completion)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "42",
+    "Link": "DF3:42"
+  },
+  {
+    "Rule": "Changing Professions (Lens Advancement Restrictions)",
+    "Category": [
+      "Lens",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "42",
+    "Link": "DF3:42"
   },
   {
     "Rule": "Training Expenses",
@@ -65572,6 +67683,114 @@
     "Link": "DFDDW14"
   },
   {
+    "Rule": "Natural Magic Substances (Adamant, All-Heal, Dragon's Blood, Moly, Orichalcum)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Fantasy",
+    "Page": "22",
+    "Link": "F22"
+  },
+  {
+    "Rule": "Temporary Enchantment (Spell for Limited-Use Magic Items)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Fantasy",
+    "Page": "23",
+    "Link": "F23"
+  },
+  {
+    "Rule": "Enchanted Vehicles and Automata",
+    "Category": [
+      "Magic",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "25",
+    "Link": "F25"
+  },
+  {
+    "Rule": "Runic Enchantment (Alternative Enchantment Rules)",
+    "Category": [
+      "Magic",
+      "Imbuements"
+    ],
+    "Book": "Fantasy",
+    "Page": "25",
+    "Link": "F25"
+  },
+  {
+    "Rule": "Familiars and Fetishes (Spirit-Inhabited Objects)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Fantasy",
+    "Page": "26",
+    "Link": "F26"
+  },
+  {
+    "Rule": "Holy Relics",
+    "Category": [
+      "Divinity",
+      "Treasure"
+    ],
+    "Book": "Fantasy",
+    "Page": "26",
+    "Link": "F26"
+  },
+  {
+    "Rule": "Named Objects (Ritually Named Possessions That Gain Abilities)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Fantasy",
+    "Page": "26",
+    "Link": "F26"
+  },
+  {
+    "Rule": "Sample Relics and Foci (Head of Orpheus, Spear of Longinus, Thunderstones)",
+    "Category": [
+      "Divinity",
+      "Treasure"
+    ],
+    "Book": "Fantasy",
+    "Page": "28",
+    "Link": "F28"
+  },
+  {
+    "Rule": "Mana Levels and Enchantment",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "29",
+    "Link": "F29"
+  },
+  {
+    "Rule": "Burnt Offerings (Sacrifice to Gods and Spirits)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "31",
+    "Link": "F31"
+  },
+  {
+    "Rule": "Being a God (Building a God with a Character Sheet)",
+    "Category": [
+      "Divinity",
+      "Characters"
+    ],
+    "Book": "Fantasy",
+    "Page": "33",
+    "Link": "F33"
+  },
+  {
     "Rule": "Magic Aspected Locations and Items",
     "Category": [
       "Magic",
@@ -65598,6 +67817,16 @@
     "Book": "Fantasy",
     "Page": "47",
     "Link": "F47"
+  },
+  {
+    "Rule": "Magical Species and Mana Organs",
+    "Category": [
+      "Creatures",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "48",
+    "Link": "F48"
   },
   {
     "Rule": "Manticore",
@@ -65663,6 +67892,16 @@
     "Link": "F51"
   },
   {
+    "Rule": "How Strong Is a Giant? (Scaling Animals Up in Size Table)",
+    "Category": [
+      "Creatures",
+      "Reference"
+    ],
+    "Book": "Fantasy",
+    "Page": "51",
+    "Link": "F51"
+  },
+  {
     "Rule": "Wendigo, Spirit, 330 pts",
     "Category": [
       "Creatures",
@@ -65674,6 +67913,15 @@
   },
   {
     "Rule": "Golem, -25 pts",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "53",
+    "Link": "F53"
+  },
+  {
+    "Rule": "Unnatural Swarms (Hordes of Plants or Animals)",
     "Category": [
       "Creatures"
     ],
@@ -65727,6 +67975,16 @@
     "Link": "F61"
   },
   {
+    "Rule": "Technologically Enhanced Magic (Spells and Equivalent Devices Table)",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Fantasy",
+    "Page": "66",
+    "Link": "F66"
+  },
+  {
     "Rule": "Industrial Magic",
     "Category": [
       "Setting",
@@ -65735,6 +67993,56 @@
     "Book": "Fantasy",
     "Page": "67",
     "Link": "F67"
+  },
+  {
+    "Rule": "Disturbances (Yearly Disaster Roll Table)",
+    "Category": [
+      "Hazard",
+      "Reference"
+    ],
+    "Book": "Fantasy",
+    "Page": "85",
+    "Link": "F85"
+  },
+  {
+    "Rule": "Natural Disasters (Earthquake, Flood, Tsunami, Blizzard, Hurricane, Volcano, etc.)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Fantasy",
+    "Page": "86",
+    "Link": "F86"
+  },
+  {
+    "Rule": "Plagues (Epidemic, Famine, Infestation, Monster)",
+    "Category": [
+      "Hazard",
+      "Medical"
+    ],
+    "Book": "Fantasy",
+    "Page": "88",
+    "Link": "F88"
+  },
+  {
+    "Rule": "Magical Disasters (Breaking, Elemental Control, Mind Control, Summoning, Transformation)",
+    "Category": [
+      "Hazard",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "89",
+    "Link": "F89"
+  },
+  {
+    "Rule": "Information Sources (Folklore, Bardic Lore, Scribal Records, Scholarly Libraries)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "99",
+    "Link": "F99"
   },
   {
     "Rule": "Sanctity",
@@ -66146,6 +68454,82 @@
     "Link": "F126"
   },
   {
+    "Rule": "Absolute Direction Underground (3D Spatial Sense for Tunnels)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Acute Mana Sense",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Appearance as a Racial Trait",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Armor of Faith (Blessed Variant)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Eidetic Memory as a Learnable Advantage",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Insubstantiality Modifiers (Difficult Materialization, Illusory Form, Projection)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "Self-Aware Magical Objects as Allies or Contacts",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
+    "Rule": "The King's Two Bodies (Blessed Variant for True Kings)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "128",
+    "Link": "F128"
+  },
+  {
     "Rule": "Ceremonial Magery",
     "Category": [
       "Magic",
@@ -66170,6 +68554,16 @@
     "Category": [
       "Magic",
       "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "129",
+    "Link": "F129"
+  },
+  {
+    "Rule": "Invisibility (Only in Spirit Form Limitation)",
+    "Category": [
+      "Traits",
+      "Limitations"
     ],
     "Book": "Fantasy",
     "Page": "129",
@@ -66216,6 +68610,34 @@
     "Link": "F129"
   },
   {
+    "Rule": "Restructurable Magery",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "129",
+    "Link": "F129"
+  },
+  {
+    "Rule": "Magical, Celestial and Infernal Rank",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "130",
+    "Link": "F130"
+  },
+  {
+    "Rule": "Night Vision as a Feature (Dazzled by Daylight)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "130",
+    "Link": "F130"
+  },
+  {
     "Rule": "Rapier Wit (Fantasy)",
     "Category": [
       "Traits"
@@ -66254,7 +68676,65 @@
     "Link": "F131"
   },
   {
+    "Rule": "Shadow Form Variants (Illusionary Form, Luminous Form, Touch, Reflection)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Fantasy",
+    "Page": "131",
+    "Link": "F131"
+  },
+  {
+    "Rule": "Signature Gear, Enchanted Items (Point Value of Magic Items)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "131",
+    "Link": "F131"
+  },
+  {
+    "Rule": "Ally or Asset? (Warhorses and Mounts as Ally, Gear or Signature Gear)",
+    "Category": [
+      "Traits",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "132",
+    "Link": "F132"
+  },
+  {
     "Rule": "Code of Honor (Highwaymen)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "132",
+    "Link": "F132"
+  },
+  {
+    "Rule": "Fantasy Talents (Allure, Bard, Devotion, Goodwife, Mariner, Master Builder, Sage)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Fantasy",
+    "Page": "132",
+    "Link": "F132"
+  },
+  {
+    "Rule": "Named Possession (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "132",
+    "Link": "F132"
+  },
+  {
+    "Rule": "Nympholepsy (Addiction to a Supernatural Lover)",
     "Category": [
       "Traits"
     ],
@@ -66272,6 +68752,16 @@
     "Link": "F132"
   },
   {
+    "Rule": "Weapon Bond (Perk, +1 Skill with One Weapon)",
+    "Category": [
+      "Traits",
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "132",
+    "Link": "F132"
+  },
+  {
     "Rule": "Corporeal Undead (Intact, Rotting, Skeletal)",
     "Category": [
       "Traits",
@@ -66282,9 +68772,56 @@
     "Link": "F133"
   },
   {
+    "Rule": "Dread (Insensitive Limitation)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Fantasy",
+    "Page": "133",
+    "Link": "F133"
+  },
+  {
+    "Rule": "Magical Afflictions (Visible Traits Linked to Magery)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "133",
+    "Link": "F133"
+  },
+  {
+    "Rule": "Sense of Duty to a Place (Spirits and Dryads)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "133",
+    "Link": "F133"
+  },
+  {
+    "Rule": "Social Stigma (Vermin and Dead)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "133",
+    "Link": "F133"
+  },
+  {
     "Rule": "Apparition, Phantasm, Magical Spirit, Poltergeist",
     "Category": [
       "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "134",
+    "Link": "F134"
+  },
+  {
+    "Rule": "Area Knowledge of Magical Realms",
+    "Category": [
+      "Skills"
     ],
     "Book": "Fantasy",
     "Page": "134",
@@ -66318,6 +68855,71 @@
     "Link": "F134"
   },
   {
+    "Rule": "Criminology (Occult)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Current Affairs in Fantasy Settings (-1 per Week Out of Touch)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Expert Skill (Bardic Lore)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Games (Tournaments, Dueling and Magical Duels)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Hazardous Materials (Magical Contamination, Spoiled Potions, Accursed Objects)",
+    "Category": [
+      "Skills",
+      "Hazard"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Linguistics (Animal)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
+    "Rule": "Riding With and Without Stirrups",
+    "Category": [
+      "Skills",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "135",
+    "Link": "F135"
+  },
+  {
     "Rule": "Savoir-Faire (Magical)",
     "Category": [
       "Skills"
@@ -66345,6 +68947,26 @@
     "Link": "F136"
   },
   {
+    "Rule": "Hang From Saddle (Technique)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "136",
+    "Link": "F136"
+  },
+  {
+    "Rule": "No-Hands Riding (Technique)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "136",
+    "Link": "F136"
+  },
+  {
     "Rule": "Purse Cutting",
     "Category": [
       "Techniques"
@@ -66352,6 +68974,55 @@
     "Book": "Fantasy",
     "Page": "136",
     "Link": "F136"
+  },
+  {
+    "Rule": "Shoot Backward (Technique, Mounted Archery)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "136",
+    "Link": "F136"
+  },
+  {
+    "Rule": "Shoot Over Mount (Technique, Mounted Archery)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "136",
+    "Link": "F136"
+  },
+  {
+    "Rule": "Thrown Weapon (Disc)",
+    "Category": [
+      "Skills",
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "136",
+    "Link": "F136"
+  },
+  {
+    "Rule": "Fantasy Coinage (Silver Penny $4, Farthing $1, Gold 20x Silver)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Fantasy",
+    "Page": "137",
+    "Link": "F137"
+  },
+  {
+    "Rule": "Status and Cost of Living in Fantasy Settings",
+    "Category": [
+      "Setting",
+      "Resources"
+    ],
+    "Book": "Fantasy",
+    "Page": "137",
+    "Link": "F137"
   },
   {
     "Rule": "Using Weapons of a Different SM",
@@ -66652,7 +69323,34 @@
     "Link": "F142"
   },
   {
+    "Rule": "Glider, TL2 (Air Vehicle, Piloting (Glider))",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Hot Air Balloon, TL1 (Air Vehicle, Piloting (Lighter-Than-Air))",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
     "Rule": "Liburnian, 60 ft. (TL2, Galley, 48 Rowers, Move 0.1/4, Occ. 60, $13,400)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
+    "Rule": "Ornithopter, TL4+1 (Air Vehicle, Piloting (Light Airplane))",
     "Category": [
       "Vehicles"
     ],
@@ -66697,6 +69395,15 @@
     "Link": "F142"
   },
   {
+    "Rule": "Winged Harness, TL1+1 (Air Vehicle, Piloting (Low-G Wings))",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "142",
+    "Link": "F142"
+  },
+  {
     "Rule": "Petards (Fantasy) (Jean Luc)",
     "Category": [
       "Weapons"
@@ -66704,6 +69411,95 @@
     "Book": "Fantasy",
     "Page": "143",
     "Link": "F143"
+  },
+  {
+    "Rule": "Bombards, TL3 (9-Inch, 18-Inch and 36-Inch Siege Cannon)",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Fire Siphon, TL3 (Greek Fire Projector, Liquid Projector (Flamethrower))",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Onager, TL2 Catapult (18d cr, Artillery (Catapult))",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Scorpion, TL2 Bolt-Thrower (5d or 6d+2 imp, Gunner (Catapult))",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Ship's Guns and Swivel Gun, TL4 (3 lb. to 24 lb. Cannon)",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Trebuchet, TL3 Catapult (63d+63 or 123d+123 cr, Artillery (Catapult))",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Vehicular Weapons (Catapults, Pyrotechnics, Bombards and Cannon)",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "War Rockets, TL3 (2-Inch and 4-Inch, Gunner (Rocket))",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy",
+    "Page": "144",
+    "Link": "F144"
+  },
+  {
+    "Rule": "Craft Magic (Magical Rituals of Professions)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "147",
+    "Link": "F147"
   },
   {
     "Rule": "Magical Binding Oaths",
@@ -66716,6 +69512,223 @@
     "Link": "F147"
   },
   {
+    "Rule": "Man Proposes, God Disposes (Requests to Gods and Spirits)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "148",
+    "Link": "F148"
+  },
+  {
+    "Rule": "Single Spells (Low Magic)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Fantasy",
+    "Page": "148",
+    "Link": "F148"
+  },
+  {
+    "Rule": "True Faith as Low Magic",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "148",
+    "Link": "F148"
+  },
+  {
+    "Rule": "Shamanism (Bargaining with Spirits)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Fantasy",
+    "Page": "149",
+    "Link": "F149"
+  },
+  {
+    "Rule": "Soothsaying (Divination That Works)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "150",
+    "Link": "F150"
+  },
+  {
+    "Rule": "Historical Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "151",
+    "Link": "F151"
+  },
+  {
+    "Rule": "Miracles (High Magic)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "151",
+    "Link": "F151"
+  },
+  {
+    "Rule": "Thaumaturgy and Sorcery",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "151",
+    "Link": "F151"
+  },
+  {
+    "Rule": "Trance Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "151",
+    "Link": "F151"
+  },
+  {
+    "Rule": "Alchemy as Magic (Internal Alchemy, Alchemic Inventions)",
+    "Category": [
+      "Magic",
+      "Alchemy"
+    ],
+    "Book": "Fantasy",
+    "Page": "156",
+    "Link": "F156"
+  },
+  {
+    "Rule": "Bardic Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "156",
+    "Link": "F156"
+  },
+  {
+    "Rule": "Making Gold (Alchemical Transmutation)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Fantasy",
+    "Page": "156",
+    "Link": "F156"
+  },
+  {
+    "Rule": "Chi as Magic",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Fantasy",
+    "Page": "157",
+    "Link": "F157"
+  },
+  {
+    "Rule": "Cyberspace as Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "158",
+    "Link": "F158"
+  },
+  {
+    "Rule": "Herbal Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "158",
+    "Link": "F158"
+  },
+  {
+    "Rule": "Psionics as Magic",
+    "Category": [
+      "Magic",
+      "Psionics"
+    ],
+    "Book": "Fantasy",
+    "Page": "158",
+    "Link": "F158"
+  },
+  {
+    "Rule": "Ritual Magic Systems",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "158",
+    "Link": "F158"
+  },
+  {
+    "Rule": "Shapeshifting as Magic",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "159",
+    "Link": "F159"
+  },
+  {
+    "Rule": "Superpowers as Magic (Plant Mastery, Spirit Powers, Magic Powers)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Fantasy",
+    "Page": "159",
+    "Link": "F159"
+  },
+  {
+    "Rule": "Alternate Colleges",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "160",
+    "Link": "F160"
+  },
+  {
+    "Rule": "Correspondence Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "160",
+    "Link": "F160"
+  },
+  {
+    "Rule": "Talents as Magic",
+    "Category": [
+      "Magic",
+      "Talents"
+    ],
+    "Book": "Fantasy",
+    "Page": "160",
+    "Link": "F160"
+  },
+  {
+    "Rule": "Fixed Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "161",
+    "Link": "F161"
+  },
+  {
     "Rule": "Magic Based on Other Attributes",
     "Category": [
       "Magic",
@@ -66726,6 +69739,79 @@
     "Link": "F161"
   },
   {
+    "Rule": "Meditative Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "161",
+    "Link": "F161"
+  },
+  {
+    "Rule": "Modular Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "162",
+    "Link": "F162"
+  },
+  {
+    "Rule": "Mysteries of the Trade (Occupational Ritual Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "162",
+    "Link": "F162"
+  },
+  {
+    "Rule": "Point Debt (Meditative Magic)",
+    "Category": [
+      "Magic",
+      "Character Points"
+    ],
+    "Book": "Fantasy",
+    "Page": "162",
+    "Link": "F162"
+  },
+  {
+    "Rule": "Astrological Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "163",
+    "Link": "F163"
+  },
+  {
+    "Rule": "Correspondences (Magical Lens, Three Laws Bonuses)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "163",
+    "Link": "F163"
+  },
+  {
+    "Rule": "Syntactic Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "163",
+    "Link": "F163"
+  },
+  {
+    "Rule": "Placeholders (Minimal Correspondences for Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "164",
+    "Link": "F164"
+  },
+  {
     "Rule": "True Names (Fantasy)",
     "Category": [
       "Setting"
@@ -66733,6 +69819,502 @@
     "Book": "Fantasy",
     "Page": "164",
     "Link": "F164"
+  },
+  {
+    "Rule": "Racial Magery",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "165",
+    "Link": "F165"
+  },
+  {
+    "Rule": "Sacrificial Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "165",
+    "Link": "F165"
+  },
+  {
+    "Rule": "Magical Tattoos",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "166",
+    "Link": "F166"
+  },
+  {
+    "Rule": "Symbols and Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "166",
+    "Link": "F166"
+  },
+  {
+    "Rule": "Blood Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "167",
+    "Link": "F167"
+  },
+  {
+    "Rule": "Theoretical Magic and Spell Design",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "167",
+    "Link": "F167"
+  },
+  {
+    "Rule": "Theurgy",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "167",
+    "Link": "F167"
+  },
+  {
+    "Rule": "Devilfish Magic (Nonhuman Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "168",
+    "Link": "F168"
+  },
+  {
+    "Rule": "Faerie Glamour (Nonhuman Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "168",
+    "Link": "F168"
+  },
+  {
+    "Rule": "Battles in Fantasy (Raids, Sieges, Pitched Battles, Ambush, Diversion)",
+    "Category": [
+      "Combat",
+      "Military Elements"
+    ],
+    "Book": "Fantasy",
+    "Page": "188",
+    "Link": "F188"
+  },
+  {
+    "Rule": "Magic and Warfare (Magic in the Field, Fortifications, Defenses, Support Roles)",
+    "Category": [
+      "Combat",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "190",
+    "Link": "F190"
+  },
+  {
+    "Rule": "Mythical Beasts in Combat",
+    "Category": [
+      "Combat",
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "193",
+    "Link": "F193"
+  },
+  {
+    "Rule": "Roman Sacrifices (Roma Arcana)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "202",
+    "Link": "F202"
+  },
+  {
+    "Rule": "Roman Divination (Augury and Soothsaying, Roma Arcana)",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "203",
+    "Link": "F203"
+  },
+  {
+    "Rule": "Roman Prayer (Roma Arcana)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "203",
+    "Link": "F203"
+  },
+  {
+    "Rule": "Roman Priesthoods (Roma Arcana)",
+    "Category": [
+      "Divinity",
+      "Organizations"
+    ],
+    "Book": "Fantasy",
+    "Page": "204",
+    "Link": "F204"
+  },
+  {
+    "Rule": "Roman Sacred Grounds and Sanctity (Roma Arcana)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "204",
+    "Link": "F204"
+  },
+  {
+    "Rule": "Dionysian Powers (Drunkenness, Frenzy, Grace, Wildness), Mystery Cult",
+    "Category": [
+      "Divinity",
+      "Powers"
+    ],
+    "Book": "Fantasy",
+    "Page": "205",
+    "Link": "F205"
+  },
+  {
+    "Rule": "Mithraic Ranks (Raven to Father), Mystery Cult",
+    "Category": [
+      "Divinity",
+      "Organizations"
+    ],
+    "Book": "Fantasy",
+    "Page": "206",
+    "Link": "F206"
+  },
+  {
+    "Rule": "Roman Sorcery (Egyptian, Jewish and Druidic Sorcery)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "207",
+    "Link": "F207"
+  },
+  {
+    "Rule": "Temples of Isis (Talents and Magic), Mystery Cult",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "207",
+    "Link": "F207"
+  },
+  {
+    "Rule": "Black Arts (Necromancers, Skin-Turners), Roma Arcana",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "208",
+    "Link": "F208"
+  },
+  {
+    "Rule": "Skin-Turner Animal Forms (Bear, Wolf)",
+    "Category": [
+      "Traits",
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "209",
+    "Link": "F209"
+  },
+  {
+    "Rule": "Roman Astrology (Roma Arcana)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "210",
+    "Link": "F210"
+  },
+  {
+    "Rule": "The Anger of the Gods (Roma Arcana)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Fantasy",
+    "Page": "210",
+    "Link": "F210"
+  },
+  {
+    "Rule": "Amphisbaena",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "211",
+    "Link": "F211"
+  },
+  {
+    "Rule": "Aspidochelon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "211",
+    "Link": "F211"
+  },
+  {
+    "Rule": "Hippocampus",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "211",
+    "Link": "F211"
+  },
+  {
+    "Rule": "Megalogryphon",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "212",
+    "Link": "F212"
+  },
+  {
+    "Rule": "Satyr",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "212",
+    "Link": "F212"
+  },
+  {
+    "Rule": "Strix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "212",
+    "Link": "F212"
+  },
+  {
+    "Rule": "Ethnic Traits (Roma Arcana)",
+    "Category": [
+      "Templates",
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "213",
+    "Link": "F213"
+  },
+  {
+    "Rule": "Larva, 240 pts (Roman Restless Dead)",
+    "Category": [
+      "Templates",
+      "Undead"
+    ],
+    "Book": "Fantasy",
+    "Page": "213",
+    "Link": "F213"
+  },
+  {
+    "Rule": "Nymph, 225 pts",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Fantasy",
+    "Page": "213",
+    "Link": "F213"
+  },
+  {
+    "Rule": "Courtesan (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "214",
+    "Link": "F214"
+  },
+  {
+    "Rule": "Engineer (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "215",
+    "Link": "F215"
+  },
+  {
+    "Rule": "Gladiator (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "215",
+    "Link": "F215"
+  },
+  {
+    "Rule": "Legionary (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "216",
+    "Link": "F216"
+  },
+  {
+    "Rule": "Magistrate (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "216",
+    "Link": "F216"
+  },
+  {
+    "Rule": "Peregrin (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "217",
+    "Link": "F217"
+  },
+  {
+    "Rule": "Philosopher (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "218",
+    "Link": "F218"
+  },
+  {
+    "Rule": "Sorcerer (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "218",
+    "Link": "F218"
+  },
+  {
+    "Rule": "Artificial Memory (Memory Palace, Learnable Eidetic Memory)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Fantasy",
+    "Page": "219",
+    "Link": "F219"
+  },
+  {
+    "Rule": "Surgeon (Roma Arcana)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Fantasy",
+    "Page": "219",
+    "Link": "F219"
+  },
+  {
+    "Rule": "Bracing (Technique, Couched Spear from Horseback)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "220",
+    "Link": "F220"
+  },
+  {
+    "Rule": "Symbol Drawing (Sacred Architecture)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Fantasy",
+    "Page": "220",
+    "Link": "F220"
+  },
+  {
+    "Rule": "Testudo (Technique, Roman Shield Formation)",
+    "Category": [
+      "Techniques",
+      "Combat"
+    ],
+    "Book": "Fantasy",
+    "Page": "220",
+    "Link": "F220"
+  },
+  {
+    "Rule": "Vaulting (Technique, Leap into the Saddle)",
+    "Category": [
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Fantasy",
+    "Page": "220",
+    "Link": "F220"
+  },
+  {
+    "Rule": "Roman Currency (Aureus, Denarius, Sestertius, As)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Fantasy",
+    "Page": "221",
+    "Link": "F221"
+  },
+  {
+    "Rule": "Roman Rank (Administrative, Military and Religious Ranks)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Fantasy",
+    "Page": "222",
+    "Link": "F222"
+  },
+  {
+    "Rule": "Roman Equipment (Combat Gear, Tools and Apparatus)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Fantasy",
+    "Page": "223",
+    "Link": "F223"
+  },
+  {
+    "Rule": "Roman Jobs (Praetorian Guard, Centurion, Primus Pilus, Procurator)",
+    "Category": [
+      "Professions"
+    ],
+    "Book": "Fantasy",
+    "Page": "223",
+    "Link": "F223"
+  },
+  {
+    "Rule": "Zoroastrian Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Fantasy",
+    "Page": "227",
+    "Link": "F227"
   },
   {
     "Rule": "Elves of Dungeon Fantasy",
@@ -103922,6 +107504,15 @@
     "Link": "LTC2:29"
   },
   {
+    "Rule": "Motte and Bailey (TL2)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Low Tech Companion 2",
+    "Page": "29",
+    "Link": "LTC2:29"
+  },
+  {
     "Rule": "To Sneak Past a Guard Dog Downwind, QCoS Stealth vs. Dog's Hearing",
     "Category": [
       "Physical Act"
@@ -103934,15 +107525,6 @@
     "Rule": "To Sneak Past a Guard Dog Upwind, QCoS Stealth vs. Dog's Smell",
     "Category": [
       "Physical Act"
-    ],
-    "Book": "Low Tech Companion 2",
-    "Page": "29",
-    "Link": "LTC2:29"
-  },
-  {
-    "Rule": "Motte and Bailey (TL2)",
-    "Category": [
-      "Combat"
     ],
     "Book": "Low Tech Companion 2",
     "Page": "29",
@@ -127748,10 +131330,154 @@
     "Link": "MA219"
   },
   {
+    "Rule": "Life-Preserver, English Slang for a Small Truncheon with a Cord, Treat as Blackjack",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Mae Sun-Sawk, Thai Side-Handled Club Used in Pairs, Treat as Tonfa",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Main-Gauche, French and Italian Parrying Knife with a Basket Hilt, Used with a Rapier",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Makhila, Basque Metal-Shod Cane with a Hidden Spearhead",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
+    "Rule": "Masakari, Japanese Axe or Great Axe",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "219",
+    "Link": "MA219"
+  },
+  {
     "Rule": "Hurled Melee Weapons (Skills)",
     "Category": [
       "Weapons",
       "Skills"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Mensurschläger, German Blunt-Tipped Basket-Hilted Dueling Sword (Schläger)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Metsubushi, Japanese Ninja Blowpipe for Blinding Powders",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Mijin, Japanese Three Weighted Chains on a Ring, Treat as Bolas",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Miséricorde, French Stabbing-Only Knife for Finishing Fallen Knights",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Monk's Spade, Chinese Polearm with a Spade Head and a Crescent Blade",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Morningstar, European One-Handed Flail with a Spiked Head on a Chain",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Muchan, Indian Baton Wielded in a Defensive Grip",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Mutton, Filipino Baton",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Myrmex, Ancient Greek Sharp-Edged Leather Hand Wrapping",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Nagamaki, Japanese Naginata with a Longer Blade and Shorter Staff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "220",
+    "Link": "MA220"
+  },
+  {
+    "Rule": "Naginata, Japanese Staff-Length Polearm with a Sword-Like Head",
+    "Category": [
+      "Weapons"
     ],
     "Book": "Martial Arts",
     "Page": "220",
@@ -127768,6 +131494,105 @@
     "Link": "MA220"
   },
   {
+    "Rule": "Nata, Japanese Hatchet",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Neko-De, Japanese Ninja Bladed Hand for Climbing and Fighting",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Ngao, Thai Polearm with a Fork, Spearhead or Long Blade",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Ninja-To or Ninjaken, Japanese Straight-Bladed Shortsword",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Nodachi, Japanese Long Curved Sword, Treat as Thrusting Bastard Sword or Greatsword",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Nunchaku, Okinawan Flail of Two Wooden Sticks Linked by Chain or Cord",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Okusarigama, Japanese Large Scythe with a Kusari on the Head",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Otta, Indian S-Shaped Club Resembling an Elephant Tusk, Treat as Knobbed Club",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Paku, Indonesian Throwing Stake",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Panthiruchan, Indian Quarterstaff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Parang, Indonesian Cleaver or Machete-Type Sword, Treat as Small Falchion or Falchion",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
     "Rule": "Parrying Flails (Martial Arts)",
     "Category": [
       "Weapons",
@@ -127776,6 +131601,159 @@
     "Book": "Martial Arts",
     "Page": "221",
     "Link": "MA221"
+  },
+  {
+    "Rule": "Partisan, European Spear with Triangular Ears, Bohemian Ear-Spoon",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Pedang, Indonesian Shortsword",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Piau, Indonesian Throwing Blade, Treat as Shuriken",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Pikestaff, English Pike or Long Spear Shaft Used as a Fighting Stick",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Pilum, Ancient Roman Throwing Spear That Bends on a Hit",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Pisau, Indonesian Small Knife",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Plong, Thai Bamboo Quarterstaff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Plumbata, Ancient Roman Short Javelin or War Dart",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "221",
+    "Link": "MA221"
+  },
+  {
+    "Rule": "Pollaxe, European Dueling Polearm for Armored Knights (Not Poleaxe)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Prodd, Crossbow Bow Assembly, Pellet Crossbow and Naphtha Grenade Launcher",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Pudao, Chinese Horse-Cutter",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Puñal, Filipino Knife of Any Size",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Qian Kun Ri Yue Dao, Chinese Heaven and Earth, Sun and Moon Sword",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Ring Sword, Chinese Large Falchion with Rings on the Back Edge",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Rochin, Japanese Short Spear",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Rokushaku Kama, Okinawan Kama and Quarterstaff Combination",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Rokushakubo, Okinawan Quarterstaff Tapered at the Ends",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
   },
   {
     "Rule": "Rondel Dagger, Special Rules",
@@ -127787,7 +131765,106 @@
     "Link": "MA222"
   },
   {
+    "Rule": "Rope Dart or Sheng Biao, Chinese Throwing Spike on a Rope",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "Sai, Okinawan Three-Tined Metal Truncheon",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "222",
+    "Link": "MA222"
+  },
+  {
+    "Rule": "San Jie Gun, Chinese Three-Part Staff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Sang-Jyel-Bong, Korean Nunchaku",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
     "Rule": "Sap Glove",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Scimitar Variants (Kilij, Podang, Shamshir, Shasqa, Talwar), Curved Slashing Swords",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Scythe, Big Grain-Harvesting Sickle, Basis of the Okusarigama",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Segu, Indonesian Slender Metal Baton",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Shuriken, Japanese Throwing Stars and Spikes, Spike Shuriken Do Thrust-2 Impaling",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Siangkam, Indonesian Arrow-Like Metal Dagger, Thrust Only",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Sickle, Weaponized Farm Tool, Straight Blade Allows Hooking and Swung Impaling",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "223",
+    "Link": "MA223"
+  },
+  {
+    "Rule": "Sleeve Sword, Chinese Spring-Loaded Shortsword Attached to the Arm",
     "Category": [
       "Weapons"
     ],
@@ -127804,6 +131881,204 @@
     "Book": "Martial Arts",
     "Page": "224",
     "Link": "MA224"
+  },
+  {
+    "Rule": "Sodegarami and Sasumata, Japanese Barbed Snagging Staff and Pinning Fork",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "224",
+    "Link": "MA224"
+  },
+  {
+    "Rule": "Sykes-Fairbairn Commando Knife, English Fighting Knife, Treat as Large Knife",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tachi, Japanese Slung Cavalry Sword, Treat as Cavalry Saber or Katana",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tanto, Japanese Chisel-Pointed Large Knife",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tapado, Filipino Stick Equivalent to a Jo",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tekko, Japanese and Okinawan Brass Knuckles Variant",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tetsubo, Japanese Two-Handed Iron-Studded Wooden Club",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Three-Part Staff, Chinese Three Short Staffs Linked by Rope or Chain",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Timbe, Okinawan Buckler-Style Light Shield",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tobiguchi, Japanese Fire Hook, Treat as Hatchet Capable of Hook",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tomahawk, American Indian Hatchet, Small Axe or Small Throwing Axe",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tonfa, Okinawan Side-Handled Baton",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tongkat, Indonesian Short Staff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Toya, Indonesian Quarterstaff",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Truncheon, Generic Club of Blackjack to Baton Size",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Tuja, Okinawan One-Handed Fishing Trident, Treat as Sai",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Uchine, Japanese Throwing Arrow, Treat as Plumbata",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Urumi, Indian Whip-Sword with a Long Flexible Blade",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Wakizashi, Japanese Curved Shortsword, Partner of the Katana",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "War Fork, European Trident",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Weighted Scarf, Indian Thuggee Garrote and Light Flail",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
+  },
+  {
+    "Rule": "Yagyuzue, Japanese Lacquered Walking Stick with a Steel Core, Treat as Jo",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "225",
+    "Link": "MA225"
   },
   {
     "Rule": "Combat Fan, a metal version of the Folding Fan, Japanese Tessen",
@@ -127828,6 +132103,51 @@
     "Category": [
       "Weapons",
       "Attributes"
+    ],
+    "Book": "Martial Arts",
+    "Page": "226",
+    "Link": "MA226"
+  },
+  {
+    "Rule": "Yari, Japanese Spear",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "226",
+    "Link": "MA226"
+  },
+  {
+    "Rule": "Yarinage, Japanese Javelin",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "226",
+    "Link": "MA226"
+  },
+  {
+    "Rule": "Yawara, Japanese Fist Stick (also Dokko, Kubotan, Tenouchi)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "226",
+    "Link": "MA226"
+  },
+  {
+    "Rule": "Yumi, Japanese Bow",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Martial Arts",
+    "Page": "226",
+    "Link": "MA226"
+  },
+  {
+    "Rule": "Zweihänder, German Thrusting Greatsword with a Ricasso",
+    "Category": [
+      "Weapons"
     ],
     "Book": "Martial Arts",
     "Page": "226",
@@ -140173,8 +144493,8 @@
       "Combat"
     ],
     "Book": "Nordlondr Bestiary: Bugstiary",
-    "Page": "4",
-    "Link": "NBB4"
+    "Page": "3",
+    "Link": "NBB3"
   },
   {
     "Rule": "Gold-Digging Ant, Giant Animal",
