@@ -21709,7 +21709,34 @@
     "Link": "B571"
   },
   {
-    "Rule": "Giant Step, Great Lunge, Rapid Recovery, and Heroic Charge",
+    "Rule": "Giant Step",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "571",
+    "Link": "B571"
+  },
+  {
+    "Rule": "Great Lunge",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "571",
+    "Link": "B571"
+  },
+  {
+    "Rule": "Heroic Charge",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "571",
+    "Link": "B571"
+  },
+  {
+    "Rule": "Rapid Recovery",
     "Category": [
       "Combat"
     ],
@@ -29938,6 +29965,36 @@
     "Link": "DF1:13"
   },
   {
+    "Rule": "Born War Leader (Talent, 5/level, Leadership, Strategy, Tactics)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "14",
+    "Link": "DF1:14"
+  },
+  {
+    "Rule": "Heroic Archer (Advantage, 20 Points, Quick-Shooting Bows, Acc Without Aiming)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "14",
+    "Link": "DF1:14"
+  },
+  {
+    "Rule": "Suitable Advantages for Delvers (Table)",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "14",
+    "Link": "DF1:14"
+  },
+  {
     "Rule": "Weapon Bond Perk",
     "Category": [
       "Traits"
@@ -29947,7 +30004,94 @@
     "Link": "DF1:14"
   },
   {
+    "Rule": "Disadvantage Limit (-50 Points Plus -5 in Quirks)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "15",
+    "Link": "DF1:15"
+  },
+  {
+    "Rule": "Suitable Disadvantages for Delvers (Table)",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "15",
+    "Link": "DF1:15"
+  },
+  {
+    "Rule": "Everyman Skills (Climbing, Hiking, Stealth, First Aid, Gesture, Observation)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "16",
+    "Link": "DF1:16"
+  },
+  {
+    "Rule": "Suitable Skills for Delvers (Table)",
+    "Category": [
+      "Skills",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "16",
+    "Link": "DF1:16"
+  },
+  {
+    "Rule": "Wildcard Skills for Dungeon Fantasy Templates (Barbarian!, Bard!, Cleric!, etc.)",
+    "Category": [
+      "Skills",
+      "Templates"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "18",
+    "Link": "DF1:18"
+  },
+  {
+    "Rule": "Clerical Spells (Power Investiture, Sanctity, Spell List by PI Level)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "19",
+    "Link": "DF1:19"
+  },
+  {
+    "Rule": "Druidic Spells (Power Investiture (Druidic), Nature's Strength, Spell List)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "19",
+    "Link": "DF1:19"
+  },
+  {
     "Rule": "Dungeon Fantasy Changes to Magic Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "20",
+    "Link": "DF1:20"
+  },
+  {
+    "Rule": "Spell vs. Power (Bard-Song Is Magic, Other Powers Are Not)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Dungeon Fantasy 1",
+    "Page": "20",
+    "Link": "DF1:20"
+  },
+  {
+    "Rule": "Spell vs. Spell (Detect and Dispel Magic Work on All Magic Types)",
     "Category": [
       "Magic"
     ],
@@ -39298,6 +39442,16 @@
     "Category": [
       "Skills",
       "Activities"
+    ],
+    "Book": "Dungeon Fantasy 2",
+    "Page": "5",
+    "Link": "DF2:5"
+  },
+  {
+    "Rule": "Waking Up During a Night Ambush",
+    "Category": [
+      "Activities",
+      "Environment"
     ],
     "Book": "Dungeon Fantasy 2",
     "Page": "5",
@@ -55769,6 +55923,126 @@
     "Link": "DFMI1:4"
   },
   {
+    "Rule": "Continual Light Enchantment (Light Equal to Torch, Armor, Shield or Weapon, $8,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "Defending Shield Enchantment (+1 to +3 Block, $10,000 to $40,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "Deflect Enchantment (+1 to +5 Defense Bonus, $2,000 to $400,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "Fortify Enchantment (+1 to +5 DR, $1,000 to $160,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "Lighten Enchantment (-25% or -50% Weight, $2,000 or $10,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "What's in a Name? (Naming Enchanted Items, Superior, Masterful, Peerless, Ultimate)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "4",
+    "Link": "DFMI1:4"
+  },
+  {
+    "Rule": "Accuracy Enchantment (+1 to +3 Hit, Weapon $5,000-$100,000, Projectile $25-$10,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "5",
+    "Link": "DFMI1:5"
+  },
+  {
+    "Rule": "Invisibility Enchantment (Armor, Weapon or Any Item, $10,000 per 50 lbs.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "5",
+    "Link": "DFMI1:5"
+  },
+  {
+    "Rule": "Layered Armor and Enchantments (Deflect, Fortify and Lighten Don't Stack)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "5",
+    "Link": "DFMI1:5"
+  },
+  {
+    "Rule": "Piecewise Armor Enchantment Costs (Head 10%, Body 35%, Arms 15%, etc.)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "5",
+    "Link": "DFMI1:5"
+  },
+  {
+    "Rule": "Resist Acid Enchantment (Armor or Any Item Immune to Acid, $1,000 per lb.)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "5",
+    "Link": "DFMI1:5"
+  },
+  {
     "Rule": "Weapon Enchantment Table",
     "Category": [
       "Magic",
@@ -55778,6 +56052,105 @@
     "Book": "Dungeon Fantasy Magic Items 1",
     "Page": "5",
     "Link": "DFMI1:5"
+  },
+  {
+    "Rule": "Corrosive Weapon Enchantment (+2 Acid, Melee $18,000, Missile $22,000, Projectile $75)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Defending Weapon Enchantment (+1 to +3 Parry, $10,000 to $40,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Flaming Weapon Enchantment (+2 Fire, Melee $15,400, Missile $20,400, Projectile $75)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Icy Weapon Enchantment (+2 Cold, Melee $17,000, Missile $20,500, Projectile $75)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Lightning Weapon Enchantment (+2 Elec., Melee $15,300, Missile $20,400, Projectile $75)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Loyal Weapon Enchantment (Returns to Hand, $15,000 per lb.)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Penetrating Weapon Enchantment (Armor Divisor 2 to 10 or No DR, Melee $5,000-$500,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Puissance Enchantment (+1 to +3 Damage, Melee $5,000-$100,000, Missile $10,000-$200,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
+  },
+  {
+    "Rule": "Shatterproof Enchantment (Unbreakable Weapon, $8,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "6",
+    "Link": "DFMI1:6"
   },
   {
     "Rule": "Special Weapon Enchantments",
@@ -55802,7 +56175,249 @@
     "Link": "DFMI1:7"
   },
   {
+    "Rule": "Dancing Weapon Enchantment (Fights on Its Own, $20,000 per lb.)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "7",
+    "Link": "DFMI1:7"
+  },
+  {
+    "Rule": "Holy Weapon Enchantment (+2 Holy, Melee $15,000, Missile $20,000, Projectile $75)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "7",
+    "Link": "DFMI1:7"
+  },
+  {
+    "Rule": "Permanent or Expendable? (Which Weapon and Projectile Enchantments Wear Out)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "7",
+    "Link": "DFMI1:7"
+  },
+  {
+    "Rule": "Stacking Missile Weapon and Projectile Effects",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "7",
+    "Link": "DFMI1:7"
+  },
+  {
+    "Rule": "Steelwraith Enchantment (Metal Weapon Passes Through Objects, $5,000 per lb.)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "7",
+    "Link": "DFMI1:7"
+  },
+  {
+    "Rule": "Amulet of Ambidexterity (Grants Ambidexterity, $30,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Amulet of Balance (Grants Perfect Balance, $15,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Amulet of Bravery (Grants Unfazeable, $10,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Backpack of Lightening (Contents 25% Lighter, $6,060, 3 lbs.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Backpack of Weightlessness (Contents 50% Lighter, $12,060, 3 lbs.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Better Cornucopias (Burrowing, Elemental Ammunition, Impact, True Flight, Fine)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Bottomless Backpack (Holds 80 lbs., Extra 40 lbs. Weightless, $80,060, 3 lbs.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Bottomless Purse (Holds 9 lbs., Extra 6 lbs. Weightless, $12,010, 0.2 lb.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Cornucopia Pouch (Endless Darts, Sling Stones or Bullets, Prodd Pellets, $2,010)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Cornucopia Quiver (Endless Arrows or Bolts, $2,010, 0.5 lb.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Create Food Enchantment (Container Makes Meals, $8,000 per Meal per Day)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
     "Rule": "Enchanted Jewelry",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Fireproof Enchantment (Item Immune to Fire, $3,000 per lb.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Five-Gallon Canteen (Pours 5 Gallons of Water per Day, $4,810, 1 lb.)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Magic Resistance Enchantment (Item Resists Spells, $4,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Magic Staff Enchantment (Wand, Rod or Staff Extends Caster's Reach, $30)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Magical Amulets (Always-On Jewelry, Multiple Amulets Don't Stack)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "8",
+    "Link": "DFMI1:8"
+  },
+  {
+    "Rule": "Scryguard Enchantment (Item Resists Information Spells, $1,000 per lb.)",
     "Category": [
       "Magic",
       "Gear",
@@ -55822,6 +56437,335 @@
     "Book": "Dungeon Fantasy Magic Items 1",
     "Page": "9",
     "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Disease Resistance (Immunity to Disease, $20,000 or $50,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Grace (+1 to +5 DX, $60,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Might (+1 to +5 ST, $30,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Reflexes (Grants Combat Reflexes, $40,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Strengthening Will (+1 to +5 Will, $20,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of the Silver Tongue (Grants Voice, $25,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Truth (Wearer Can't Lie Unless Resisting Power 15, $12,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Vigor (+1 to +5 HT, $30,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Amulet of Wisdom (+1 to +5 IQ, $60,000 per Level)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Attractiveness Amulet (Alchemical Charm, Wearer Becomes Attractive, $14,100)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Flight Amulet (Alchemical Charm, Air Move 10, $47,200)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Ironskin Amulet (Alchemical Charm, +3 DR, $28,720)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Item Value (Jewelry and Clothing Must Be Worth 1/40 of Enchantment Cost)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Lenses of Dark Vision (Grants Dark Vision, $60,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Lenses of Night Vision (Grants Night Vision 9, $30,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Luck Amulet (Alchemical Charm, Grants Luck, $28,200)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Memory Amulet (Alchemical Charm, Grants Eidetic Memory, $28,400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Moly Amulet (Alchemical Charm, +5 Magic Resistance, $23,600)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Pain Resistance Amulet (Alchemical Charm, High Pain Threshold, $9,600)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Pendant of Long Slumber (Alchemical Charm, Suspended Sleep for the Injured, $23,600)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Ring of Mystic Mist (Immune to Mystic Mist's Negative Effects, $8,200)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Salamander Amulet (Alchemical Charm, Immunity to Fire, $4,920)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Serpent's Amulet (Alchemical Charm, Immunity to Poison, $9,590)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Speed Amulet (Alchemical Charm, +1 to +3 Basic Speed, Dodge and Move, $30,000+)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Spirit Bone (Necklace Vibrates When Spirits Are Within 5 Yards, $10,250)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Tranquility Amulet (Alchemical Charm, +3 vs. Emotion Spells, Bad Temper, Berserk)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Warlord's Amulet (Alchemical Charm, +4 Leadership, +2 Strategy and Tactics, $33,100)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Water-Breathing Amulet (Alchemical Charm, Breathe Water, $23,400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "Water-Walking Amulet (Alchemical Charm, Walk on Liquids, $14,150)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "9",
+    "Link": "DFMI1:9"
+  },
+  {
+    "Rule": "User-Powered Casting Items (Wielder Pays Energy, Half or Quarter Cost Pricing)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "10",
+    "Link": "DFMI1:10"
   },
   {
     "Rule": "Using Casting Magic Items",
@@ -55846,7 +56790,245 @@
     "Link": "DFMI1:11"
   },
   {
+    "Rule": "Time Between Uses Casting Items (Cooldown Between Castings)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "11",
+    "Link": "DFMI1:11"
+  },
+  {
+    "Rule": "Uses Per Day Casting Items (Preset Spell, No Energy Cost, Recharges Daily)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "11",
+    "Link": "DFMI1:11"
+  },
+  {
+    "Rule": "Bonus Items (+1 per 10% of Casting Item Cost to One Known Spell)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "13",
+    "Link": "DFMI1:13"
+  },
+  {
+    "Rule": "Charged Items (Cast One Spell per Charge, Rechargeable or Non-Rechargeable)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "15",
+    "Link": "DFMI1:15"
+  },
+  {
+    "Rule": "Curse Items (Wearable Curse, Can't Be Removed, $600 to $4,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "15",
+    "Link": "DFMI1:15"
+  },
+  {
     "Rule": "Charged Magic Item Table",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Cursing Wands (Resisted Spells, Power 15, -1 per Yard)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Jet Wands (Air Jet, Flame Jet, Sound Jet, Water Jet, 40 Charges, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Blindness (30 Charges, HT or Blind 10 sec., $12,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Clumsiness (24 Charges, HT or -5 DX for 1 Minute, $13,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Debility (24 Charges, HT or -5 ST for 1 Minute, $13,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Dehydration (40 Charges, HT or 3d-3 Injury, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Domination (20 Charges, Will or Charmed for 1 Minute, $14,400)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Entombment (12 Charges, HT or Buried, $19,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Foolishness (24 Charges, Will or -5 IQ for 1 Minute, $13,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Frailty (12 Charges, HT or -5 HT for 1 Minute, $19,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Freezing (40 Charges, HT or 3d Injury, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Holding (40 Charges, ST or Rooted Feet for 1 Minute, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Immurement (15 Charges, HT or Arboreal Immurement, $16,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Mental Debility (12 Charges, Will or -5 Will for 1 Minute, $19,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Petrifaction (12 Charges, HT or Flesh to Stone, $19,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Sleep (30 Charges, HT or Sleep 8 hrs., $12,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "16",
+    "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Wand of Slowing (24 Charges, HT or Slow for 10 sec., $13,200)",
     "Category": [
       "Magic",
       "Weapons",
@@ -55866,6 +57048,204 @@
     "Book": "Dungeon Fantasy Magic Items 1",
     "Page": "16",
     "Link": "DFMI1:16"
+  },
+  {
+    "Rule": "Necklace of Banishment (10 Charges, Banish by Touch, $16,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Necklace of Concussion (10 Charges, 3d Crushing Explosions, $7,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Necklace of Fireballs (10 Charges, 3d Burning Explosions, $7,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Necklace of Lightning (10 Charges, 3d-3 Burning Explosions, $7,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Necklace of Turning (10 Charges, 2-Yard Turn Zombie, $4,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Striking Wands (Melee Spell Delivered by a Hit with the Wand)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wand of Burning (40 Charges, 3d Burning Ignoring Armor DR, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wand of Paralysis (24 Charges, HT or Hit Location Paralyzed 1 Minute, $13,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wand of Shocking (40 Charges, 3d+3 Burning Ignoring Armor DR, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wand of Smiting (40 Charges, 3d Injury Ignoring DR, $10,800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wand of Withering (24 Charges, HT or Crippled Limb, $13,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Wands of Missiles (Lesser, Standard and Greater, Fireball, Lightning, etc.)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "17",
+    "Link": "DFMI1:17"
+  },
+  {
+    "Rule": "Amulet of Resistance (One-Second Resistance to Acid, Cold, Fire, Poison, etc., $270)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Bless Boon Item (+1 or +2, Lost on Averting Danger, $3,300 or $16,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Burning Projectile (3d Burning Ignoring Armor DR, $540)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Gem of Awakening (Agate, Instantly Awakens Subject, $160)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Gem of Healing (Jasper, Heals 8 HP When Crushed, $400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Lesser Wish Boon Item ($6,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
   },
   {
     "Rule": "One-Use Magic Items",
@@ -55890,7 +57270,623 @@
     "Link": "DFMI1:18"
   },
   {
+    "Rule": "Rune of Impact (Doubles Basic Damage of Next Strike, $750)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Siege Stone (+5d Damage to One Blow vs. Objects, $550)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Stone of Death (Onyx, Deathtouch 3d, $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Stone of Fire (Carnelian, Burning Touch 3d, $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Stone of Paralysis (Ivory, Paralyze Limb, $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Stone of Shock (Chalcedony, Shocking Touch 3d+3, $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Stones of Power (One-Use Stones Activated by Crushing)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Talisman (One-Time +1 to +4 to Resist a Specific Spell, $300 to $3,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Unpetrifaction Stone (Moonstone, Restores Petrified Victim, $1,600)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Wish Boon Item ($8,250)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "18",
+    "Link": "DFMI1:18"
+  },
+  {
+    "Rule": "Agony Stone (HT or Helpless with Agony 1 Minute, $1,120)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Ball of Muting (HT or Can't Speak 10 sec., $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Bottle of Darkness (2-Yard Blackout for 1 Minute, $400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Bottle of Imprisonment (Will or Shrunk and Trapped in Bottle, $3,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Bottle of Sunlight (2-Yard Sunlight for 1 Minute, $400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Bottled Fire Extinguisher (Puts Out Fire in 2-Yard Radius, $720)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Cloud of Fire (3 Burning per sec. for 10 sec., $720)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Cloud of Frost (3 Cold Burning per sec. for 10 sec., $720)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Cloud of Sparks (3 Electrical Burning per sec. for 10 sec., $720)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Curse Missile (Curse -1 on Any Hit, $1,200)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Deafness Wax (HT or Deafened 10 sec., $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Debility Stone (HT or -5 ST for 1 Minute, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Dispel Magic Stone (2-Yard Dispel Magic, $720)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Fragility Stone (HT or -5 HT for 1 Minute, $1,600)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Hindering Clay (HT or -4 Move and Dodge for 1 Minute, $400)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Hood of Blindness (HT or Blind 10 sec., $400)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Long Flier (Doubles Projectile Range, $25)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Nausea Stone (HT or Nauseated 1 Minute, $160)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Panic Projectile (Will or Flee for 1 Minute, $800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Paralysis Projectile (HT or Hit Location Paralyzed 1 Minute, $1,100)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Retch Stone (HT or Retching, $270)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Shocking Projectile (3d+3 Burning Ignoring Armor DR, $540)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Sleep Dart (Blowpipe Dart, HT or Sleep 8 hrs., $800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Slow Missile (HT or Slow for 10 sec., $1,100)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Slow Stone (HT or Slow for 10 sec., $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Soil of Entombment (HT or Entombed, $1,600)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Throwables (Impact and Area-Effect Items, Acc 0, Range STx2.5)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Thunderstone (HT or Deafened, $160)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Tunneling Projectile (Burrows Inside, 1d Injury per Hour, $500)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Withering Projectile (HT or Crippled Limb, $1,100)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "19",
+    "Link": "DFMI1:19"
+  },
+  {
+    "Rule": "Agility Potion (+1d DX for 1 hr., $700)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Alchemical Antidote (Negates All Active Potions, $400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Balm of Regeneration (Heals 2 HP per 1 FP per sec., $900)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Beast-Speech Potion (Speak with Animals 2d Minutes, $850)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Charisma Potion (4d Reaction Rolls, +1d Influence for 1 hr., $350)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Dark Vision Potion (See in Darkness for 1 hr., $700)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
     "Rule": "Drinkable and Utility Potions",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Endurance Potion (No FP Loss for 1d hrs., Then Collapse, $1,400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Fire Resistance Potion (Immune to Fire for 1d hrs., $500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Flight Potion (Flight at Move 10 for 1 hr., $3,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Healing Potions (Minor 1d $120, Major 2d $350, Greater 4d $1,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Invisibility Potion (1dx10 Minutes or Until Attacking, $2,250)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Invulnerability Potion (+3 DR for 1d+1 hrs., $2,100)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Levitation Potion (Levitate at Move 3 for 1 hr., $1,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Magic Resistance Potion (+5 Magic Resistance for 1 hr., $1,600)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Oil of Penetration (Armor Divisor 2 for 1 hr., $1,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "20",
+    "Link": "DFMI1:20"
+  },
+  {
+    "Rule": "Potion Classes (Drinkable, Fountain, Grenade, Utility, Shakable)",
     "Category": [
       "Magic",
       "Gear",
@@ -55912,6 +57908,380 @@
     "Link": "DFMI1:20"
   },
   {
+    "Rule": "Acid Fountain (Shakable, 2d or 3d Corrosion Jet, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Alkahest (Grenade, 1d Corrosion Bypassing DR, Dissolves Locks, $1,650)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Bottled Explosion (Shakable Grenade, 2d to 8d Explosion, $1,120)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Bottled Windstorm (Shakable Grenade, 2-Yard Windstorm, $400)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Death Potion (Grenade, 4d Injury or 2d on HT, $1,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Eternal Rest Potion (Grenade, 2d Injury and -4 DX to Undead, $1,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Fire Fountain (Shakable, 2d or 3d Burning Jet, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Holy Water Fountain (2d Knockback Jet of Holy Water, $250)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Light Fountain (10-Yard Beam of Light for 1 Minute, $160)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Lightning Fountain (Shakable, 2d-2 or 3d-3 Burning Jet, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Liquid Ice (Grenade, 2d Cold Burning, Armor at 1/5 DR, $250)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Magebane (Grenade, No Wizardly Spells for 1 hr., $1,400)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Oil of Sharpness (+1 to +3 Cutting and Impaling Damage for 1 hr., $500)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Oil of Shatterproofing (Doubles DR and HP, Weapon Counts as Fine, $300)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Panic Fumes (Grenade, Will or Flee for 1 Minute, $500)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Paut (Restores 4 FP for Magic, $135)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Perception Potion (+6 Sense Rolls for 3dx5 Minutes, $700)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Resurrection Oil (Restores a Corpse to Life, $60,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Salve of Regrowth (Heals Crippled or Regrows Lost Limb, $6,400)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Sleep Potion (Grenade, HT-4 or Sleep, $500)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Speed Potion (+1 Basic Speed and Move per Dose, $550)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Strength Potion (+1d ST for 1 hr., $250)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Thieves' Oil (+5 to Escape and Squeeze Through for 1d hrs., $700)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "True Water (Purifies up to 100 Gallons, $750)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Universal Antidote (Cures All Poisons, $750)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Water Fountain (Shakable, 2d or 3d Knockback Jet, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Weakness Potion (Grenade, -3 ST per Dose for 1d Minutes, $800)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Wind Fountain (Shakable, 2d or 3d Knockback Jet, $550)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Wisdom Potion (+1 IQ for 1 hr., $1,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "21",
+    "Link": "DFMI1:21"
+  },
+  {
+    "Rule": "Amulet of the Healer (Power Item, High Holy Symbol, Extra Healing Castings, $50,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "22",
+    "Link": "DFMI1:22"
+  },
+  {
+    "Rule": "Extraordinary Power Item (25-Point Power Item for Anyone, $100,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "22",
+    "Link": "DFMI1:22"
+  },
+  {
+    "Rule": "Helm of Command (Fearlessness and Loyalty for Born War-Leaders, $25,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "22",
+    "Link": "DFMI1:22"
+  },
+  {
+    "Rule": "Hero's Mask (Daredevil for the Impulsive, $7,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "22",
+    "Link": "DFMI1:22"
+  },
+  {
+    "Rule": "Not Sold in Stores (Prices Are Floors, Artifacts Rarely for Sale)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "22",
+    "Link": "DFMI1:22"
+  },
+  {
     "Rule": "Rare Artifacts",
     "Category": [
       "Magic",
@@ -55921,6 +58291,740 @@
     "Book": "Dungeon Fantasy Magic Items 1",
     "Page": "22",
     "Link": "DFMI1:22"
+  },
+  {
+    "Rule": "Heroic Ketoh (Archer's Bracer, Bow in Close Combat, $17,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "23",
+    "Link": "DFMI1:23"
+  },
+  {
+    "Rule": "Holy Sword (Skill and Damage Bonus for Holy Warriors, +$45,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "23",
+    "Link": "DFMI1:23"
+  },
+  {
+    "Rule": "Legendary Instrument (+1 to +3 to Bard-Song, Power Item, $5,400 to $42,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "23",
+    "Link": "DFMI1:23"
+  },
+  {
+    "Rule": "Oyama's Obi (Chi Power Item, + Chi Talent to Karate and Judo, $30,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "24",
+    "Link": "DFMI1:24"
+  },
+  {
+    "Rule": "Pelt of the Bear (DR 2, Constriction, ST Bonus for Barbarians and Scouts, $40,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "24",
+    "Link": "DFMI1:24"
+  },
+  {
+    "Rule": "Power Item Booster (Doubles Item Value as a Power Item, $25,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "24",
+    "Link": "DFMI1:24"
+  },
+  {
+    "Rule": "Staff of Nature (Reduces Unnatural Environment Penalty for Druids, $50,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "24",
+    "Link": "DFMI1:24"
+  },
+  {
+    "Rule": "Thieves' Garb (Camouflage Cape and Ninja Boots, Silence 5 at Stealth 18+, $75,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 1",
+    "Page": "24",
+    "Link": "DFMI1:24"
+  },
+  {
+    "Rule": "Understanding the Items (Artifact Statistics, Power Item, Sell Price)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "3",
+    "Link": "DFMI2:3"
+  },
+  {
+    "Rule": "Amazing Backpack (Pulls Forth a Random Object Once per Minute, $30,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "4",
+    "Link": "DFMI2:4"
+  },
+  {
+    "Rule": "Anellaccio (Beard or Hair Ring Giving Plate-Level DR, $77,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "5",
+    "Link": "DFMI2:5"
+  },
+  {
+    "Rule": "Blessed Bottle (Transmutes Liquids into Sanctified Versions, $17,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "6",
+    "Link": "DFMI2:6"
+  },
+  {
+    "Rule": "Boots of Fleeing (Fine Leather Boots for Running Away, $35,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "7",
+    "Link": "DFMI2:7"
+  },
+  {
+    "Rule": "Butcher Blade (Orcish Magic Weapon, $6,600)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "8",
+    "Link": "DFMI2:8"
+  },
+  {
+    "Rule": "Orcish (New Weapon Modifier, +1 HP per Wound, Social Stigma (Savage), +0 CF)",
+    "Category": [
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "8",
+    "Link": "DFMI2:8"
+  },
+  {
+    "Rule": "Coin of Fate (Toss for Luck or Unluckiness, $10,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "9",
+    "Link": "DFMI2:9"
+  },
+  {
+    "Rule": "Unluckiness (New Disadvantage, -10, GM Makes One Thing Go Wrong per Session)",
+    "Category": [
+      "Traits",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "9",
+    "Link": "DFMI2:9"
+  },
+  {
+    "Rule": "Darkrazor (Very Fine Magic Straight Razor, $7,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "10",
+    "Link": "DFMI2:10"
+  },
+  {
+    "Rule": "Straight Razor (New Weapon, thr-2 cut, $30)",
+    "Category": [
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "10",
+    "Link": "DFMI2:10"
+  },
+  {
+    "Rule": "Devil's Dice (Divine a Task's Outcome Before Trying It, $27,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "11",
+    "Link": "DFMI2:11"
+  },
+  {
+    "Rule": "Energetic Concentrator (Wizard's Hat, +3 Spellcasting Talent, -3 IQ, $75,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "12",
+    "Link": "DFMI2:12"
+  },
+  {
+    "Rule": "Ultimate Power! (Spellcasting Talent 7+ at 20 Points per Level)",
+    "Category": [
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "12",
+    "Link": "DFMI2:12"
+  },
+  {
+    "Rule": "Exceptional Falcon (Bird Stat Block, Swoop Attack)",
+    "Category": [
+      "Gear",
+      "Creatures",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "13",
+    "Link": "DFMI2:13"
+  },
+  {
+    "Rule": "Fantastic Falcon (Druidic Falcon Comes to Life Once per Day, $41,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "13",
+    "Link": "DFMI2:13"
+  },
+  {
+    "Rule": "Fountainizer (Sprays Potions as a Missile Weapon, Fountainizer Skill, $8,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "14",
+    "Link": "DFMI2:14"
+  },
+  {
+    "Rule": "God-King's Oculus (Magical Eyeball, $12,500)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "15",
+    "Link": "DFMI2:15"
+  },
+  {
+    "Rule": "Gorilla Club (Grants Arm ST 2, Druidic Power Item, $46,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "16",
+    "Link": "DFMI2:16"
+  },
+  {
+    "Rule": "Handy Grenade (Reusable Magic Flask Grenade, $25,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "17",
+    "Link": "DFMI2:17"
+  },
+  {
+    "Rule": "Cauldron (New Item, 4-Gallon Iron Pot, DR 12, HP 11, $180, 20 lbs.)",
+    "Category": [
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "18",
+    "Link": "DFMI2:18"
+  },
+  {
+    "Rule": "Hermetic Cauldron (Converts Liquids and Potions into Others, $46,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "18",
+    "Link": "DFMI2:18"
+  },
+  {
+    "Rule": "Instant Zombie (Turns a Severed Head and Corpse into a Zombie, $15,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "19",
+    "Link": "DFMI2:19"
+  },
+  {
+    "Rule": "Jug o' Trouble (Hum Causes Sound Damage in Expanding Rings, $49,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "20",
+    "Link": "DFMI2:20"
+  },
+  {
+    "Rule": "Jugs (New Item, Pottery Containers for Liquids)",
+    "Category": [
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "20",
+    "Link": "DFMI2:20"
+  },
+  {
+    "Rule": "Advanced Compasses (New Item, Pocket Compass and Better)",
+    "Category": [
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "21",
+    "Link": "DFMI2:21"
+  },
+  {
+    "Rule": "Kjellström's Kompass (Casting Item for Navigation Spells, $68,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "21",
+    "Link": "DFMI2:21"
+  },
+  {
+    "Rule": "Klang (Dwarven Shield Whose DB Grows with Each Block, $111,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "22",
+    "Link": "DFMI2:22"
+  },
+  {
+    "Rule": "Last-Ditch Lock (Indestructible Orichalcum Gnomish Padlock, $60,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "23",
+    "Link": "DFMI2:23"
+  },
+  {
+    "Rule": "Liar Lyre (Orichalcum-Strung Lyre for Bard-Song, $84,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "24",
+    "Link": "DFMI2:24"
+  },
+  {
+    "Rule": "Libro Infinitas Mysterii (Psychic Book Aids Knowledge Skills, $36,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "25",
+    "Link": "DFMI2:25"
+  },
+  {
+    "Rule": "Khopesh (New Weapon, sw+1 cut, Hooks, $450)",
+    "Category": [
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "26",
+    "Link": "DFMI2:26"
+  },
+  {
+    "Rule": "Medjay (Khopesh, +2 Unholy Injury to the Living, $43,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "26",
+    "Link": "DFMI2:26"
+  },
+  {
+    "Rule": "Mr. Bones (Necromantic Amulet Tied to the Undead, $25,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "27",
+    "Link": "DFMI2:27"
+  },
+  {
+    "Rule": "Monk's Charm (Prayer Beads, +2 Punch Damage and Flail, $16,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "28",
+    "Link": "DFMI2:28"
+  },
+  {
+    "Rule": "Monstrous Monocle (Elder Thing's Eye, See as if from Outside, $44,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "29",
+    "Link": "DFMI2:29"
+  },
+  {
+    "Rule": "Necrogauntlet (DR 10 Gauntlet Controlling Undead, $59,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "30",
+    "Link": "DFMI2:30"
+  },
+  {
+    "Rule": "Half-Mask (New Item, Domino Mask Obscures Identity)",
+    "Category": [
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "31",
+    "Link": "DFMI2:31"
+  },
+  {
+    "Rule": "Night (Mask Turns Wearer into Insubstantial Darkness, $169,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "31",
+    "Link": "DFMI2:31"
+  },
+  {
+    "Rule": "Poisoner's Loop (Ring Holds Poison Delivered on First Blood, $26,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "32",
+    "Link": "DFMI2:32"
+  },
+  {
+    "Rule": "Pyu Pyu (Self-Loading Blowpipe Darts, No Projectile Evidence, $16,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "33",
+    "Link": "DFMI2:33"
+  },
+  {
+    "Rule": "Quinga (Elven Composite Bow, Functions as ST 14, $217,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "34",
+    "Link": "DFMI2:34"
+  },
+  {
+    "Rule": "Rapid Rampart (Shield Expands into a Portable Barricade, $52,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "35",
+    "Link": "DFMI2:35"
+  },
+  {
+    "Rule": "Ring of Skulls (Unleashes a Venom Skull for 1 Energy, $18,000)",
+    "Category": [
+      "Magic",
+      "Gear",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "36",
+    "Link": "DFMI2:36"
+  },
+  {
+    "Rule": "Bone (New Armor Material, Monster-Bone Armor)",
+    "Category": [
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "37",
+    "Link": "DFMI2:37"
+  },
+  {
+    "Rule": "Skull of the Cyclops (Monster-Bone Helm, See as a Cyclops, $52,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "37",
+    "Link": "DFMI2:37"
+  },
+  {
+    "Rule": "Demonhide (New Armor Modifier, DR 4, DR 6 vs. Spells, -3 Reactions)",
+    "Category": [
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "38",
+    "Link": "DFMI2:38"
+  },
+  {
+    "Rule": "Swiftspell Gauntlets (Trade Skill for Faster Spellcasting, $27,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "38",
+    "Link": "DFMI2:38"
+  },
+  {
+    "Rule": "That Ol' Shovel (Holy Combat Shovel, Casts Final Rest, $47,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "39",
+    "Link": "DFMI2:39"
+  },
+  {
+    "Rule": "Three-Ring Bracers (No Penalty for Unarmed Parries vs. Weapons, $7,500)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "40",
+    "Link": "DFMI2:40"
+  },
+  {
+    "Rule": "Trusty Knife (Fine Large Knife, +1 to Many Everyday Tasks, $7,900)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "41",
+    "Link": "DFMI2:41"
+  },
+  {
+    "Rule": "Ultimum (Fine Orichalcum Large Shield, $84,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "42",
+    "Link": "DFMI2:42"
+  },
+  {
+    "Rule": "Contoured (New Armor Modifier, +3 Reactions, Masks Without Drawbacks)",
+    "Category": [
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "43",
+    "Link": "DFMI2:43"
+  },
+  {
+    "Rule": "Versifier's Visage (Steel Carnival Mask, DR 6 Face, $92,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "43",
+    "Link": "DFMI2:43"
+  },
+  {
+    "Rule": "Evisceration (New Spell, VH, Melee, Scoops Out a Vital Organ)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "44",
+    "Link": "DFMI2:44"
+  },
+  {
+    "Rule": "Wand of Tentacular Intrusion (Casts Evisceration for 10 HP, $51,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "44",
+    "Link": "DFMI2:44"
+  },
+  {
+    "Rule": "Improved Goggles (New Item, Adjustable, Crystal, Reactive)",
+    "Category": [
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "45",
+    "Link": "DFMI2:45"
+  },
+  {
+    "Rule": "Widget-Worker's Goggles (Gnomish Goggles, DR 4, +5 vs. Glare, $26,000)",
+    "Category": [
+      "Magic",
+      "Armor",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "45",
+    "Link": "DFMI2:45"
+  },
+  {
+    "Rule": "Xingyung (Fine Rapier, Halves Multiple Parry Penalties, $44,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "46",
+    "Link": "DFMI2:46"
+  },
+  {
+    "Rule": "Zero (Orichalcum Shortsword, Guides Blows to Weak Spots, $112,000)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "DFRPG"
+    ],
+    "Book": "Dungeon Fantasy Magic Items 2",
+    "Page": "47",
+    "Link": "DFMI2:47"
   },
   {
     "Rule": "Bugbears",
@@ -72236,6 +75340,461 @@
     "Link": "FPR33"
   },
   {
+    "Rule": "Fantasy-Tech TL Notation (Real, + Refined, and ^ Impossible Items)",
+    "Category": [
+      "Setting",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "3",
+    "Link": "FT1:3"
+  },
+  {
+    "Rule": "Craft Secret Perk (Enables a Specific Invention)",
+    "Category": [
+      "Traits",
+      "Crafting"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "4",
+    "Link": "FT1:4"
+  },
+  {
+    "Rule": "Fantasy-Tech Skills Table (Skills to Make or Maintain Each Invention)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "Crafting"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "4",
+    "Link": "FT1:4"
+  },
+  {
+    "Rule": "Hydra Venom (Contact Poison Causing Lasting Pain, $500/dose)",
+    "Category": [
+      "Poison"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "5",
+    "Link": "FT1:5"
+  },
+  {
+    "Rule": "Philoctetes' Bow, TL1^ (thr+4 imp, Acc 3, x20/x25, $1,500, 3 lbs, ST 11†, Bow)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "5",
+    "Link": "FT1:5"
+  },
+  {
+    "Rule": "Poisoned Clothing (Saltpeter-Impregnated Garment Catches Fire)",
+    "Category": [
+      "Gear",
+      "Hazard"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "5",
+    "Link": "FT1:5"
+  },
+  {
+    "Rule": "Reflective Heat Rays (Archimedes' Mirror Weapon, Sunlight Limits)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "6",
+    "Link": "FT1:6"
+  },
+  {
+    "Rule": "Reflective Shield Perk (Soldiers Reflect Sunlight onto a Target)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "6",
+    "Link": "FT1:6"
+  },
+  {
+    "Rule": "Anti-Ship Claws and Stone Droppers (Crane Weapons, Swamping Ships)",
+    "Category": [
+      "Weapons",
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "7",
+    "Link": "FT1:7"
+  },
+  {
+    "Rule": "Articulated Claw, TL2^ (Giant Crane Arm, Reach 10, Grabs Objects)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "7",
+    "Link": "FT1:7"
+  },
+  {
+    "Rule": "Air Guns (Pneumatic Ballista and Renaissance Air Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "8",
+    "Link": "FT1:8"
+  },
+  {
+    "Rule": "Counterweight Naval Mine (Il Taccola's Keel Breaker, 7d cr)",
+    "Category": [
+      "Weapons",
+      "Traps",
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "8",
+    "Link": "FT1:8"
+  },
+  {
+    "Rule": "Steam Cannon (Leonardo/Archimedes Design, Heating and Fuel)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "8",
+    "Link": "FT1:8"
+  },
+  {
+    "Rule": "Multi-Barrel Artillery (Shirazi Battery and Leonardo Battery)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "9",
+    "Link": "FT1:9"
+  },
+  {
+    "Rule": "Pneumatic Weapons Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "9",
+    "Link": "FT1:9"
+  },
+  {
+    "Rule": "Ethnic Cool Weapons (Legendary Weapons with Exaggerated Reputations)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Fossil Oosik, TL0^ (sw+2 cr, Reach 1, Parry 0, $20, 2 lbs, ST 8, Shortsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Francisca, TL2^ (Frankish Throwing Axe, Embeds in Shields, $50, 3 lbs, ST 10)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Ghurka Kukri, TL2^ (sw+1 cut, Reach C,1, Parry 0, $50, 1.5 lbs, ST 7, Knife)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Horse-Killing Macuahuitl, TL0^ (sw+4 cut, Breaks Easily, $500, 3 lbs, ST 10, Axe/Mace)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Katana! (New Wildcard Skill)",
+    "Category": [
+      "Skills",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Legendary Katana, TL3^ (sw+2 cut, Parry 0F, $2,600, 5 lbs, ST 11, Katana! Skill)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Thracian Sica, TL2^ (sw+1 cut, Thrusts Around Shields, $400, 3 lbs, ST 10, Shortsword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "True Kris, TL3^ (Small: Knife, Large: Shortsword, Wavy Blade)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Very Cheap Swords (Bend on a Failed HT Roll, -0.8 CF)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Welsh Longbow, TL3^ (thr+3(2) imp, Acc 3, x18/x30, $1,000, 3 lbs, ST 11†, Bow)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Zanbato, TL3^ (sw+6 cut, Reach 1-3, Parry 0U, $1,350, 10 lbs, ST 14†, Two-Handed Sword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "10",
+    "Link": "FT1:10"
+  },
+  {
+    "Rule": "Ethnic Cool Melee Weapons Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "11",
+    "Link": "FT1:11"
+  },
+  {
+    "Rule": "Ethnic Cool Ranged Weapons Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "11",
+    "Link": "FT1:11"
+  },
+  {
+    "Rule": "Zweihander, TL4^ (sw+6 cut, Reach 1-3, Parry 0F, $1,800, 10 lbs, ST 14†, Two-Handed Sword)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "11",
+    "Link": "FT1:11"
+  },
+  {
+    "Rule": "Combination Weapons (Gun-Dagger, Gun-Sword, Gun-Shield, Linstock, etc.)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "12",
+    "Link": "FT1:12"
+  },
+  {
+    "Rule": "Combination Weapons Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "12",
+    "Link": "FT1:12"
+  },
+  {
+    "Rule": "Multi-Barrel Combined Arms (Pepperbox Combination Weapons)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "12",
+    "Link": "FT1:12"
+  },
+  {
+    "Rule": "Shoot-Stab Maneuver and Technique (Mr. Stab-Stab Bang-Bang)",
+    "Category": [
+      "Combat",
+      "Techniques",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "12",
+    "Link": "FT1:12"
+  },
+  {
+    "Rule": "Gothic Plate (+1 DB from Fluted Armor, +3 CF)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Horned Helmets (+1 DB vs. Blows to the Brain, Head-Butt)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Leather Cloak (+1 DR, Cloak Skill at -1, +1 CF)",
+    "Category": [
+      "Armor",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Studded Armor (Leather Armor, DR 4 on a Roll of 1)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Superheavy Plate Armor (Superheavy Armor Table, -1 DX)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Treated Linen Armor (DR 2, Penetrating Damage Becomes Crushing, +19 CF)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "13",
+    "Link": "FT1:13"
+  },
+  {
+    "Rule": "Land Sailing (Wind Chariot, Wind Barrow, Land Yacht, Ice Sailer)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "14",
+    "Link": "FT1:14"
+  },
+  {
+    "Rule": "Railways and Rutways (Count as Prepared Roads)",
+    "Category": [
+      "Vehicles",
+      "Environment"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "14",
+    "Link": "FT1:14"
+  },
+  {
+    "Rule": "Land Vehicles Table",
+    "Category": [
+      "Reference",
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "15",
+    "Link": "FT1:15"
+  },
+  {
+    "Rule": "Leonardo Tank (Hand-Cranked Armored Wagon)",
+    "Category": [
+      "Vehicles",
+      "Military Elements"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "15",
+    "Link": "FT1:15"
+  },
+  {
+    "Rule": "Spring-Powered Cars (Leonardo's Spring Car and Spring Omnibus)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "15",
+    "Link": "FT1:15"
+  },
+  {
+    "Rule": "Di Giorgio Tank (Pushed Cart with Chopping Axes)",
+    "Category": [
+      "Vehicles",
+      "Military Elements"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "16",
+    "Link": "FT1:16"
+  },
+  {
+    "Rule": "Tank Armament Table (Half-Pound and One-Pound Cannon)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "16",
+    "Link": "FT1:16"
+  },
+  {
+    "Rule": "Dew Belt and Dew Booth (Cyrano's Specific Attraction Flight)",
+    "Category": [
+      "Vehicles",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "17",
+    "Link": "FT1:17"
+  },
+  {
     "Rule": "Hot-Air Balloons",
     "Category": [
       "Mechanism"
@@ -72262,6 +75821,81 @@
     "Book": "Fantasy Tech 1",
     "Page": "18",
     "Link": "FT1:18"
+  },
+  {
+    "Rule": "Ornithopter and Renaissance Helicopter (Leonardo's Flying Machines)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "19",
+    "Link": "FT1:19"
+  },
+  {
+    "Rule": "Personal Wings, TL1^ (Daedalus's Strap-On Flapping Wings)",
+    "Category": [
+      "Vehicles",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "19",
+    "Link": "FT1:19"
+  },
+  {
+    "Rule": "Vimana Weapons (Incendiary Arrows, Homing Arrows, Ray Disk)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "19",
+    "Link": "FT1:19"
+  },
+  {
+    "Rule": "Vimanas (Flying Chariots of Hindu Epics)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "19",
+    "Link": "FT1:19"
+  },
+  {
+    "Rule": "Animal-Powered Paddle Wheeler (Ox-Driven Paddlewheel Ship)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "20",
+    "Link": "FT1:20"
+  },
+  {
+    "Rule": "Naval Sambuca and Naval Siege Tower",
+    "Category": [
+      "Vehicles",
+      "Military Elements"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "20",
+    "Link": "FT1:20"
+  },
+  {
+    "Rule": "True-Flight Conveyances Table",
+    "Category": [
+      "Reference",
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "20",
+    "Link": "FT1:20"
+  },
+  {
+    "Rule": "Drebbel Submarines (Diving Bell and Small and Large Submarines)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "21",
+    "Link": "FT1:21"
   },
   {
     "Rule": "Watercraft Table",
@@ -72319,6 +75953,47 @@
     "Link": "FT1:24"
   },
   {
+    "Rule": "Pyramid Power (Preservation, Life Energy, Blade Sharpening, Energy)",
+    "Category": [
+      "Setting",
+      "Supernatural"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "24",
+    "Link": "FT1:24"
+  },
+  {
+    "Rule": "Low-Tech Computers (Classical Analog Computer, Castle Clock, Calculator)",
+    "Category": [
+      "Gear",
+      "Mechanism"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "25",
+    "Link": "FT1:25"
+  },
+  {
+    "Rule": "Sound Levitation (Levitating Technique, Levitating Instrument)",
+    "Category": [
+      "Techniques",
+      "Skills",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "25",
+    "Link": "FT1:25"
+  },
+  {
+    "Rule": "Ancient Genetic Engineering (Breeding Traits and Secret Disadvantages)",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "26",
+    "Link": "FT1:26"
+  },
+  {
     "Rule": "Mechanical Androids",
     "Category": [
       "Setting"
@@ -72332,6 +76007,16 @@
     "Category": [
       "Setting",
       "Material"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "26",
+    "Link": "FT1:26"
+  },
+  {
+    "Rule": "Spontaneous Generation (Bioengineering Specialization, Creating Life)",
+    "Category": [
+      "Skills",
+      "Creatures"
     ],
     "Book": "Fantasy Tech 1",
     "Page": "26",
@@ -72388,6 +76073,16 @@
     "Link": "FT1:28"
   },
   {
+    "Rule": "Incombustible Oil (Fire Burns Until Smothered, $150 per Flask)",
+    "Category": [
+      "Gear",
+      "Hazard"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "28",
+    "Link": "FT1:28"
+  },
+  {
     "Rule": "Ninja Gear (Fantasy Tech)",
     "Category": [
       "Gear",
@@ -72409,11 +76104,31 @@
     "Link": "FT1:29"
   },
   {
+    "Rule": "Elixir of Life (Resist Aging, Reduce Physical Age)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "29",
+    "Link": "FT1:29"
+  },
+  {
     "Rule": "Healing and Curative Panacea",
     "Category": [
       "Professions",
       "Skills",
       "Magic"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "29",
+    "Link": "FT1:29"
+  },
+  {
+    "Rule": "Mundane vs. Magical Alchemy",
+    "Category": [
+      "Alchemy",
+      "Magic",
+      "Skills"
     ],
     "Book": "Fantasy Tech 1",
     "Page": "29",
@@ -72431,6 +76146,16 @@
     "Link": "FT1:30"
   },
   {
+    "Rule": "Alchemy Tools and Materials (Alkahest, Philosophical Mercury, Philosopher's Stone)",
+    "Category": [
+      "Alchemy",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "30",
+    "Link": "FT1:30"
+  },
+  {
     "Rule": "Astrology",
     "Category": [
       "Professions",
@@ -72439,6 +76164,24 @@
     "Book": "Fantasy Tech 1",
     "Page": "30",
     "Link": "FT1:30"
+  },
+  {
+    "Rule": "Transmutation (Refining Lead into Gold)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "30",
+    "Link": "FT1:30"
+  },
+  {
+    "Rule": "Enforcing Astrology (Optional Rule for Unlucky Starts)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "31",
+    "Link": "FT1:31"
   },
   {
     "Rule": "Esoteric Medicine and Gear",
@@ -72453,9 +76196,69 @@
     "Link": "FT1:31"
   },
   {
+    "Rule": "Lucky and Unlucky Times (Astrological Luck and Unluckiness)",
+    "Category": [
+      "Skills",
+      "Supernatural"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "31",
+    "Link": "FT1:31"
+  },
+  {
+    "Rule": "Anti-Miasmal Gear (Plague Doctor Suit, +6 HT vs. Disease)",
+    "Category": [
+      "Medical",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "32",
+    "Link": "FT1:32"
+  },
+  {
+    "Rule": "Bezoar and Porcelain (Protection Against Poison)",
+    "Category": [
+      "Medical",
+      "Poison",
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "32",
+    "Link": "FT1:32"
+  },
+  {
+    "Rule": "Esoteric Medicine Treatments Table (Bleeding, Burning, Purging, etc.)",
+    "Category": [
+      "Reference",
+      "Medical"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "32",
+    "Link": "FT1:32"
+  },
+  {
+    "Rule": "Floral Clock (Telling Time by Flowers)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "33",
+    "Link": "FT1:33"
+  },
+  {
     "Rule": "Grappling Catapult TL4",
     "Category": [
       "Mechanism"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "33",
+    "Link": "FT1:33"
+  },
+  {
+    "Rule": "Horse Cannon (Saddle Mounting Paired Cannon)",
+    "Category": [
+      "Weapons",
+      "Mounts"
     ],
     "Book": "Fantasy Tech 1",
     "Page": "33",
@@ -72487,6 +76290,25 @@
     "Book": "Fantasy Tech 1",
     "Page": "34",
     "Link": "FT1:34"
+  },
+  {
+    "Rule": "Germ Theory (Early Arrival, +1 TL for Recovery and Disease Prevention)",
+    "Category": [
+      "Medical",
+      "Setting"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "35",
+    "Link": "FT1:35"
+  },
+  {
+    "Rule": "Ultra-Low-Tech Firearms (Guns Before TL3, Damp Gunpowder)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Fantasy Tech 1",
+    "Page": "35",
+    "Link": "FT1:35"
   },
   {
     "Rule": "Cost Factor (CF) for Weapon Modifiers",
