@@ -17703,6 +17703,65 @@
     "Link": "B396"
   },
   {
+    "Rule": "Attacks by Mounts",
+    "Category": [
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Cavalry Weapons, Lances",
+    "Category": [
+      "Mounts",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Cavalry Weapons, Melee Weapons",
+    "Category": [
+      "Mounts",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Cavalry Weapons, Tournament Jousting",
+    "Category": [
+      "Mounts",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Mounted Defense, a Mounted Rider Can Use Any Active Defense",
+    "Category": [
+      "Mounts",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Mounted Defense, a Mount's Only Defense is Dodge",
+    "Category": [
+      "Mounts",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
     "Rule": "Shooting from Horseback",
     "Category": [
       "Mounts",
@@ -17716,6 +17775,16 @@
     "Rule": "Spooked Mounts",
     "Category": [
       "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
+    "Rule": "Using Ranged Weapons on a Mount",
+    "Category": [
+      "Mounts",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "397",
@@ -18835,6 +18904,15 @@
     "Link": "B419"
   },
   {
+    "Rule": "Less than 1/3rd HP indicates Reeling, Half Move and Dodge",
+    "Category": [
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "419",
+    "Link": "B419"
+  },
+  {
     "Rule": "Shock Penalty to DX and IQ Applies Only on Next Turn",
     "Category": [
       "Injury"
@@ -19886,6 +19964,15 @@
   },
   {
     "Rule": "Addictive Drugs",
+    "Category": [
+      "Poison"
+    ],
+    "Book": "Basic",
+    "Page": "440",
+    "Link": "B440"
+  },
+  {
+    "Rule": "Drug (and Alcohol) Withdrawal",
     "Category": [
       "Poison"
     ],
@@ -111976,10 +112063,28 @@
     "Link": "LTC3:14"
   },
   {
+    "Rule": "Chicken, Goose, Poultry Stat Block",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Low Tech Companion 3",
+    "Page": "15",
+    "Link": "LTC3:15"
+  },
+  {
     "Rule": "Donkeys and Mules (Donkey Half and Mule 3/4 of Horse Upkeep, Early Donkeys ST 14)",
     "Category": [
       "Creatures",
       "Mounts"
+    ],
+    "Book": "Low Tech Companion 3",
+    "Page": "15",
+    "Link": "LTC3:15"
+  },
+  {
+    "Rule": "Goat, Stat Block",
+    "Category": [
+      "Creatures"
     ],
     "Book": "Low Tech Companion 3",
     "Page": "15",
@@ -112031,6 +112136,16 @@
     "Book": "Low Tech Companion 3",
     "Page": "15",
     "Link": "LTC3:15"
+  },
+  {
+    "Rule": "Lever, Pulley, Ramp, Screw, Wedge, Wheel",
+    "Category": [
+      "Mechanism",
+      "Gear"
+    ],
+    "Book": "Low Tech Companion 3",
+    "Page": "16",
+    "Link": "LTC3:16"
   },
   {
     "Rule": "Lifting Devices (Lift up to 8x BL Times Divisor, Speed 1 yd/sec Divided by Divisor)",
@@ -154127,6 +154242,268 @@
     "Book": "Power-Ups 1: Imbuements",
     "Page": "17",
     "Link": "PU1:17"
+  },
+  {
+    "Rule": "Player-Created Skills (GM Approval)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "3",
+    "Link": "PU11:3"
+  },
+  {
+    "Rule": "Skill Concept (When a New Skill Is Justified, or Should Be a Perk)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "4",
+    "Link": "PU11:4"
+  },
+  {
+    "Rule": "Skill Name (Naming a New Skill)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "4",
+    "Link": "PU11:4"
+  },
+  {
+    "Rule": "Skill Description (Questions a New Skill Should Answer)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "5",
+    "Link": "PU11:5"
+  },
+  {
+    "Rule": "Skill Proliferation (Add a Skill, Remove a Skill)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "5",
+    "Link": "PU11:5"
+  },
+  {
+    "Rule": "Controlling Attribute (Choosing ST, DX, IQ, HT, Will, or Per for a New Skill)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "6",
+    "Link": "PU11:6"
+  },
+  {
+    "Rule": "Adventure Applicability (Minimal, Situational, General)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "7",
+    "Link": "PU11:7"
+  },
+  {
+    "Rule": "Difficulty Points (DP) for Skill Difficulty",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "7",
+    "Link": "PU11:7"
+  },
+  {
+    "Rule": "Grouped Skills (Power-Ups)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "8",
+    "Link": "PU11:8"
+  },
+  {
+    "Rule": "Scope (Narrow, Typical, Broad Skills)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "8",
+    "Link": "PU11:8"
+  },
+  {
+    "Rule": "Specialties for New Skills (Required and Optional)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "8",
+    "Link": "PU11:8"
+  },
+  {
+    "Rule": "Tasks (Action and Knowledge Skills)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "8",
+    "Link": "PU11:8"
+  },
+  {
+    "Rule": "Total Difficulty Points Table (Perk, Easy, Average, Hard, Very Hard, Wildcard)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "8",
+    "Link": "PU11:8"
+  },
+  {
+    "Rule": "Examples of Skill Difficulty (DP Breakdown of Basic Set Skills)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "9",
+    "Link": "PU11:9"
+  },
+  {
+    "Rule": "Prerequisite Skills (Advanced, Coordination, Extraordinary, Protected)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "9",
+    "Link": "PU11:9"
+  },
+  {
+    "Rule": "Prerequisite and Forbidden Advantages and Disadvantages for Skills",
+    "Category": [
+      "Skills",
+      "Traits"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "10",
+    "Link": "PU11:10"
+  },
+  {
+    "Rule": "No Default (Which Skills Should Lack Defaults)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "11",
+    "Link": "PU11:11"
+  },
+  {
+    "Rule": "Prerequisite Attributes (Minimum DX or IQ for a Skill)",
+    "Category": [
+      "Skills",
+      "Attributes"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "11",
+    "Link": "PU11:11"
+  },
+  {
+    "Rule": "Default Penalty Table (Defaults to Attributes by Difficulty)",
+    "Category": [
+      "Reference",
+      "Skills"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "12",
+    "Link": "PU11:12"
+  },
+  {
+    "Rule": "Defaults to Skills (Choosing Skill-to-Skill Defaults and Penalties)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "12",
+    "Link": "PU11:12"
+  },
+  {
+    "Rule": "No Default for You! (Backgrounds Required for Defaults)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "12",
+    "Link": "PU11:12"
+  },
+  {
+    "Rule": "Conditional Defaults (Defaults for Certain Purposes Only)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "13",
+    "Link": "PU11:13"
+  },
+  {
+    "Rule": "Two-Way Defaults and Relative Difficulty",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "13",
+    "Link": "PU11:13"
+  },
+  {
+    "Rule": "Special Distinctions (Book-Learned, Civilized, Cultural, Technological, etc.)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "14",
+    "Link": "PU11:14"
+  },
+  {
+    "Rule": "Talents and New Skills (Interactions with Advantages and Disadvantages)",
+    "Category": [
+      "Skills",
+      "Talents",
+      "Traits"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "14",
+    "Link": "PU11:14"
+  },
+  {
+    "Rule": "Skill Qualities vs. Skill Power",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 11: Roll Your Own Skills",
+    "Page": "15",
+    "Link": "PU11:15"
   },
   {
     "Rule": "One Perk per 25 Starting Character Points",
