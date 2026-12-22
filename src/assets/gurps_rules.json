@@ -534,9 +534,48 @@
     "Link": "ACT2:4"
   },
   {
+    "Rule": "How BAD Is It? (Setting BAD from Enemy Point Value)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "4",
+    "Link": "ACT2:4"
+  },
+  {
+    "Rule": "BAD Guys (NPC Skill = 10 + BAD) and BAD Ideas",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "5",
+    "Link": "ACT2:5"
+  },
+  {
     "Rule": "Complementary Skills",
     "Category": [
       "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "5",
+    "Link": "ACT2:5"
+  },
+  {
+    "Rule": "Got You Covered (Group Rolls with Unskilled Members)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "5",
+    "Link": "ACT2:5"
+  },
+  {
+    "Rule": "Pulling Your Weight (Combining ST and Basic Lift)",
+    "Category": [
+      "Physical Act",
+      "Attributes"
     ],
     "Book": "Action 2: Exploits",
     "Page": "5",
@@ -552,6 +591,274 @@
     "Link": "ACT2:5"
   },
   {
+    "Rule": "Assembling Kit (Black Market, Gadgeteering, Requisitions, Scrounging)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "6",
+    "Link": "ACT2:6"
+  },
+  {
+    "Rule": "The Job (Finding a Client, Opportunity Knocks, Briefings)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "6",
+    "Link": "ACT2:6"
+  },
+  {
+    "Rule": "Bullets, Beans, and Batteries (Abstract Ammo Tracking)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "7",
+    "Link": "ACT2:7"
+  },
+  {
+    "Rule": "Targets and Locations (Daily Roll to Find a Starting Lead)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "7",
+    "Link": "ACT2:7"
+  },
+  {
+    "Rule": "Travel (At the Wheel, Hoofing It, Fragile Gear, Smuggling)",
+    "Category": [
+      "Vehicles",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "7",
+    "Link": "ACT2:7"
+  },
+  {
+    "Rule": "Communications (Static, Tactical Networks, Ringing Phones)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "8",
+    "Link": "ACT2:8"
+  },
+  {
+    "Rule": "Squad SOP (The SOP Rule)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "8",
+    "Link": "ACT2:8"
+  },
+  {
+    "Rule": "Formations (Who's on Point)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "9",
+    "Link": "ACT2:9"
+  },
+  {
+    "Rule": "Light Sources (Ranges for Flashlights, Flares, Tactical Lights)",
+    "Category": [
+      "Gear",
+      "Environment"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "9",
+    "Link": "ACT2:9"
+  },
+  {
+    "Rule": "Subtlety (Basic Stealth, Camouflage, Concealed Carry, Tailing)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "9",
+    "Link": "ACT2:9"
+  },
+  {
+    "Rule": "The Cell Phone Problem (Isolating Modern Heroes)",
+    "Category": [
+      "Electronics",
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "9",
+    "Link": "ACT2:9"
+  },
+  {
+    "Rule": "Go-To Skills (Criminology, Observation, Search, Soldier, Streetwise)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "10",
+    "Link": "ACT2:10"
+  },
+  {
+    "Rule": "Staying Alert (Noticing Details)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "10",
+    "Link": "ACT2:10"
+  },
+  {
+    "Rule": "Gathering Intelligence (Clues Erode BAD)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "11",
+    "Link": "ACT2:11"
+  },
+  {
+    "Rule": "Physical Searches (Corpses, Deduction, Forensics, Hidden Items, Trails)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "11",
+    "Link": "ACT2:11"
+  },
+  {
+    "Rule": "Audio Surveillance (Listening, Contact, Laser, Pinhead, Spike Mikes)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "12",
+    "Link": "ACT2:12"
+  },
+  {
+    "Rule": "Bugs, Beacons, and Wires (Planting and Concealing Bugs)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "12",
+    "Link": "ACT2:12"
+  },
+  {
+    "Rule": "Visual Surveillance (Watching, Photography, Endoscope)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "12",
+    "Link": "ACT2:12"
+  },
+  {
+    "Rule": "Code-Cracking (Breakable and Unbreakable Ciphers)",
+    "Category": [
+      "Electronics",
+      "Skills",
+      "Software"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "13",
+    "Link": "ACT2:13"
+  },
+  {
+    "Rule": "Hacking (Computer Hacking vs. Computer Security, Action)",
+    "Category": [
+      "Electronics",
+      "Skills",
+      "Software"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "13",
+    "Link": "ACT2:13"
+  },
+  {
+    "Rule": "Repurposing Gadgets (Quick Gadgeteer, Action)",
+    "Category": [
+      "Electronics",
+      "Gear"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "13",
+    "Link": "ACT2:13"
+  },
+  {
+    "Rule": "Dumpster-Diving",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "14",
+    "Link": "ACT2:14"
+  },
+  {
+    "Rule": "Files and Records (Research, Forensic Accounting, Quick Searches)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "14",
+    "Link": "ACT2:14"
+  },
+  {
+    "Rule": "Intercepts (Cellular, Computer Monitoring, Radio, Wiretap)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "14",
+    "Link": "ACT2:14"
+  },
+  {
+    "Rule": "Contacts and Contact Groups (Action)",
+    "Category": [
+      "Skills",
+      "Traits"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "15",
+    "Link": "ACT2:15"
+  },
+  {
+    "Rule": "Making an Impression (Complementary Social Skills)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "15",
+    "Link": "ACT2:15"
+  },
+  {
+    "Rule": "Public Speaking to Stir Up a Crowd or Riot",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "15",
+    "Link": "ACT2:15"
+  },
+  {
+    "Rule": "Sex Appeal as Distraction (Action)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "15",
+    "Link": "ACT2:15"
+  },
+  {
     "Rule": "Social Manipulation: Bribery, Fast-Talk, Diplomacy (Action)",
     "Category": [
       "Skills"
@@ -559,6 +866,143 @@
     "Book": "Action 2: Exploits",
     "Page": "15",
     "Link": "ACT2:15"
+  },
+  {
+    "Rule": "Word on the Street (Current Affairs, Streetwise)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "15",
+    "Link": "ACT2:15"
+  },
+  {
+    "Rule": "Fitting In (Savoir-Faire and Social Settings)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "16",
+    "Link": "ACT2:16"
+  },
+  {
+    "Rule": "Interviews (Interrogation of Friendly Witnesses)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "16",
+    "Link": "ACT2:16"
+  },
+  {
+    "Rule": "Liar, Liar (Detect Lies After Interrogation)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "16",
+    "Link": "ACT2:16"
+  },
+  {
+    "Rule": "Making Them Talk (Interrogation, Good Cop Bad Cop, Shakedown, Torture)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "16",
+    "Link": "ACT2:16"
+  },
+  {
+    "Rule": "Polygraph and Truth Serum (Action)",
+    "Category": [
+      "Skills",
+      "Gear"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "16",
+    "Link": "ACT2:16"
+  },
+  {
+    "Rule": "Brainwashing (Breaking Conditioning)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "How to Game Fact-Finding",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "Planning: Accumulated Complementary Total (ACT)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "The Big Picture and Permission to Act",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "The Mission Plan (Planning Roll Modifies BAD)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "The Training Sequence (Teaching NPCs Before a Mission)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "17",
+    "Link": "ACT2:17"
+  },
+  {
+    "Rule": "Climbing (Tossing Lines, Balancing, Rappelling, Swinging, Leg Up)",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "18",
+    "Link": "ACT2:18"
+  },
+  {
+    "Rule": "Insertion (Parachutes, Gliders, Boats, Divers)",
+    "Category": [
+      "Skills",
+      "Vehicles"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "18",
+    "Link": "ACT2:18"
+  },
+  {
+    "Rule": "Surveillance and Patrols (Evading Guards, Cameras, Guard Animals)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "18",
+    "Link": "ACT2:18"
   },
   {
     "Rule": "Parkour (Action)",
@@ -579,10 +1023,356 @@
     "Link": "ACT2:19"
   },
   {
+    "Rule": "Doors (Bashing, Blasting, Forcing, Prying, Severing)",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "20",
+    "Link": "ACT2:20"
+  },
+  {
+    "Rule": "Fences (Climbing, Cutting, Razor Wire, Electric, Smart)",
+    "Category": [
+      "Traps",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "20",
+    "Link": "ACT2:20"
+  },
+  {
+    "Rule": "Locks (Mechanical, Electronic, Biometric, Action)",
+    "Category": [
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "20",
+    "Link": "ACT2:20"
+  },
+  {
+    "Rule": "Barrier BAD-ness",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "21",
+    "Link": "ACT2:21"
+  },
+  {
+    "Rule": "Door, Gate, Grille, and Hardware DR and HP Tables",
+    "Category": [
+      "Reference",
+      "Material"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "21",
+    "Link": "ACT2:21"
+  },
+  {
+    "Rule": "Glass (Breaking, Security Glass, Glass-Cutting)",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "21",
+    "Link": "ACT2:21"
+  },
+  {
+    "Rule": "Security Systems (Detecting, Disarming, Rearming Sensors)",
+    "Category": [
+      "Electronics",
+      "Traps"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "21",
+    "Link": "ACT2:21"
+  },
+  {
+    "Rule": "Safecracking (Safe and Vault DR and HP)",
+    "Category": [
+      "Skills",
+      "Gear"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "22",
+    "Link": "ACT2:22"
+  },
+  {
+    "Rule": "Security Sensor Types (Laser Beams, Motion, Proximity, Seismic, Switches)",
+    "Category": [
+      "Electronics",
+      "Traps"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "22",
+    "Link": "ACT2:22"
+  },
+  {
+    "Rule": "Traps (Contact Poison, Booby Traps, Mines, Tripwires, Remote Weapons)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "22",
+    "Link": "ACT2:22"
+  },
+  {
+    "Rule": "Finding the MacGuffin",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "23",
+    "Link": "ACT2:23"
+  },
+  {
+    "Rule": "Grand Theft Auto (Breaking In and Hotwiring Vehicles)",
+    "Category": [
+      "Vehicles",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "23",
+    "Link": "ACT2:23"
+  },
+  {
+    "Rule": "Lifts and Pulls (Filch, Pickpocket, Switcharoo)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "23",
+    "Link": "ACT2:23"
+  },
+  {
+    "Rule": "Arson (Action)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "24",
+    "Link": "ACT2:24"
+  },
+  {
+    "Rule": "Blowing Stuff Up (Charges Needed to Destroy Barriers)",
+    "Category": [
+      "Skills",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "24",
+    "Link": "ACT2:24"
+  },
+  {
+    "Rule": "Live Capture (Binding, Subdual, Threats)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "24",
+    "Link": "ACT2:24"
+  },
+  {
+    "Rule": "Sabotage (Machines, Computers, Cutting Power, Vehicles, Weapons)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "25",
+    "Link": "ACT2:25"
+  },
+  {
+    "Rule": "Setting Traps (Action)",
+    "Category": [
+      "Traps",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "25",
+    "Link": "ACT2:25"
+  },
+  {
+    "Rule": "Tamping, Strategic Placement, and Home-Cooked Explosives",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "25",
+    "Link": "ACT2:25"
+  },
+  {
+    "Rule": "Cleaning (Disposing of Corpses, Removing Evidence)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "26",
+    "Link": "ACT2:26"
+  },
+  {
+    "Rule": "Cover-Ups (Propaganda to Divert Suspicion)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "26",
+    "Link": "ACT2:26"
+  },
+  {
+    "Rule": "Fake ID (Faking and Validating Tokens)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "26",
+    "Link": "ACT2:26"
+  },
+  {
+    "Rule": "Falsifying Records (Electronic and Paper)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "26",
+    "Link": "ACT2:26"
+  },
+  {
+    "Rule": "Planting False Evidence",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "26",
+    "Link": "ACT2:26"
+  },
+  {
+    "Rule": "Fooling Polygraphs",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "27",
+    "Link": "ACT2:27"
+  },
+  {
+    "Rule": "Getting Away (Sneak Out, Blend In, Smuggling)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "27",
+    "Link": "ACT2:27"
+  },
+  {
+    "Rule": "Impersonation (Hiding Your Face, Generic and Specific)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "27",
+    "Link": "ACT2:27"
+  },
+  {
+    "Rule": "Providing Security (Heroes as Guards)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "27",
+    "Link": "ACT2:27"
+  },
+  {
+    "Rule": "Psy-Ops (Psychological Warfare vs. Mooks)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "27",
+    "Link": "ACT2:27"
+  },
+  {
+    "Rule": "Bodyguard Duty (Spotting Trouble, The Tackle, Get Down Sir!)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "28",
+    "Link": "ACT2:28"
+  },
+  {
+    "Rule": "Bomb Disposal (Finding and Defusing Bombs)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "28",
+    "Link": "ACT2:28"
+  },
+  {
+    "Rule": "Watches (Keeping Watch, Camouflaged Positions)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "28",
+    "Link": "ACT2:28"
+  },
+  {
+    "Rule": "Checkpoint Security (Dogs, ID Verification, Pat-Downs, Searches)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "29",
+    "Link": "ACT2:29"
+  },
+  {
+    "Rule": "Electronic Security (Area Surveillance, Computer Security, Finding Bugs)",
+    "Category": [
+      "Electronics",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "29",
+    "Link": "ACT2:29"
+  },
+  {
+    "Rule": "WMD (Detecting, Disarming, Cleanup, Exposure)",
+    "Category": [
+      "Skills",
+      "Hazard"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "29",
+    "Link": "ACT2:29"
+  },
+  {
+    "Rule": "Security Tools (Metal Detector, X-Ray, CT Scanner, Tactical Radar, etc.)",
+    "Category": [
+      "Gear",
+      "Electronics"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "30",
+    "Link": "ACT2:30"
+  },
+  {
     "Rule": "Chase Rules (Action)",
     "Category": [
       "Skills",
       "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "31",
+    "Link": "ACT2:31"
+  },
+  {
+    "Rule": "Fight or Flight (Chase or Combat?)",
+    "Category": [
+      "Combat"
     ],
     "Book": "Action 2: Exploits",
     "Page": "31",
@@ -599,6 +1389,134 @@
     "Link": "ACT2:31"
   },
   {
+    "Rule": "Chase Maneuvers (Attack, Force, Hide, Ram, Reverse, Stunt, etc.)",
+    "Category": [
+      "Vehicles",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "32",
+    "Link": "ACT2:32"
+  },
+  {
+    "Rule": "Chase Sequence (Order of a Chase Round)",
+    "Category": [
+      "Vehicles",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "32",
+    "Link": "ACT2:32"
+  },
+  {
+    "Rule": "Passenger Actions in Chases (Attack, Board, Seize Control)",
+    "Category": [
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "33",
+    "Link": "ACT2:33"
+  },
+  {
+    "Rule": "Chase Rolls (Speed Bonus, Handling, Escape)",
+    "Category": [
+      "Vehicles",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "34",
+    "Link": "ACT2:34"
+  },
+  {
+    "Rule": "Multi-Party and Three-Way Chases",
+    "Category": [
+      "Vehicles",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "34",
+    "Link": "ACT2:34"
+  },
+  {
+    "Rule": "Attacks and Defenses During Chases",
+    "Category": [
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "35",
+    "Link": "ACT2:35"
+  },
+  {
+    "Rule": "Chase Damage and Wipeouts (Close Calls and Wrecks)",
+    "Category": [
+      "Vehicles",
+      "Injury"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "35",
+    "Link": "ACT2:35"
+  },
+  {
+    "Rule": "Collateral Damage (Chases)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "35",
+    "Link": "ACT2:35"
+  },
+  {
+    "Rule": "Guns as Melee Weapons (Pistol-Whipping, Butt Strokes)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "36",
+    "Link": "ACT2:36"
+  },
+  {
+    "Rule": "Leading the Target (Reducing Target's Dodge)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "36",
+    "Link": "ACT2:36"
+  },
+  {
+    "Rule": "Shooting Two Guns (Action)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "36",
+    "Link": "ACT2:36"
+  },
+  {
+    "Rule": "Simplified Range Bands for Combat (Action)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "36",
+    "Link": "ACT2:36"
+  },
+  {
+    "Rule": "Simplified Rapid Fire (Multiple Targets, Shotguns)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "36",
+    "Link": "ACT2:36"
+  },
+  {
     "Rule": "Cinematic, Over-the-Top Extra Effort Optional Rules",
     "Category": [
       "Combat"
@@ -608,6 +1526,188 @@
     "Link": "ACT2:37"
   },
   {
+    "Rule": "Flashy Fighting (Acrobatic Evade, Guard, Stand, Tumbling)",
+    "Category": [
+      "Combat",
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "37",
+    "Link": "ACT2:37"
+  },
+  {
+    "Rule": "Hidden Weapons (Surprise Attack at -2 to Defense)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "37",
+    "Link": "ACT2:37"
+  },
+  {
+    "Rule": "Shoving People into Stuff and Stuff into People",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "37",
+    "Link": "ACT2:37"
+  },
+  {
+    "Rule": "Smashing People into Walls",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "37",
+    "Link": "ACT2:37"
+  },
+  {
+    "Rule": "Sneaky Fighting (Death from the Shadows, Disappearing, Playing Dead, Sniping)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "37",
+    "Link": "ACT2:37"
+  },
+  {
+    "Rule": "Cinematic Combat Rules (Cannon Fodder, Melee Etiquette, etc., Action)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "38",
+    "Link": "ACT2:38"
+  },
+  {
+    "Rule": "Fast Reloads and Flawless Firearms",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "38",
+    "Link": "ACT2:38"
+  },
+  {
+    "Rule": "New Cinematic Combat Rules (Dumb Mooks, Gun Control Law, Mook Marksmanship)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "38",
+    "Link": "ACT2:38"
+  },
+  {
+    "Rule": "Super-Silencers and Unarmed Etiquette",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "38",
+    "Link": "ACT2:38"
+  },
+  {
+    "Rule": "Banter (Drawing Aggression, Uttering Threats)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "39",
+    "Link": "ACT2:39"
+  },
+  {
+    "Rule": "Special Combat Situations (Mobile Combat, Weapon Flip, Underwater Shooting)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "39",
+    "Link": "ACT2:39"
+  },
+  {
+    "Rule": "Standoffs (Fast-Draw Contests)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "39",
+    "Link": "ACT2:39"
+  },
+  {
+    "Rule": "Using Your Head (Analysis, Encouragement, Spotting in Combat)",
+    "Category": [
+      "Combat",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "39",
+    "Link": "ACT2:39"
+  },
+  {
+    "Rule": "Medic! (First Aid, Mortal Wounds, Resuscitation, Bleeding)",
+    "Category": [
+      "Medical",
+      "Injury"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "40",
+    "Link": "ACT2:40"
+  },
+  {
+    "Rule": "Outbreak! (Identifying and Treating Plagues)",
+    "Category": [
+      "Medical"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "40",
+    "Link": "ACT2:40"
+  },
+  {
+    "Rule": "It's Better to Be Lucky (Luck, Daredevil, Serendipity, Buying Success)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "41",
+    "Link": "ACT2:41"
+  },
+  {
+    "Rule": "Overdose, Poisoning, and Venom (Treatment)",
+    "Category": [
+      "Medical",
+      "Poison"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "41",
+    "Link": "ACT2:41"
+  },
+  {
+    "Rule": "Repairs (Functional, Broken, Destroyed, Restoring Power)",
+    "Category": [
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "41",
+    "Link": "ACT2:41"
+  },
+  {
+    "Rule": "Escaping Prisons",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "42",
+    "Link": "ACT2:42"
+  },
+  {
     "Rule": "Escaping Restraints (Action)",
     "Category": [
       "Physical Act"
@@ -615,6 +1715,90 @@
     "Book": "Action 2: Exploits",
     "Page": "42",
     "Link": "ACT2:42"
+  },
+  {
+    "Rule": "Action Campaign Types (Caper, Commandos, Spy vs. Spy, etc.)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "43",
+    "Link": "ACT2:43"
+  },
+  {
+    "Rule": "Assistance Rolls in Action (Bailout, Cash, Fire Support, Medevac, etc.)",
+    "Category": [
+      "Skills",
+      "Organizations"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "44",
+    "Link": "ACT2:44"
+  },
+  {
+    "Rule": "Ten Rules to Use Sparingly (Action)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "44",
+    "Link": "ACT2:44"
+  },
+  {
+    "Rule": "Duty in Action (Extra Mission Responsibilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "45",
+    "Link": "ACT2:45"
+  },
+  {
+    "Rule": "Mooks (Quick NPC Stats)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "45",
+    "Link": "ACT2:45"
+  },
+  {
+    "Rule": "After Action (Wrap-Up Rolls and Results)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "46",
+    "Link": "ACT2:46"
+  },
+  {
+    "Rule": "Henchmen and Bosses (Action)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "46",
+    "Link": "ACT2:46"
+  },
+  {
+    "Rule": "Other Enemies (Guard Dog and Robot Stats)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "46",
+    "Link": "ACT2:46"
+  },
+  {
+    "Rule": "Making Everybody Useful (Spotlight for Each Action Template)",
+    "Category": [
+      "Setting",
+      "Templates"
+    ],
+    "Book": "Action 2: Exploits",
+    "Page": "47",
+    "Link": "ACT2:47"
   },
   {
     "Rule": "Basic Action Template (BAT)",
@@ -150091,6 +151275,15 @@
     "Link": "P7"
   },
   {
+    "Rule": "Focus vs. Source (Anatomy of a Power)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "7",
+    "Link": "P7"
+  },
+  {
     "Rule": "Power Modifiers",
     "Category": [
       "Powers"
@@ -150110,6 +151303,43 @@
     "Link": "P8"
   },
   {
+    "Rule": "Powers vs. \"Wild\" Advantages",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "8",
+    "Link": "P8"
+  },
+  {
+    "Rule": "Choosing Abilities: Attacks (Direct Attacks and Environmental Control)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "9",
+    "Link": "P9"
+  },
+  {
+    "Rule": "Inappropriate Abilities (for a Power)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "10",
+    "Link": "P10"
+  },
+  {
+    "Rule": "Choosing Abilities: Defenses (Types of Defenses)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "11",
+    "Link": "P11"
+  },
+  {
     "Rule": "Optional Rule: Alternative Abilities",
     "Category": [
       "Powers",
@@ -150120,6 +151350,15 @@
     "Link": "P11"
   },
   {
+    "Rule": "Choosing Abilities: Movement Abilities",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "12",
+    "Link": "P12"
+  },
+  {
     "Rule": "Uniqueness (Multiple Copies of the Same Advantage)",
     "Category": [
       "Powers",
@@ -150128,6 +151367,52 @@
     "Book": "Powers",
     "Page": "12",
     "Link": "P12"
+  },
+  {
+    "Rule": "Attributes as Abilities (in Powers)",
+    "Category": [
+      "Powers",
+      "Attributes"
+    ],
+    "Book": "Powers",
+    "Page": "13",
+    "Link": "P13"
+  },
+  {
+    "Rule": "Choosing Abilities: Mental Abilities (Communications, Influence, Information, Senses)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "14",
+    "Link": "P14"
+  },
+  {
+    "Rule": "Finding the Right Mix (of Abilities in a Power)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "16",
+    "Link": "P16"
+  },
+  {
+    "Rule": "Choosing Abilities: Physical Transformations (Metamorphoses, Transmutations, Restorations)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "17",
+    "Link": "P17"
+  },
+  {
+    "Rule": "Number of Abilities (in a Power)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "19",
+    "Link": "P19"
   },
   {
     "Rule": "Anti-Powers",
@@ -150149,6 +151434,15 @@
     "Link": "P20"
   },
   {
+    "Rule": "Opposed Powers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "21",
+    "Link": "P21"
+  },
+  {
     "Rule": "Required Disadvantages (Power Modifiers)",
     "Category": [
       "Powers",
@@ -150157,6 +151451,36 @@
     "Book": "Powers",
     "Page": "21",
     "Link": "P21"
+  },
+  {
+    "Rule": "Suggested Disadvantages (for Power Modifiers)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "22",
+    "Link": "P22"
+  },
+  {
+    "Rule": "Required Behavior and Power Modifier",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "23",
+    "Link": "P23"
+  },
+  {
+    "Rule": "Ambient Energies (Channeled Energies)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "24",
+    "Link": "P24"
   },
   {
     "Rule": "Channeled Energies (Power Modifiers)",
@@ -150259,6 +151583,15 @@
     "Link": "P27"
   },
   {
+    "Rule": "Zero-Cost Power Modifiers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "27",
+    "Link": "P27"
+  },
+  {
     "Rule": "Nature Power Modifier (-20%)",
     "Category": [
       "Powers",
@@ -150328,6 +151661,62 @@
     "Link": "P29"
   },
   {
+    "Rule": "Power vs. Power (Opposing Foci and True Anti-Powers)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "30",
+    "Link": "P30"
+  },
+  {
+    "Rule": "Powers With Similar Sources (Elementals, The Pantheon, Moral Forces)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "30",
+    "Link": "P30"
+  },
+  {
+    "Rule": "Structure Within Powers (Prerequisites, Secret Abilities, Level Limits)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "31",
+    "Link": "P31"
+  },
+  {
+    "Rule": "Powers, Great and Small",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "32",
+    "Link": "P32"
+  },
+  {
+    "Rule": "PC Powers vs. NPC Powers",
+    "Category": [
+      "Powers",
+      "NPCs"
+    ],
+    "Book": "Powers",
+    "Page": "33",
+    "Link": "P33"
+  },
+  {
+    "Rule": "Starting Out With Powers (Allowed Powers, How Many Powers, Points in Powers)",
+    "Category": [
+      "Powers",
+      "Character Creation"
+    ],
+    "Book": "Powers",
+    "Page": "33",
+    "Link": "P33"
+  },
+  {
     "Rule": "Adding and Improving Powers in Play",
     "Category": [
       "Powers",
@@ -150342,6 +151731,16 @@
     "Category": [
       "Powers",
       "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "34",
+    "Link": "P34"
+  },
+  {
+    "Rule": "Special Starting Conditions (Powers)",
+    "Category": [
+      "Powers",
+      "Character Creation"
     ],
     "Book": "Powers",
     "Page": "34",
@@ -150367,6 +151766,46 @@
     "Link": "P36"
   },
   {
+    "Rule": "Player-Designed Powers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "37",
+    "Link": "P37"
+  },
+  {
+    "Rule": "360° Vision Special Modifiers (Panoptic)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "39",
+    "Link": "P39"
+  },
+  {
+    "Rule": "Affliction Delivery Options (Beam, Curse, Field, Gas, Gaze, Sensory Attack, Touch, Venom)",
+    "Category": [
+      "Traits",
+      "Afflictions"
+    ],
+    "Book": "Powers",
+    "Page": "39",
+    "Link": "P39"
+  },
+  {
+    "Rule": "Afflictions and Inanimate Targets (Negated Disadvantage Enhancement)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Afflictions"
+    ],
+    "Book": "Powers",
+    "Page": "40",
+    "Link": "P40"
+  },
+  {
     "Rule": "Beneficial Afflictions",
     "Category": [
       "Afflictions",
@@ -150387,6 +151826,69 @@
     "Link": "P40"
   },
   {
+    "Rule": "Altered Time Rate Special Modifiers (Super-Speed, Non-Combat Speed)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "41",
+    "Link": "P41"
+  },
+  {
+    "Rule": "Binding Special Enhancements (Constricting, Suffocating)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "42",
+    "Link": "P42"
+  },
+  {
+    "Rule": "Catfall Special Modifiers (Feather Fall, Parachute)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "43",
+    "Link": "P43"
+  },
+  {
+    "Rule": "Chameleon Special Enhancements (Controllable, Dynamic)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "43",
+    "Link": "P43"
+  },
+  {
+    "Rule": "Channeling Special Modifiers (Aware, Specialized)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "43",
+    "Link": "P43"
+  },
+  {
+    "Rule": "Clairsentience Special Enhancements (Aware, Projection, Second Nature)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "44",
+    "Link": "P44"
+  },
+  {
     "Rule": "Projection (Clairsentience, Jumper, and Warp)",
     "Category": [
       "Traits"
@@ -150394,6 +151896,47 @@
     "Book": "Powers",
     "Page": "44",
     "Link": "P44"
+  },
+  {
+    "Rule": "Clinging Special Modifiers (Attraction, Requires Low Gravity)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "45",
+    "Link": "P45"
+  },
+  {
+    "Rule": "Common Sense Special Enhancement (Conscious)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "45",
+    "Link": "P45"
+  },
+  {
+    "Rule": "Constriction Attack Special Enhancement (Engulfing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "45",
+    "Link": "P45"
+  },
+  {
+    "Rule": "Dark Vision Special Enhancement (Hypersensory)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "46",
+    "Link": "P46"
   },
   {
     "Rule": "Partially Limited Abilities",
@@ -150406,6 +151949,79 @@
     "Link": "P46"
   },
   {
+    "Rule": "Detect Special Enhancement (Analyzing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "47",
+    "Link": "P47"
+  },
+  {
+    "Rule": "Discriminatory Senses Special Enhancement (Profiling)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "47",
+    "Link": "P47"
+  },
+  {
+    "Rule": "Duplication Special Modifiers (Construct, Sequential)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "48",
+    "Link": "P48"
+  },
+  {
+    "Rule": "Empathy Advantages Special Modifiers (Remote, Specialized)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "48",
+    "Link": "P48"
+  },
+  {
+    "Rule": "Enhanced Move Special Limitation (All-Out)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "49",
+    "Link": "P49"
+  },
+  {
+    "Rule": "Enhanced Tracking Special Enhancement (Multiple Lock-Ons)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "49",
+    "Link": "P49"
+  },
+  {
+    "Rule": "Extra Attack Special Modifiers (Multi-Strike, Single Skill)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "49",
+    "Link": "P49"
+  },
+  {
     "Rule": "Cannot Hover, Flight Power Limitation (-15%)",
     "Category": [
       "Traits",
@@ -150416,6 +152032,37 @@
     "Link": "P50"
   },
   {
+    "Rule": "Flight Special Limitations (Planetary, Requires Surface)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "50",
+    "Link": "P50"
+  },
+  {
+    "Rule": "Healing Special Modifiers (Affects Self, Cure Affliction, Affliction Only, Capped, Empathic)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "51",
+    "Link": "P51"
+  },
+  {
+    "Rule": "Hyperspectral Vision Special Enhancement (Extended)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "52",
+    "Link": "P52"
+  },
+  {
     "Rule": "Independent Body Parts",
     "Category": [
       "Traits"
@@ -150423,6 +152070,35 @@
     "Book": "Powers",
     "Page": "52",
     "Link": "P52"
+  },
+  {
+    "Rule": "Injury Tolerance Options (Damage Reduction, Unbreakable Bones, Detachable Parts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "52",
+    "Link": "P52"
+  },
+  {
+    "Rule": "Injury Tolerance Special Enhancements (Infiltration, Swarm)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "53",
+    "Link": "P53"
+  },
+  {
+    "Rule": "Innate Attack Damage Types and Delivery Options (for Powers)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "53",
+    "Link": "P53"
   },
   {
     "Rule": "Guns as Innate Attacks",
@@ -150444,6 +152120,16 @@
     "Link": "P55"
   },
   {
+    "Rule": "Insubstantiality Special Limitations (No Vertical Move, Noisy, Projection)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "56",
+    "Link": "P56"
+  },
+  {
     "Rule": "Intuition (Powers)",
     "Category": [
       "Traits"
@@ -150462,6 +152148,27 @@
     "Link": "P56"
   },
   {
+    "Rule": "Invisibility Special Limitation (Fringe)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "57",
+    "Link": "P57"
+  },
+  {
+    "Rule": "Jumper Special Modifiers (Interplanar, Access, Special Movement, Special Portal)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "57",
+    "Link": "P57"
+  },
+  {
     "Rule": "Heavy Lifting Table",
     "Category": [
       "Reference",
@@ -150470,6 +152177,316 @@
     "Book": "Powers",
     "Page": "58",
     "Link": "P58"
+  },
+  {
+    "Rule": "Lifting ST Special Enhancement (Super-Effort)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "58",
+    "Link": "P58"
+  },
+  {
+    "Rule": "Luck Special Enhancement (Wishing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "59",
+    "Link": "P59"
+  },
+  {
+    "Rule": "Mana Damper and Mana Enhancer Special Enhancement (Discriminatory)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Magic"
+    ],
+    "Book": "Powers",
+    "Page": "59",
+    "Link": "P59"
+  },
+  {
+    "Rule": "Medium Special Modifiers (Manifestation, Universal, Visual, Specialized)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations",
+      "Spirits"
+    ],
+    "Book": "Powers",
+    "Page": "60",
+    "Link": "P60"
+  },
+  {
+    "Rule": "Metabolism Control Special Enhancement (Mastery)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "60",
+    "Link": "P60"
+  },
+  {
+    "Rule": "Mimicry Special Enhancement (Voice Library)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "61",
+    "Link": "P61"
+  },
+  {
+    "Rule": "Mind Control Special Modifiers (Independent, Emotion Control, Suggestion)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "61",
+    "Link": "P61"
+  },
+  {
+    "Rule": "Mind Probe and Mind Reading Special Enhancements (Invasive, Memory Bank, Multiple Contacts)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "61",
+    "Link": "P61"
+  },
+  {
+    "Rule": "Mind Shield Special Limitation (Limited)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "62",
+    "Link": "P62"
+  },
+  {
+    "Rule": "Modular Abilities in Play",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "62",
+    "Link": "P62"
+  },
+  {
+    "Rule": "Modular Abilities Options (Chip Slots, Computer Brain, Cosmic Power, Super-Memorization)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "62",
+    "Link": "P62"
+  },
+  {
+    "Rule": "Modular Abilities Special Modifiers (Social, Limited)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "63",
+    "Link": "P63"
+  },
+  {
+    "Rule": "Obscure Special Limitation (Limited)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "64",
+    "Link": "P64"
+  },
+  {
+    "Rule": "Oracle Special Enhancement (Inspired)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "65",
+    "Link": "P65"
+  },
+  {
+    "Rule": "Permeation Special Modifiers (Extended, Meld, Finite Thickness)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "66",
+    "Link": "P66"
+  },
+  {
+    "Rule": "Possession Special Modifiers (Full Memory Access, Telecontrol, Specialized)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "67",
+    "Link": "P67"
+  },
+  {
+    "Rule": "Precognition Special Modifiers (Directed, Active Only, Passive Only)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "68",
+    "Link": "P68"
+  },
+  {
+    "Rule": "Psychometry Special Modifiers (Directed, Immersive, Sensitive, Mundane, Passive Only)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "69",
+    "Link": "P69"
+  },
+  {
+    "Rule": "Racial Memory Special Enhancement (Immersive)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "70",
+    "Link": "P70"
+  },
+  {
+    "Rule": "Radiation Tolerance Special Enhancement (Extended)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "70",
+    "Link": "P70"
+  },
+  {
+    "Rule": "Rapier Wit Special Enhancement (Words of Power)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "70",
+    "Link": "P70"
+  },
+  {
+    "Rule": "Regeneration Special Modifiers (Fatigue Recovery, Fatigue Only, Limited)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "70",
+    "Link": "P70"
+  },
+  {
+    "Rule": "Regrowth Special Modifiers (Doubling, Reattachment, Bane, Reattachment Only)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "71",
+    "Link": "P71"
+  },
+  {
+    "Rule": "Scanning Sense Special Enhancements (Bio-Scan, No Intercept, Scanner)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "72",
+    "Link": "P72"
+  },
+  {
+    "Rule": "See Invisible Special Enhancement (True Sight)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "73",
+    "Link": "P73"
+  },
+  {
+    "Rule": "Sensitive Touch Special Enhancements (Stethoscopic, Ultra-Fine)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "73",
+    "Link": "P73"
+  },
+  {
+    "Rule": "Serendipity Special Enhancement (Wishing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "73",
+    "Link": "P73"
+  },
+  {
+    "Rule": "Shadow Form Special Modifiers (3-D Movement, Light Insensitive, Finite Thickness)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "73",
+    "Link": "P73"
+  },
+  {
+    "Rule": "Shapeshifting Archetypes (Doppelgangers, Elemental Supers, Mythic Morphs, Were-Creatures)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "74",
+    "Link": "P74"
+  },
+  {
+    "Rule": "Shapeshifting Special Modifiers (Active Change, Improvised Forms, Needs Sample, and more)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "74",
+    "Link": "P74"
   },
   {
     "Rule": "Absorbing Equipment when Shapeshifting",
@@ -150499,6 +152516,151 @@
     "Link": "P76"
   },
   {
+    "Rule": "Silence Special Enhancement (Dynamic)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "76",
+    "Link": "P76"
+  },
+  {
+    "Rule": "Snatcher Special Modifiers (Creation, Large Items, More Weight, Recall)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "76",
+    "Link": "P76"
+  },
+  {
+    "Rule": "Speak With Animals Special Enhancements (Sapience, Universal)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "77",
+    "Link": "P77"
+  },
+  {
+    "Rule": "Speak With Plants Special Modifiers (Sapience, Specialized)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "77",
+    "Link": "P77"
+  },
+  {
+    "Rule": "Special Rapport Special Enhancements (One-Way, Transferable)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "77",
+    "Link": "P77"
+  },
+  {
+    "Rule": "Stretching Special Modifiers (Force Extension, Limited)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "78",
+    "Link": "P78"
+  },
+  {
+    "Rule": "Striking ST Special Limitation (One Attack Only)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "79",
+    "Link": "P79"
+  },
+  {
+    "Rule": "Super Climbing Special Limitation (Requires Low Gravity)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "79",
+    "Link": "P79"
+  },
+  {
+    "Rule": "Super Jump Special Modifiers (Bouncing, Maneuverable, Horizontal Only, Projectile, and more)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "79",
+    "Link": "P79"
+  },
+  {
+    "Rule": "Super Luck Special Enhancements (Alter Reality, Wishing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "80",
+    "Link": "P80"
+  },
+  {
+    "Rule": "Telecommunication Special Enhancements (Burst, FTL, Secure, Sensie)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "81",
+    "Link": "P81"
+  },
+  {
+    "Rule": "Telekinesis Special Modifiers (Super-Effort, Animation, Lift Only, Move Only, and more)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "82",
+    "Link": "P82"
+  },
+  {
+    "Rule": "Terrain Adaptation Special Enhancement (Active)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "83",
+    "Link": "P83"
+  },
+  {
+    "Rule": "Terror Special Enhancements (Active, Presence)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "84",
+    "Link": "P84"
+  },
+  {
     "Rule": "True Faith with the Turning Enhancement",
     "Category": [
       "Attributes",
@@ -150519,9 +152681,91 @@
     "Link": "P85"
   },
   {
+    "Rule": "Tunneling Special Enhancement (Hands-Free)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "86",
+    "Link": "P86"
+  },
+  {
+    "Rule": "Universal Digestion Special Enhancement (Matter Eater)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "86",
+    "Link": "P86"
+  },
+  {
+    "Rule": "Vibration Sense Special Enhancements (Sense of Perception, Targeting)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "86",
+    "Link": "P86"
+  },
+  {
+    "Rule": "Visualization Special Enhancements (Blessing, Cursing)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "87",
+    "Link": "P87"
+  },
+  {
+    "Rule": "Walk on Air Special Limitations (Lighter Than Air, Maximum Height, Planetary, Vertical Only)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "87",
+    "Link": "P87"
+  },
+  {
+    "Rule": "Walk on Liquid Special Enhancement (Submerged)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "88",
+    "Link": "P88"
+  },
+  {
+    "Rule": "Warp Special Modifiers (Blink, No Strain, Tracking, Tunnel, Anchored, Drift, and more)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "88",
+    "Link": "P88"
+  },
+  {
     "Rule": "Control (Advantage)",
     "Category": [
       "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "90",
+    "Link": "P90"
+  },
+  {
+    "Rule": "Wild Talent Special Modifiers (Wild Ability, External)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Limitations"
     ],
     "Book": "Powers",
     "Page": "90",
@@ -150610,6 +152854,15 @@
     "Link": "P99"
   },
   {
+    "Rule": "Missing Damage Effect (Limitation)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "102",
+    "Link": "P102"
+  },
+  {
     "Rule": "Optional Rule: Multiplicative Modifiers",
     "Category": [
       "Enhancements",
@@ -150627,6 +152880,51 @@
     "Book": "Powers",
     "Page": "104",
     "Link": "P104"
+  },
+  {
+    "Rule": "Required Disadvantage (Pact Variant Limitation)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "104",
+    "Link": "P104"
+  },
+  {
+    "Rule": "Surprise Attack (Overhead Variant Enhancement)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "104",
+    "Link": "P104"
+  },
+  {
+    "Rule": "Selective Effect (Enhancement, +20%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "105",
+    "Link": "P105"
+  },
+  {
+    "Rule": "Very Rapid Fire (Enhancement)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Powers",
+    "Page": "105",
+    "Link": "P105"
+  },
+  {
+    "Rule": "Uncontrollable Trigger (Limitation)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Powers",
+    "Page": "106",
+    "Link": "P106"
   },
   {
     "Rule": "Affects Others (Enhancement, +50% per subject)",
@@ -150989,6 +153287,52 @@
     "Book": "Powers",
     "Page": "113",
     "Link": "P113"
+  },
+  {
+    "Rule": "Minor Benefits and Drawbacks (Special Effects)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "114",
+    "Link": "P114"
+  },
+  {
+    "Rule": "Special Effects On the Fly",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "114",
+    "Link": "P114"
+  },
+  {
+    "Rule": "Multiple-Choice Problems (Building Abilities)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "115",
+    "Link": "P115"
+  },
+  {
+    "Rule": "Naming Your Ability and Writing It Up",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "115",
+    "Link": "P115"
+  },
+  {
+    "Rule": "Emulating Fictional Abilities (Fantasy, Horror, Supers, Space-Opera, and more)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "116",
+    "Link": "P116"
   },
   {
     "Rule": "Absolutes (Building Abilities)",
@@ -151607,6 +153951,16 @@
     "Link": "P142"
   },
   {
+    "Rule": "Poisons (Sample Abilities)",
+    "Category": [
+      "Traits",
+      "Poison"
+    ],
+    "Book": "Powers",
+    "Page": "144",
+    "Link": "P144"
+  },
+  {
     "Rule": "Armor (Sample Abilities)",
     "Category": [
       "Traits"
@@ -151645,6 +153999,15 @@
     "Link": "P146"
   },
   {
+    "Rule": "Movement Abilities (Sample Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "147",
+    "Link": "P147"
+  },
+  {
     "Rule": "Hivemind Mindshare",
     "Category": [
       "Traits"
@@ -151652,6 +154015,24 @@
     "Book": "Powers",
     "Page": "148",
     "Link": "P148"
+  },
+  {
+    "Rule": "Mental Abilities (Sample Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "148",
+    "Link": "P148"
+  },
+  {
+    "Rule": "Physical Transformations (Sample Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "150",
+    "Link": "P150"
   },
   {
     "Rule": "Active vs. Passive Abilities (Powers)",
@@ -151855,6 +154236,16 @@
     "Link": "P163"
   },
   {
+    "Rule": "Attacking with Abilities (Four Categories of Offensive Abilities)",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "Powers",
+    "Page": "164",
+    "Link": "P164"
+  },
+  {
     "Rule": "Collateral Damage",
     "Category": [
       "Combat"
@@ -151910,6 +154301,15 @@
     "Book": "Powers",
     "Page": "168",
     "Link": "P168"
+  },
+  {
+    "Rule": "Advantages that Aid Resistance (to Abilities)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Powers",
+    "Page": "169",
+    "Link": "P169"
   },
   {
     "Rule": "Resisting Abilities (Contested and Uncontested Resistance)",
@@ -152100,6 +154500,15 @@
     "Link": "P177"
   },
   {
+    "Rule": "FP Cost and Source (Abilities that Cost FP)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "178",
+    "Link": "P178"
+  },
+  {
     "Rule": "Spirit Source Powers",
     "Category": [
       "Powers"
@@ -152118,6 +154527,76 @@
     "Link": "P178"
   },
   {
+    "Rule": "Origins of Powers (Biological, Chi, Divine, High-Tech, Magic, Psionic, Spirit, Super)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "179",
+    "Link": "P179"
+  },
+  {
+    "Rule": "Racial Abilities (Origins of Powers)",
+    "Category": [
+      "Powers",
+      "Racial Template"
+    ],
+    "Book": "Powers",
+    "Page": "180",
+    "Link": "P180"
+  },
+  {
+    "Rule": "Unified Metaphysical Theories and Magical Psi",
+    "Category": [
+      "Powers",
+      "Magic",
+      "Psionics"
+    ],
+    "Book": "Powers",
+    "Page": "181",
+    "Link": "P181"
+  },
+  {
+    "Rule": "Some Weirder Origins (of Powers)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "182",
+    "Link": "P182"
+  },
+  {
+    "Rule": "Consistency vs. Realism (Powers)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "183",
+    "Link": "P183"
+  },
+  {
+    "Rule": "Power Level (Power Games)",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "183",
+    "Link": "P183"
+  },
+  {
+    "Rule": "Disadvantage Limits and What's Allowed (Powered Characters)",
+    "Category": [
+      "Powers",
+      "Character Creation"
+    ],
+    "Book": "Powers",
+    "Page": "184",
+    "Link": "P184"
+  },
+  {
     "Rule": "Unusual Backgrounds for Powers",
     "Category": [
       "Powers",
@@ -152126,6 +154605,35 @@
     "Book": "Powers",
     "Page": "184",
     "Link": "P184"
+  },
+  {
+    "Rule": "PCs vs. NPCs and Spirit PCs (Powers)",
+    "Category": [
+      "Powers",
+      "NPCs",
+      "Spirits"
+    ],
+    "Book": "Powers",
+    "Page": "185",
+    "Link": "P185"
+  },
+  {
+    "Rule": "Balancing Powers",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "186",
+    "Link": "P186"
+  },
+  {
+    "Rule": "Powers vs. Other Abilities (Supernatural and Exotic Advantages, Cinematic Skills, Magic)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "186",
+    "Link": "P186"
   },
   {
     "Rule": "Power Talents and Cinematic Skills",
@@ -152139,6 +154647,99 @@
     "Link": "P188"
   },
   {
+    "Rule": "Gaming With Powers vs. Power-Gaming",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "189",
+    "Link": "P189"
+  },
+  {
+    "Rule": "Blank Slates vs. Spotlight Hogs",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "190",
+    "Link": "P190"
+  },
+  {
+    "Rule": "Constraints on Powered Heroes (Honor, Personal Style, Reputation, Oversight)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "190",
+    "Link": "P190"
+  },
+  {
+    "Rule": "The Forgetful Hero",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "190",
+    "Link": "P190"
+  },
+  {
+    "Rule": "GM Bribery (Powers)",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "192",
+    "Link": "P192"
+  },
+  {
+    "Rule": "Meaningful Challenges for Powered Characters",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "192",
+    "Link": "P192"
+  },
+  {
+    "Rule": "Plot-Stoppers (Abilities that Derail Adventures and How to Handle Them)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "194",
+    "Link": "P194"
+  },
+  {
+    "Rule": "Meaningful Rewards (Improving and Enhancing Powers)",
+    "Category": [
+      "Powers",
+      "Character Points"
+    ],
+    "Book": "Powers",
+    "Page": "198",
+    "Link": "P198"
+  },
+  {
+    "Rule": "Running Adventures with Powers (Spotlight Time, The Human Touch)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "198",
+    "Link": "P198"
+  },
+  {
+    "Rule": "Campaign Background and Style (Powers)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "199",
+    "Link": "P199"
+  },
+  {
     "Rule": "Plot Points and New Abilities",
     "Category": [
       "Powers",
@@ -152147,6 +154748,285 @@
     "Book": "Powers",
     "Page": "199",
     "Link": "P199"
+  },
+  {
+    "Rule": "Keeping It Real (Powers Campaigns)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "200",
+    "Link": "P200"
+  },
+  {
+    "Rule": "Prevalence of Powers (Unique, Rare, Common, Universal)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "201",
+    "Link": "P201"
+  },
+  {
+    "Rule": "Secrecy (Powers Campaigns)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "202",
+    "Link": "P202"
+  },
+  {
+    "Rule": "Transitional Campaigns (Powers)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "202",
+    "Link": "P202"
+  },
+  {
+    "Rule": "Mythic Fantasy (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "203",
+    "Link": "P203"
+  },
+  {
+    "Rule": "Powers in Non-Mythic Fantasy",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "204",
+    "Link": "P204"
+  },
+  {
+    "Rule": "Mythic Fantasy Antagonists (Deities, Wizards, Monsters, Rival Heroes)",
+    "Category": [
+      "Powers",
+      "NPCs"
+    ],
+    "Book": "Powers",
+    "Page": "205",
+    "Link": "P205"
+  },
+  {
+    "Rule": "Mythic Magic (Spell Availability)",
+    "Category": [
+      "Powers",
+      "Magic"
+    ],
+    "Book": "Powers",
+    "Page": "206",
+    "Link": "P206"
+  },
+  {
+    "Rule": "Playing Monsters",
+    "Category": [
+      "Powers",
+      "Creatures"
+    ],
+    "Book": "Powers",
+    "Page": "206",
+    "Link": "P206"
+  },
+  {
+    "Rule": "Wuxia Fantasy",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "207",
+    "Link": "P207"
+  },
+  {
+    "Rule": "Modern Adventure (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "208",
+    "Link": "P208"
+  },
+  {
+    "Rule": "Tales of the Uncanny",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "208",
+    "Link": "P208"
+  },
+  {
+    "Rule": "Pulp Chi",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "209",
+    "Link": "P209"
+  },
+  {
+    "Rule": "Horror and Monster-Only Powers (Anti-Monster Tactics)",
+    "Category": [
+      "Powers",
+      "Creatures"
+    ],
+    "Book": "Powers",
+    "Page": "210",
+    "Link": "P210"
+  },
+  {
+    "Rule": "Upgraded Animals",
+    "Category": [
+      "Powers",
+      "Creatures"
+    ],
+    "Book": "Powers",
+    "Page": "211",
+    "Link": "P211"
+  },
+  {
+    "Rule": "Secret Powers (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "214",
+    "Link": "P214"
+  },
+  {
+    "Rule": "Psionics (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "217",
+    "Link": "P217"
+  },
+  {
+    "Rule": "Futuristic SF (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "220",
+    "Link": "P220"
+  },
+  {
+    "Rule": "Supers (Empowered Genre)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "222",
+    "Link": "P222"
+  },
+  {
+    "Rule": "Historical Supers",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "224",
+    "Link": "P224"
+  },
+  {
+    "Rule": "Cartoon-Animal Supers",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "225",
+    "Link": "P225"
+  },
+  {
+    "Rule": "Supers Genre Conventions (Secret Identities, Costumes, Super Names)",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "226",
+    "Link": "P226"
+  },
+  {
+    "Rule": "Minor Gadgets (Supers)",
+    "Category": [
+      "Powers",
+      "Gear"
+    ],
+    "Book": "Powers",
+    "Page": "227",
+    "Link": "P227"
+  },
+  {
+    "Rule": "Types of Supers (Super-Normals, Magicians, Superhumans, Nonhumans)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "229",
+    "Link": "P229"
+  },
+  {
+    "Rule": "Four-Color Morality",
+    "Category": [
+      "Powers",
+      "Setting"
+    ],
+    "Book": "Powers",
+    "Page": "230",
+    "Link": "P230"
+  },
+  {
+    "Rule": "Super Teams (Types of Teams, Roles, Tactics, Headquarters)",
+    "Category": [
+      "Powers",
+      "Organizations"
+    ],
+    "Book": "Powers",
+    "Page": "232",
+    "Link": "P232"
+  },
+  {
+    "Rule": "Villain Teams",
+    "Category": [
+      "Powers",
+      "NPCs",
+      "Organizations"
+    ],
+    "Book": "Powers",
+    "Page": "233",
+    "Link": "P233"
+  },
+  {
+    "Rule": "Glossary (Powers)",
+    "Category": [
+      "Powers"
+    ],
+    "Book": "Powers",
+    "Page": "235",
+    "Link": "P235"
   },
   {
     "Rule": "Divine Favor Advantage",
@@ -154325,6 +157205,596 @@
     "Book": "Power-Ups 1: Imbuements",
     "Page": "17",
     "Link": "PU1:17"
+  },
+  {
+    "Rule": "Missing Pieces (Buying Lower Tiers Without Higher Ones)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "4",
+    "Link": "PU10:4"
+  },
+  {
+    "Rule": "Overlaps (Skills Under Multiple Trunks)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "4",
+    "Link": "PU10:4"
+  },
+  {
+    "Rule": "Skill Tree Levels (Cumulative +1 per Level)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "4",
+    "Link": "PU10:4"
+  },
+  {
+    "Rule": "Skill Trees Overview (Trunks, Branches, Twigs, Leaves)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "4",
+    "Link": "PU10:4"
+  },
+  {
+    "Rule": "Trunks (General Aptitudes for Fields of Activity)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "4",
+    "Link": "PU10:4"
+  },
+  {
+    "Rule": "Animal Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "5",
+    "Link": "PU10:5"
+  },
+  {
+    "Rule": "Arts/Entertainment Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "5",
+    "Link": "PU10:5"
+  },
+  {
+    "Rule": "Athletics Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "5",
+    "Link": "PU10:5"
+  },
+  {
+    "Rule": "Bureaucracy Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "5",
+    "Link": "PU10:5"
+  },
+  {
+    "Rule": "Other Skills, Individual Skills, and Specialties Under Trunks",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "5",
+    "Link": "PU10:5"
+  },
+  {
+    "Rule": "Business Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Clandestine Tech Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Crafts Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Deception Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Esoteric Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Innovation Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Investigation Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Medical Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Melee Combat Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Military Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "6",
+    "Link": "PU10:6"
+  },
+  {
+    "Rule": "Natural Sciences Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Outdoor/Exploration Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Plant Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Ranged Combat Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Reconnaissance Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Repair/Maintenance Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Scholar Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Sneakiness Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "7",
+    "Link": "PU10:7"
+  },
+  {
+    "Rule": "Branches (Skills as Branches, Category Purchases)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "8",
+    "Link": "PU10:8"
+  },
+  {
+    "Rule": "Social Sciences/Humanities Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "8",
+    "Link": "PU10:8"
+  },
+  {
+    "Rule": "Social Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "8",
+    "Link": "PU10:8"
+  },
+  {
+    "Rule": "Theft Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "8",
+    "Link": "PU10:8"
+  },
+  {
+    "Rule": "Vehicles Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "8",
+    "Link": "PU10:8"
+  },
+  {
+    "Rule": "Leaves (Sub-Specialties, Techniques, Trivial Easy Skills)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "9",
+    "Link": "PU10:9"
+  },
+  {
+    "Rule": "Missing Skills (Adding Skills to Skill Trees)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "9",
+    "Link": "PU10:9"
+  },
+  {
+    "Rule": "Twigs (Specialties and Grouped-Skill Members)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "9",
+    "Link": "PU10:9"
+  },
+  {
+    "Rule": "Caution Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "10",
+    "Link": "PU10:10"
+  },
+  {
+    "Rule": "Enthrallment Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "10",
+    "Link": "PU10:10"
+  },
+  {
+    "Rule": "Outliers (Skills Improved as Trunks, Branches, Twigs, or Leaves)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "10",
+    "Link": "PU10:10"
+  },
+  {
+    "Rule": "Ki Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "11",
+    "Link": "PU10:11"
+  },
+  {
+    "Rule": "Listing Skill Trees on a Character Sheet",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "11",
+    "Link": "PU10:11"
+  },
+  {
+    "Rule": "Practical Trunk (Skill Trees)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "11",
+    "Link": "PU10:11"
+  },
+  {
+    "Rule": "Absorbing Lower Tiers into Higher Tiers",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "12",
+    "Link": "PU10:12"
+  },
+  {
+    "Rule": "Branch Cost (3 points/level)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "12",
+    "Link": "PU10:12"
+  },
+  {
+    "Rule": "Recommended Maximum of 15 Total Levels per Skill",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "12",
+    "Link": "PU10:12"
+  },
+  {
+    "Rule": "Trunk Cost (7 points/level)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "12",
+    "Link": "PU10:12"
+  },
+  {
+    "Rule": "Do I Reprice Attributes? (Skill Trees and Alternate Attributes)",
+    "Category": [
+      "Skills",
+      "Attributes"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "13",
+    "Link": "PU10:13"
+  },
+  {
+    "Rule": "The Math for Branch, Twig, Leaf, and Trunk Cost",
+    "Category": [
+      "Skills",
+      "Calculations"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "13",
+    "Link": "PU10:13"
+  },
+  {
+    "Rule": "Twig Cost (2 points/level) and Leaf Cost (1 point/level)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "13",
+    "Link": "PU10:13"
+  },
+  {
+    "Rule": "Equivalent Talent Cost Table (Trunk Skill Counts)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "Talents"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "15",
+    "Link": "PU10:15"
+  },
+  {
+    "Rule": "Trunk Utility vs. Trunk Cost (Pricing Narrow and Broad Trunks)",
+    "Category": [
+      "Skills",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "16",
+    "Link": "PU10:16"
+  },
+  {
+    "Rule": "Trunks and Character Concept (Template Trunks, Player-Defined Trunks)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "16",
+    "Link": "PU10:16"
+  },
+  {
+    "Rule": "Untrained Tasks and Training Doesn't Hurt (Skill Trees)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "17",
+    "Link": "PU10:17"
+  },
+  {
+    "Rule": "Trained Tasks (Attribute-5 Plus Tree Levels)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "18",
+    "Link": "PU10:18"
+  },
+  {
+    "Rule": "Trunks and Flexibility (No Double-Dipping)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "18",
+    "Link": "PU10:18"
+  },
+  {
+    "Rule": "About That -5 (Cost Comparisons Table)",
+    "Category": [
+      "Reference",
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "19",
+    "Link": "PU10:19"
+  },
+  {
+    "Rule": "Attributes and Fluidity (10 + Trunk Rolls)",
+    "Category": [
+      "Skills",
+      "Attributes"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "19",
+    "Link": "PU10:19"
+  },
+  {
+    "Rule": "Fancy Forestry (Silva Regis, Grafts, Exotic Species, Growth Restrictions)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "20",
+    "Link": "PU10:20"
+  },
+  {
+    "Rule": "Defaults: None (Skill Trees)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "21",
+    "Link": "PU10:21"
+  },
+  {
+    "Rule": "Hitting People with a (Skill) Tree (Parry, Block, Unarmed Combat)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "21",
+    "Link": "PU10:21"
+  },
+  {
+    "Rule": "Skills Without Rolls (Skill Trees)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "21",
+    "Link": "PU10:21"
+  },
+  {
+    "Rule": "Skill Trees Cheat-Sheet (All Trunks with Attributes)",
+    "Category": [
+      "Reference",
+      "Skills"
+    ],
+    "Book": "Power-Ups 10: Skill Trees",
+    "Page": "22",
+    "Link": "PU10:22"
   },
   {
     "Rule": "Player-Created Skills (GM Approval)",
@@ -157848,6 +161318,375 @@
     "Link": "PU4:21"
   },
   {
+    "Rule": "Buying Success (Spending Character Points to Change Rolls)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "4",
+    "Link": "PU5:4"
+  },
+  {
+    "Rule": "Dooming Foes (Buying Critical Successes Against NPCs)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "5",
+    "Link": "PU5:5"
+  },
+  {
+    "Rule": "Margins for Bought Successes and Failures",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "5",
+    "Link": "PU5:5"
+  },
+  {
+    "Rule": "Paying Fate's Price (Bonus, Starting, Sacrificed, and Debt Points)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "5",
+    "Link": "PU5:5"
+  },
+  {
+    "Rule": "Wild, Wild Destiny (Destiny Points and Wildcard Points)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "5",
+    "Link": "PU5:5"
+  },
+  {
+    "Rule": "Buying Effect (Points for Better Damage or Results)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "6",
+    "Link": "PU5:6"
+  },
+  {
+    "Rule": "Buying Reactions (Points for Better Reaction Rolls)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "6",
+    "Link": "PU5:6"
+  },
+  {
+    "Rule": "Perking Things Up: Buying Success (Perks as One-Use Buys)",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "6",
+    "Link": "PU5:6"
+  },
+  {
+    "Rule": "Player Guidance (Points to Set the Scene)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "7",
+    "Link": "PU5:7"
+  },
+  {
+    "Rule": "Super Luck (Impulse Buys)",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "7",
+    "Link": "PU5:7"
+  },
+  {
+    "Rule": "Favors in Play (Points for Help from Allies and Contacts)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "8",
+    "Link": "PU5:8"
+  },
+  {
+    "Rule": "Serendipitous Guidance",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "8",
+    "Link": "PU5:8"
+  },
+  {
+    "Rule": "Trading Points for Money",
+    "Category": [
+      "Character Points",
+      "Currency"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "8",
+    "Link": "PU5:8"
+  },
+  {
+    "Rule": "Divine Intervention (Impulse Buys)",
+    "Category": [
+      "Character Points",
+      "Divinity"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "9",
+    "Link": "PU5:9"
+  },
+  {
+    "Rule": "Perking Things Up: Player Guidance",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "9",
+    "Link": "PU5:9"
+  },
+  {
+    "Rule": "Deflecting Disadvantages (Points to Ignore a Disadvantage)",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "10",
+    "Link": "PU5:10"
+  },
+  {
+    "Rule": "Flesh Wounds (Impulse Buys)",
+    "Category": [
+      "Character Points",
+      "Injury"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "10",
+    "Link": "PU5:10"
+  },
+  {
+    "Rule": "Miraculous Recoveries (Points to Survive Death)",
+    "Category": [
+      "Character Points",
+      "Injury"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "10",
+    "Link": "PU5:10"
+  },
+  {
+    "Rule": "Survival (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "10",
+    "Link": "PU5:10"
+  },
+  {
+    "Rule": "Amazing Feats (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "11",
+    "Link": "PU5:11"
+  },
+  {
+    "Rule": "Perking Things Up: Survival",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "11",
+    "Link": "PU5:11"
+  },
+  {
+    "Rule": "Resurrecting Allies (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "11",
+    "Link": "PU5:11"
+  },
+  {
+    "Rule": "Opt-In Options (Points for One-Time Cinematic Rules)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "12",
+    "Link": "PU5:12"
+  },
+  {
+    "Rule": "Perking Things Up: Amazing Feats",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "12",
+    "Link": "PU5:12"
+  },
+  {
+    "Rule": "Points for Energy (Character Points as Extra FP)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "12",
+    "Link": "PU5:12"
+  },
+  {
+    "Rule": "Changing the World (Abilities that Spend Points for Lasting Changes)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "13",
+    "Link": "PU5:13"
+  },
+  {
+    "Rule": "Character Point-Powered Abilities",
+    "Category": [
+      "Character Points",
+      "Powers"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "13",
+    "Link": "PU5:13"
+  },
+  {
+    "Rule": "Open Your Eyes (Mentors Spending Points to Awaken Gifts in Others)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "13",
+    "Link": "PU5:13"
+  },
+  {
+    "Rule": "Bullet Time (Points to Freeze Time for One Turn)",
+    "Category": [
+      "Character Points",
+      "Combat"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "15",
+    "Link": "PU5:15"
+  },
+  {
+    "Rule": "Impulsive Campaigns",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "16",
+    "Link": "PU5:16"
+  },
+  {
+    "Rule": "Villainous Impulses (NPCs Spending Points)",
+    "Category": [
+      "Character Points",
+      "NPCs"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "16",
+    "Link": "PU5:16"
+  },
+  {
+    "Rule": "Impulse Control (Adjusting Cost, Separate Awards, Usage and Spending Limits)",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "17",
+    "Link": "PU5:17"
+  },
+  {
+    "Rule": "Spending Capacity (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "17",
+    "Link": "PU5:17"
+  },
+  {
+    "Rule": "Bidding Wars and Karmic Balance (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "18",
+    "Link": "PU5:18"
+  },
+  {
+    "Rule": "Other Kinds of Points (Destiny, Wildcard, and Serendipity Points)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "18",
+    "Link": "PU5:18"
+  },
+  {
+    "Rule": "Trading Growth for Drama (No-Growth Campaign)",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "18",
+    "Link": "PU5:18"
+  },
+  {
+    "Rule": "Wagers (Betting Character Points on Outcomes)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "19",
+    "Link": "PU5:19"
+  },
+  {
+    "Rule": "What Works and What Doesn't (Impulse Buys by Genre and Series)",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "20",
+    "Link": "PU5:20"
+  },
+  {
+    "Rule": "Impulse Buys Cheat Sheet",
+    "Category": [
+      "Reference",
+      "Character Points"
+    ],
+    "Book": "Power-Ups 5: Impulse Buys",
+    "Page": "23",
+    "Link": "PU5:23"
+  },
+  {
     "Rule": "Hard vs. Soft Quirks",
     "Category": [
       "Traits"
@@ -160166,6 +164005,967 @@
     "Book": "Power-Ups 6: Quirks",
     "Page": "35",
     "Link": "PU6:35"
+  },
+  {
+    "Rule": "Anatomy of a Wildcard Skill (Point Cost, Scope)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "4",
+    "Link": "PU7:4"
+  },
+  {
+    "Rule": "Bonuses From Relative Skill Level (Wildcards)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "5",
+    "Link": "PU7:5"
+  },
+  {
+    "Rule": "Wildcard Controlling Attribute",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "5",
+    "Link": "PU7:5"
+  },
+  {
+    "Rule": "Wildcard Defaults",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "5",
+    "Link": "PU7:5"
+  },
+  {
+    "Rule": "Optional Rule: Conditional-to-General Defaults",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "6",
+    "Link": "PU7:6"
+  },
+  {
+    "Rule": "Which Skills? (Choosing a Wildcard's Skill List)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "6",
+    "Link": "PU7:6"
+  },
+  {
+    "Rule": "How General? (Wildcard Breadth)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "7",
+    "Link": "PU7:7"
+  },
+  {
+    "Rule": "How Many? (Number of Skills a Wildcard Should Cover)",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "9",
+    "Link": "PU7:9"
+  },
+  {
+    "Rule": "Additional Benefits of Wildcard Skills",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "10",
+    "Link": "PU7:10"
+  },
+  {
+    "Rule": "Contrasting Multi-Skill Traits (Wildcards vs. Talents, etc.)",
+    "Category": [
+      "Skills",
+      "Talents"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "10",
+    "Link": "PU7:10"
+  },
+  {
+    "Rule": "Extra-Broad Perks and Techniques (Wildcards)",
+    "Category": [
+      "Skills",
+      "Techniques",
+      "Traits"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "11",
+    "Link": "PU7:11"
+  },
+  {
+    "Rule": "Wildcard Familiarity",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "11",
+    "Link": "PU7:11"
+  },
+  {
+    "Rule": "Wildcard Tech Level",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "11",
+    "Link": "PU7:11"
+  },
+  {
+    "Rule": "Hyper-Competency (Wildcards)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "12",
+    "Link": "PU7:12"
+  },
+  {
+    "Rule": "Implicit Perks (Wildcards)",
+    "Category": [
+      "Skills",
+      "Traits"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "12",
+    "Link": "PU7:12"
+  },
+  {
+    "Rule": "Other Bonuses and Sample Bonuses (Wildcards)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "13",
+    "Link": "PU7:13"
+  },
+  {
+    "Rule": "Wildcard Benefits Table",
+    "Category": [
+      "Reference",
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "14",
+    "Link": "PU7:14"
+  },
+  {
+    "Rule": "Style Wildcards (Martial Arts Styles as Wildcards)",
+    "Category": [
+      "Skills",
+      "Styles"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "15",
+    "Link": "PU7:15"
+  },
+  {
+    "Rule": "College! (Wildcard Collection for Spell Colleges)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "16",
+    "Link": "PU7:16"
+  },
+  {
+    "Rule": "Supernatural Wildcards (Magic, Powers)",
+    "Category": [
+      "Skills",
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "16",
+    "Link": "PU7:16"
+  },
+  {
+    "Rule": "Forceful Chi! and Inner Balance! (Chi Wildcard Skills)",
+    "Category": [
+      "Skills",
+      "Powers"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "17",
+    "Link": "PU7:17"
+  },
+  {
+    "Rule": "Psionic Wildcards",
+    "Category": [
+      "Skills",
+      "Psionics"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "17",
+    "Link": "PU7:17"
+  },
+  {
+    "Rule": "Template Wildcards",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "17",
+    "Link": "PU7:17"
+  },
+  {
+    "Rule": "Ultimate Template Wildcards",
+    "Category": [
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "18",
+    "Link": "PU7:18"
+  },
+  {
+    "Rule": "Weapon Wildcards",
+    "Category": [
+      "Skills",
+      "Weapons"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "19",
+    "Link": "PU7:19"
+  },
+  {
+    "Rule": "Additional Benefits for Weapon Wildcards",
+    "Category": [
+      "Skills",
+      "Weapons"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "20",
+    "Link": "PU7:20"
+  },
+  {
+    "Rule": "Wildcard Advantages (Contacts!, Language Families, Wildcard Powers)",
+    "Category": [
+      "Skills",
+      "Traits"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "20",
+    "Link": "PU7:20"
+  },
+  {
+    "Rule": "Wildcard Techniques (Triple-Cost Techniques, e.g. Feint!)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "20",
+    "Link": "PU7:20"
+  },
+  {
+    "Rule": "Deciding How Wildcards Work",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "21",
+    "Link": "PU7:21"
+  },
+  {
+    "Rule": "Wildcards in the Campaign (When Not to Use Wildcard Skills)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "21",
+    "Link": "PU7:21"
+  },
+  {
+    "Rule": "Ditching Standard Skills (Wildcard-Only Campaigns)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "22",
+    "Link": "PU7:22"
+  },
+  {
+    "Rule": "Negotiations (Arguing a Wildcard's Applicability)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "23",
+    "Link": "PU7:23"
+  },
+  {
+    "Rule": "Wildcard Skill Rolls (Selecting the Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "23",
+    "Link": "PU7:23"
+  },
+  {
+    "Rule": "Bonuses From Other Traits (Talents and Wildcards)",
+    "Category": [
+      "Skills",
+      "Talents"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "24",
+    "Link": "PU7:24"
+  },
+  {
+    "Rule": "Finding the Target (Effective Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "24",
+    "Link": "PU7:24"
+  },
+  {
+    "Rule": "Compensating for Difficulty (Wildcards Emulating Easy Skills)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "25",
+    "Link": "PU7:25"
+  },
+  {
+    "Rule": "Using Wildcards Together",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "25",
+    "Link": "PU7:25"
+  },
+  {
+    "Rule": "Wild Criticals (Optional Rule)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "26",
+    "Link": "PU7:26"
+  },
+  {
+    "Rule": "Art! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "27",
+    "Link": "PU7:27"
+  },
+  {
+    "Rule": "Assassin! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "27",
+    "Link": "PU7:27"
+  },
+  {
+    "Rule": "Barbarian! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "27",
+    "Link": "PU7:27"
+  },
+  {
+    "Rule": "Bard! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "27",
+    "Link": "PU7:27"
+  },
+  {
+    "Rule": "Blade! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Boat! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Bow! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Businessman! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Cleaner! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Cleric! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "28",
+    "Link": "PU7:28"
+  },
+  {
+    "Rule": "Computers! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Courtier! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Demolition Man! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Detective! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Drive! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Druid! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "29",
+    "Link": "PU7:29"
+  },
+  {
+    "Rule": "Encyclopedist! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Explorer! (Per Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Face Man! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Fake! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Fist! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Gun! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "30",
+    "Link": "PU7:30"
+  },
+  {
+    "Rule": "Hacker! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "History! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "Holy Warrior! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "Horseman! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "Hunter! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "Infiltrator! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "31",
+    "Link": "PU7:31"
+  },
+  {
+    "Rule": "Inventor! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Investigator! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Katana! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Knight! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Lore! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Magic! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "32",
+    "Link": "PU7:32"
+  },
+  {
+    "Rule": "Map! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Martial Artist! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Mechanism! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Medic! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Medicine! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Memetics! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "33",
+    "Link": "PU7:33"
+  },
+  {
+    "Rule": "Money! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Move! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Negotiator! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Occult! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Perform! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Pilot! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Pirate! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Psychologist! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "34",
+    "Link": "PU7:34"
+  },
+  {
+    "Rule": "Scholar! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Science! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Scout! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Security! (Per Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Servant! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Shooter! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "35",
+    "Link": "PU7:35"
+  },
+  {
+    "Rule": "Spy! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Stick! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Swashbuckler! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Sword! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Talker! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Ten-Hut! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "36",
+    "Link": "PU7:36"
+  },
+  {
+    "Rule": "Thief! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
+  },
+  {
+    "Rule": "Throw! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
+  },
+  {
+    "Rule": "Wheel Man! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
+  },
+  {
+    "Rule": "Whip! (DX Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
+  },
+  {
+    "Rule": "Wire Rat! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
+  },
+  {
+    "Rule": "Wizard! (IQ Wildcard Skill)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Power-Ups 7: Wildcard Skills",
+    "Page": "37",
+    "Link": "PU7:37"
   },
   {
     "Rule": "Accessibility (Power-Ups)",
