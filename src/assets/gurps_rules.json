@@ -18895,7 +18895,7 @@
     "Link": "B419"
   },
   {
-    "Rule": "Lost HP Thresholds",
+    "Rule": "Less than 1/3rd HP indicates Reeling, Half Move and Dodge",
     "Category": [
       "Injury"
     ],
@@ -18904,7 +18904,7 @@
     "Link": "B419"
   },
   {
-    "Rule": "Less than 1/3rd HP indicates Reeling, Half Move and Dodge",
+    "Rule": "Lost HP Thresholds",
     "Category": [
       "Injury"
     ],
@@ -21767,6 +21767,37 @@
     "Link": "B566"
   },
   {
+    "Rule": "Ham Clause (Willingly Suffer a Disadvantage, -1 per -5 Points to All Rolls)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "570",
+    "Link": "B570"
+  },
+  {
+    "Rule": "How Many People? (Fraction of a Group Who Succeed or Fail)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Basic",
+    "Page": "570",
+    "Link": "B570"
+  },
+  {
+    "Rule": "Quick-and-Dirty Modifiers (-1 per Complicating Qualifier, -3 for Intensifiers)",
+    "Category": [
+      "Skills",
+      "Calculations"
+    ],
+    "Book": "Basic",
+    "Page": "570",
+    "Link": "B570"
+  },
+  {
     "Rule": "Tasks, Feats, and Success Rolls",
     "Category": [
       "Reference",
@@ -21775,6 +21806,17 @@
     "Book": "Basic",
     "Page": "570",
     "Link": "B570"
+  },
+  {
+    "Rule": "Collective Skill (Effective Score When Only One of Many Must Succeed)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Basic",
+    "Page": "571",
+    "Link": "B571"
   },
   {
     "Rule": "Expanded Influence Rolls",
@@ -21834,6 +21876,16 @@
   {
     "Rule": "Combining ST",
     "Category": [
+      "Physical Act"
+    ],
+    "Book": "Basic",
+    "Page": "572",
+    "Link": "B572"
+  },
+  {
+    "Rule": "Godlike Extra Effort (+15% Effect per FP Spent)",
+    "Category": [
+      "Powers",
       "Physical Act"
     ],
     "Book": "Basic",
@@ -21901,6 +21953,16 @@
     "Rule": "Illumination Levels Table",
     "Category": [
       "Reference",
+      "Environment"
+    ],
+    "Book": "Basic",
+    "Page": "574",
+    "Link": "B574"
+  },
+  {
+    "Rule": "In Plain Sight (+10 to Vision, +20 to Discern Details)",
+    "Category": [
+      "Attributes",
       "Environment"
     ],
     "Book": "Basic",
@@ -22010,6 +22072,17 @@
     "Link": "B576"
   },
   {
+    "Rule": "Non-Combat Bonuses for Shooting (Up to +10 Outside Combat)",
+    "Category": [
+      "Combat",
+      "Weapons",
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "576",
+    "Link": "B576"
+  },
+  {
     "Rule": "Optional Rule: Restricted Dodge vs. Firearms",
     "Category": [
       "Combat"
@@ -22076,6 +22149,16 @@
     "Rule": "Batteries and Power Cells",
     "Category": [
       "Gear"
+    ],
+    "Book": "Basic",
+    "Page": "578",
+    "Link": "B578"
+  },
+  {
+    "Rule": "Simplified Resources (Abstract Tracking of Ammo, Batteries, and Power Cells)",
+    "Category": [
+      "Gear",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "578",
@@ -183430,10 +183513,63 @@
     "Link": "T12"
   },
   {
+    "Rule": "Laws of Magic (Sympathy, Contagion, As Above So Below)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "14",
+    "Link": "T14"
+  },
+  {
+    "Rule": "Limited and Modified Magery (Overview of Magery Limitations)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "20",
+    "Link": "T20"
+  },
+  {
+    "Rule": "Wizardly Weaknesses (Magic Susceptibility, Total Spell Incompetence)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "22",
+    "Link": "T22"
+  },
+  {
     "Rule": "Astrological Magery",
     "Category": [
       "Environment",
       "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "23",
+    "Link": "T23"
+  },
+  {
+    "Rule": "Can't Maintain Spells, Magery Limitation (-30%)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "23",
+    "Link": "T23"
+  },
+  {
+    "Rule": "Can't Use External Energy, Magery Limitation",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
     ],
     "Book": "Thaumatology",
     "Page": "23",
@@ -183450,6 +183586,28 @@
     "Link": "T23"
   },
   {
+    "Rule": "Cyclical Magery, Limitation (Variable, Day- or Night-Aspected and Other Cycles)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "23",
+    "Link": "T23"
+  },
+  {
+    "Rule": "Ill-Omened Dates, Magery Limitation",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "23",
+    "Link": "T23"
+  },
+  {
     "Rule": "Lunar Magery",
     "Category": [
       "Environment",
@@ -183458,6 +183616,61 @@
     "Book": "Thaumatology",
     "Page": "23",
     "Link": "T23"
+  },
+  {
+    "Rule": "Easily Resisted Magery, Limitation (-5%/level)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "24",
+    "Link": "T24"
+  },
+  {
+    "Rule": "Enchantment-Only Magery, Limitation (-30%)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "24",
+    "Link": "T24"
+  },
+  {
+    "Rule": "External Sources Only and External Energy Only, Magery Limitations",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "24",
+    "Link": "T24"
+  },
+  {
+    "Rule": "Extravagant Rituals, Magery Limitation (-10%/level)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "24",
+    "Link": "T24"
+  },
+  {
+    "Rule": "Fading Spell Effects, Magery Limitation (-20%)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "24",
+    "Link": "T24"
   },
   {
     "Rule": "Injurious Magic (Magic that Hurts to Use)",
@@ -183508,6 +183721,28 @@
     "Category": [
       "Magic",
       "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "26",
+    "Link": "T26"
+  },
+  {
+    "Rule": "Other Appropriate Limitations for Magery (Accessibility, Pact, etc.)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "26",
+    "Link": "T26"
+  },
+  {
+    "Rule": "Radically Unstable Magery, Limitation (Variable)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
     ],
     "Book": "Thaumatology",
     "Page": "26",
@@ -183569,6 +183804,38 @@
     "Link": "T28"
   },
   {
+    "Rule": "Solitary Ceremonial, Magery Enhancement",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Thaumatology",
+    "Page": "28",
+    "Link": "T28"
+  },
+  {
+    "Rule": "Stable Casting, Magery Enhancement (+40%)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Thaumatology",
+    "Page": "28",
+    "Link": "T28"
+  },
+  {
+    "Rule": "Magic Based on Other Attributes (DX-, Will-, Per-Based Spellcasting)",
+    "Category": [
+      "Magic",
+      "Attributes"
+    ],
+    "Book": "Thaumatology",
+    "Page": "29",
+    "Link": "T29"
+  },
+  {
     "Rule": "Subtle Aura Magery Enhancement",
     "Category": [
       "Enhancements",
@@ -183580,6 +183847,26 @@
     "Link": "T29"
   },
   {
+    "Rule": "Switchable Magery, Enhancement",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Thaumatology",
+    "Page": "29",
+    "Link": "T29"
+  },
+  {
+    "Rule": "Critical Magical Failures and Luck",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "30",
+    "Link": "T30"
+  },
+  {
     "Rule": "Critical Successes With Spells",
     "Category": [
       "Magic"
@@ -183587,6 +183874,16 @@
     "Book": "Thaumatology",
     "Page": "30",
     "Link": "T30"
+  },
+  {
+    "Rule": "Banning Spells",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "31",
+    "Link": "T31"
   },
   {
     "Rule": "Secret and Lost Spells",
@@ -183597,6 +183894,25 @@
     "Book": "Thaumatology",
     "Page": "31",
     "Link": "T31"
+  },
+  {
+    "Rule": "Changing Specific Spells (Casting Time, Energy, Effects, Duration)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "32",
+    "Link": "T32"
+  },
+  {
+    "Rule": "Fearsome Magic (Fright Checks for Learning Spells)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "32",
+    "Link": "T32"
   },
   {
     "Rule": "Optional Rule: No Spell Skill can be Higher than it's Prerequisites",
@@ -183626,6 +183942,24 @@
     "Book": "Thaumatology",
     "Page": "34",
     "Link": "T34"
+  },
+  {
+    "Rule": "Minor System Tweaks (Alternate and Flexible Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "35",
+    "Link": "T35"
+  },
+  {
+    "Rule": "Conditional Negation (Breaking Spells by Quest or Condition)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "36",
+    "Link": "T36"
   },
   {
     "Rule": "Flexible Spell Rituals",
@@ -183724,6 +184058,16 @@
     "Link": "T40"
   },
   {
+    "Rule": "Changing the Colleges",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "41",
+    "Link": "T41"
+  },
+  {
     "Rule": "Spell Skill Capped by Magery (suggested: 10+(Magery × 2))",
     "Category": [
       "Magic"
@@ -183731,6 +184075,16 @@
     "Book": "Thaumatology",
     "Page": "41",
     "Link": "T41"
+  },
+  {
+    "Rule": "Example: Tree Magic (Custom College Based on the Ogham Alphabet)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "42",
+    "Link": "T42"
   },
   {
     "Rule": "Suggested Metal and Wood Colleges of Magic",
@@ -183776,6 +184130,15 @@
     "Book": "Thaumatology",
     "Page": "49",
     "Link": "T49"
+  },
+  {
+    "Rule": "Energy Other Than Fatigue (HP and Other Energy Sources)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "50",
+    "Link": "T50"
   },
   {
     "Rule": "Energy Reserve (ER)",
@@ -183874,6 +184237,24 @@
     "Link": "T53"
   },
   {
+    "Rule": "Meditation, Holiness, or Study as Energy Sources",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "53",
+    "Link": "T53"
+  },
+  {
+    "Rule": "Static Power Supplies (Fixed Sources of Magical Energy)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "53",
+    "Link": "T53"
+  },
+  {
     "Rule": "Sacrifices and a Sacrifice Spell",
     "Category": [
       "Magic"
@@ -183907,6 +184288,15 @@
     "Category": [
       "Magic",
       "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "56",
+    "Link": "T56"
+  },
+  {
+    "Rule": "Spell Slots (Vancian Prepared-Spell Magic)",
+    "Category": [
+      "Magic"
     ],
     "Book": "Thaumatology",
     "Page": "56",
@@ -183953,6 +184343,16 @@
     "Link": "T58"
   },
   {
+    "Rule": "Non-Mages Casting in Lower-Mana Areas",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology",
+    "Page": "58",
+    "Link": "T58"
+  },
+  {
     "Rule": "Variable Mana",
     "Category": [
       "Environment",
@@ -183993,6 +184393,16 @@
     "Link": "T60"
   },
   {
+    "Rule": "Technology Disrupts Magic? (Technology Lowering Mana)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology",
+    "Page": "60",
+    "Link": "T60"
+  },
+  {
     "Rule": "Twisted Mana",
     "Category": [
       "Environment",
@@ -184023,6 +184433,26 @@
     "Link": "T61"
   },
   {
+    "Rule": "Eliminating Mana (Settings Without Mana Levels)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology",
+    "Page": "62",
+    "Link": "T62"
+  },
+  {
+    "Rule": "Magic Resistance and the Mage",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "62",
+    "Link": "T62"
+  },
+  {
     "Rule": "Addiction from Magic Use",
     "Category": [
       "Setting",
@@ -184051,6 +184481,36 @@
     "Book": "Thaumatology",
     "Page": "63",
     "Link": "T63"
+  },
+  {
+    "Rule": "Clerical Spell-Magic (Power Investiture-Based Spellcasting)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "65",
+    "Link": "T65"
+  },
+  {
+    "Rule": "Clerics and Magery 0",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "65",
+    "Link": "T65"
+  },
+  {
+    "Rule": "Varieties of Magery (Separate Magery Types Coexisting)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "65",
+    "Link": "T65"
   },
   {
     "Rule": "Power Investiture",
@@ -184141,9 +184601,469 @@
     "Link": "T69"
   },
   {
+    "Rule": "Priest-Wizards (Combining Clerical and Wizardly Magic)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "71",
+    "Link": "T71"
+  },
+  {
+    "Rule": "Prerequisite Count for Ritual Magic (Calculating Counts)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "72",
+    "Link": "T72"
+  },
+  {
+    "Rule": "Ritual Magery Advantage",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "72",
+    "Link": "T72"
+  },
+  {
+    "Rule": "Ritual Magic Variants (Thaumatology)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "72",
+    "Link": "T72"
+  },
+  {
+    "Rule": "Strange Paths (Ritual-Only Colleges)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "72",
+    "Link": "T72"
+  },
+  {
+    "Rule": "Extending the Rule of 20 (Ritual Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "73",
+    "Link": "T73"
+  },
+  {
+    "Rule": "No Defaults to Core Skill (Ritual Magic Option)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "73",
+    "Link": "T73"
+  },
+  {
+    "Rule": "Alternative Core Skills for Ritual Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "74",
+    "Link": "T74"
+  },
+  {
+    "Rule": "Known and Unknown Techniques (Ritual Magic Spells)",
+    "Category": [
+      "Magic",
+      "Techniques"
+    ],
+    "Book": "Thaumatology",
+    "Page": "74",
+    "Link": "T74"
+  },
+  {
+    "Rule": "Divine Ritual Magic",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "75",
+    "Link": "T75"
+  },
+  {
+    "Rule": "Wildcard Colleges (Ritual Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "75",
+    "Link": "T75"
+  },
+  {
+    "Rule": "Combining Ritual and Spell Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "76",
+    "Link": "T76"
+  },
+  {
+    "Rule": "Power Tally (Threshold-Limited Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "76",
+    "Link": "T76"
+  },
+  {
+    "Rule": "Threshold-Limited Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "76",
+    "Link": "T76"
+  },
+  {
+    "Rule": "Calamities Table (Threshold-Limited Magic)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "77",
+    "Link": "T77"
+  },
+  {
+    "Rule": "Thresholds and Calamities (Calamity Checks)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "77",
+    "Link": "T77"
+  },
+  {
+    "Rule": "Adjusting the Numbers (Threshold-Limited Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "78",
+    "Link": "T78"
+  },
+  {
+    "Rule": "Increased Threshold Advantage (5 points/level)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "78",
+    "Link": "T78"
+  },
+  {
+    "Rule": "Magic Items and Thresholds",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Rapid Magical Recovery Advantage",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Reduced Threshold, Magery Limitation (-10%/level)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Safer Magical Excess Advantage (10 points/level)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Seriously Calamity-Prone, Magery Limitation",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Slower Magical Recovery, Magery Limitation (-10%/level)",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Thresholds and Energy Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "79",
+    "Link": "T79"
+  },
+  {
+    "Rule": "Threshold Magic with Standard Spellcasting, Clerics, and Ritual Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "81",
+    "Link": "T81"
+  },
+  {
+    "Rule": "Ceremonial-Only Casting",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "82",
+    "Link": "T82"
+  },
+  {
+    "Rule": "Mandatory and Significant Modifiers (Spellcasting Bonuses and Requirements)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "82",
+    "Link": "T82"
+  },
+  {
+    "Rule": "Astrological Modifiers for Spellcasting",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "83",
+    "Link": "T83"
+  },
+  {
+    "Rule": "Casting Interdimensionally",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "86",
+    "Link": "T86"
+  },
+  {
+    "Rule": "Chinese Symbolism Modifiers",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "86",
+    "Link": "T86"
+  },
+  {
+    "Rule": "Other Potential Spellcasting Modifiers (Names, Sacred Architecture, etc.)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "87",
+    "Link": "T87"
+  },
+  {
+    "Rule": "Modifiers and Magic Items",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "89",
+    "Link": "T89"
+  },
+  {
+    "Rule": "The Voodoo Doll",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "89",
+    "Link": "T89"
+  },
+  {
+    "Rule": "Assisting Spirits (Spirit-Assisted Magic)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "90",
+    "Link": "T90"
+  },
+  {
+    "Rule": "The Agreement (Spirit-Assisted Magic Pacts)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "91",
+    "Link": "T91"
+  },
+  {
+    "Rule": "The Casting (Spirit-Assisted Magic)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "92",
+    "Link": "T92"
+  },
+  {
+    "Rule": "The Price of Power (Spirit-Assisted Magic)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "93",
+    "Link": "T93"
+  },
+  {
+    "Rule": "Starting With Spirit-Assisted Magic",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "94",
+    "Link": "T94"
+  },
+  {
+    "Rule": "Materials for Wizards (Inherently Magical Substances)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Thaumatology",
+    "Page": "96",
+    "Link": "T96"
+  },
+  {
+    "Rule": "Celtic Tree Talismans",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology",
+    "Page": "97",
+    "Link": "T97"
+  },
+  {
+    "Rule": "Magic-Rich Minerals",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Thaumatology",
+    "Page": "98",
+    "Link": "T98"
+  },
+  {
+    "Rule": "Natural Medicines (Magical Plants and Remedies)",
+    "Category": [
+      "Magic",
+      "Medical"
+    ],
+    "Book": "Thaumatology",
+    "Page": "98",
+    "Link": "T98"
+  },
+  {
+    "Rule": "Gemstones (Magical Properties)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Thaumatology",
+    "Page": "99",
+    "Link": "T99"
+  },
+  {
+    "Rule": "Mana Organs (Magical Body Parts of Creatures)",
+    "Category": [
+      "Magic",
+      "Creatures"
+    ],
+    "Book": "Thaumatology",
+    "Page": "99",
+    "Link": "T99"
+  },
+  {
+    "Rule": "Concepts of Alchemy",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "100",
+    "Link": "T100"
+  },
+  {
+    "Rule": "Alchemy and Special Modifiers",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "101",
+    "Link": "T101"
+  },
+  {
     "Rule": "Alchemy Laboratories (Home, Professional, Excellent)",
     "Category": [
       "Professions"
+    ],
+    "Book": "Thaumatology",
+    "Page": "102",
+    "Link": "T102"
+  },
+  {
+    "Rule": "Schools of Alchemy",
+    "Category": [
+      "Alchemy",
+      "Magic"
     ],
     "Book": "Thaumatology",
     "Page": "102",
@@ -184324,6 +185244,36 @@
     "Link": "T113"
   },
   {
+    "Rule": "Magic Item Enhancements and Limitations (Items as Advantages)",
+    "Category": [
+      "Magic",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "114",
+    "Link": "T114"
+  },
+  {
+    "Rule": "Magic Items as Advantages: Interactions",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "115",
+    "Link": "T115"
+  },
+  {
+    "Rule": "Power Talents and Gadget Items",
+    "Category": [
+      "Magic",
+      "Talents"
+    ],
+    "Book": "Thaumatology",
+    "Page": "115",
+    "Link": "T115"
+  },
+  {
     "Rule": "Cursed Magic Items",
     "Category": [
       "Magic"
@@ -184338,6 +185288,15 @@
       "Magic",
       "NPCs",
       "Attributes"
+    ],
+    "Book": "Thaumatology",
+    "Page": "116",
+    "Link": "T116"
+  },
+  {
+    "Rule": "Restricted Items (Magic Items Usable Only by Some)",
+    "Category": [
+      "Magic"
     ],
     "Book": "Thaumatology",
     "Page": "116",
@@ -184386,6 +185345,1788 @@
     "Link": "T118"
   },
   {
+    "Rule": "New Disadvantages for Magic Items (No Legs (Portable), No-Mana Shutdown)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "119",
+    "Link": "T119"
+  },
+  {
+    "Rule": "Weapon-Form Modifiers (Must Be Wielded, Can Be Wielded)",
+    "Category": [
+      "Magic",
+      "Weapons",
+      "Enhancements"
+    ],
+    "Book": "Thaumatology",
+    "Page": "119",
+    "Link": "T119"
+  },
+  {
+    "Rule": "Path/Book Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "121",
+    "Link": "T121"
+  },
+  {
+    "Rule": "Effect Shaping Theory (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "122",
+    "Link": "T122"
+  },
+  {
+    "Rule": "Path/Book Ritual Terminology",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "122",
+    "Link": "T122"
+  },
+  {
+    "Rule": "Paths vs. Books",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "122",
+    "Link": "T122"
+  },
+  {
+    "Rule": "Path/Book Advantages (Magery (Path/Book), Path/Book Adept)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "123",
+    "Link": "T123"
+  },
+  {
+    "Rule": "Mystic Symbol Advantages",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "124",
+    "Link": "T124"
+  },
+  {
+    "Rule": "Extended Rule of 20 (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "125",
+    "Link": "T125"
+  },
+  {
+    "Rule": "Learning Path/Book Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "125",
+    "Link": "T125"
+  },
+  {
+    "Rule": "Magical Steps (Path/Book Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "125",
+    "Link": "T125"
+  },
+  {
+    "Rule": "Aspected Space (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "126",
+    "Link": "T126"
+  },
+  {
+    "Rule": "Ritual Space, Sanctity, and Mana (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "126",
+    "Link": "T126"
+  },
+  {
+    "Rule": "Elements of a Ritual (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "127",
+    "Link": "T127"
+  },
+  {
+    "Rule": "Decanic Modifiers and Rituals",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "129",
+    "Link": "T129"
+  },
+  {
+    "Rule": "Ritual Parameters (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "129",
+    "Link": "T129"
+  },
+  {
+    "Rule": "Combined Efforts (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "132",
+    "Link": "T132"
+  },
+  {
+    "Rule": "Multiple Simultaneous Effects (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "132",
+    "Link": "T132"
+  },
+  {
+    "Rule": "Effect Shaping in Operation",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "133",
+    "Link": "T133"
+  },
+  {
+    "Rule": "Path/Book Ritual Magic as Religious Ritual",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "133",
+    "Link": "T133"
+  },
+  {
+    "Rule": "Energy Accumulating Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "134",
+    "Link": "T134"
+  },
+  {
+    "Rule": "Energy Accumulating in Operation",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "136",
+    "Link": "T136"
+  },
+  {
+    "Rule": "Learning Outside Your Tradition (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "136",
+    "Link": "T136"
+  },
+  {
+    "Rule": "Effectiveness Roll (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "137",
+    "Link": "T137"
+  },
+  {
+    "Rule": "Combined Ceremonies",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "138",
+    "Link": "T138"
+  },
+  {
+    "Rule": "Conditional Rituals",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "138",
+    "Link": "T138"
+  },
+  {
+    "Rule": "Sensing Ritual Attacks",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "138",
+    "Link": "T138"
+  },
+  {
+    "Rule": "Path/Book-Related Items (Charms, Amulets, Fetishes)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology",
+    "Page": "139",
+    "Link": "T139"
+  },
+  {
+    "Rule": "Alternatives to Ritual Magic Skill (Path/Book Magic)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Backlash: Instant Karma (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Canceling and Dispelling Effects (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Cloud Memory (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Guise (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Hallucination (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Path of Cunning (Trickery and Deception Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Path/Book Ritual Statistics (Effect Shaping and Energy Accumulating Lines)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "140",
+    "Link": "T140"
+  },
+  {
+    "Rule": "Hand of Glory (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Liar's Charm (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Lust (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Obscurity (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Path of Dreams (Dream Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Suggestion (Path of Cunning Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "141",
+    "Link": "T141"
+  },
+  {
+    "Rule": "Dream Sanctum (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "142",
+    "Link": "T142"
+  },
+  {
+    "Rule": "Dream Shackles (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "142",
+    "Link": "T142"
+  },
+  {
+    "Rule": "Dream Visitor (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "142",
+    "Link": "T142"
+  },
+  {
+    "Rule": "Dreamwalk (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "142",
+    "Link": "T142"
+  },
+  {
+    "Rule": "Night Terrors (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "142",
+    "Link": "T142"
+  },
+  {
+    "Rule": "Calm the Winds (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Command the Waves (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Conjure Flame (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Endure Elements (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Firecalm (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Inexorable Breeze (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Path of the Elements (Elemental Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Slumber (Path of Dreams Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "143",
+    "Link": "T143"
+  },
+  {
+    "Rule": "Mist (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Path of Form (Shapeshifting Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Reversion of Form (Path of Form Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Rockfall (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Shake the Earth (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Thunderbolt (Path of the Elements Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "144",
+    "Link": "T144"
+  },
+  {
+    "Rule": "Fix Glitch (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "145",
+    "Link": "T145"
+  },
+  {
+    "Rule": "Fuel (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "145",
+    "Link": "T145"
+  },
+  {
+    "Rule": "Path of Gadgets (Technology Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "145",
+    "Link": "T145"
+  },
+  {
+    "Rule": "See the True Face (Path of Form Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "145",
+    "Link": "T145"
+  },
+  {
+    "Rule": "Skinchange (Path of Form Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "145",
+    "Link": "T145"
+  },
+  {
+    "Rule": "Great Gas Mileage (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "146",
+    "Link": "T146"
+  },
+  {
+    "Rule": "Gremlins (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "146",
+    "Link": "T146"
+  },
+  {
+    "Rule": "Know Fault (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "146",
+    "Link": "T146"
+  },
+  {
+    "Rule": "Locate Spares (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "146",
+    "Link": "T146"
+  },
+  {
+    "Rule": "Machines Hate You (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "147",
+    "Link": "T147"
+  },
+  {
+    "Rule": "Perfect Control (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "147",
+    "Link": "T147"
+  },
+  {
+    "Rule": "Read the Manual (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "147",
+    "Link": "T147"
+  },
+  {
+    "Rule": "Dose (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Path of Health (Healing and Harming Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Repair (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Smooth Ride (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Supercharge (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Unlimited Ammo (Path of Gadgets Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "148",
+    "Link": "T148"
+  },
+  {
+    "Rule": "Evil Eye (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "149",
+    "Link": "T149"
+  },
+  {
+    "Rule": "Fertility (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "149",
+    "Link": "T149"
+  },
+  {
+    "Rule": "Hasten Mount (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "149",
+    "Link": "T149"
+  },
+  {
+    "Rule": "Malaise (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "149",
+    "Link": "T149"
+  },
+  {
+    "Rule": "Soothe (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Sterility (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Succor (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Tirelessness (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Vitality (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Warrior's Blessing (Path of Health Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "150",
+    "Link": "T150"
+  },
+  {
+    "Rule": "Aura Reading (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "151",
+    "Link": "T151"
+  },
+  {
+    "Rule": "History (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "151",
+    "Link": "T151"
+  },
+  {
+    "Rule": "Locate (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "151",
+    "Link": "T151"
+  },
+  {
+    "Rule": "Path of Knowledge (Divination Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "151",
+    "Link": "T151"
+  },
+  {
+    "Rule": "Read Memories (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "151",
+    "Link": "T151"
+  },
+  {
+    "Rule": "Chaperone (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Doom (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Path of Luck (Fortune Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Read Thoughts (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Scry (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Veil (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Vision of Luck (Path of Knowledge Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "152",
+    "Link": "T152"
+  },
+  {
+    "Rule": "Gambler's Token (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "153",
+    "Link": "T153"
+  },
+  {
+    "Rule": "Journeyman's Blessing (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "153",
+    "Link": "T153"
+  },
+  {
+    "Rule": "Journeyman's Curse (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "153",
+    "Link": "T153"
+  },
+  {
+    "Rule": "Love Charm (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "154",
+    "Link": "T154"
+  },
+  {
+    "Rule": "Loyal Item (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "154",
+    "Link": "T154"
+  },
+  {
+    "Rule": "Routine Magic Paths",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "154",
+    "Link": "T154"
+  },
+  {
+    "Rule": "Stroke of Luck (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "154",
+    "Link": "T154"
+  },
+  {
+    "Rule": "Command Beast (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "155",
+    "Link": "T155"
+  },
+  {
+    "Rule": "Path of Nature (Animal and Weather Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "155",
+    "Link": "T155"
+  },
+  {
+    "Rule": "Weapon Blessing (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "155",
+    "Link": "T155"
+  },
+  {
+    "Rule": "Windfall (Path of Luck Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "155",
+    "Link": "T155"
+  },
+  {
+    "Rule": "Gentle Beast (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Hunter's Blessing (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Predict Weather (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Seek Beast (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Speak With Beasts (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Summon Beast (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Weatherworking (Path of Nature Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "156",
+    "Link": "T156"
+  },
+  {
+    "Rule": "Charm Against Dark Beasts (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Cleansing (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Curse Mirror (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Curse Sanctum (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Dispel Ritual (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Path of Protection (Warding Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "157",
+    "Link": "T157"
+  },
+  {
+    "Rule": "Ghost Shirt (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "158",
+    "Link": "T158"
+  },
+  {
+    "Rule": "Ward (Path of Protection Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "158",
+    "Link": "T158"
+  },
+  {
+    "Rule": "Astral Projection (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "159",
+    "Link": "T159"
+  },
+  {
+    "Rule": "Path of Spirit (Spirit Rituals)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "159",
+    "Link": "T159"
+  },
+  {
+    "Rule": "Path/Book Ritual Magic and Spirits",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "159",
+    "Link": "T159"
+  },
+  {
+    "Rule": "Banish (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "160",
+    "Link": "T160"
+  },
+  {
+    "Rule": "Bind (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "160",
+    "Link": "T160"
+  },
+  {
+    "Rule": "Embody (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "160",
+    "Link": "T160"
+  },
+  {
+    "Rule": "Empower (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "160",
+    "Link": "T160"
+  },
+  {
+    "Rule": "Exorcise (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "161",
+    "Link": "T161"
+  },
+  {
+    "Rule": "Fetish (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "161",
+    "Link": "T161"
+  },
+  {
+    "Rule": "Fetishes (Spirit-Inhabited Objects)",
+    "Category": [
+      "Magic",
+      "Spirits",
+      "Gear"
+    ],
+    "Book": "Thaumatology",
+    "Page": "161",
+    "Link": "T161"
+  },
+  {
+    "Rule": "Ghost Sword (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "161",
+    "Link": "T161"
+  },
+  {
+    "Rule": "Lay to Rest (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "162",
+    "Link": "T162"
+  },
+  {
+    "Rule": "Spirit Slave (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "162",
+    "Link": "T162"
+  },
+  {
+    "Rule": "Spirit Trap (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "162",
+    "Link": "T162"
+  },
+  {
+    "Rule": "Summon (Path of Spirit Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "162",
+    "Link": "T162"
+  },
+  {
+    "Rule": "Command the Bodies of the Dead (Book of the Names of the Dead Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "163",
+    "Link": "T163"
+  },
+  {
+    "Rule": "Summon the Unspeakable (Book of the Names of the Dead Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "163",
+    "Link": "T163"
+  },
+  {
+    "Rule": "The Book of the Names of the Dead (Example Book)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "163",
+    "Link": "T163"
+  },
+  {
+    "Rule": "Gentle Arts of the Floating World (Example Book)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Impotence (Gentle Arts of the Floating World Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Measurement (Deeper Principia Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Perfect Appearance (Gentle Arts of the Floating World Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Unbearable Pleasure (Gentle Arts of the Floating World Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Virility (Gentle Arts of the Floating World Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "164",
+    "Link": "T164"
+  },
+  {
+    "Rule": "Perfection of the Soul (Deeper Principia Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "165",
+    "Link": "T165"
+  },
+  {
+    "Rule": "The Deeper Principia, Annotated (Example Book)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "165",
+    "Link": "T165"
+  },
+  {
+    "Rule": "Thicken the Walls of the World (Deeper Principia Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "165",
+    "Link": "T165"
+  },
+  {
+    "Rule": "Transmutation of Metals (Deeper Principia Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "165",
+    "Link": "T165"
+  },
+  {
+    "Rule": "Writing New Books (Path/Book Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "165",
+    "Link": "T165"
+  },
+  {
+    "Rule": "Flexible Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "166",
+    "Link": "T166"
+  },
+  {
+    "Rule": "Effect Class (Flexible Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "167",
+    "Link": "T167"
+  },
+  {
+    "Rule": "Simple Flexible Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "167",
+    "Link": "T167"
+  },
+  {
+    "Rule": "Selecting a Symbolic Lexicon",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "168",
+    "Link": "T168"
+  },
+  {
+    "Rule": "Symbol Magery and Symbol Drawing Skill",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Thaumatology",
+    "Page": "168",
+    "Link": "T168"
+  },
+  {
+    "Rule": "Symbol Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "168",
+    "Link": "T168"
+  },
+  {
+    "Rule": "Example Lexicons (Symbol Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "170",
+    "Link": "T170"
+  },
+  {
+    "Rule": "The Futhark Runes (Symbol Magic Lexicon)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "170",
+    "Link": "T170"
+  },
+  {
+    "Rule": "Working the Magic (Symbol Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "172",
+    "Link": "T172"
+  },
+  {
+    "Rule": "How Symbol Drawing Works",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "173",
+    "Link": "T173"
+  },
+  {
+    "Rule": "Recognizing Intent and Capability (Symbol Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "174",
+    "Link": "T174"
+  },
+  {
+    "Rule": "Energy Cost (Symbol Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "175",
+    "Link": "T175"
+  },
+  {
+    "Rule": "Symbol-Based Enchantment",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "175",
+    "Link": "T175"
+  },
+  {
+    "Rule": "Ideogram Symbols, Whole-Language, and Knot-Symbol Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "177",
+    "Link": "T177"
+  },
+  {
+    "Rule": "Words of Power",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "178",
+    "Link": "T178"
+  },
+  {
+    "Rule": "Dividing Up the Universe (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "179",
+    "Link": "T179"
+  },
+  {
+    "Rule": "Syntactic Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "179",
+    "Link": "T179"
+  },
+  {
+    "Rule": "Syntactic Magic Parameters (Range, Area, Duration, Targets)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "180",
+    "Link": "T180"
+  },
+  {
+    "Rule": "Syntactic Workings",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "180",
+    "Link": "T180"
+  },
+  {
+    "Rule": "Casting Time (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "183",
+    "Link": "T183"
+  },
+  {
+    "Rule": "Capping Syntactic Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "184",
+    "Link": "T184"
+  },
+  {
+    "Rule": "Distraction (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "184",
+    "Link": "T184"
+  },
+  {
+    "Rule": "Defining Castings (Verb-Noun Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "185",
+    "Link": "T185"
+  },
+  {
+    "Rule": "Ogham Verbs and Nouns",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "185",
+    "Link": "T185"
+  },
+  {
+    "Rule": "Suggested Verbs and Nouns (Verb-Noun Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "185",
+    "Link": "T185"
+  },
+  {
+    "Rule": "Working the Effect (Verb-Noun Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "186",
+    "Link": "T186"
+  },
+  {
+    "Rule": "Verb-Noun Enchantment",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "187",
+    "Link": "T187"
+  },
+  {
+    "Rule": "Realm Advantages and Realm Skills",
+    "Category": [
+      "Magic",
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Thaumatology",
+    "Page": "188",
+    "Link": "T188"
+  },
+  {
+    "Rule": "Realm-Based Syntactic Magic (Defining the Realms)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "188",
+    "Link": "T188"
+  },
+  {
+    "Rule": "Defining Effects (Realm-Based Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "190",
+    "Link": "T190"
+  },
+  {
+    "Rule": "Realms as Powers",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Thaumatology",
+    "Page": "190",
+    "Link": "T190"
+  },
+  {
+    "Rule": "Performing the Working (Realm-Based Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "191",
+    "Link": "T191"
+  },
+  {
+    "Rule": "Practices (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "192",
+    "Link": "T192"
+  },
+  {
+    "Rule": "Realm-Based Enchantment",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "192",
+    "Link": "T192"
+  },
+  {
+    "Rule": "Errors and Side Effects: Reality Bites Back (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "193",
+    "Link": "T193"
+  },
+  {
+    "Rule": "Techniques (Syntactic Magic)",
+    "Category": [
+      "Magic",
+      "Techniques"
+    ],
+    "Book": "Thaumatology",
+    "Page": "193",
+    "Link": "T193"
+  },
+  {
+    "Rule": "Countermagic (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "194",
+    "Link": "T194"
+  },
+  {
+    "Rule": "Disregarding Energy Costs (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "195",
+    "Link": "T195"
+  },
+  {
+    "Rule": "GMing Syntactic Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "195",
+    "Link": "T195"
+  },
+  {
+    "Rule": "Linked Workings and Collaboration (Syntactic Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "195",
+    "Link": "T195"
+  },
+  {
     "Rule": "Shapeshifting",
     "Category": [
       "Magic",
@@ -184417,6 +187158,27 @@
     "Link": "T198"
   },
   {
+    "Rule": "Talents as Magic",
+    "Category": [
+      "Magic",
+      "Talents"
+    ],
+    "Book": "Thaumatology",
+    "Page": "198",
+    "Link": "T198"
+  },
+  {
+    "Rule": "Magic and Modifiers (Enhancements and Limitations for Magical Advantages)",
+    "Category": [
+      "Magic",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "199",
+    "Link": "T199"
+  },
+  {
     "Rule": "Aspected Limitation",
     "Category": [
       "Magic",
@@ -184431,6 +187193,16 @@
     "Category": [
       "Magic",
       "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "200",
+    "Link": "T200"
+  },
+  {
+    "Rule": "New Enhancements for Magical Advantages",
+    "Category": [
+      "Magic",
+      "Enhancements"
     ],
     "Book": "Thaumatology",
     "Page": "200",
@@ -184457,6 +187229,46 @@
     "Link": "T201"
   },
   {
+    "Rule": "Insubstantial Only, Limitation",
+    "Category": [
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "201",
+    "Link": "T201"
+  },
+  {
+    "Rule": "Requires Reaction Roll (Glamour Variant), Limitation",
+    "Category": [
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "201",
+    "Link": "T201"
+  },
+  {
+    "Rule": "Terminal Condition, Limitation (Variable)",
+    "Category": [
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "201",
+    "Link": "T201"
+  },
+  {
+    "Rule": "Gods and Arch-Devils (Powers)",
+    "Category": [
+      "Divinity",
+      "Powers"
+    ],
+    "Book": "Thaumatology",
+    "Page": "203",
+    "Link": "T203"
+  },
+  {
     "Rule": "Power Talents and Magic",
     "Category": [
       "Magic",
@@ -184472,6 +187284,16 @@
     "Category": [
       "Supernatural",
       "Creatures"
+    ],
+    "Book": "Thaumatology",
+    "Page": "203",
+    "Link": "T203"
+  },
+  {
+    "Rule": "Supernatural Powers in Play",
+    "Category": [
+      "Magic",
+      "Powers"
     ],
     "Book": "Thaumatology",
     "Page": "203",
@@ -184506,6 +187328,16 @@
     "Book": "Thaumatology",
     "Page": "204",
     "Link": "T204"
+  },
+  {
+    "Rule": "High Craft Powers (Magical Craftsmanship Power Modifier)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Thaumatology",
+    "Page": "205",
+    "Link": "T205"
   },
   {
     "Rule": "Personal Holiness Power Modifier",
@@ -184558,6 +187390,16 @@
     "Link": "T207"
   },
   {
+    "Rule": "Freeform Folkloric Magic",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Thaumatology",
+    "Page": "208",
+    "Link": "T208"
+  },
+  {
     "Rule": "Soothsaying Power Modifier",
     "Category": [
       "Magic",
@@ -184586,6 +187428,16 @@
     "Book": "Thaumatology",
     "Page": "209",
     "Link": "T209"
+  },
+  {
+    "Rule": "\"The Lord Gave, and the Lord Hath Taken Away\" (Losing Supernatural Servants)",
+    "Category": [
+      "Supernatural",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "210",
+    "Link": "T210"
   },
   {
     "Rule": "Example: A Shaman and his Spirits",
@@ -184618,6 +187470,16 @@
     "Link": "T211"
   },
   {
+    "Rule": "Templates and Personal Abilities (Spirit Vessels)",
+    "Category": [
+      "Supernatural",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "212",
+    "Link": "T212"
+  },
+  {
     "Rule": "Limiting Advantages in Spirit Vessels",
     "Category": [
       "Supernatural",
@@ -184639,6 +187501,16 @@
     "Link": "T213"
   },
   {
+    "Rule": "Becoming the God (Spirit Vessels)",
+    "Category": [
+      "Supernatural",
+      "Divinity"
+    ],
+    "Book": "Thaumatology",
+    "Page": "214",
+    "Link": "T214"
+  },
+  {
     "Rule": "Sample Spirit Vessel Package: The Mask of Coyote",
     "Category": [
       "Supernatural",
@@ -184647,6 +187519,265 @@
     "Book": "Thaumatology",
     "Page": "214",
     "Link": "T214"
+  },
+  {
+    "Rule": "Research Games (Magical Research Campaigns)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "216",
+    "Link": "T216"
+  },
+  {
+    "Rule": "Magic in Society",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "217",
+    "Link": "T217"
+  },
+  {
+    "Rule": "Magic of Mass Destruction",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "218",
+    "Link": "T218"
+  },
+  {
+    "Rule": "Identification and Recruitment of Mages",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "220",
+    "Link": "T220"
+  },
+  {
+    "Rule": "Magical Society (Wizards' Organizations)",
+    "Category": [
+      "Magic",
+      "Organizations"
+    ],
+    "Book": "Thaumatology",
+    "Page": "220",
+    "Link": "T220"
+  },
+  {
+    "Rule": "Study vs. Field Experience (Training Mages)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "220",
+    "Link": "T220"
+  },
+  {
+    "Rule": "Interactions Between Magic Systems",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "222",
+    "Link": "T222"
+  },
+  {
+    "Rule": "The Lab-Rat Problem (Studying Magic Scientifically)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "222",
+    "Link": "T222"
+  },
+  {
+    "Rule": "Transformations (Magic Systems Changing Characters)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "223",
+    "Link": "T223"
+  },
+  {
+    "Rule": "Game Mechanics for Interacting Magic Systems (Barriers, Detection)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "224",
+    "Link": "T224"
+  },
+  {
+    "Rule": "Announcing Curses",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "226",
+    "Link": "T226"
+  },
+  {
+    "Rule": "Asking for Higher Favors",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "226",
+    "Link": "T226"
+  },
+  {
+    "Rule": "Otherworldly Entanglements",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "226",
+    "Link": "T226"
+  },
+  {
+    "Rule": "The Stuff of Raw Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "227",
+    "Link": "T227"
+  },
+  {
+    "Rule": "Analyze Raw Magic and Process Raw Magic Spells",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "228",
+    "Link": "T228"
+  },
+  {
+    "Rule": "Insubstantial Beings Affecting the Material World",
+    "Category": [
+      "Supernatural",
+      "Spirits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "228",
+    "Link": "T228"
+  },
+  {
+    "Rule": "Raw Magic Store Advantage (5 points/level)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology",
+    "Page": "228",
+    "Link": "T228"
+  },
+  {
+    "Rule": "Magic Is Psi (Combining Magic and Psionics)",
+    "Category": [
+      "Magic",
+      "Psionics"
+    ],
+    "Book": "Thaumatology",
+    "Page": "229",
+    "Link": "T229"
+  },
+  {
+    "Rule": "Work Raw Magic (New Ritual)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "229",
+    "Link": "T229"
+  },
+  {
+    "Rule": "Four-Color Wizards (Superhero Magic)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "230",
+    "Link": "T230"
+  },
+  {
+    "Rule": "Power Tends to Corrupt (Magic and Corruption)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "230",
+    "Link": "T230"
+  },
+  {
+    "Rule": "Recreating Magic from Fiction",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology",
+    "Page": "234",
+    "Link": "T234"
+  },
+  {
+    "Rule": "Magical Scope Parameters (Area, Range, Duration Modifiers)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "242",
+    "Link": "T242"
+  },
+  {
+    "Rule": "Variant Durations: Conditional Termination",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "242",
+    "Link": "T242"
+  },
+  {
+    "Rule": "Sympathy Modifiers (Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "243",
+    "Link": "T243"
+  },
+  {
+    "Rule": "Traditional Materials (Spellcasting Modifiers)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "244",
+    "Link": "T244"
+  },
+  {
+    "Rule": "Contagion Modifiers (Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "245",
+    "Link": "T245"
   },
   {
     "Rule": "Names and True Names",
@@ -184665,6 +187796,51 @@
     "Book": "Thaumatology",
     "Page": "245",
     "Link": "T245"
+  },
+  {
+    "Rule": "Sacrifice Bonuses (Spellcasting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "246",
+    "Link": "T246"
+  },
+  {
+    "Rule": "Significant Dates (Spellcasting Modifiers)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "246",
+    "Link": "T246"
+  },
+  {
+    "Rule": "Hermetic Astrology (Planetary and Zodiac Modifiers)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "248",
+    "Link": "T248"
+  },
+  {
+    "Rule": "The Sephiroth (Kabbalistic Modifiers)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "253",
+    "Link": "T253"
+  },
+  {
+    "Rule": "Chinese Mystical Modifiers",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology",
+    "Page": "255",
+    "Link": "T255"
   },
   {
     "Rule": "Wild Celtic Spellcast Critical Failure Table",
@@ -187111,6 +190287,1760 @@
     "Book": "Thaumatology: Magical Styles",
     "Page": "36",
     "Link": "TMS36"
+  },
+  {
+    "Rule": "Words of Magic (Ritual Path Magic Terminology)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "4",
+    "Link": "TRPM4"
+  },
+  {
+    "Rule": "Energy Reserve (Mana Reserve) for Ritual Path Mages",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "5",
+    "Link": "TRPM5"
+  },
+  {
+    "Rule": "Higher Purpose (Tradition) for Ritual Path Magic",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "5",
+    "Link": "TRPM5"
+  },
+  {
+    "Rule": "Magery (Ritual Path) Advantage",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "5",
+    "Link": "TRPM5"
+  },
+  {
+    "Rule": "Magic Resistance vs. Ritual Path Magic",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "5",
+    "Link": "TRPM5"
+  },
+  {
+    "Rule": "Core Skill (Thaumatology Limits Path Skills)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "6",
+    "Link": "TRPM6"
+  },
+  {
+    "Rule": "Default Use of Path Skills (Thaumatology-6, Maximum 12)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "6",
+    "Link": "TRPM6"
+  },
+  {
+    "Rule": "Path Skills (Overview and Skill Caps)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "6",
+    "Link": "TRPM6"
+  },
+  {
+    "Rule": "Ritual Adept Advantage (40 points, Connection, Space, Time)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "6",
+    "Link": "TRPM6"
+  },
+  {
+    "Rule": "Ritual Mastery Perk (+2 to a Specific Ritual)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "6",
+    "Link": "TRPM6"
+  },
+  {
+    "Rule": "Path of Body (Yesod)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "7",
+    "Link": "TRPM7"
+  },
+  {
+    "Rule": "Spell Effects and Lesser vs. Greater Effects",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "7",
+    "Link": "TRPM7"
+  },
+  {
+    "Rule": "Path of Chance (Hod)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "8",
+    "Link": "TRPM8"
+  },
+  {
+    "Rule": "Visualizing the World (Setting Limits on Ritual Effects)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "8",
+    "Link": "TRPM8"
+  },
+  {
+    "Rule": "Path of Crossroads (Tiphareth)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "9",
+    "Link": "TRPM9"
+  },
+  {
+    "Rule": "Path of Energy (Geburah)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "9",
+    "Link": "TRPM9"
+  },
+  {
+    "Rule": "Weather-Working (Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "9",
+    "Link": "TRPM9"
+  },
+  {
+    "Rule": "Path of Magic (Chesed)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "10",
+    "Link": "TRPM10"
+  },
+  {
+    "Rule": "Path of Matter (Netzach)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "11",
+    "Link": "TRPM11"
+  },
+  {
+    "Rule": "Path of Mind (Chokmah)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "11",
+    "Link": "TRPM11"
+  },
+  {
+    "Rule": "Natural Caster Talent (15 points/level)",
+    "Category": [
+      "Magic",
+      "Talents"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "12",
+    "Link": "TRPM12"
+  },
+  {
+    "Rule": "Path of Spirit (Binah)",
+    "Category": [
+      "Magic",
+      "Skills",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "12",
+    "Link": "TRPM12"
+  },
+  {
+    "Rule": "Path of Undead (Malkuth)",
+    "Category": [
+      "Magic",
+      "Skills",
+      "Undead"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "12",
+    "Link": "TRPM12"
+  },
+  {
+    "Rule": "Alternative Core Skills (Alchemy, Musical Influence, Computer Hacking, etc.)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "13",
+    "Link": "TRPM13"
+  },
+  {
+    "Rule": "Alternative Greater Effects",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "13",
+    "Link": "TRPM13"
+  },
+  {
+    "Rule": "Alternative Paths (Changing the Nine Paths)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "13",
+    "Link": "TRPM13"
+  },
+  {
+    "Rule": "Performing Ritual Path Magic (Casting Overview)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "14",
+    "Link": "TRPM14"
+  },
+  {
+    "Rule": "Define the Ritual (Energy Cost Formula)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "15",
+    "Link": "TRPM15"
+  },
+  {
+    "Rule": "Spell Effects: Sense, Strengthen, Restore, Control, Destroy, Create, Transform",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "15",
+    "Link": "TRPM15"
+  },
+  {
+    "Rule": "Stacking Spells (Ritual Path Magic Doesn't Stack)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "15",
+    "Link": "TRPM15"
+  },
+  {
+    "Rule": "Crafting Penalties Table (Create Effects)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "16",
+    "Link": "TRPM16"
+  },
+  {
+    "Rule": "Spell Effect Summary Table (Energy Cost per Effect)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "16",
+    "Link": "TRPM16"
+  },
+  {
+    "Rule": "Spell Modifiers: Afflictions and Altered Traits",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "16",
+    "Link": "TRPM16"
+  },
+  {
+    "Rule": "Area of Effect Spell Modifier",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "17",
+    "Link": "TRPM17"
+  },
+  {
+    "Rule": "Bestows a Bonus or Penalty Spell Modifier (Broad, Moderate, Narrow)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "17",
+    "Link": "TRPM17"
+  },
+  {
+    "Rule": "Damage Enhancements (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "17",
+    "Link": "TRPM17"
+  },
+  {
+    "Rule": "Damage Spell Modifier (Internal Damage and Missile Spells)",
+    "Category": [
+      "Magic",
+      "Combat"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "17",
+    "Link": "TRPM17"
+  },
+  {
+    "Rule": "Duration Spell Modifier (and Conditional Termination)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "18",
+    "Link": "TRPM18"
+  },
+  {
+    "Rule": "Extra Energy, Healing, and Meta-Magic Spell Modifiers",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "18",
+    "Link": "TRPM18"
+  },
+  {
+    "Rule": "Greater Effects Multiplier",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "18",
+    "Link": "TRPM18"
+  },
+  {
+    "Rule": "Range, Speed, and Subject Weight Spell Modifiers",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "18",
+    "Link": "TRPM18"
+  },
+  {
+    "Rule": "Spell Modifiers Table (Duration, Damage, Weight)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "18",
+    "Link": "TRPM18"
+  },
+  {
+    "Rule": "Choose the Skill (Casting with Multiple Paths)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "19",
+    "Link": "TRPM19"
+  },
+  {
+    "Rule": "Non-Adepts and Magic (Connection, Consecrated Space, Aptitude, Time)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "19",
+    "Link": "TRPM19"
+  },
+  {
+    "Rule": "Specific Definition (What Makes a Ritual Unique)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "19",
+    "Link": "TRPM19"
+  },
+  {
+    "Rule": "Traditional Trappings (Up to -25% Energy Cost)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "19",
+    "Link": "TRPM19"
+  },
+  {
+    "Rule": "Consecrated Space (Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "20",
+    "Link": "TRPM20"
+  },
+  {
+    "Rule": "Gathering Ambient Energy (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "20",
+    "Link": "TRPM20"
+  },
+  {
+    "Rule": "Cast the Spell (Final Casting Roll and Resistance)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "Involuntary Sacrifice (Energy from Killing a Victim)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "Natural Energy (Draining and Blighting the Land)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "Powerful or Desecrated Places (Desecrating and Restoring Areas)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "Tapping Energy Sources (Mana Reserve)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "Voluntary Sacrifice (2 HP or 3 FP per Energy)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "21",
+    "Link": "TRPM21"
+  },
+  {
+    "Rule": "After Casting (Canceling and Extending Rituals)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "22",
+    "Link": "TRPM22"
+  },
+  {
+    "Rule": "Blocking Spells (Rituals as Active Defenses)",
+    "Category": [
+      "Magic",
+      "Combat"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "24",
+    "Link": "TRPM24"
+  },
+  {
+    "Rule": "Divinations (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "24",
+    "Link": "TRPM24"
+  },
+  {
+    "Rule": "Magic vs. Magic (Countering and Altering Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "24",
+    "Link": "TRPM24"
+  },
+  {
+    "Rule": "The Golden Rule (Path Skill as Spell Attribute)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "24",
+    "Link": "TRPM24"
+  },
+  {
+    "Rule": "Wards (Spell Wards and Monster Wards)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "24",
+    "Link": "TRPM24"
+  },
+  {
+    "Rule": "Conditional Rituals and Triggers",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "25",
+    "Link": "TRPM25"
+  },
+  {
+    "Rule": "Familiars (Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Creatures"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "25",
+    "Link": "TRPM25"
+  },
+  {
+    "Rule": "Working Together (Multiple Casters)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "25",
+    "Link": "TRPM25"
+  },
+  {
+    "Rule": "Charms (Creating Charms)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "26",
+    "Link": "TRPM26"
+  },
+  {
+    "Rule": "Quick-and-Dirty Rituals and Charms (Safe Threshold Table)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "26",
+    "Link": "TRPM26"
+  },
+  {
+    "Rule": "Buying Charms (Charm Base Cost Table)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "27",
+    "Link": "TRPM27"
+  },
+  {
+    "Rule": "Features of Charms and Ammunition Charms",
+    "Category": [
+      "Magic",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "27",
+    "Link": "TRPM27"
+  },
+  {
+    "Rule": "Gizmos and Charms",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "27",
+    "Link": "TRPM27"
+  },
+  {
+    "Rule": "Alchemical Elixirs (Grenade, Ointment, Pastille, Potion, Powder)",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "28",
+    "Link": "TRPM28"
+  },
+  {
+    "Rule": "Creating Elixirs (Ritual Path Magic)",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "28",
+    "Link": "TRPM28"
+  },
+  {
+    "Rule": "Workspace Kits (Basic, Good, Fine)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "28",
+    "Link": "TRPM28"
+  },
+  {
+    "Rule": "Alchemical Gear and Formularies",
+    "Category": [
+      "Alchemy",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "29",
+    "Link": "TRPM29"
+  },
+  {
+    "Rule": "Elixir Ingredients (Ingredient Chart)",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "29",
+    "Link": "TRPM29"
+  },
+  {
+    "Rule": "Using Elixirs",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "29",
+    "Link": "TRPM29"
+  },
+  {
+    "Rule": "Grimoires (Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "30",
+    "Link": "TRPM30"
+  },
+  {
+    "Rule": "Limits on Elixirs (Conditional, Alchemy Skill, Expiration Dates)",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "30",
+    "Link": "TRPM30"
+  },
+  {
+    "Rule": "Buying Grimoires (Grimoire Table)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "31",
+    "Link": "TRPM31"
+  },
+  {
+    "Rule": "Dead-Language and Encrypted Grimoires",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "31",
+    "Link": "TRPM31"
+  },
+  {
+    "Rule": "Grimoire Collections and Availability",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "31",
+    "Link": "TRPM31"
+  },
+  {
+    "Rule": "Invasions of Privacy (Tracking Grimoire and Charm Sales)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "31",
+    "Link": "TRPM31"
+  },
+  {
+    "Rule": "Creating a Grimoire",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "32",
+    "Link": "TRPM32"
+  },
+  {
+    "Rule": "Finding a Place of Power (and Known Sites)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "32",
+    "Link": "TRPM32"
+  },
+  {
+    "Rule": "Places of Power (Energy-Gathering Bonuses)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "32",
+    "Link": "TRPM32"
+  },
+  {
+    "Rule": "Enchanted Items (Bound Spells and Magical Tools)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "33",
+    "Link": "TRPM33"
+  },
+  {
+    "Rule": "Acquiring Enchanted Items (Looting, Coincidence)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "34",
+    "Link": "TRPM34"
+  },
+  {
+    "Rule": "Beverage Selection (Potions Limitation)",
+    "Category": [
+      "Magic",
+      "Limitations",
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "34",
+    "Link": "TRPM34"
+  },
+  {
+    "Rule": "Enchantment Limitations (Amulet, Circlet, Cloak, Ring, Staff, Wand)",
+    "Category": [
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "34",
+    "Link": "TRPM34"
+  },
+  {
+    "Rule": "Slow and Sure Enchanting (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "34",
+    "Link": "TRPM34"
+  },
+  {
+    "Rule": "The Sephiroth and Decans (Decanic Correspondences Table)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "35",
+    "Link": "TRPM35"
+  },
+  {
+    "Rule": "Decanic Trappings (Decan Points and Materials Table)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "36",
+    "Link": "TRPM36"
+  },
+  {
+    "Rule": "Zodiacal Trappings",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "36",
+    "Link": "TRPM36"
+  },
+  {
+    "Rule": "Daath and the Path of Nonexistence",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "37",
+    "Link": "TRPM37"
+  },
+  {
+    "Rule": "Simple Conditional Conversion (Turning Spells into Charms)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "38",
+    "Link": "TRPM38"
+  },
+  {
+    "Rule": "Air Jet (Ritual: Greater Control Matter, 18 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Alertness (Ritual: Lesser Strengthen Mind, 14 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Amplify Injury (Ritual: Greater Destroy Body, 63 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Babble On (Ritual: Lesser Sense Mind + Lesser Strengthen Mind, 13 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Bag of Bones (Ritual: Greater Control Undead + Lesser Create Undead, 75 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Body of Shadow (Ritual: Greater Transform Body + Greater Transform Energy, 350 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Call Spirit (Ritual: Greater Control Spirit, 138 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "39",
+    "Link": "TRPM39"
+  },
+  {
+    "Rule": "Chill (Ritual: Lesser Control Energy, 18 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Cleanse Disease (Ritual: Lesser Destroy Body, 7 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Computerized Ally (Ritual: Greater Control Energy + Greater Create Mind, 95 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Conjure Credentials (Ritual: Greater Create Matter + Lesser Sense Mind, 42 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Counterproductivity Curse (Ritual: Lesser Control Chance, 28 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Create Pocket Dimension (Ritual: Greater Create Crossroads + Lesser Create Matter, 81 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "40",
+    "Link": "TRPM40"
+  },
+  {
+    "Rule": "Cure Disease (Ritual: Lesser Restore Body, 7 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Death Touch (Ritual: Greater Destroy Body, 48 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Death Vision (Ritual: Greater Sense Chance + Lesser Destroy Mind, 33 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Destruction (Ritual: Greater Create Energy, 291 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Detect Secret Doors (Ritual: Lesser Sense Crossroads, 10 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Diagnose (Ritual: Lesser Sense Body, 2 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Diamond Mind (Ritual: Greater Strengthen Mind + Lesser Strengthen Mind, 192 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Dreamcatcher (Ritual: Lesser Strengthen Body + Lesser Strengthen Mind ×2, 93 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "41",
+    "Link": "TRPM41"
+  },
+  {
+    "Rule": "Dull (Sense) (Ritual: Lesser Destroy Mind, 15 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "Duplicate Object (Ritual: Greater Create Matter + Lesser Sense Matter, 51 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "False Memory (Ritual: Lesser Create Mind, 19 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "Feral Rage (Ritual: Greater Control Mind + Lesser Strengthen Body, 156 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "Fighting Irons (Ritual: Lesser Strengthen Matter + Lesser Strengthen Mind, 6 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "Fireball (Ritual: Greater Create Energy, 18 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "42",
+    "Link": "TRPM42"
+  },
+  {
+    "Rule": "Ghost Shirt (Ritual: Greater Control Energy, 135 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "43",
+    "Link": "TRPM43"
+  },
+  {
+    "Rule": "Gift of Gab (Ritual: Lesser Strengthen Body + Lesser Strengthen Mind ×2, 31 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "43",
+    "Link": "TRPM43"
+  },
+  {
+    "Rule": "Glamor Glamour (Ritual: Lesser Strengthen Body + Lesser Transform Body, 46 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "43",
+    "Link": "TRPM43"
+  },
+  {
+    "Rule": "Global Positioning Sorcery (Ritual: Lesser Strengthen Mind ×2, 27 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "43",
+    "Link": "TRPM43"
+  },
+  {
+    "Rule": "Mana Level and Ritual Path Magic",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "43",
+    "Link": "TRPM43"
+  },
+  {
+    "Rule": "Hall of Records (Ritual: Greater Create Crossroads + Greater Sense Mind, 55 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Halt (Ritual: Greater Destroy Energy, 63 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Haste (Ritual: Lesser Strengthen Body, 27 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Hidden Housekeeper (Ritual: Lesser Control Spirit + Lesser Create Spirit, 17 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Hinder (Ritual: Lesser Destroy Body ×2, 24 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Hunger (Ritual: Lesser Destroy Body, 20 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Hush (Ritual: Lesser Destroy Energy, 31 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "44",
+    "Link": "TRPM44"
+  },
+  {
+    "Rule": "Implant Mind-Shard (Ritual: Greater Create Mind, 105 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Intercom (Ritual: Lesser Sense Mind, 15 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Itch (Ritual: Lesser Control Body, 15 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Kiss of Silver (Ritual: Greater Transform Matter, 27 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Legs of the Kangaroo (Ritual: Greater Strengthen Body + Lesser Strengthen Body ×2, 96 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Mixing Magic Systems (Ritual Path with Standard Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "45",
+    "Link": "TRPM45"
+  },
+  {
+    "Rule": "Life Preserver (Ritual: Lesser Control Matter, 24 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Light (Ritual: Lesser Create Energy, 7 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Live Off the Land (Ritual: Lesser Strengthen Mind + Lesser Strengthen Body ×2, 37 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Lockpick (Ritual: Lesser Control Matter, 5 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Mantle of Glory (Ritual: Greater Strengthen Spirit, 204 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Medicine Bag (Ritual: Greater Strengthen Magic, 102 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Messenger Animal (Ritual: Multiple Effects, 21 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "46",
+    "Link": "TRPM46"
+  },
+  {
+    "Rule": "Minor Healing (Ritual: Lesser Restore Body, 7 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Necrosis (Ritual: Greater Control Crossroads, 84 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Nixie's Curse (Ritual: Greater Create Matter, 90 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Off the Grid (Ritual: Lesser Control Chance, 15 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Panacea (Ritual: Greater Strengthen Body + Lesser Strengthen Body, 123 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Pentagram Trap (Ritual: Lesser Control Spirit + Lesser Sense Spirit, 25 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Petrify (Ritual: Greater Transform Body + Greater Transform Matter, 135 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "47",
+    "Link": "TRPM47"
+  },
+  {
+    "Rule": "Project Voice (Ritual: Lesser Control Energy + Lesser Strengthen Energy, 12 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Rain of Fire (Ritual: Greater Create Energy, 54 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Remove Reflection (Ritual: Greater Destroy Energy, 39 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Resist Cold (Ritual: Lesser Destroy Energy, 28 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Resist Magic (Ritual: Greater Destroy Magic, 45 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Seek Person (Ritual: Lesser Sense Body, 8 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "48",
+    "Link": "TRPM48"
+  },
+  {
+    "Rule": "Serpent's Grace (Ritual: Greater Strengthen Body + Lesser Strengthen Body ×2, 84 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Show of Character (Ritual: Lesser Sense Mind + Lesser Transform Body, 25 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Signal Booster (Ritual: Lesser Strengthen Energy, 5 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Silence (Ritual: Greater Destroy Energy, 48 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Slow (Ritual: Greater Control Body, 99 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Sorcerous Covenant (Ritual: Greater Transform Chance, 186 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "49",
+    "Link": "TRPM49"
+  },
+  {
+    "Rule": "Sorcerous Mark (Ritual: Lesser Strengthen Magic, 19 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Sticks to Snakes (Ritual: Multiple Effects, 155 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Suspend Gravity (Ritual: Greater Destroy Energy, 66 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Sylph Form (Ritual: Greater Transform Body + Greater Transform Matter, 305 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Terrify (Ritual: Lesser Control Mind, 11 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Track Traveler (Ritual: Lesser Sense Crossroads, 4 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Transmogrification (Ritual: Greater Transform Body, 72 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "50",
+    "Link": "TRPM50"
+  },
+  {
+    "Rule": "Travel by Wire (Ritual: Greater Transform Body + Greater Transform Energy, 190 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "True Form (Ritual: Greater Control Body, 33 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "Truthteller (Ritual: Greater Control Mind, 54 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "Verdant Fecundity (Ritual: Lesser Strengthen Body ×2, 39 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "Wallwalker (Ritual: Greater Strengthen Body, 81 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "Weaken Blood (Ritual: Lesser Destroy Body, 19 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "51",
+    "Link": "TRPM51"
+  },
+  {
+    "Rule": "Sample 30-Point Botches (Critical Failures by Path)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "52",
+    "Link": "TRPM52"
+  },
+  {
+    "Rule": "Sample Quirks (Single, Double, Triple Quirk Tables)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Ritual Path Magic",
+    "Page": "53",
+    "Link": "TRPM53"
   },
   {
     "Rule": "Limited Colleges",
