@@ -63506,6 +63506,36 @@
     "Link": "DFMI2:47"
   },
   {
+    "Rule": "Reading Monster Stats (Stat Block Format and Monster Classes)",
+    "Category": [
+      "Creatures",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "4",
+    "Link": "DFM1:4"
+  },
+  {
+    "Rule": "Bronze Spider",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "5",
+    "Link": "DFM1:5"
+  },
+  {
+    "Rule": "Bugbear Spleen (Potion Ingredient, +1d to Camouflage and Stealth if Eaten Raw)",
+    "Category": [
+      "Creatures",
+      "Alchemy",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "6",
+    "Link": "DFM1:6"
+  },
+  {
     "Rule": "Bugbears",
     "Category": [
       "Creatures"
@@ -63513,6 +63543,16 @@
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "6",
     "Link": "DFM1:6"
+  },
+  {
+    "Rule": "Ciuaclá",
+    "Category": [
+      "Creatures",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "7",
+    "Link": "DFM1:7"
   },
   {
     "Rule": "Corpse Golem",
@@ -63525,6 +63565,77 @@
     "Link": "DFM1:8"
   },
   {
+    "Rule": "Sickles and Big Sickles (Corpse Golem Weapon Stats and Upgrades)",
+    "Category": [
+      "Creatures",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "8",
+    "Link": "DFM1:8"
+  },
+  {
+    "Rule": "Demon from Between the Stars",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "9",
+    "Link": "DFM1:9"
+  },
+  {
+    "Rule": "Power Investiture (Elder) Spell List (Demon from Between the Stars Leaders)",
+    "Category": [
+      "Creatures",
+      "Spells",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "9",
+    "Link": "DFM1:9"
+  },
+  {
+    "Rule": "Demon of Old",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "10",
+    "Link": "DFM1:10"
+  },
+  {
+    "Rule": "Old Demon Chain Tricks (Chain Grapple, Return Strike, Snap)",
+    "Category": [
+      "Creatures",
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "10",
+    "Link": "DFM1:10"
+  },
+  {
+    "Rule": "Dinoman (Including Dinoman Heroes and Leaders)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "11",
+    "Link": "DFM1:11"
+  },
+  {
+    "Rule": "Draug and Draug Lord",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "12",
+    "Link": "DFM1:12"
+  },
+  {
     "Rule": "Electric Jelly",
     "Category": [
       "Creatures"
@@ -63534,9 +63645,29 @@
     "Link": "DFM1:13"
   },
   {
+    "Rule": "Eye of Death",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "14",
+    "Link": "DFM1:14"
+  },
+  {
     "Rule": "Flame Lord",
     "Category": [
       "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "15",
+    "Link": "DFM1:15"
+  },
+  {
+    "Rule": "Flame Lord Template (Summonable Ally for Elementalists)",
+    "Category": [
+      "Creatures",
+      "Templates"
     ],
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "15",
@@ -63552,6 +63683,26 @@
     "Link": "DFM1:16"
   },
   {
+    "Rule": "King of the Apes (Giant Silverback Ape)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "16",
+    "Link": "DFM1:16"
+  },
+  {
+    "Rule": "Cestus (Arm-Length and Hand-Length, Stats and Rules)",
+    "Category": [
+      "Creatures",
+      "Weapons",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "17",
+    "Link": "DFM1:17"
+  },
+  {
     "Rule": "Gladiator Ape",
     "Category": [
       "Creatures"
@@ -63559,6 +63710,36 @@
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "17",
     "Link": "DFM1:17"
+  },
+  {
+    "Rule": "Horde Pygmy",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "18",
+    "Link": "DFM1:18"
+  },
+  {
+    "Rule": "Island of the Pygmies (Black Stone Head and Its Gates)",
+    "Category": [
+      "Creatures",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "18",
+    "Link": "DFM1:18"
+  },
+  {
+    "Rule": "Horrid Skull",
+    "Category": [
+      "Creatures",
+      "Undead",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "19",
+    "Link": "DFM1:19"
   },
   {
     "Rule": "Ice Wyrm",
@@ -63570,6 +63751,45 @@
     "Link": "DFM1:20"
   },
   {
+    "Rule": "Ice Wyrm Organs and Teeth (Sold to Alchemists or Made into Very Fine Knives)",
+    "Category": [
+      "Creatures",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "20",
+    "Link": "DFM1:20"
+  },
+  {
+    "Rule": "Karkadann (Including Karkadann Pride and Bull Males)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "21",
+    "Link": "DFM1:21"
+  },
+  {
+    "Rule": "Karkadann Horn and Hide (Antidote Ingredient, Ornate Fine Knife)",
+    "Category": [
+      "Creatures",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "21",
+    "Link": "DFM1:21"
+  },
+  {
+    "Rule": "Leaping Leech",
+    "Category": [
+      "Creatures",
+      "Hazard"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "22",
+    "Link": "DFM1:22"
+  },
+  {
     "Rule": "Lich",
     "Category": [
       "Undead"
@@ -63577,6 +63797,25 @@
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "23",
     "Link": "DFM1:23"
+  },
+  {
+    "Rule": "Obsidian Jaguar",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "24",
+    "Link": "DFM1:24"
+  },
+  {
+    "Rule": "Teclá (Lost Jungle Civilization Setting)",
+    "Category": [
+      "Creatures",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "24",
+    "Link": "DFM1:24"
   },
   {
     "Rule": "Rock Mites",
@@ -63588,6 +63827,54 @@
     "Link": "DFM1:25"
   },
   {
+    "Rule": "Slorn",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "26",
+    "Link": "DFM1:26"
+  },
+  {
+    "Rule": "Slorn as Mounts (Riding Slorn, Slorn Saddles and Eggs)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "26",
+    "Link": "DFM1:26"
+  },
+  {
+    "Rule": "Slorn Variants (Acid, Cold, Ice, Poison, and Shock Slorn)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "26",
+    "Link": "DFM1:26"
+  },
+  {
+    "Rule": "Slugbeast and Slughemoth",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "27",
+    "Link": "DFM1:27"
+  },
+  {
+    "Rule": "Sphere of Madness",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "28",
+    "Link": "DFM1:28"
+  },
+  {
     "Rule": "Sword Spirit",
     "Category": [
       "Creatures",
@@ -63596,6 +63883,27 @@
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "29",
     "Link": "DFM1:29"
+  },
+  {
+    "Rule": "Throttler",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "30",
+    "Link": "DFM1:30"
+  },
+  {
+    "Rule": "Throttler Racial Template (150 Points, Strangler Talent)",
+    "Category": [
+      "Creatures",
+      "Racial Template",
+      "Talents"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "30",
+    "Link": "DFM1:30"
   },
   {
     "Rule": "Troll",
@@ -63614,6 +63922,217 @@
     "Book": "Dungeon Fantasy Monsters 1",
     "Page": "32",
     "Link": "DFM1:32"
+  },
+  {
+    "Rule": "Void Brute",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "33",
+    "Link": "DFM1:33"
+  },
+  {
+    "Rule": "Watcher at the Edge of Time",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "34",
+    "Link": "DFM1:34"
+  },
+  {
+    "Rule": "Customizing Monsters (Power-Ups and Abilities from Other Monsters)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "35",
+    "Link": "DFM1:35"
+  },
+  {
+    "Rule": "Damage Reduction (New Advantage, Divides Injury by 2, 3, or 4)",
+    "Category": [
+      "Creatures",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "35",
+    "Link": "DFM1:35"
+  },
+  {
+    "Rule": "Independent Body Parts (New Advantage, Severed Limbs Fight On)",
+    "Category": [
+      "Creatures",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "35",
+    "Link": "DFM1:35"
+  },
+  {
+    "Rule": "Berserker Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "36",
+    "Link": "DFM1:36"
+  },
+  {
+    "Rule": "Chaos Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "36",
+    "Link": "DFM1:36"
+  },
+  {
+    "Rule": "Independent Body Parts Modifiers (Detachable Head, Instant Reattachment, No Reattachment)",
+    "Category": [
+      "Creatures",
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "36",
+    "Link": "DFM1:36"
+  },
+  {
+    "Rule": "Monster Prefixes (Modifying Monsters with Labels Like Chaos or Undead)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "36",
+    "Link": "DFM1:36"
+  },
+  {
+    "Rule": "Severed Arms, Legs, Hands, and Feet (Independent Body Parts Stats)",
+    "Category": [
+      "Creatures",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "36",
+    "Link": "DFM1:36"
+  },
+  {
+    "Rule": "Determined Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "37",
+    "Link": "DFM1:37"
+  },
+  {
+    "Rule": "Distorted Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "37",
+    "Link": "DFM1:37"
+  },
+  {
+    "Rule": "Elemental Monster Prefix (Acid, Cold, Electricity, Energy Drain, Fire, Poison)",
+    "Category": [
+      "Creatures",
+      "Elements"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "37",
+    "Link": "DFM1:37"
+  },
+  {
+    "Rule": "Ghostly Monster Prefix",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "37",
+    "Link": "DFM1:37"
+  },
+  {
+    "Rule": "Theme Dungeons (Themed Monsters, Prefixes, Traps, and Treasure)",
+    "Category": [
+      "Creatures",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "37",
+    "Link": "DFM1:37"
+  },
+  {
+    "Rule": "Boss Monsters (Underboss, Level Boss, Big Boss)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Juggernaut Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Possessed Monster Prefix",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Psycho Killer Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Ravenous Monster Prefix",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Undead Monster Prefix",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "38",
+    "Link": "DFM1:38"
+  },
+  {
+    "Rule": "Monster Index (All Monsters in Dungeon Fantasy 1-12 and Monsters 1)",
+    "Category": [
+      "Creatures",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Monsters 1",
+    "Page": "39",
+    "Link": "DFM1:39"
   },
   {
     "Rule": "Oozes",
@@ -134887,6 +135406,535 @@
     "Link": "MTLOS17"
   },
   {
+    "Rule": "Seven Sorcerous Societies (Overview of the Seven Wizardly Orders and Styles)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "4",
+    "Link": "MSDM4"
+  },
+  {
+    "Rule": "Using Dungeon Magic in Dungeon Fantasy (Specialist vs. Generalist Wizards, Style Perks)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "4",
+    "Link": "MSDM4"
+  },
+  {
+    "Rule": "Style Guide (How the Magical Style Write-Ups Are Organized)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "5",
+    "Link": "MSDM5"
+  },
+  {
+    "Rule": "Using Dungeon Magic in Other Campaigns (Adding Enchantment Spells to Styles)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "5",
+    "Link": "MSDM5"
+  },
+  {
+    "Rule": "Fluidism (Magical Style, 13 Points, Air, Water, and Movement Magic)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "6",
+    "Link": "MSDM6"
+  },
+  {
+    "Rule": "The Fluidists (Blue-Robes, Order of Wizards)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "6",
+    "Link": "MSDM6"
+  },
+  {
+    "Rule": "Fluidism Spell List and Polymorphic Spells (Body of Fluid, Create Fluid, Shape Fluid, Etc.)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "7",
+    "Link": "MSDM7"
+  },
+  {
+    "Rule": "Dissipate (Fluidist Secret Spell, Melts or Disperses Water and Air Beings)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "8",
+    "Link": "MSDM8"
+  },
+  {
+    "Rule": "Essential Fluid (Fluidist Secret Material, Supplies Energy for Spells)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "8",
+    "Link": "MSDM8"
+  },
+  {
+    "Rule": "Flow (Fluidist Secret Spell, Turn to Fluid to Avoid an Attack)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "9",
+    "Link": "MSDM9"
+  },
+  {
+    "Rule": "Infiltrate (Fluidist Secret Spell, Seep Through Porous Barriers)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "9",
+    "Link": "MSDM9"
+  },
+  {
+    "Rule": "Iron Magic (Magical Style, 13 Points, Crafting and Defensive Magic)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "10",
+    "Link": "MSDM10"
+  },
+  {
+    "Rule": "The Guild of Iron Mages (Red-Robes, War-Wizards)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "10",
+    "Link": "MSDM10"
+  },
+  {
+    "Rule": "Iron Magic Spell List",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "11",
+    "Link": "MSDM11"
+  },
+  {
+    "Rule": "Great Deflect Missile (Iron Mage Secret Spell, Deflects Missiles Across an Area)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "13",
+    "Link": "MSDM13"
+  },
+  {
+    "Rule": "Mass Resist Acid, Cold, Fire, Lightning, Pressure, Sound, and Water (Iron Mage Secret Spells)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "13",
+    "Link": "MSDM13"
+  },
+  {
+    "Rule": "The Old School (Black-Robes, Underworld Mages)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "13",
+    "Link": "MSDM13"
+  },
+  {
+    "Rule": "Underworld Lore (Magical Style, 13 Points, Curses, Spirits, and Undead)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "13",
+    "Link": "MSDM13"
+  },
+  {
+    "Rule": "Underworld Lore Spell Tiers (First Six, Second Six, Curses, and Spirit Workings)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "14",
+    "Link": "MSDM14"
+  },
+  {
+    "Rule": "Death (Old School Secret Spell, Causes a Heart Attack)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "15",
+    "Link": "MSDM15"
+  },
+  {
+    "Rule": "Grasping Doom (Old School Secret Spell, Arms of the Dead Grapple Foes)",
+    "Category": [
+      "Magic",
+      "Spells",
+      "Undead"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "15",
+    "Link": "MSDM15"
+  },
+  {
+    "Rule": "The Bones (Old School Secret Material, Bonus to Curse Someone Using Kin's Bones)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "15",
+    "Link": "MSDM15"
+  },
+  {
+    "Rule": "Soul Prison (Old School Secret Spell, Rips Out the Subject's Soul)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "16",
+    "Link": "MSDM16"
+  },
+  {
+    "Rule": "Thaumaturgetics (Magical Style, 13 Points, Fire, Lightning, Acid, and Light Attack Magic)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "17",
+    "Link": "MSDM17"
+  },
+  {
+    "Rule": "The Order of the Sun (Yellow-Robes, Thaumaturgeticists)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "17",
+    "Link": "MSDM17"
+  },
+  {
+    "Rule": "Thaumaturgetics Spell Tiers (Cantrips, Basic Conjurations, Directed Effects, Ultimata)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "18",
+    "Link": "MSDM18"
+  },
+  {
+    "Rule": "Blast Ball (Order of the Sun Secret Spell, Stronger Explosive Fireball)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "19",
+    "Link": "MSDM19"
+  },
+  {
+    "Rule": "Energy Orbs (Order of the Sun Secret Material, Stored Missile Spell Energy)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "19",
+    "Link": "MSDM19"
+  },
+  {
+    "Rule": "Stroke of Lightning (Order of the Sun Secret Spell, Lightning Hits Everyone in a Line)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "19",
+    "Link": "MSDM19"
+  },
+  {
+    "Rule": "Transference Bolt (Order of the Sun Secret Spell, Shoots Energy to an Ally Caster)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "19",
+    "Link": "MSDM19"
+  },
+  {
+    "Rule": "The Sisters and Brothers of Echoes (Green-Robes, Echoists)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "20",
+    "Link": "MSDM20"
+  },
+  {
+    "Rule": "Way of Echoes (Magical Style, 13 Points, Communication, Dreams, and Sound Magic)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "21",
+    "Link": "MSDM21"
+  },
+  {
+    "Rule": "Way of Echoes Spell List",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "22",
+    "Link": "MSDM22"
+  },
+  {
+    "Rule": "Disrupt (Echoist Secret Spell, Sound Jet that Does Corrosion Damage)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "23",
+    "Link": "MSDM23"
+  },
+  {
+    "Rule": "Psychic Patina (Echoist Secret Material, Copper Vessel Stores Energy)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "23",
+    "Link": "MSDM23"
+  },
+  {
+    "Rule": "Mind-Whip (Echoist Secret Spell, Telepathic Attack that Ignores DR)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "24",
+    "Link": "MSDM24"
+  },
+  {
+    "Rule": "Pacify (Echoist Secret Spell, Area Becomes Unwilling to Attack)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "24",
+    "Link": "MSDM24"
+  },
+  {
+    "Rule": "The Tower of Pentacles (Orange-Robes, Pentaclists, Tower-Mages)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "24",
+    "Link": "MSDM24"
+  },
+  {
+    "Rule": "Pentaclism (Magical Style, 13 Points, Information and Anti-Magic Spells)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "25",
+    "Link": "MSDM25"
+  },
+  {
+    "Rule": "Pentaclism Spell List",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "26",
+    "Link": "MSDM26"
+  },
+  {
+    "Rule": "Mana Vortex (Pentaclist Secret Spell, Swirling Mana Injures Any Target)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "27",
+    "Link": "MSDM27"
+  },
+  {
+    "Rule": "Mind over Matter (Pentaclist Secret Spell, Per Replaces DX)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "27",
+    "Link": "MSDM27"
+  },
+  {
+    "Rule": "Sovereign Countermagic (Pentaclist Secret Spell, Counter Spells You Don't Know)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "28",
+    "Link": "MSDM28"
+  },
+  {
+    "Rule": "Sovereign Ward (Pentaclist Secret Spell, Block Spells You Don't Know)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "28",
+    "Link": "MSDM28"
+  },
+  {
+    "Rule": "The Mirrored Gaze (Magical Style, 13 Points, Illusion and Mind Control)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "29",
+    "Link": "MSDM29"
+  },
+  {
+    "Rule": "The Wizards of the Mirrored Gaze (White-Robes, Mirror-Mages)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "29",
+    "Link": "MSDM29"
+  },
+  {
+    "Rule": "Mirrored Gaze Spell List (All Resistance Rolls Are Will-Based)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "30",
+    "Link": "MSDM30"
+  },
+  {
+    "Rule": "Discord (Mirrored Gaze Secret Spell, Area Turns Hostile and Uncooperative)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "31",
+    "Link": "MSDM31"
+  },
+  {
+    "Rule": "Mass Charm (Mirrored Gaze Secret Spell)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "31",
+    "Link": "MSDM31"
+  },
+  {
+    "Rule": "Mass Hallucination (Mirrored Gaze Secret Spell)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "32",
+    "Link": "MSDM32"
+  },
+  {
+    "Rule": "Mass Invisibility (Mirrored Gaze Secret Spell)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "32",
+    "Link": "MSDM32"
+  },
+  {
+    "Rule": "Fatigue Points and Energy Reserve (Starting Energy Reserve for Stylist Wizards)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Templates"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "33",
+    "Link": "MSDM33"
+  },
+  {
     "Rule": "Fluidist (Blue Robe)",
     "Category": [
       "Styles",
@@ -134915,6 +135963,17 @@
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "36",
     "Link": "MSDM36"
+  },
+  {
+    "Rule": "Arcane Arts (Dungeon Fantasy Uses for Aerobatics, Astronomy, Dreaming, Literature, Etc.)",
+    "Category": [
+      "Styles",
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Magical Styles: Dungeon Magic",
+    "Page": "37",
+    "Link": "MSDM37"
   },
   {
     "Rule": "Thaumaturgeticist (Yellow-Robe)",
@@ -180759,6 +181818,60 @@
     "Link": "DFSU23"
   },
   {
+    "Rule": "The Social Contract (Agreeing on How Social Play Works at the Table)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "5",
+    "Link": "SE5"
+  },
+  {
+    "Rule": "Cinematic Social Interaction",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "6",
+    "Link": "SE6"
+  },
+  {
+    "Rule": "Scenes and Subplots (Social Incidents, Backgrounds, and Plot Support)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "6",
+    "Link": "SE6"
+  },
+  {
+    "Rule": "Social Themes (School Days, Work, Buying and Selling, Politics, Love and Marriage)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "8",
+    "Link": "SE8"
+  },
+  {
+    "Rule": "Exotic Worlds and Wainscot Worlds (Hidden Societies)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "10",
+    "Link": "SE10"
+  },
+  {
+    "Rule": "The Reference Society (Great and Little Societies, Changing Societies)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "11",
+    "Link": "SE11"
+  },
+  {
     "Rule": "Rank Status and Wealth",
     "Category": [
       "Traits"
@@ -180777,9 +181890,64 @@
     "Link": "SE13"
   },
   {
+    "Rule": "The Arithmetic of Rank",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "14",
+    "Link": "SE14"
+  },
+  {
+    "Rule": "Status as Rank (Behind the Curtain)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "15",
+    "Link": "SE15"
+  },
+  {
+    "Rule": "Other Social Position Advantages and Perks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "16",
+    "Link": "SE16"
+  },
+  {
+    "Rule": "Reputation (Social Engineering)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "16",
+    "Link": "SE16"
+  },
+  {
+    "Rule": "Social Regard and Social Stigma (Social Engineering)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "16",
+    "Link": "SE16"
+  },
+  {
     "Rule": "Social Traits as Rewards",
     "Category": [
       "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "17",
+    "Link": "SE17"
+  },
+  {
+    "Rule": "Status, Rank, and Society/Government Type",
+    "Category": [
+      "Traits",
+      "Setting"
     ],
     "Book": "Social Engineering",
     "Page": "17",
@@ -180795,6 +181963,62 @@
     "Link": "SE18"
   },
   {
+    "Rule": "Visible Status and Cost of Living",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Social Engineering",
+    "Page": "18",
+    "Link": "SE18"
+  },
+  {
+    "Rule": "Vocal Quality (Voice, Penetrating Voice, Disturbing Voice)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "18",
+    "Link": "SE18"
+  },
+  {
+    "Rule": "Styling (Clothing, Grooming, and Fashion for Reactions)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "19",
+    "Link": "SE19"
+  },
+  {
+    "Rule": "Choosing Faces (Matching Appearance to the Situation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "20",
+    "Link": "SE20"
+  },
+  {
+    "Rule": "Giving Offense (Appearance and Manners that Cause Bad Reactions)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "20",
+    "Link": "SE20"
+  },
+  {
+    "Rule": "Impression Perks and Features",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "20",
+    "Link": "SE20"
+  },
+  {
     "Rule": "Complementary Skills (Social)",
     "Category": [
       "Skills"
@@ -180802,6 +182026,16 @@
     "Book": "Social Engineering",
     "Page": "21",
     "Link": "SE21"
+  },
+  {
+    "Rule": "Covert Searches (Finding People Without Being Noticed)",
+    "Category": [
+      "Skills",
+      "Activities"
+    ],
+    "Book": "Social Engineering",
+    "Page": "22",
+    "Link": "SE22"
   },
   {
     "Rule": "Searching for Hirelings",
@@ -180815,6 +182049,16 @@
   {
     "Rule": "Searching for Jobs",
     "Category": [
+      "Activities"
+    ],
+    "Book": "Social Engineering",
+    "Page": "22",
+    "Link": "SE22"
+  },
+  {
+    "Rule": "Searching for People (Rolls to Find Specific Kinds of Contacts)",
+    "Category": [
+      "Skills",
       "Activities"
     ],
     "Book": "Social Engineering",
@@ -180867,6 +182111,45 @@
     "Link": "SE24"
   },
   {
+    "Rule": "Searching for Known Individuals",
+    "Category": [
+      "Skills",
+      "Activities"
+    ],
+    "Book": "Social Engineering",
+    "Page": "24",
+    "Link": "SE24"
+  },
+  {
+    "Rule": "Social Perception (Reading Background, Approachability, Motives, Relationships)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "24",
+    "Link": "SE24"
+  },
+  {
+    "Rule": "Foreign Rank and Status (Recognizing Status in Another Culture)",
+    "Category": [
+      "Skills",
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "25",
+    "Link": "SE25"
+  },
+  {
+    "Rule": "Commercial Transactions (Reaction Rolls for Buying and Selling)",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "26",
+    "Link": "SE26"
+  },
+  {
     "Rule": "Reaction Rolls and Modifiers",
     "Category": [
       "Skills",
@@ -180884,6 +182167,26 @@
     "Book": "Social Engineering",
     "Page": "27",
     "Link": "SE27"
+  },
+  {
+    "Rule": "Giving Information (Reaction Rolls)",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "28",
+    "Link": "SE28"
+  },
+  {
+    "Rule": "Recreation (Reaction Rolls for Social Activities)",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "28",
+    "Link": "SE28"
   },
   {
     "Rule": "Requests for Aid (Non-Commercial)",
@@ -180906,6 +182209,45 @@
     "Link": "SE28"
   },
   {
+    "Rule": "Romance (Reaction Rolls and Seduction)",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "28",
+    "Link": "SE28"
+  },
+  {
+    "Rule": "Fade to Black? (Handling Romance and Sex in Play)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "29",
+    "Link": "SE29"
+  },
+  {
+    "Rule": "Influence (Influence Rolls in Depth)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "29",
+    "Link": "SE29"
+  },
+  {
+    "Rule": "Influence Without Words (Gesture, Sex Appeal, Body Language)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "30",
+    "Link": "SE30"
+  },
+  {
     "Rule": "Six Standard Influence Skills and Descriptions",
     "Category": [
       "Skills"
@@ -180913,6 +182255,36 @@
     "Book": "Social Engineering",
     "Page": "30",
     "Link": "SE30"
+  },
+  {
+    "Rule": "That's Not What It Means (Misused Influence Skill Names)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "30",
+    "Link": "SE30"
+  },
+  {
+    "Rule": "Can't Be Influenced (Subjects Immune to Influence Rolls)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "31",
+    "Link": "SE31"
+  },
+  {
+    "Rule": "Complementary Skills in Social Interaction",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "31",
+    "Link": "SE31"
   },
   {
     "Rule": "Expanded Influence Rolls",
@@ -180924,6 +182296,36 @@
     "Link": "SE31"
   },
   {
+    "Rule": "Substitutes for Influence Skills",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "31",
+    "Link": "SE31"
+  },
+  {
+    "Rule": "Indirect Interaction (Virtual Presence, Augmented Reality, Voice, and Text)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "32",
+    "Link": "SE32"
+  },
+  {
+    "Rule": "Influencing PCs (Influence Rolls Against Player Characters)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "32",
+    "Link": "SE32"
+  },
+  {
     "Rule": "Influence from Leaderless Groups",
     "Category": [
       "Skills"
@@ -180931,6 +182333,26 @@
     "Book": "Social Engineering",
     "Page": "33",
     "Link": "SE33"
+  },
+  {
+    "Rule": "Competitive Influence and Commercial Rivalry",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "34",
+    "Link": "SE34"
+  },
+  {
+    "Rule": "Debate (Quick Contests of Influence Between Speakers)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "34",
+    "Link": "SE34"
   },
   {
     "Rule": "Influence from Formal Leadership",
@@ -180942,6 +182364,16 @@
     "Link": "SE34"
   },
   {
+    "Rule": "Romantic Rivalry",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "35",
+    "Link": "SE35"
+  },
+  {
     "Rule": "Wit Mockery and Insults",
     "Category": [
       "Skills"
@@ -180949,6 +182381,16 @@
     "Book": "Social Engineering",
     "Page": "35",
     "Link": "SE35"
+  },
+  {
+    "Rule": "Deception: Subtlety and Distractions",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "36",
+    "Link": "SE36"
   },
   {
     "Rule": "Lies with Acting and Fast-Talk",
@@ -180970,6 +182412,49 @@
     "Link": "SE36"
   },
   {
+    "Rule": "False Identities (Maintaining a Cover)",
+    "Category": [
+      "Skills",
+      "Influence",
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "37",
+    "Link": "SE37"
+  },
+  {
+    "Rule": "Manipulation (Deception)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "37",
+    "Link": "SE37"
+  },
+  {
+    "Rule": "Classic Confidence Games (Con Games and Swindles)",
+    "Category": [
+      "Skills",
+      "Influence",
+      "Activities"
+    ],
+    "Book": "Social Engineering",
+    "Page": "38",
+    "Link": "SE38"
+  },
+  {
+    "Rule": "Personal Loyalty (Continuing Relationships with NPCs)",
+    "Category": [
+      "Skills",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "39",
+    "Link": "SE39"
+  },
+  {
     "Rule": "Building Trust",
     "Category": [
       "Skills"
@@ -180977,6 +182462,89 @@
     "Book": "Social Engineering",
     "Page": "40",
     "Link": "SE40"
+  },
+  {
+    "Rule": "Finding a Master (Seeking a Patron or Mentor)",
+    "Category": [
+      "Skills",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "41",
+    "Link": "SE41"
+  },
+  {
+    "Rule": "Relationship Advantages (Allies, Contacts, Patrons, Dependents in Play)",
+    "Category": [
+      "Traits",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "41",
+    "Link": "SE41"
+  },
+  {
+    "Rule": "Exotic Social Traits (Racial Appearance, Alien Reactions, Racial Reputations)",
+    "Category": [
+      "Traits",
+      "Racial Template"
+    ],
+    "Book": "Social Engineering",
+    "Page": "43",
+    "Link": "SE43"
+  },
+  {
+    "Rule": "Loyalty in Play",
+    "Category": [
+      "Skills",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "43",
+    "Link": "SE43"
+  },
+  {
+    "Rule": "Perception and Communication Between Species (Bridging the Gap)",
+    "Category": [
+      "Skills",
+      "Influence",
+      "Racial Template"
+    ],
+    "Book": "Social Engineering",
+    "Page": "44",
+    "Link": "SE44"
+  },
+  {
+    "Rule": "Searching for Organizations (Services, Investors, Information Sources, Government Offices)",
+    "Category": [
+      "Organizations",
+      "Activities"
+    ],
+    "Book": "Social Engineering",
+    "Page": "45",
+    "Link": "SE45"
+  },
+  {
+    "Rule": "Gatekeepers (Getting Past Receptionists and Guards to Decision-Makers)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "47",
+    "Link": "SE47"
+  },
+  {
+    "Rule": "Organizational Reaction Rolls and Influencing Organizations",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "47",
+    "Link": "SE47"
   },
   {
     "Rule": "Bribery",
@@ -180988,6 +182556,36 @@
     "Link": "SE48"
   },
   {
+    "Rule": "Complementary Organizational Skills",
+    "Category": [
+      "Organizations",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "48",
+    "Link": "SE48"
+  },
+  {
+    "Rule": "Social Engineering (Manipulating Organizations Through Their Members)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "48",
+    "Link": "SE48"
+  },
+  {
+    "Rule": "A Private Understanding (Unofficial Deals with Organization Members)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "49",
+    "Link": "SE49"
+  },
+  {
     "Rule": "Blackmail and Espionage",
     "Category": [
       "Activities"
@@ -180995,6 +182593,346 @@
     "Book": "Social Engineering",
     "Page": "49",
     "Link": "SE49"
+  },
+  {
+    "Rule": "Getting a Job, Keeping a Job, and Promotion",
+    "Category": [
+      "Organizations",
+      "Professions"
+    ],
+    "Book": "Social Engineering",
+    "Page": "50",
+    "Link": "SE50"
+  },
+  {
+    "Rule": "Being in Charge (Running an Organization)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Social Engineering",
+    "Page": "51",
+    "Link": "SE51"
+  },
+  {
+    "Rule": "Hidden Agendas (Secret Goals Within Organizations)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Social Engineering",
+    "Page": "51",
+    "Link": "SE51"
+  },
+  {
+    "Rule": "The Benefits of Rank",
+    "Category": [
+      "Organizations",
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "51",
+    "Link": "SE51"
+  },
+  {
+    "Rule": "Relationship Advantages in Organizations",
+    "Category": [
+      "Organizations",
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "52",
+    "Link": "SE52"
+  },
+  {
+    "Rule": "Hostile Organizations: Capture",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Social Engineering",
+    "Page": "53",
+    "Link": "SE53"
+  },
+  {
+    "Rule": "Internal Enemies (Rivals Within an Organization)",
+    "Category": [
+      "Organizations",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "53",
+    "Link": "SE53"
+  },
+  {
+    "Rule": "Questioning (Interrogation by Hostile Organizations)",
+    "Category": [
+      "Organizations",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "53",
+    "Link": "SE53"
+  },
+  {
+    "Rule": "Imprisonment (Life in Prison)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "54",
+    "Link": "SE54"
+  },
+  {
+    "Rule": "Trials (Legal Proceedings)",
+    "Category": [
+      "Organizations",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "54",
+    "Link": "SE54"
+  },
+  {
+    "Rule": "Brainwashing (Social Engineering)",
+    "Category": [
+      "Organizations",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "55",
+    "Link": "SE55"
+  },
+  {
+    "Rule": "Drugs and the Will (Truth Drugs and Resisting Interrogation)",
+    "Category": [
+      "Organizations",
+      "Consumables"
+    ],
+    "Book": "Social Engineering",
+    "Page": "55",
+    "Link": "SE55"
+  },
+  {
+    "Rule": "The Mood of the Crowd (Direct Observation and Opinion Polls)",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "56",
+    "Link": "SE56"
+  },
+  {
+    "Rule": "Dame Rumor (Spreading and Tracking Rumors)",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "57",
+    "Link": "SE57"
+  },
+  {
+    "Rule": "Households and Communities as Organizations (Searching for Them, Inner Circles)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Social Engineering",
+    "Page": "58",
+    "Link": "SE58"
+  },
+  {
+    "Rule": "Sampling the Media",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Social Engineering",
+    "Page": "58",
+    "Link": "SE58"
+  },
+  {
+    "Rule": "Making Speeches (Public Speaking to Crowds)",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "59",
+    "Link": "SE59"
+  },
+  {
+    "Rule": "The Benefits of Status",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "59",
+    "Link": "SE59"
+  },
+  {
+    "Rule": "Entertainment (Swaying Crowds Through Performance)",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "60",
+    "Link": "SE60"
+  },
+  {
+    "Rule": "Working the Crowd",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "60",
+    "Link": "SE60"
+  },
+  {
+    "Rule": "Advertising and Propaganda (Including Advertising and Search Rolls)",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "61",
+    "Link": "SE61"
+  },
+  {
+    "Rule": "Cultivating a Persona (Public Image)",
+    "Category": [
+      "Influence",
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "61",
+    "Link": "SE61"
+  },
+  {
+    "Rule": "Applied Memetics",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "62",
+    "Link": "SE62"
+  },
+  {
+    "Rule": "Psy Ops (Psychological Operations)",
+    "Category": [
+      "Influence",
+      "Military Elements"
+    ],
+    "Book": "Social Engineering",
+    "Page": "62",
+    "Link": "SE62"
+  },
+  {
+    "Rule": "The Three Kinds of Politics",
+    "Category": [
+      "Influence",
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "63",
+    "Link": "SE63"
+  },
+  {
+    "Rule": "Totalitarianism",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "64",
+    "Link": "SE64"
+  },
+  {
+    "Rule": "Alliances and Diplomacy (Including Family Alliances)",
+    "Category": [
+      "Influence",
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "65",
+    "Link": "SE65"
+  },
+  {
+    "Rule": "Economic Rivalry",
+    "Category": [
+      "Setting",
+      "Resources"
+    ],
+    "Book": "Social Engineering",
+    "Page": "66",
+    "Link": "SE66"
+  },
+  {
+    "Rule": "Intimidation Between Individuals, Gangs, and Organized Forces",
+    "Category": [
+      "Influence",
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "68",
+    "Link": "SE68"
+  },
+  {
+    "Rule": "Potential Combat and Reaction Rolls (Relative Strength Modifiers)",
+    "Category": [
+      "Influence",
+      "Combat"
+    ],
+    "Book": "Social Engineering",
+    "Page": "68",
+    "Link": "SE68"
+  },
+  {
+    "Rule": "Provoking and Taunting (Starting a Fight, Drawing Aggression, Creating a Distraction)",
+    "Category": [
+      "Influence",
+      "Combat"
+    ],
+    "Book": "Social Engineering",
+    "Page": "69",
+    "Link": "SE69"
+  },
+  {
+    "Rule": "Talking Your Way Out (Avoiding a Fight, Negotiated Surrender)",
+    "Category": [
+      "Influence",
+      "Combat"
+    ],
+    "Book": "Social Engineering",
+    "Page": "70",
+    "Link": "SE70"
+  },
+  {
+    "Rule": "The Mind of the Mob (Collective Action)",
+    "Category": [
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "71",
+    "Link": "SE71"
+  },
+  {
+    "Rule": "Inciting to Riot, Panic, Peacemaking, and Enforcing Order",
+    "Category": [
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering",
+    "Page": "72",
+    "Link": "SE72"
+  },
+  {
+    "Rule": "Throw Away This Book! (Roleplaying Social Scenes Without Dice)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Social Engineering",
+    "Page": "73",
+    "Link": "SE73"
   },
   {
     "Rule": "Reaction Tables",
@@ -181005,6 +182943,180 @@
     "Book": "Social Engineering",
     "Page": "74",
     "Link": "SE74"
+  },
+  {
+    "Rule": "Aspected Limitation (-20%, Ability Works Only for One Class of Activity)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Contacts! (Wildcard Contacts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Fashion Sense (Digital)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Memetics Talent",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Resistant to Influence Rolls",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Social Regard (Amusing)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "77",
+    "Link": "SE77"
+  },
+  {
+    "Rule": "Appearance Perks (Classic Features, Forgettable Face, Looks Good in Uniform, Photogenic)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "78",
+    "Link": "SE78"
+  },
+  {
+    "Rule": "Influence Shticks (Convincing Nod, Disarming Smile, Fearsome Stare, Gangster Swagger)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "78",
+    "Link": "SE78"
+  },
+  {
+    "Rule": "Influence Shticks (Haughty Sneer, Sexy Pose)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "78",
+    "Link": "SE78"
+  },
+  {
+    "Rule": "Position Perks (Citizenship, Courtesy Title, Hidden Status, Office, Trivial Reputation)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "79",
+    "Link": "SE79"
+  },
+  {
+    "Rule": "Social Perks (Networked, Permit, Rehearsed Role, Social Arbiter, Soft-Spoken, Teamwork)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "79",
+    "Link": "SE79"
+  },
+  {
+    "Rule": "Code of Honor (Prisoner's)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Connoisseur (Fashion)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Expert Skill (Memetics)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Heraldry (Recognizing Insignia of Rank, Status, and Affiliation)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Hidden Lore (Prison Lore)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Odious Personal Habit (Living Above Your Status)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Psychology (Applied and Experimental Specialties)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
+  },
+  {
+    "Rule": "Unwilling (Dependents Enhancement, +50%)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Social Engineering",
+    "Page": "80",
+    "Link": "SE80"
   },
   {
     "Rule": "Cutting Out Technique (Hard)",
@@ -181037,6 +183149,25 @@
     "Rule": "Irony Technique (Hard)",
     "Category": [
       "Techniques"
+    ],
+    "Book": "Social Engineering",
+    "Page": "81",
+    "Link": "SE81"
+  },
+  {
+    "Rule": "Sociometry Technique (Average)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Social Engineering",
+    "Page": "81",
+    "Link": "SE81"
+  },
+  {
+    "Rule": "Wildcard Skills (Fake!, Negotiator!, Psychologist!)",
+    "Category": [
+      "Skills"
     ],
     "Book": "Social Engineering",
     "Page": "81",
@@ -181331,6 +183462,605 @@
     "Book": "Social Engineering: Back to School",
     "Page": "33",
     "Link": "SEBS33"
+  },
+  {
+    "Rule": "Pulling Rank (Using Rank as an Effective Patron)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "4",
+    "Link": "SEPR4"
+  },
+  {
+    "Rule": "The Organization (Patron Value of an Organization, 10 to 30 Points)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "4",
+    "Link": "SEPR4"
+  },
+  {
+    "Rule": "Capricious Assistance (Rank Limitation, -50%)",
+    "Category": [
+      "Traits",
+      "Organizations",
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "5",
+    "Link": "SEPR5"
+  },
+  {
+    "Rule": "Patron-to-Rank Table and Rank-to-Patron Table",
+    "Category": [
+      "Traits",
+      "Organizations",
+      "Reference"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "5",
+    "Link": "SEPR5"
+  },
+  {
+    "Rule": "Pricing Rank (Cost per Level of Rank as a Patron)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "5",
+    "Link": "SEPR5"
+  },
+  {
+    "Rule": "Rank Enhancements (Special Abilities and Highly Accessible for Rank)",
+    "Category": [
+      "Traits",
+      "Organizations",
+      "Enhancements"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "5",
+    "Link": "SEPR5"
+  },
+  {
+    "Rule": "The Assistance Roll (Finding the Base Roll from Rank and Patron Value)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "5",
+    "Link": "SEPR5"
+  },
+  {
+    "Rule": "Assistance Rolls Table (Base Roll by Rank and Patron Value)",
+    "Category": [
+      "Traits",
+      "Organizations",
+      "Reference"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "6",
+    "Link": "SEPR6"
+  },
+  {
+    "Rule": "Duty as a Requirement for Rank (Losing Rank for Failing Your Duty)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "7",
+    "Link": "SEPR7"
+  },
+  {
+    "Rule": "Limits on Rank and Prerequisites for Rank (Claim to Hospitality, Clerical Investment, Etc.)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "7",
+    "Link": "SEPR7"
+  },
+  {
+    "Rule": "High Rank (Capping Rank for Starting Characters)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "8",
+    "Link": "SEPR8"
+  },
+  {
+    "Rule": "Kinds of Rank (Academic, Administrative, Feudal, Guild, Magical, Military, Police, Etc.)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "8",
+    "Link": "SEPR8"
+  },
+  {
+    "Rule": "Asking for Help (Accessibility, Petitioner's Standing, Effects of an Assistance Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "9",
+    "Link": "SEPR9"
+  },
+  {
+    "Rule": "Assistance Roll Modifiers (The GM Announces All Modifiers Before the Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "9",
+    "Link": "SEPR9"
+  },
+  {
+    "Rule": "Common Courtesy (Courtesy Rank and Assistance Rolls)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Traits"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "9",
+    "Link": "SEPR9"
+  },
+  {
+    "Rule": "Personal Abilities (Charisma, Reputation, and Skill Rolls Modify Assistance Rolls)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "10",
+    "Link": "SEPR10"
+  },
+  {
+    "Rule": "Situation Modifiers (Previous Requests, Appropriate and Inappropriate Requests, Secrecy)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "10",
+    "Link": "SEPR10"
+  },
+  {
+    "Rule": "Assistance Roll Success and Failure (Disciplinary Action)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "11",
+    "Link": "SEPR11"
+  },
+  {
+    "Rule": "Group Assistance (One Assistance Roll for a Team)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "11",
+    "Link": "SEPR11"
+  },
+  {
+    "Rule": "Mixed Bags (Groups with Different Kinds of Rank)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "11",
+    "Link": "SEPR11"
+  },
+  {
+    "Rule": "Other Assistance Roll Modifiers (Familiarity, Scope, Language, Time Spent)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "11",
+    "Link": "SEPR11"
+  },
+  {
+    "Rule": "Dutiful Associates (Assistance from Groups Too Weak to Grant Rank)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "Getting Pulled (Your Organization Asks You for Help)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "Guaranteed Assistance (When to Skip the Assistance Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "Patron, Hold the Rank (Assistance Rolls with a Regular Patron)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Traits"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "Preauthorized Assistance (Using a Powerful NPC's Rank)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "The Organization NPC (NPCs Using Pulling Rank Rules)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "12",
+    "Link": "SEPR12"
+  },
+  {
+    "Rule": "Entry Clearance (Assistance Roll to Enter Organization Premises)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "13",
+    "Link": "SEPR13"
+  },
+  {
+    "Rule": "License (Assistance Roll for Permits)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "13",
+    "Link": "SEPR13"
+  },
+  {
+    "Rule": "Request Granted (What Each Kind of Rank Can Provide)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "13",
+    "Link": "SEPR13"
+  },
+  {
+    "Rule": "Bribe or Hush Money (Assistance Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Complements of the Boss (Assistance Roll as a Complementary Skill Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Cover-Up (Assistance Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Disappearance (Assistance Roll to Illegally Detain Someone)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "False ID (Assistance Roll for a Temporary Identity)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Insertion/Extraction (Assistance Roll for a Covert Drop or Pickup)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Warrant (Assistance Roll for Search, Arrest, or Wiretap Warrants)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "14",
+    "Link": "SEPR14"
+  },
+  {
+    "Rule": "Consultation, Files, and Records Search (Information from Your Organization)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "15",
+    "Link": "SEPR15"
+  },
+  {
+    "Rule": "Hellllllp! (Leaving the Choice of Aid to Your Organization)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "15",
+    "Link": "SEPR15"
+  },
+  {
+    "Rule": "Safe House (Assistance Roll)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "15",
+    "Link": "SEPR15"
+  },
+  {
+    "Rule": "Technical Means (Assistance Roll for Surveillance, Intercepts, and Code-Breaking)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "15",
+    "Link": "SEPR15"
+  },
+  {
+    "Rule": "Cash (Assistance Roll, Cash Available by Rank Table)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Resources"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "16",
+    "Link": "SEPR16"
+  },
+  {
+    "Rule": "Funding (Assistance Roll for Large Projects, Funding Table)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Resources"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "16",
+    "Link": "SEPR16"
+  },
+  {
+    "Rule": "Gear (Assistance Roll for Standard-Issue Equipment)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Gear"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "16",
+    "Link": "SEPR16"
+  },
+  {
+    "Rule": "Bailout (Assistance Roll to Get Out of Jail)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "17",
+    "Link": "SEPR17"
+  },
+  {
+    "Rule": "Evacuation and Medical Treatment (Assistance Rolls)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Medical"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "17",
+    "Link": "SEPR17"
+  },
+  {
+    "Rule": "Supernatural Aid (Assistance from Magical or Religious Rank)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "17",
+    "Link": "SEPR17"
+  },
+  {
+    "Rule": "Buy/Sell (Assistance Roll to Broker Sales)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Facilities (Assistance Roll for Labs, Workshops, and Other Resources)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Hireling (Assistance Roll to Find Hirelings)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "NPCs"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Introduction and Invitation (Assistance Rolls for Meetings and Social Events)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Job (Assistance Roll to Find Work or Contracts)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Professions"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Service (Assistance Roll to Obtain Organizational Services)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "18",
+    "Link": "SEPR18"
+  },
+  {
+    "Rule": "Fire Support (Assistance Roll for Air Strikes and Artillery)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Combat"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "19",
+    "Link": "SEPR19"
+  },
+  {
+    "Rule": "Muscle and The Cavalry (Assistance Rolls for Backup in a Fight)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Combat"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "19",
+    "Link": "SEPR19"
+  },
+  {
+    "Rule": "Shipping and Travel (Assistance Rolls for Transportation)",
+    "Category": [
+      "Organizations",
+      "Influence",
+      "Vehicles"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "19",
+    "Link": "SEPR19"
+  },
+  {
+    "Rule": "Specialists (Assistance Roll for Expert Help Like Forensics)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "19",
+    "Link": "SEPR19"
+  },
+  {
+    "Rule": "The Command (Leading Subordinates, +5 to Assistance Rolls for Backup)",
+    "Category": [
+      "Organizations",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Pulling Rank",
+    "Page": "19",
+    "Link": "SEPR19"
   },
   {
     "Rule": "Beyond Sorcery",
