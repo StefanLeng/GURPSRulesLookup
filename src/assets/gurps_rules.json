@@ -46331,8 +46331,88 @@
     "Link": "DF7:36"
   },
   {
-    "Rule": "Spices Table (36 Different Spices, Like Ginger, Cinnamon, Musteard and Saffron)",
+    "Rule": "Adventuring Expenses (Living Costs, Rations, Torches, Recharging, Consumables, Training)",
     "Category": [
+      "Treasure",
+      "Resources"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "4",
+    "Link": "DF8:4"
+  },
+  {
+    "Rule": "Claim to Hospitality (Dungeon Fantasy Version, Free Room and Board for a Week)",
+    "Category": [
+      "Treasure",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "4",
+    "Link": "DF8:4"
+  },
+  {
+    "Rule": "Delayed Gratification (Buying Better Gear Now vs. Saving Up)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "5",
+    "Link": "DF8:5"
+  },
+  {
+    "Rule": "Upgrading Gear (Price Stages for Better Weapons, Armor, and Enchantments)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "5",
+    "Link": "DF8:5"
+  },
+  {
+    "Rule": "Item Value Formula (Base Cost × (1 + Total CF) + Flat Costs + Enchantments)",
+    "Category": [
+      "Treasure",
+      "Calculations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "6",
+    "Link": "DF8:6"
+  },
+  {
+    "Rule": "Negative Cost Factors (Cheap Items, Minimum Total CF of -0.8)",
+    "Category": [
+      "Treasure",
+      "Calculations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "6",
+    "Link": "DF8:6"
+  },
+  {
+    "Rule": "Using the Treasure Tables (Shopping Lists, Construction Kits, and Random Rolls)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "6",
+    "Link": "DF8:6"
+  },
+  {
+    "Rule": "Treasure Type Table (Random Item Type, Quality, Enchantments, and Embellishments)",
+    "Category": [
+      "Treasure",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "7",
+    "Link": "DF8:7"
+  },
+  {
+    "Rule": "Chiles, Huajiao/Szechuan Pepper, Black and White Pepper (Make Scent Trackers Sneeze)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46340,36 +46420,363 @@
     "Link": "DF8:11"
   },
   {
-    "Rule": "Fibers and Fabrics Table (24 Types. Like Linen, Scale Hide, Wool, Velvet, and Silk)",
+    "Rule": "Cinnamon (Aphrodisiac, -1 to Resist Lecherousness and Seduction)",
     "Category": [
-      "Gear"
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Coriander (+1 to HT to Resist Poison if Eaten Beforehand)",
+    "Category": [
+      "Treasure",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Dwarven Savory Fungus and Halfling Savory (+1 to Daily HT Rolls to Recover HP)",
+    "Category": [
+      "Treasure",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Faerie Glimmerseed (Prized Spice, -1 to Resist Mind-Reading and Mind Control)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Ginger (Treats Nausea for an Hour)",
+    "Category": [
+      "Treasure",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Nigella (+1 to Resist Anger, Berserk, and Bloodlust for an Hour)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Orcish Firegrain (+1 to HT vs. Poisons Causing Unconsciousness or Fatigue)",
+    "Category": [
+      "Treasure",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Salt, Black Salt, and Red Salt (Tossed for +1 to Turn Zombie and True Faith vs. Zombies)",
+    "Category": [
+      "Treasure",
+      "Divinity",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Spices (Allspice, Anise, Annatto, Asafetida, Cardamom, Cassia, Clove, Cumin)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Spices (Elven Pepperbark, Tamarind, Zeodary)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Spices (Fennel, Fenugreek, Mace, Mustard, Nutmeg, Onion Seed, Poppy Seed, Saffron, Sumac)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Spices Table (Prices per Ounce, Alchemists Can Use Spices to Offset Potion Costs)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Turmeric (Antiseptic, +1 to First Aid When Dressing Wounds)",
+    "Category": [
+      "Treasure",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "11",
+    "Link": "DF8:11"
+  },
+  {
+    "Rule": "Cloth (Linen, Pashmina Wool, Plain Silk, Samite, Satin, Velvet, Wool)",
+    "Category": [
+      "Treasure",
+      "Material"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "12",
     "Link": "DF8:12"
   },
   {
-    "Rule": "Materials Table (36 Types Like Ale, Distilled Liquor, Mead, Rice Wine, Grape Wine, Green Tea)",
+    "Rule": "Common Pelts (Ox, Deer, Elk, Reindeer, Antelope, Ibex)",
     "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Common Pelts (Seal, Monkey, Rabbit, Fox, Goat, Horse)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Contraband Leather (Hide of a Sapient Race, -4 Reactions from That Race)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Exotic Pelts (Giant Ape, Frost Snake)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Exotic Pelts (Sable, Ermine, Jaguar, Lion, Tiger, Wolf, Bear, Wyvern, Dire Wolf, Cave Bear)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Fibers and Fabrics Table (Cloth per Bolt, Fur and Leather per Bundle)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Fur, Common and Exotic (Pelts per Bundle)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Gauze Cloth (Delicate, +1 to Merchant When Selling to Pixies)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Giant-Spider Silk Cloth (Durable, Suitable for Armor)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Leather, Common and Exotic, and Scale-Hide (Fish or Reptile Leather)",
+    "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Otherworldly Cloth, Leather, and Fiber (+2 to Merchant When Sold to Enchanters)",
+    "Category": [
+      "Treasure",
+      "Material",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "12",
+    "Link": "DF8:12"
+  },
+  {
+    "Rule": "Drinks (Ale, Distilled Liquor, Flavored Ale, Flavored Brandy, Kumiz, Mead)",
+    "Category": [
+      "Treasure",
       "Consumables"
-    ],
-    "Book": "Dungeon Fantasy 8",
-    "Page": "12",
-    "Link": "DF8:12"
-  },
-  {
-    "Rule": "Harvesting Monsters for Parts, and Preventing Them From Spoiling",
-    "Category": [
-      "Skills",
-      "Physical Act"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "13",
     "Link": "DF8:13"
   },
   {
-    "Rule": "Household Items Table, 23 Cookng (Like Cauldron, Chopsticks, Skillet, Wine Glass, Goblet)",
+    "Rule": "Fibers (Linen, Silk, Wild Silk, Wool, Pashmina Wool, Giant-Spider Silk, Otherworldly)",
     "Category": [
+      "Treasure",
+      "Material"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Incense and Resins (Onycha, Patchouli, Sandalwood Gum)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Incense and Resins (Sealing Wax, Ambergris, Cedar Resin, Copal, Frankincense, Musk, Myrrh)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Looting the Bodies (Harvesting Valuable Monster Parts with Surgery, and Preserving Them)",
+    "Category": [
+      "Treasure",
+      "Creatures",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Other Materials Table (Drinks, Incense, Perfumes, Pigments, and Dyes)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Perfumes (Flower Water, Perfumed Essence, Perfumed Oil, Pomander)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Pigments and Dyes (Carmine, Cinnabar, Ochre, Henna, Indigo, Madder, Murex, Orpiment, Woad)",
+    "Category": [
+      "Treasure",
+      "Crafting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Tea (Black and Green) and Opium",
+    "Category": [
+      "Treasure",
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Value of Salvaged Monster Parts ($ per Pound from Damage Dice, DR, and Advantages)",
+    "Category": [
+      "Treasure",
+      "Creatures",
+      "Calculations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Wine (Date, Grape, Rice, and Otherworldly Wine)",
+    "Category": [
+      "Treasure",
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "13",
+    "Link": "DF8:13"
+  },
+  {
+    "Rule": "Clocks, Simple and Complex (Water or Pendulum, Inaccurate When Moved)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46377,8 +46784,9 @@
     "Link": "DF8:14"
   },
   {
-    "Rule": "Household Items Table, 4 Painting Types (Like Encaustic, Oil, Tempera/Watercolor)",
+    "Rule": "Household Items Table (Cooking, Decor, Furniture, Grooming, Toys, Scientific Instruments)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46386,8 +46794,19 @@
     "Link": "DF8:14"
   },
   {
-    "Rule": "Household Items Table, 7 Décor (Like Brazier, Candlesticks, Clocks, Music Box)",
+    "Rule": "Household Items Used as Weapons (Cooking Fork, Table Fork, Razor, Staff, Walking Stick)",
     "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "14",
+    "Link": "DF8:14"
+  },
+  {
+    "Rule": "Household Items, Cooking (Basin, Bowl, Bucket, Cauldron, Chopsticks, Cup, Dinner Plate)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46395,8 +46814,49 @@
     "Link": "DF8:14"
   },
   {
-    "Rule": "Household Items Table, 13 Personal (Like Mask, Parasol, Pipe, Tinderbox, Walking Stick, Wigs)",
+    "Rule": "Household Items, Cooking (Cooking Spit, Tea Set, Iron Teapot, Wine Glass)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "14",
+    "Link": "DF8:14"
+  },
+  {
+    "Rule": "Household Items, Cooking (Drinking Set, Cooking Fork, Table Fork, Goblet, Table Knife, Ladle)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "14",
+    "Link": "DF8:14"
+  },
+  {
+    "Rule": "Household Items, Cooking (Mortar and Pestle, Pitcher, Place Setting, Platter, Pot, Skillet)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "14",
+    "Link": "DF8:14"
+  },
+  {
+    "Rule": "Household Items, Decor (Banner, Brazier, Candlesticks, Censer/Incense Burner, Music Box)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "14",
+    "Link": "DF8:14"
+  },
+  {
+    "Rule": "Household Items, Furniture (Bench, Chair, Folding Chair, Couch, Footstool)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46404,8 +46864,9 @@
     "Link": "DF8:15"
   },
   {
-    "Rule": "Household Items Table, 14 Furniture (Like Chair, Couch, Mattress, Rug / Carpet, Tapestry)",
+    "Rule": "Household Items, Furniture (Headrest, Mattress, Pillow, Rug/Carpet, Sheets)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46413,8 +46874,9 @@
     "Link": "DF8:15"
   },
   {
-    "Rule": "Household Items Table, 6 Sculptures/Figurines (Like Clay, Bone, Ivory, Porcelain/Faience)",
+    "Rule": "Household Items, Furniture (Table, Folding Table, Tapestry, Tub)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46422,8 +46884,9 @@
     "Link": "DF8:15"
   },
   {
-    "Rule": "Household Items Table, 7 Grooming (Like Brush, Cosmetics, Grooming Kit, Razor, Scissors)",
+    "Rule": "Household Items, Grooming (Brush, Comb, Cosmetics, Grooming Kit, Razor, Scissors, Strigil)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46431,8 +46894,58 @@
     "Link": "DF8:15"
   },
   {
-    "Rule": "Household Items Table, 11 Toy Figures (Like Castle, Chariot/Wagon, Monster, Soldier, Weapon)",
+    "Rule": "Household Items, Personal (Fan, Mask, Parasol, Canopy Parasol, Pipe, Seal, Tinderbox)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "15",
+    "Link": "DF8:15"
+  },
+  {
+    "Rule": "Household Items, Personal (Staff, Walking Stick, Wand, Water Pipe, Large Wig, Small Wig)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "15",
+    "Link": "DF8:15"
+  },
+  {
+    "Rule": "Paintings (Encaustic, Oil, Tempera/Watercolor, Cost per Square Foot) and Pennants",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "15",
+    "Link": "DF8:15"
+  },
+  {
+    "Rule": "Sculptures and Figurines (Clay, Bone, Porcelain/Faience, Stone, Wood, Ivory)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "15",
+    "Link": "DF8:15"
+  },
+  {
+    "Rule": "Astrolabe and Quadrant (+2 or +1 to Cartography and Navigation)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "16",
+    "Link": "DF8:16"
+  },
+  {
+    "Rule": "Household Items, Scientific Instruments (Abacus, Armillary Sphere, Globe, Orrery)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46440,8 +46953,9 @@
     "Link": "DF8:16"
   },
   {
-    "Rule": "Household Items Table, 5 Sewing and Fiber Tools (Like Knitting Needles, Loom, Spinning Wheel)",
+    "Rule": "Household Items, Toys and Games (Ball, Dice, Game Board and Pieces, Game Tiles, Kite)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46449,8 +46963,9 @@
     "Link": "DF8:16"
   },
   {
-    "Rule": "Household Items Table, 6 Scientific Instruments (Like Abacus, Globe, Quadrant, Astrolabe)",
+    "Rule": "Household Items, Toys and Games (Playing Cards, Top)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46458,8 +46973,40 @@
     "Link": "DF8:16"
   },
   {
-    "Rule": "Garments Table (Like Belt, Cape, Crown, Hat, Hooded Cloak, Hose, Robe, Sandals, Shoes)",
+    "Rule": "Sewing and Fiber Tools (Knitting Needles, Loom, Sewing Needles, Spindle, Spinning Wheel)",
     "Category": [
+      "Treasure",
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "16",
+    "Link": "DF8:16"
+  },
+  {
+    "Rule": "Toy Figures (Boat, Castle, Chariot/Wagon, House, Monster, Mundane Animal, Person, Soldier)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "16",
+    "Link": "DF8:16"
+  },
+  {
+    "Rule": "Toy Figures (Unusual Animal, Weapon) and Mechanical Toys (+8 CF)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "16",
+    "Link": "DF8:16"
+  },
+  {
+    "Rule": "Garments (Belt, Cap, Cape, Cloak, Gloves, Gown, Hat (Small, Tall, Wide), Hooded Cape)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46467,18 +47014,98 @@
     "Link": "DF8:17"
   },
   {
-    "Rule": "Jewelry Table (Materials, Shape, Precious Metal)",
+    "Rule": "Garments (Hooded Cloak, Hooded Shirt, Hooded Tunic, Hose, Keffiyeh/Yashmak, Long Coat)",
     "Category": [
+      "Treasure",
       "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "17",
+    "Link": "DF8:17"
+  },
+  {
+    "Rule": "Garments (Poncho, Robe, Ruff, Sandals, Sash, Scarf, Shawl, Shirt, Shoes, Short Boots, Skirt)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "17",
+    "Link": "DF8:17"
+  },
+  {
+    "Rule": "Garments (Sleeves, Slippers, Surcoat, Trousers, Tunic, Turban, Wrap)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "17",
+    "Link": "DF8:17"
+  },
+  {
+    "Rule": "Garments Table (Light, Regular, and Winter Garments)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "17",
+    "Link": "DF8:17"
+  },
+  {
+    "Rule": "Slippers (Soft Soles, +1 vs. Stealth Penalties)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Skills"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "17",
+    "Link": "DF8:17"
+  },
+  {
+    "Rule": "Bigger and Jeweled Jewelry (Added Size and Gems)",
+    "Category": [
+      "Treasure"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "18",
     "Link": "DF8:18"
   },
   {
-    "Rule": "Gems, Carats, and Pricing",
+    "Rule": "Jewelry (Piercing, Chain, Plug, Nasal, Button, Ring, Comb, Buckle, Bracelet, Crown, Torc)",
     "Category": [
-      "Gear",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "18",
+    "Link": "DF8:18"
+  },
+  {
+    "Rule": "Jewelry Table (Materials: Bronze, Billon, Silver, Electrum, Gold, Platinum)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "18",
+    "Link": "DF8:18"
+  },
+  {
+    "Rule": "Gem Value Formula ($ = (C² + 4 × C) × V, C = Carats, V = Value Modifier)",
+    "Category": [
+      "Treasure",
+      "Currency",
+      "Calculations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "19",
+    "Link": "DF8:19"
+  },
+  {
+    "Rule": "Gems Table (Gem Weight in Carats and Value Modifiers)",
+    "Category": [
+      "Treasure",
       "Currency"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46486,18 +47113,54 @@
     "Link": "DF8:19"
   },
   {
-    "Rule": "Value of a Gem in $ is (C² + 4 × C) × V",
+    "Rule": "Gems, Value 15-20 (Malachite, Quartz, Jade, Calcite, Coral, Onyx, Turquoise)",
     "Category": [
-      "Gear",
-      "Currency"
+      "Treasure"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "19",
     "Link": "DF8:19"
   },
   {
-    "Rule": "Containers Table (Like Amphora, Barrel, Bottle, Box, Canteen, Chest, Vial, Wineskin)",
+    "Rule": "Gems, Value 2-10 (Obsidian, Agate, Hematite, Magnetite, Azurite, Chalcedony, Jet)",
     "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "19",
+    "Link": "DF8:19"
+  },
+  {
+    "Rule": "Gems, Value 25 (Amber, Sard, Lapis Lazuli, Tourmaline)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "19",
+    "Link": "DF8:19"
+  },
+  {
+    "Rule": "Gems, Value 30-35 (Amethyst, Aquamarine, Beryl, Bloodstone, Cat's Eye, Iolite, Moonstone)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "19",
+    "Link": "DF8:19"
+  },
+  {
+    "Rule": "Gems, Value 35 (Emerald, Garnet, Opal)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "19",
+    "Link": "DF8:19"
+  },
+  {
+    "Rule": "Containers (Amphora, Barrel, Basket, Bottle/Jar, Stone Box, Wooden Box, Cabinet)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46505,8 +47168,68 @@
     "Link": "DF8:20"
   },
   {
-    "Rule": "Accoutrements Table (Like Climbing Spikes, Crossbow Grapnel, Dragonhide Rope, Elven Rope)",
+    "Rule": "Containers (Chest, Small Chest, Compartmentalized Chest, Iron Strongbox, Crystal Vial)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Containers (Compartmentalized Cabinet, Large Cage, Small Cage, Wooden Cage, Wooden Canteen)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Containers (Iron Vial, Wineskin)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Containers Table (Long-Term Storage Containers)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Cushioned Container and Secret Compartment (Container Options)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Gems, Value 30-40 (Pearl, Peridot, Ruby, Sapphire, Topaz, Diamond)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "20",
+    "Link": "DF8:20"
+  },
+  {
+    "Rule": "Accoutrements Table (Dungeoneering Gear, Many Items Are Custom Orders)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46514,8 +47237,49 @@
     "Link": "DF8:21"
   },
   {
-    "Rule": "Healing Table (Bandages Incl. Spidersilk, First Aid Kit, Healing Kit, Surgical Instruments)",
+    "Rule": "Block and Tackle (Lift BL×32 One Foot per Second, $200)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Climbing and Lifting Gear (Climbing Spikes, Giant-Spider Silk Cord, Grapnel, Ladder, Rope)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Crossbow Grapnel (Fires Grapnel and Cord Much Farther than a Throw, $300)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Dragonhide Rope (DR 10 vs. Heat and Flame) and Elven Rope (Double Strength)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Healing Gear (Bandages, Healer's Kit, First Aid Kit, Surgical Instruments)",
+    "Category": [
+      "Treasure",
       "Gear",
       "Medical"
     ],
@@ -46524,8 +47288,49 @@
     "Link": "DF8:21"
   },
   {
-    "Rule": "Load Bearing Gear (Like Backpack, Bandoleer, Crossbow Sling, Potion Belt, Sack, Scroll Case)",
+    "Rule": "Improved Climbing Spikes (+3 Climbing, Hands-Free Hanging, +1 Unarmed Damage, $4,000)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Lifting Sling (Leather Seat for Raising or Lowering a Person, $20)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Orichalcum Climbing Chain (Can't Be Broken, Cut, or Burned, $150 per Foot)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Portable Ladder, 30' (Accoutrements)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "21",
+    "Link": "DF8:21"
+  },
+  {
+    "Rule": "Backboard (Retrieve Gear in Half the Time of a Backpack, Holds 70 lbs.)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46533,8 +47338,9 @@
     "Link": "DF8:22"
   },
   {
-    "Rule": "Musical Instruments (Like Harp/Zither, Glass Harmonica, Horn, Stringed, Woodwind)",
+    "Rule": "Bagpipe (So Loud Other Bards Within 10 Yards Get -2 to Bard-Song)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46542,8 +47348,124 @@
     "Link": "DF8:22"
   },
   {
-    "Rule": "Light and Optics (Like Alchemist's Matches, Burning Stone, Candle, Corrective Spectacles)",
+    "Rule": "Carrying Yoke (Holds 100 lbs., Dropped as a Free Action)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Elven Limb Brace (+3 to HT Roll for Crippling Injury Duration, $2,500)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Glass Harmonica (+3 to Bard-Song, Fragile, Critical Failure Attracts Elder Things)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Load-Bearing Gear (Frame and Small Backpacks, Bandoleer, Crossbow Sling, Delver's Webbing)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Load-Bearing Gear (Hip Quiver, Potion Belt, Pouch/Purse, Quick-Release Backpack, Sack)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Load-Bearing Gear (Scroll Belt, Scroll Case, Shoulder Quiver, Wheelbarrow)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Musical Instruments (Drum, Harp/Zither, Horn, Stringed, Whistle, Woodwind)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "One-Handed Concertina (-1 to Bard-Song, Played with One Hand)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Prosthetics (Peg Leg, Hook Hand, Etc., Roll for Body Part, $400)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Spider-Silk Bandages (+1 to First Aid, $80)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "22",
+    "Link": "DF8:22"
+  },
+  {
+    "Rule": "Barding for Horses, Flying Animals, and Giant Carnivores (DR 2)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Mounts",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Burning Stone (Daylight-Bright for an Hour, 4d Burn, Hisses Loudly, $250)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46551,8 +47473,20 @@
     "Link": "DF8:23"
   },
   {
-    "Rule": "Light and Optics (Like Faerie Mirror Cloth, Safety Matches, Shield Lamp, Telescope)",
+    "Rule": "Flying Saddle (Straps Keep the Rider In at Extreme Angles)",
     "Category": [
+      "Treasure",
+      "Gear",
+      "Mounts"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Light Sources (Alchemist's Matches, Bull's-Eye Lantern, Burning Glass, Beeswax/Tallow Candle)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46560,8 +47494,19 @@
     "Link": "DF8:23"
   },
   {
-    "Rule": "Religious Gear (Like Religious Symbol, Blessed Symbol, Portable Shrine, Holy Water)",
+    "Rule": "Pixie Stained-Glass Spectacles (Protected Vision, Only -1 to Vision)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Portable Shrine (Regular, Blessed, and High, Raises Sanctity Around a Cleric)",
+    "Category": [
+      "Treasure",
       "Gear",
       "Divinity"
     ],
@@ -46570,9 +47515,9 @@
     "Link": "DF8:23"
   },
   {
-    "Rule": "Riding Gear (Land and Flying Mounts, Barding, War Saddle, Saddlebags)",
+    "Rule": "Protection Gear (Alchemist's Garb, Anti-Garrote Collar, Float Coat, Tinted Goggles)",
     "Category": [
-      "Mounts",
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46580,8 +47525,53 @@
     "Link": "DF8:23"
   },
   {
-    "Rule": "Survival Gear (Like Steel Chain, Necromantic Preservative, Sleeping Fur, Soap)",
+    "Rule": "Religious Gear (Holy Symbol, Blessed Holy Symbol, High Holy Symbol, Holy Water)",
     "Category": [
+      "Treasure",
+      "Gear",
+      "Divinity"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Riding Gear (Bit and Bridle, Saddle and Tack, Saddle with Stirrups, War Saddle, Saddlebags)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Mounts"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Slippery Oil (+5 to Resist Grappling and Escape Webs, -5 to Grapple)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Wet Cloak (DR 3 vs. Fire and Burning Damage for Five Seconds)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "23",
+    "Link": "DF8:23"
+  },
+  {
+    "Rule": "Collapsible Pole and Spring-Loaded Pole",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46589,8 +47579,129 @@
     "Link": "DF8:24"
   },
   {
-    "Rule": "Lockpicks (Basic, Good, Fine, Dwarven)",
+    "Rule": "Delver's Periscope (Look Over Walls and Around Corners Unseen, $50)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Dwarven Theodolite (Quick Rough Distances and Angles for Mapping, $4,000)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Faerie Mirror Cloth (Lightweight, Unbreakable Mirror, $200)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Halfling Disinfectant (Cast-Iron Stomach for a Single Meal, $20)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Light and Optics (Corrective Spectacles, Helmet Lamp, Lantern, Hand Mirror, Tall Mirror)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Light and Optics (Lantern Oil, Reflector, Shield Lamp, Telescope, Torch)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Necromantic Preservative (Preserves 20 lbs. of Body Parts for a Week, $110)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Safety Matches (Won't Ignite Accidentally, $30)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Soap (Clears Contact Agents, -2 to Track the User by Scent, $5)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Survival Gear (10' Pole, 6' Pole, Dwarven Rations, Elven Rations, Sleeping Fur, Snorkel)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Survival Gear (Blanket, Steel Chain, Cobweb Kite, Fishhooks and Line, Group Basics)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Tents (1-Man, 2-Man, 4-Man, 20-Man)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "24",
+    "Link": "DF8:24"
+  },
+  {
+    "Rule": "Adamant Drill (Armor Divisor (5), $800) and Bow Drill ($8)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46598,8 +47709,9 @@
     "Link": "DF8:25"
   },
   {
-    "Rule": "Thief / Spy Gear (Adamant Drill, Burglar Bar, Door Needle, Trap Finder's Kit)",
+    "Rule": "Burglar Bar (+1 to Traps for Small Triggers, Crude Lockpick, $20)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46607,8 +47719,21 @@
     "Link": "DF8:25"
   },
   {
-    "Rule": "Timekeeping (Self-Righting Hourglass, Miniature Sundial, Timed Candle)",
+    "Rule": "Door Needle (Poisoned Pin Stuck on a Door Handle, $4)",
     "Category": [
+      "Treasure",
+      "Gear",
+      "Traps",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Dwarven Lockpicks (Cumulative +1 per Failed Attempt, Up to +5, $3,000)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46616,8 +47741,9 @@
     "Link": "DF8:25"
   },
   {
-    "Rule": "Tools (Crowbar, 20 yards of Chain, Steelyard, Tongs, Cobbler / Leatherworker Toolkit)",
+    "Rule": "Endless Chain (Pulley Loop for Hauling Loads Continuously, $350)",
     "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46625,8 +47751,113 @@
     "Link": "DF8:25"
   },
   {
-    "Rule": "Backpack Tool Kits (for Various Professions)",
+    "Rule": "Felonious Extensors (Pick Locks from Three Feet Away, +5 to Avoid Traps, $2,000)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Insulated and Waterproof Tents (+1 to Survival in Cold or Damp Conditions)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Lockpicks (Basic, Good, Fine) and Trap-Finder's Kits (Regular and Fine)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Nightingale Carpet (Portable Alarm, Bells Ring When Stepped On, $35)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Thief and Spy Gear (Brace and Bit, Caltrops, Disguise Kit, Portable Ram, Shackles, Spy Horn)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Timekeeping Gear (Self-Righting Hourglass, Miniature Sundial, Timed Candle)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Tools (Balance and Weights, Compass, Crowbars, File, Hatchet, Iron Spike, Mallet)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Traps (Man Trap, Mini-Trap, Monster Trap, and Fine Versions with +1 or +2 Damage and ST)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Traps"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "25",
+    "Link": "DF8:25"
+  },
+  {
+    "Rule": "Backpack Tool Kits (Artificer, Blacksmith, Carpenter, Cobbler/Leatherworker, Gardener)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Backpack Tool Kits (Glassblower, Jeweler, Mason, Surveyor)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Chalk (Marks a Dungeon Level per Quarter Pound, $1)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46634,8 +47865,20 @@
     "Link": "DF8:26"
   },
   {
-    "Rule": "Weapon / Combat Accessories (Sprayer, Various Nageteppo)",
+    "Rule": "Coleopteran Glowing Fluid (Ink that Glows in the Dark After Exposure to Light, $65)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Complex Nageteppo (Both Flash and Smoke, $100)",
+    "Category": [
+      "Treasure",
+      "Gear",
       "Weapons"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46643,8 +47886,20 @@
     "Link": "DF8:26"
   },
   {
-    "Rule": "Writing (Chalk, Coleopteran Glowing Fluid, Etching Kit, Rubbing Wax)",
+    "Rule": "Sprayer (Bellows Sprays Holy Water or Oil as a Jet, Range 3, $80)",
     "Category": [
+      "Treasure",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Steelyard (Heavy-Duty Scale Weighing Up to 300 lbs., $100)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46652,8 +47907,41 @@
     "Link": "DF8:26"
   },
   {
-    "Rule": "Books and Maps Table (Type, Material)",
+    "Rule": "Tools (Padlocks, Pickaxe, Saw, Shovel, Tongs, Universal Tool Kit, Backpack Alchemy Lab)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Weapon Accessories (Dwarven Accurizer, Crossbow Rest, Crossbow Sight, Goat's Foot, Lanyards)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Weapon Accessories (Flash and Smoke Nageteppo, Whetstone, Dwarven Whetstone)",
+    "Category": [
+      "Treasure",
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "26",
+    "Link": "DF8:26"
+  },
+  {
+    "Rule": "Books and Maps Table (Primers, Textbooks, Theses, and Maps by Knowledge Type)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46661,8 +47949,59 @@
     "Link": "DF8:27"
   },
   {
-    "Rule": "Book Binding, Map Properties, and Text Language Table",
+    "Rule": "Etching Kit (Make Durable Notes on Metal Sheets in the Field, $2,600)",
     "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "27",
+    "Link": "DF8:27"
+  },
+  {
+    "Rule": "Rubbing Wax (Copy Inscriptions in Five Seconds per Square Foot, $12)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "27",
+    "Link": "DF8:27"
+  },
+  {
+    "Rule": "Text Properties Table (Paper, Parchment, Leather, Wood, Glass, Metal, Clay, Faerie)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "27",
+    "Link": "DF8:27"
+  },
+  {
+    "Rule": "Writing Gear (Faerie Ink, Faerie Ink Developer, Paper, Rice Paper, Portable Scribe)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "27",
+    "Link": "DF8:27"
+  },
+  {
+    "Rule": "Writing Gear (Scribe's Kit, Shield Lectern, Wax Tablet)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "27",
+    "Link": "DF8:27"
+  },
+  {
+    "Rule": "Bookbinding Table (Codex, Accordion-Fold, Rolls, Loose Sheets)",
+    "Category": [
+      "Treasure",
       "Gear"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46670,9 +48009,70 @@
     "Link": "DF8:28"
   },
   {
-    "Rule": "Scrolls Table",
+    "Rule": "Glass Books (Etched, Stained, and Tempered Glass Pages)",
     "Category": [
-      "Gear",
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "28",
+    "Link": "DF8:28"
+  },
+  {
+    "Rule": "Hidden Text (Palimpsests and Secret Texts Concealed in Books)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "28",
+    "Link": "DF8:28"
+  },
+  {
+    "Rule": "Map Properties Table (Unremarkable Area, Obscure Area, Remarkable Location)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "28",
+    "Link": "DF8:28"
+  },
+  {
+    "Rule": "Text Language Table (Common, Rare, Obscure, Code, Hidden Text)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "28",
+    "Link": "DF8:28"
+  },
+  {
+    "Rule": "Arms and Armor as Treasure (Monsters Use Their Own Hoard Gear)",
+    "Category": [
+      "Treasure",
+      "Weapons",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "29",
+    "Link": "DF8:29"
+  },
+  {
+    "Rule": "Basic Set Melee Weapons Table (Random Weapon, Cost, and Weight)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "29",
+    "Link": "DF8:29"
+  },
+  {
+    "Rule": "Scroll Properties Table (Charged, Universal, Cloth, Metal, Stone, Leather, Clay Scrolls)",
+    "Category": [
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46680,8 +48080,59 @@
     "Link": "DF8:29"
   },
   {
-    "Rule": "Bizarre Weapons Table (Bow Harp, Disguised Knives, Sword Cane, Edged Cape)",
+    "Rule": "Scrolls Table (Casting Skill and Cost per Energy Point)",
     "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "29",
+    "Link": "DF8:29"
+  },
+  {
+    "Rule": "Martial Arts Melee Weapons Table (Random Weapon, Cost, and Weight)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "30",
+    "Link": "DF8:30"
+  },
+  {
+    "Rule": "Basic Set and Martial Arts Missile Weapons Tables",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "31",
+    "Link": "DF8:31"
+  },
+  {
+    "Rule": "Furious Fists to the Rescue (Alternate Martial Arts Weapons Table)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "31",
+    "Link": "DF8:31"
+  },
+  {
+    "Rule": "Projectile Type Table (Boffer, Barbed, Bodkin, Bowel Raker, Frog Crotch, Willow Leaf, Etc.)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "31",
+    "Link": "DF8:31"
+  },
+  {
+    "Rule": "Battle Fangs (Metal False Teeth for thr-1 cut Bites, -5 to Speak, $60)",
+    "Category": [
+      "Treasure",
       "Weapons"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46689,8 +48140,150 @@
     "Link": "DF8:32"
   },
   {
-    "Rule": "Weapon Quality Table",
+    "Rule": "Bizarre Weapons Table (Unusual Weapons Not Readily Available)",
     "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Blooming Knife (Blades Spring Open on Withdrawal for Extra Damage, $150)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Bow Harp (Bow and Musical Instrument, +5 CF)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Disguised Knives (Small and Large Knives Disguised as Pens, Pendants, Etc.)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Dwarven Crankbow (Crank-Fired Repeating Crossbow, RoF 3, $1,750)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Edged Cape (Cloak with Tiny Blades, thr(0.5) cut, $60)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Prodd Canister (Shot Ammunition for a Prodd, RoF 1×6, $10)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Shuriken Spinner (Throws Shuriken for Swing Damage, $15)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Size and Shape (SM and Race of Found Weapons, Armor, Clothing, and Tools)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Spiked Staff (Converts Instantly Between Staff and Spear, $210)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Spring Knife Bracer and Spring Bolt Bracer (Hidden Wrist Blade or Bolt)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Sword Cane (Smallsword Hidden in a Cane, $600)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Warbeak (Visor for Head-Butts, thr-1 pi+, $75)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "32",
+    "Link": "DF8:32"
+  },
+  {
+    "Rule": "Bizarre Weapons Stats (Dwarven Crankbow and Spinning Saw)",
+    "Category": [
+      "Treasure",
+      "Weapons",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Double-Sword (Two Parallel Blades, +1 per Die Damage, $2,400)",
+    "Category": [
+      "Treasure",
       "Weapons"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46698,8 +48291,101 @@
     "Link": "DF8:33"
   },
   {
-    "Rule": "Thrown Shields, as a Disc",
+    "Rule": "Dragonbone Weapons (Unbreakable Alchemically Treated Shafts and Handles, +24 CF)",
     "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Impact Maul and Impact Warhammer (Don't Become Unready After a Hit)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Poison Metal Weapons (Poisons Targets, Slowly Drains the Owner's HT, +49 CF)",
+    "Category": [
+      "Treasure",
+      "Weapons",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Poisonwood Weapons (Toxic Wood, Follow-Up Poison, +9 CF)",
+    "Category": [
+      "Treasure",
+      "Weapons",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Spinning Saw (Cranked Circular Saw, sw+1d cut, Costs FP, $900)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Tempered Glass Weapons (Elven Glass, +1 Damage per Die, +29 CF)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Weapon Quality Table (Cheap, Fine, Silver, Balanced, Dwarven, Elven, Meteoric, Orichalcum)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "33",
+    "Link": "DF8:33"
+  },
+  {
+    "Rule": "Armor Quality Table (Fine, Dwarven, Spiked, Elven, Thieves' Mail, Meteoric, Dragonhide)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "34",
+    "Link": "DF8:34"
+  },
+  {
+    "Rule": "Armor Table (Basic Set Armor Pieces and Complete Suits)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "34",
+    "Link": "DF8:34"
+  },
+  {
+    "Rule": "Blade-Edged Shield (Swing for sw-2 cut) and Throwing Shield",
+    "Category": [
+      "Treasure",
       "Armor",
       "Weapons"
     ],
@@ -46708,8 +48394,123 @@
     "Link": "DF8:35"
   },
   {
-    "Rule": "Chemicals (Goblin Nerve Tonic, Orcish Energy Brew, Jamming Glue Grenade)",
+    "Rule": "Dark One Living Armor (Lichen Colony that Bandages Wounds, +49 CF)",
     "Category": [
+      "Treasure",
+      "Armor",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Dragonbone Armor (1/3 Weight, Full DR vs. Lightning, +24 CF)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Giant-Spider Silk Armor (Cloth Armor Quality, +99 CF)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Highly Articulated Armor (2/3 DR Against Chinks in Armor, +19 CF)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Shield Quality Table (Spiked, Buckler, Mirrored, Throwing, Dwarven, Fine, Blade-Edged)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Shields Table (Light, Small, Medium, Large)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Thrown Shields (Stats for Throwing Light and Small Shields)",
+    "Category": [
+      "Treasure",
+      "Armor",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "35",
+    "Link": "DF8:35"
+  },
+  {
+    "Rule": "Black Dust (Grenade, Outlines Invisible Objects and Beings, $50)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Chemicals and Natural Preparations (Acid, Alchemist's Fire, Glow Vial, Anti-Toxin, Garlic)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Concoctions Table (Chemicals, Natural Preparations, Poisons, and Potions)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Druidic Fertilizer (A Year's Plant Growth in an Hour, $60)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Foul Pepper (Grenade, Sneezing and Retching Cloud, $50)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
       "Weapons"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46717,17 +48518,65 @@
     "Link": "DF8:36"
   },
   {
-    "Rule": "Natural Preparations (Black Dust, Druidic Fertilizer, Foul Pepper, Halfling Joy Powder)",
+    "Rule": "Goblin Nerve Tonic (+0.5 Basic Speed and +1 Initiative, but Ham-Fisted, $50)",
     "Category": [
-      "Gear"
+      "Treasure",
+      "Alchemy",
+      "Consumables"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "36",
     "Link": "DF8:36"
   },
   {
-    "Rule": "Poisons (Bane, Fire Toxin, Knockout Gas Grenade)",
+    "Rule": "Halfling Joy Powder (Grenade, Makes Targets Tipsy or Drunk, $55)",
     "Category": [
+      "Treasure",
+      "Alchemy",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Jamming Glue (Grenade, Stiffens Armor Joints and Jams Gear, $60)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Orcish Energy Brew (Restores 1d/2 FP from Exertion, May Nauseate, $45)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "36",
+    "Link": "DF8:36"
+  },
+  {
+    "Rule": "Alchemical Glue (Grenade, Win vs. ST 20 to Leave the Area, $1,000)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Bane (Race- or Monster-Specific Poison, 3d Damage, $50)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
       "Poison"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46735,19 +48584,165 @@
     "Link": "DF8:37"
   },
   {
-    "Rule": "Potions (Alchemical Glue, Euphoria Potion, Super-Speed Potion, Transparency Potion)",
+    "Rule": "Euphoria Potion (Grenade, Ecstasy for Five Minutes, $750)",
     "Category": [
-      "Gear",
-      "Magic"
+      "Treasure",
+      "Alchemy"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "37",
     "Link": "DF8:37"
   },
   {
-    "Rule": "Animal Figurines that Come to Life",
+    "Rule": "Fire Toxin (Severe Pain for Half an Hour, $250)",
     "Category": [
-      "Gear",
+      "Treasure",
+      "Alchemy",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Knockout Gas (Grenade, Giant-Lotus Pollen Causes Drowsiness, $300)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Luminous Dust (Glittering Dust, +1 to Find Hidden Doors, $20)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Poisons (Bladeblack, Demon's Brew, Monster Drool, Oozing Doom)",
+    "Category": [
+      "Treasure",
+      "Alchemy",
+      "Poison"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Potions (Agility, Alchemical Antidote, Alkahest, Balm of Regeneration, Death Potion)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Potions (Fire Resistance, Flight, Great Healing, Invisibility, Invulnerability, Liquid Ice)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Potions (Magebane, Magic Resistance, Major Healing, Minor Healing, Paut, Perception, Sleep)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Potions (Speed, Strength, Thieves' Oil, True Water, Universal Antidote, Weakness, Wisdom)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Super-Speed Potion (Speed Potion Plus Altered Time Rate, $2,500)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Transparency Potion (Makes a Cubic Foot of Matter Transparent for an Hour, $450)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Wolfsbane (Concoctions Table)",
+    "Category": [
+      "Treasure",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "37",
+    "Link": "DF8:37"
+  },
+  {
+    "Rule": "Bottomless Containers (Jar, Purse, Potion Belt, Backpack, Chest)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "38",
+    "Link": "DF8:38"
+  },
+  {
+    "Rule": "Dimensional Refuge (Doorway to a Pocket Dimension: Closet, Room, House, Palace, Arena)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "38",
+    "Link": "DF8:38"
+  },
+  {
+    "Rule": "Endurance Items (FP Battery for Physical Exertion: Boots, Bracers, Iron Ring, Jade Pendant)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "38",
+    "Link": "DF8:38"
+  },
+  {
+    "Rule": "Fabulous Animal Figurines (Giant Bear, Giant Tiger, Giant Eagle, Horse, Wolfpack)",
+    "Category": [
+      "Treasure",
+      "Magic",
       "Creatures"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46755,9 +48750,9 @@
     "Link": "DF8:38"
   },
   {
-    "Rule": "Bottomless Containers",
+    "Rule": "Unusual Items Table (Unique Magical Items with Powerful Functions)",
     "Category": [
-      "Gear",
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46765,29 +48760,31 @@
     "Link": "DF8:38"
   },
   {
-    "Rule": "Dimensional Refuge",
+    "Rule": "Arms of Ekeshti (Magical Prosthetics that Grant Extra Arms, $50,000)",
     "Category": [
-      "Gear",
-      "Magic"
+      "Treasure",
+      "Magic",
+      "Traits"
     ],
     "Book": "Dungeon Fantasy 8",
-    "Page": "38",
-    "Link": "DF8:38"
+    "Page": "39",
+    "Link": "DF8:39"
   },
   {
-    "Rule": "Endurance Items (Boots, Bracers, Iron Ring, Jade Pendant)",
+    "Rule": "Flying Objects (Flying Broom, Small and Large Flying Carpets, Flying Gazebo)",
     "Category": [
-      "Gear",
-      "Magic"
+      "Treasure",
+      "Magic",
+      "Vehicles"
     ],
     "Book": "Dungeon Fantasy 8",
-    "Page": "38",
-    "Link": "DF8:38"
+    "Page": "39",
+    "Link": "DF8:39"
   },
   {
-    "Rule": "Flying Objects (Broom, Flying Carpet, Gazebo)",
+    "Rule": "Spell Shield Containers (Snuffbox, Strongbox, Wooden Chest, False-Bottom Chest)",
     "Category": [
-      "Gear",
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46795,19 +48792,42 @@
     "Link": "DF8:39"
   },
   {
-    "Rule": "Stones of Knowledge (Gem stuck to body to give Skill)",
+    "Rule": "Stones of Knowledge (Gems Granting Skills or Languages, Risk of Phantom Voices)",
     "Category": [
-      "Gear",
-      "Magic"
+      "Treasure",
+      "Magic",
+      "Skills"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "39",
     "Link": "DF8:39"
   },
   {
-    "Rule": "Cursing Deck (and Cursing Deck Table), Djinn Bottle",
+    "Rule": "Cursing Deck (Thrown Cards Release Spells, $80,000)",
     "Category": [
-      "Gear",
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Cursing Deck Contents Table (Spell for Each Card)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Djinn Bottle (Traps Whoever Touches Its Seal Inside, $150,000)",
+    "Category": [
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46815,9 +48835,61 @@
     "Link": "DF8:40"
   },
   {
-    "Rule": "Levitating Platform, Miraculous Toolbelt, Power Bow, Shadow Cloak",
+    "Rule": "Dreadful Lash (Spiked Whip that Casts Terror on a Hit, $35,000)",
     "Category": [
-      "Gear",
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Gate Scroll (Single-Use Doorway to a Preset Destination, $25,000)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Gears of Time (Altered Time Rate for Up to 30 Turns, Risk to HT, $50,000)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Hellish Amulet (Immunity to Fire, Flaming Weapons, Aura of Flame, $210,000)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Unusual Items from Dungeon Fantasy 1 (Boots of Balance, Gem of Healing)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "40",
+    "Link": "DF8:40"
+  },
+  {
+    "Rule": "Helvetian Pike (Shape-Changing Polearm, Reach 2-5, $16,000)",
+    "Category": [
+      "Treasure",
+      "Magic",
       "Weapons"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46825,9 +48897,94 @@
     "Link": "DF8:41"
   },
   {
-    "Rule": "Ultima Ratio Regnum (Magical Canon)",
+    "Rule": "Levitating Platform (Hovering Disc Carries Gear and Follows Its Owner, $32,000)",
     "Category": [
-      "Weapons",
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Miraculous Toolbelt (Always Has the Right Tool, +1 Tool Kit for Any Skill, $18,500)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Never-Ending Scroll (Infinite Scroll Holding Many Texts, $55,000)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Power Bow (Stringless Bow that Fires Missile Spells) and Versatile Power Bow",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Seven-Yard Boots (Multiply Move by Seven, Devastating Slams, $137,500)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Shadow Cloak (Body of Shadow at Will, Jump Between Shadows, $750,000)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Unusual Items from Dungeon Fantasy 1 (Ironskin Amulet, Moly Amulet, Necklace of Fireballs)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Unusual Items from Dungeon Fantasy 1 (Salamander Amulet, Serpent's Amulet, Siege Stone)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "41",
+    "Link": "DF8:41"
+  },
+  {
+    "Rule": "Rare Artifacts (Arrow-Stopping Shirt, Bracers of Force, Crazy Legs, Demonhunter's Helm)",
+    "Category": [
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
@@ -46835,14 +48992,982 @@
     "Link": "DF8:42"
   },
   {
-    "Rule": "Wizards Staff and Wand of Power",
+    "Rule": "Rare Artifacts (Golden Helmet Crest, Grandfather's Sash, Helm of the Rat)",
     "Category": [
-      "Weapons",
+      "Treasure",
       "Magic"
     ],
     "Book": "Dungeon Fantasy 8",
     "Page": "42",
     "Link": "DF8:42"
+  },
+  {
+    "Rule": "Rare Artifacts Table (Items from Dungeon Fantasy 6 and Dungeon Fantasy 7)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Stiffening Rope (Becomes Rigid as an Iron Bar on Command, $10,525)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Three-Arrow Bow (Each Arrow Becomes Three, RoF 1×3, $29,000)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Ultima Ratio Regnum (Magical Cannon that Works Better for the Wealthy, $120,000)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Unstoppable Armor (Heavy Plate that Halves Fall and Collision Damage, $180,000)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Wizard's Staff and Wand of Power (Extra Enchantments, Power Item, Break for Energy)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "42",
+    "Link": "DF8:42"
+  },
+  {
+    "Rule": "Rare Artifacts (Aspergillum of High Power, Oil of Kingship, Staff of Earthquakes)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Astonishing Wrestling Oil, Jewels of Utshepit, Lucky Seven Necklace)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Crematory Urn, Demon Vessel, Elemental Jug, Flamethrower)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Demonhunter's Tassels, Spirit Knife, Instant Workshop)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Flaming Blade, Flashing Sunblade, Nightwraith, Orichalcum Spring Gun)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Hooded Robe of Protection, Maaukepu's Mask, Master Thief's Mail)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Mythic Corselet, Nightmantle, Peshkali Shield, Sun Armor, Visage of the God)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Preta Whistle, Scarab of Sentchtemt, Arrow of Negation, Conjuring Candle)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Rapier of Ruinas, Six-Sword Belt, Necros' Finger)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Sacred Shovel of Zombie Beheading)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Scroll of Arcane Defense, Scroll of Calling)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Sexton's Special Shovel, Sacred Scalpel, Apparel of the Adventuress)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Rare Artifacts (Ward of the Wolf, Bow of Su, Death's Reaper, Demonhealer)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Spheres of Weirdness (Purple, Yellow, Red, Green, Blue, Orange)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "43",
+    "Link": "DF8:43"
+  },
+  {
+    "Rule": "Attack Enchantments Table",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "44",
+    "Link": "DF8:44"
+  },
+  {
+    "Rule": "Enchantment Type Table (Attack, Buffs, Defense, Environmental, Influence)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "44",
+    "Link": "DF8:44"
+  },
+  {
+    "Rule": "Enchantments on Treasure (Any Item Type, Skill 15 or 20, Cast as if by Magery 3)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "44",
+    "Link": "DF8:44"
+  },
+  {
+    "Rule": "Buffs Enchantments Table",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "45",
+    "Link": "DF8:45"
+  },
+  {
+    "Rule": "Defense Enchantments Table",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "46",
+    "Link": "DF8:46"
+  },
+  {
+    "Rule": "Environmental Enchantments Table",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "46",
+    "Link": "DF8:46"
+  },
+  {
+    "Rule": "Influence Enchantments Table",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "47",
+    "Link": "DF8:47"
+  },
+  {
+    "Rule": "Power Reserves (Dedicated Reserve, Usable Only by the Item's Own Enchantments)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "47",
+    "Link": "DF8:47"
+  },
+  {
+    "Rule": "Power Table (Self-Powered Enchanted Items)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "47",
+    "Link": "DF8:47"
+  },
+  {
+    "Rule": "Enchantment and Power Items (Power Item Value Ignores Enchantments)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "48",
+    "Link": "DF8:48"
+  },
+  {
+    "Rule": "Rechargeable Reserve (Recharged by Blood, Fire, Gold, Moonlight, Music, Tears, Etc.)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "48",
+    "Link": "DF8:48"
+  },
+  {
+    "Rule": "Regenerating Reserve (Refills Automatically, as a Powerstone)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "48",
+    "Link": "DF8:48"
+  },
+  {
+    "Rule": "Weapon Enchantments Table (Melee, Missile, and Projectile Costs)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "48",
+    "Link": "DF8:48"
+  },
+  {
+    "Rule": "Armor Enchantments Table (Fortify, Deflect, Lighten)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "49",
+    "Link": "DF8:49"
+  },
+  {
+    "Rule": "Blood Drinker (Weapon Enchantment, Gains Energy for Physical Exertion from Damage)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "49",
+    "Link": "DF8:49"
+  },
+  {
+    "Rule": "Dismemberment (Weapon Enchantment, Crippled Limbs Are Cut Off)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "49",
+    "Link": "DF8:49"
+  },
+  {
+    "Rule": "Shield Enchantments Table (Lighten, Deflect, Dancing Shield, Defending Shield)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "49",
+    "Link": "DF8:49"
+  },
+  {
+    "Rule": "Vital Seeker (Weapon Enchantment, Offsets Penalties to Hit Vitals)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "49",
+    "Link": "DF8:49"
+  },
+  {
+    "Rule": "Supernatural Origins (Alchemical, Artistic, Chi, Cosmic, Divine, Druidic, Emotion, Magical)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "50",
+    "Link": "DF8:50"
+  },
+  {
+    "Rule": "Supernatural Origins (Materials, Moral Force, Psionic, Racial, Spirit, Will)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "50",
+    "Link": "DF8:50"
+  },
+  {
+    "Rule": "Supernatural Origins Table (Non-Magical Sources of Enchantments)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Supernatural"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "50",
+    "Link": "DF8:50"
+  },
+  {
+    "Rule": "Accelerated Aging (Curse, Critical Failure on Daily HT Roll Costs 1 HT)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Bad Luck (Curse, Owner Gains Unluckiness)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Burden (Curse, Item Counts Double for Encumbrance, Lose a Fitness Level)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Class Restriction (Curse, Item Only Affects One Class of Being)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Corrupting (Curse, Owner Slowly Gains a Disadvantage)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Curses and Item Value (Curse CFs Apply Only to the Enchantments)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations",
+      "Calculations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Curses Table (Drawbacks on Enchanted Items)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Distracting (Curse, Owner Becomes Absent-Minded)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Eats Other Items (Curse, Consumes the Owner's Possessions)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Mystical Backlash and Physical Backlash (Curses Triggered by Using the Item)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "51",
+    "Link": "DF8:51"
+  },
+  {
+    "Rule": "Haunted (Curse, Item Attracts Monsters Who Want It)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Jinx (Curse, Allies Within One Yard Get -1 to DX Rolls)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Lifebane (Curse, Item and User Seem Lifebane)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Permanent Implant (Curse, Item Attaches Itself to the User's Body)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Race Restriction, Target and Use (Curses Limiting Who the Item Affects or Serves)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Self-Consuming (Curse, Item Loses HT Each Use)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Spirit Trap (Curse, Item Holds a Malevolent Entity that Wants Out)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations",
+      "Spirits"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Strong and Faint Signature (Curses, Item Is Easy to Find Magically)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Time Restrictions (Curse, Works Only by Day, Night, or Moon Phase)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Toxic Aura (Curse, Injures Everyone Nearby Each Day)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Troubled Sleep (Curse, Insomnia, Nightmares, or Sleepwalking)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Use Limit (Curse, Item Usable Only 1d Times a Day)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Voices (Curse, Owner Hears Phantom Voices)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Weirdness Magnet (Curse, Owner Attracts Strange Events)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Willful Device and Very Willful Device (Curses, Item Must Be Forced to Work)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Limitations"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "52",
+    "Link": "DF8:52"
+  },
+  {
+    "Rule": "Decorative Embellishments (Reaction and Merchant Bonuses for Ornate Items)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "53",
+    "Link": "DF8:53"
+  },
+  {
+    "Rule": "Soft Item Embellishments (Branding, Patchwork, Fringe, Lace, Feathers, Fur Trim)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "53",
+    "Link": "DF8:53"
+  },
+  {
+    "Rule": "Soft Item Embellishments (Fine or Exceptional Material, Dyed, Block Printing, Resist Dyed)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "53",
+    "Link": "DF8:53"
+  },
+  {
+    "Rule": "Soft Items Embellishment Table (Cloth, Leather, and Paper Items)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "53",
+    "Link": "DF8:53"
+  },
+  {
+    "Rule": "Cosmetic Damage (Damaged Decorated Items Lose Value)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "54",
+    "Link": "DF8:54"
+  },
+  {
+    "Rule": "Hard Item Embellishments (Fine or Exceptional Material, Fringe, Beads/Nails, Branding)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "54",
+    "Link": "DF8:54"
+  },
+  {
+    "Rule": "Hard Item Embellishments (Painting/Enamel, Relief, Inlay, Silver Plating, Gilding, Jeweled)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "54",
+    "Link": "DF8:54"
+  },
+  {
+    "Rule": "Hard Items Embellishment Table (Metal, Wood, Pottery, and Other Rigid Items)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "54",
+    "Link": "DF8:54"
+  },
+  {
+    "Rule": "Soft Item Embellishments (Beading, Bells, Embroidery, Tattooed, Tapestry Weaving, Quilting)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "54",
+    "Link": "DF8:54"
+  },
+  {
+    "Rule": "Decorative Motif Table (Animals, Monsters, Figures, Landscapes, Objects, Abstract Designs)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "55",
+    "Link": "DF8:55"
+  },
+  {
+    "Rule": "Animate Features (Rolling Clouds, Running Water, Moving Stars and Figures, Shifting Colors)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Aura of Sensation (Cold, Sorrow, Joy, Fear, Confusion)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Auras"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Implausible Material (Basalt, Bone/Teeth, Darkness, Ebony, Flame, Flower Petals, Ice)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Implausible Material (Sandstone, Seashell)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Noisy Operation (Musical Chiming, Wordless Singing, Pained Screaming, Thunderclap)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Supernatural Embellishments Table (Cosmetic Magical Features)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Supernatural Scent (Flowers, Spices, Blood, Decay, Brimstone, Smoke)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Visible Trail (Sparkling Motes, Faint Glow, Pale Mist, Black Mist)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "56",
+    "Link": "DF8:56"
+  },
+  {
+    "Rule": "Coordinating Appearances (Decorative Styles for Cultures and Races)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Social Studies (Item Origins and History)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Supernatural Features (Altered Reflection, Casts No Shadow, Wrong Shadow, Flashes Brightly)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Supernatural Features (Clean, Dirty, Damp, Dry, Bloody, Empathic)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Supernatural Features (Faint Glow, Glowing Parts, Spectral, Spirit Aura, Blurry)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Supernatural Features (Humming, Vibrates, Always Warm or Cool, Points a Direction, Level)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "57",
+    "Link": "DF8:57"
+  },
+  {
+    "Rule": "Previous Owner Table (Events, Societies, and Individuals Tied to an Item's History)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "58",
+    "Link": "DF8:58"
+  },
+  {
+    "Rule": "Class Table (Monster Classes for Treasure Results)",
+    "Category": [
+      "Treasure",
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "59",
+    "Link": "DF8:59"
+  },
+  {
+    "Rule": "Race Table (Races for Treasure Results)",
+    "Category": [
+      "Treasure",
+      "Racial Template"
+    ],
+    "Book": "Dungeon Fantasy 8",
+    "Page": "59",
+    "Link": "DF8:59"
   },
   {
     "Rule": "Conjured Enhancement (Dungeon Fantasy)",
