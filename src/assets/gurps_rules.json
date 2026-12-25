@@ -171726,8 +171726,7 @@
   {
     "Rule": "Gods of Commerce (Morality, Elements and Special Powers)",
     "Category": [
-      "Divinity",
-      "DFRPG"
+      "Divinity"
     ],
     "Book": "Pyramid #3/100",
     "Page": "28",
@@ -171737,8 +171736,7 @@
     "Rule": "Commerce God Holy Abilities (Charisma, Luck, Serendipity, Etc.)",
     "Category": [
       "Divinity",
-      "Traits",
-      "DFRPG"
+      "Traits"
     ],
     "Book": "Pyramid #3/100",
     "Page": "29",
@@ -171747,8 +171745,7 @@
   {
     "Rule": "Roles of Coin (Commerce Clerics and Holy Warriors in Other Roles)",
     "Category": [
-      "Divinity",
-      "DFRPG"
+      "Divinity"
     ],
     "Book": "Pyramid #3/100",
     "Page": "29",
@@ -171757,8 +171754,7 @@
   {
     "Rule": "Tycoon Talent (9 points/level, Commerce God Power Talent)",
     "Category": [
-      "Talents",
-      "DFRPG"
+      "Talents"
     ],
     "Book": "Pyramid #3/100",
     "Page": "29",
@@ -171768,8 +171764,7 @@
     "Rule": "Commerce Priest Spells (Spell List by Power Investiture)",
     "Category": [
       "Spells",
-      "Divinity",
-      "DFRPG"
+      "Divinity"
     ],
     "Book": "Pyramid #3/100",
     "Page": "30",
@@ -171779,8 +171774,17 @@
     "Rule": "Commerce Priests (Cleric Template Changes)",
     "Category": [
       "Templates",
-      "Divinity",
-      "DFRPG"
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "30",
+    "Link": "PY100:30"
+  },
+  {
+    "Rule": "Mercantile Holy Warriors (Holy and Unholy Warrior Template Changes)",
+    "Category": [
+      "Templates",
+      "Divinity"
     ],
     "Book": "Pyramid #3/100",
     "Page": "30",
@@ -171790,8 +171794,7 @@
     "Rule": "James Trima (250-Point Commerce Cleric)",
     "Category": [
       "NPCs",
-      "Divinity",
-      "DFRPG"
+      "Divinity"
     ],
     "Book": "Pyramid #3/100",
     "Page": "31",
@@ -172409,6 +172412,128 @@
     "Link": "PY11:25"
   },
   {
+    "Rule": "Expert Skill (Folklore)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "5",
+    "Link": "PY111:5"
+  },
+  {
+    "Rule": "Power of Death (Death-Ritual Damage Bonuses for Guns and Ammunition)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "5",
+    "Link": "PY111:5"
+  },
+  {
+    "Rule": "Power of Symbols (Holy Symbol and Mystical Symbol Firearms)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "6",
+    "Link": "PY111:6"
+  },
+  {
+    "Rule": "Power of Words (Protective Inscriptions on Firearms)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "6",
+    "Link": "PY111:6"
+  },
+  {
+    "Rule": "Power of Materials (Firearm Decanic Correspondences)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "7",
+    "Link": "PY111:7"
+  },
+  {
+    "Rule": "Bullet With Your Name On It (Ritual Path Magic Spell, 75 Energy)",
+    "Category": [
+      "Magic",
+      "Spells",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "8",
+    "Link": "PY111:8"
+  },
+  {
+    "Rule": "Power of Names (Named Guns and Bullets Bearing a Target's Name)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "8",
+    "Link": "PY111:8"
+  },
+  {
+    "Rule": "Power of Rituals (Cursing and Blessing Firearms, Freeshooters)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "8",
+    "Link": "PY111:8"
+  },
+  {
+    "Rule": "Essential Gunpowder (Regular Spell)",
+    "Category": [
+      "Magic",
+      "Spells",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "9",
+    "Link": "PY111:9"
+  },
+  {
+    "Rule": "Power of Gunpowder and Power of Totems (Gun Folk Magic)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "9",
+    "Link": "PY111:9"
+  },
+  {
+    "Rule": "Firearm Hex (Sorcery Spell, 81 Points)",
+    "Category": [
+      "Magic",
+      "Spells",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "10",
+    "Link": "PY111:10"
+  },
+  {
+    "Rule": "Power of Sounds (Gunshot Curses and Lifting Them)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "10",
+    "Link": "PY111:10"
+  },
+  {
     "Rule": "The Wrestler PC Profession Template",
     "Category": [
       "DFRPG",
@@ -172417,6 +172542,36 @@
     "Book": "Pyramid #3/111",
     "Page": "12",
     "Link": "PY111:12"
+  },
+  {
+    "Rule": "Being a Drag (Wrestlers Preventing Escape by Strong or Mobile Foes)",
+    "Category": [
+      "Combat",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "13",
+    "Link": "PY111:13"
+  },
+  {
+    "Rule": "Wrestler Customization Notes and Special Wrestler Traits",
+    "Category": [
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "13",
+    "Link": "PY111:13"
+  },
+  {
+    "Rule": "Wrestler Skills (Immovable Stance, Parry Missile Weapons, Push)",
+    "Category": [
+      "Skills",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "13",
+    "Link": "PY111:13"
   },
   {
     "Rule": "Wrestling Master [10 points]",
@@ -172429,6 +172584,26 @@
     "Link": "PY111:13"
   },
   {
+    "Rule": "Making Wrestlers Useful",
+    "Category": [
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "14",
+    "Link": "PY111:14"
+  },
+  {
+    "Rule": "Mamie Q (246-Point Human Wrestler, Sample Character)",
+    "Category": [
+      "NPCs",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "14",
+    "Link": "PY111:14"
+  },
+  {
     "Rule": "Wrestlers in GURPS",
     "Category": [
       "Traits"
@@ -172436,6 +172611,151 @@
     "Book": "Pyramid #3/111",
     "Page": "14",
     "Link": "PY111:14"
+  },
+  {
+    "Rule": "Astroduel! (Car Wars in Space Campaign Setting, Alliance Space)",
+    "Category": [
+      "Setting",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "15",
+    "Link": "PY111:15"
+  },
+  {
+    "Rule": "Astroduel Star-System Categories and Local Government Table",
+    "Category": [
+      "Setting",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "17",
+    "Link": "PY111:17"
+  },
+  {
+    "Rule": "Astroduel Tournaments (Arenas, Prizes and Sponsorship)",
+    "Category": [
+      "Setting",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "18",
+    "Link": "PY111:18"
+  },
+  {
+    "Rule": "Braintaping (Astroduel Clone-Body Mind Transfer Costs)",
+    "Category": [
+      "Setting",
+      "Space",
+      "Medical"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "18",
+    "Link": "PY111:18"
+  },
+  {
+    "Rule": "Astroduel Characters and Campaigns (Skills, Reputation (Astroduel), Getting a Ship)",
+    "Category": [
+      "Characters",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "19",
+    "Link": "PY111:19"
+  },
+  {
+    "Rule": "The Starway (Subspace Star-Gate Travel)",
+    "Category": [
+      "Space",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "19",
+    "Link": "PY111:19"
+  },
+  {
+    "Rule": "Starway Encounters Table (Astroduel)",
+    "Category": [
+      "Encounters",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "20",
+    "Link": "PY111:20"
+  },
+  {
+    "Rule": "Astroduel Spacecraft Design (10- to 100-Ton TL9 Starships)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "21",
+    "Link": "PY111:21"
+  },
+  {
+    "Rule": "Subspace Portal (TL^, Star Gate)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "21",
+    "Link": "PY111:21"
+  },
+  {
+    "Rule": "Paladin (TL9 Astrodueling Spacecraft)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "22",
+    "Link": "PY111:22"
+  },
+  {
+    "Rule": "Starhopper (TL9 Courier Spacecraft)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "22",
+    "Link": "PY111:22"
+  },
+  {
+    "Rule": "Tektite Starhauler (TL9 Space Truck)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "23",
+    "Link": "PY111:23"
+  },
+  {
+    "Rule": "Truck Stop Star Gate (TL10 Gate Station)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "23",
+    "Link": "PY111:23"
+  },
+  {
+    "Rule": "Dueling Missile Statistics (Astroduel Missile Ammunition)",
+    "Category": [
+      "Weapons",
+      "Space",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "24",
+    "Link": "PY111:24"
   },
   {
     "Rule": "Ambush Predator Style",
@@ -172621,6 +172941,141 @@
     "Link": "PY111:29"
   },
   {
+    "Rule": "Creepy Charly (12-Point Contact, Specialist Arms Dealer)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/111",
+    "Page": "31",
+    "Link": "PY111:31"
+  },
+  {
+    "Rule": "Brute Warrior and Cerebral Modules (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "4",
+    "Link": "PY113:4"
+  },
+  {
+    "Rule": "Five Easy Pieces (Building a 250-Point Delver from Five 50-Point Modules)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "4",
+    "Link": "PY113:4"
+  },
+  {
+    "Rule": "Crusader and Finesse Warrior Modules (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "5",
+    "Link": "PY113:5"
+  },
+  {
+    "Rule": "Leader, Lore-Master, Mage, Master Archer and Medic Modules (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "6",
+    "Link": "PY113:6"
+  },
+  {
+    "Rule": "Monk, Nature Priest, Outdoorsy and Physical Modules (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "7",
+    "Link": "PY113:7"
+  },
+  {
+    "Rule": "Priest, Rogue, Social and Spellsinger Modules (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "Templates",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "8",
+    "Link": "PY113:8"
+  },
+  {
+    "Rule": "Problems, Final Customization and Character Advancement (Five Easy Pieces)",
+    "Category": [
+      "Character Creation",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "9",
+    "Link": "PY113:9"
+  },
+  {
+    "Rule": "Using Five Easy Pieces in GURPS Dungeon Fantasy (Conversion Notes)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "11",
+    "Link": "PY113:11"
+  },
+  {
+    "Rule": "Sergeant Emily Gore (248-Point Human Mercenary, Sample Character)",
+    "Category": [
+      "NPCs",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "12",
+    "Link": "PY113:12"
+  },
+  {
+    "Rule": "Simple Spell Components (Single-Spell, College and General Components)",
+    "Category": [
+      "Magic",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "13",
+    "Link": "PY113:13"
+  },
+  {
+    "Rule": "Master of Components (1 Point) and Fast-Draw (Spell Components)",
+    "Category": [
+      "Traits",
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "14",
+    "Link": "PY113:14"
+  },
+  {
+    "Rule": "Spell Component Effects and Example Components by College",
+    "Category": [
+      "Magic",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "14",
+    "Link": "PY113:14"
+  },
+  {
     "Rule": "Cockamander",
     "Category": [
       "Creatures"
@@ -172630,9 +173085,10 @@
     "Link": "PY113:16"
   },
   {
-    "Rule": "Cockamander Eggs",
+    "Rule": "Explosive and Incendiary Eggs (Cockamander Eggs, 3d Burning Explosion, $100)",
     "Category": [
-      "Weapons"
+      "Weapons",
+      "Treasure"
     ],
     "Book": "Pyramid #3/113",
     "Page": "17",
@@ -172649,18 +173105,19 @@
     "Link": "PY113:17"
   },
   {
-    "Rule": "Paragriff and Paragriff Familiar",
+    "Rule": "Horn of Virtue (Virtuous Maid Horn, Truthfulness Elixir, $10,000)",
     "Category": [
-      "Creatures"
+      "Gear",
+      "Treasure"
     ],
     "Book": "Pyramid #3/113",
     "Page": "18",
     "Link": "PY113:18"
   },
   {
-    "Rule": "Unicorn Zombie Horn",
+    "Rule": "Paragriff and Paragriff Familiar (38 Points)",
     "Category": [
-      "Gear"
+      "Creatures"
     ],
     "Book": "Pyramid #3/113",
     "Page": "18",
@@ -172685,6 +173142,16 @@
     "Link": "PY113:19"
   },
   {
+    "Rule": "A Fishy Feast (Deep Chimera Meat, Fugu, Liver and Electric Glands)",
+    "Category": [
+      "Creatures",
+      "Treasure"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "20",
+    "Link": "PY113:20"
+  },
+  {
     "Rule": "Needleman Demon",
     "Category": [
       "Creatures"
@@ -172703,9 +173170,10 @@
     "Link": "PY113:21"
   },
   {
-    "Rule": "Needleman Needles",
+    "Rule": "Needles and Skin (Needleman Needles, Ink Glands and Tattooed Skin)",
     "Category": [
-      "Creatures"
+      "Gear",
+      "Treasure"
     ],
     "Book": "Pyramid #3/113",
     "Page": "21",
@@ -172721,23 +173189,194 @@
     "Link": "PY113:22"
   },
   {
-    "Rule": "Helmet Thief's Sinew and Helm",
+    "Rule": "Sinew and Helm (Helmet Thief's Helmet and Crossbow Sinew)",
     "Category": [
-      "Creatures",
-      "Gear"
+      "Gear",
+      "Treasure"
     ],
     "Book": "Pyramid #3/113",
     "Page": "22",
     "Link": "PY113:22"
   },
   {
-    "Rule": "Grutel's Hair and Bones",
+    "Rule": "Hair and Bones (Grutel Iron Skeleton and Copper Hair)",
     "Category": [
-      "Creatures"
+      "Gear",
+      "Treasure"
     ],
     "Book": "Pyramid #3/113",
     "Page": "23",
     "Link": "PY113:23"
+  },
+  {
+    "Rule": "Deep One (Fish-Man, Elder Thing)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "24",
+    "Link": "PY113:24"
+  },
+  {
+    "Rule": "Dire Kraken (Whirlpool Spin)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "24",
+    "Link": "PY113:24"
+  },
+  {
+    "Rule": "Giant Piranha",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "24",
+    "Link": "PY113:24"
+  },
+  {
+    "Rule": "Lernaean Hydra",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "25",
+    "Link": "PY113:25"
+  },
+  {
+    "Rule": "Merfolk (25-Point Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "25",
+    "Link": "PY113:25"
+  },
+  {
+    "Rule": "Merfolk (Merman and Mermaid)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "25",
+    "Link": "PY113:25"
+  },
+  {
+    "Rule": "Naga (Water-Guarding Snake, Storm and Boons)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "26",
+    "Link": "PY113:26"
+  },
+  {
+    "Rule": "Nix (Water Faerie, Nix Song)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "26",
+    "Link": "PY113:26"
+  },
+  {
+    "Rule": "Octopus-Folk",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "27",
+    "Link": "PY113:27"
+  },
+  {
+    "Rule": "Sea Hag (Evil Eye)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "27",
+    "Link": "PY113:27"
+  },
+  {
+    "Rule": "Water Beetle",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "27",
+    "Link": "PY113:27"
+  },
+  {
+    "Rule": "Annihilating Doorknob (Evil Rune Trap)",
+    "Category": [
+      "Traps",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "30",
+    "Link": "PY113:30"
+  },
+  {
+    "Rule": "Heaven and Earth (Crushing Room Trap)",
+    "Category": [
+      "Traps",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "30",
+    "Link": "PY113:30"
+  },
+  {
+    "Rule": "Bloody Cottontail (Killer Rabbit Monster)",
+    "Category": [
+      "Creatures",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "31",
+    "Link": "PY113:31"
+  },
+  {
+    "Rule": "Hopping Mad (Killer Rabbit Trap)",
+    "Category": [
+      "Traps",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "31",
+    "Link": "PY113:31"
+  },
+  {
+    "Rule": "Penrose Staircase (Illusion Trap)",
+    "Category": [
+      "Traps",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "31",
+    "Link": "PY113:31"
+  },
+  {
+    "Rule": "The Upside-Down Swimmer (Cursed Water Trap)",
+    "Category": [
+      "Traps",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "31",
+    "Link": "PY113:31"
+  },
+  {
+    "Rule": "Mystical Runes (VH) (New Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/113",
+    "Page": "32",
+    "Link": "PY113:32"
   },
   {
     "Rule": "Burning Death (Incantation Spell)",
@@ -177500,6 +178139,16 @@
     "Link": "PY50:9"
   },
   {
+    "Rule": "Deathbolt and Command Undead (Gray Necromancer Spells)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "10",
+    "Link": "PY50:10"
+  },
+  {
     "Rule": "New Necromantic Ability: Animate Dead",
     "Category": [
       "Traits"
@@ -177517,6 +178166,27 @@
     "Book": "Pyramid #3/50",
     "Page": "11",
     "Link": "PY50:11"
+  },
+  {
+    "Rule": "New Magical or Power Talent Power-Up (Alternative Talents)",
+    "Category": [
+      "Traits",
+      "Talents",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "11",
+    "Link": "PY50:11"
+  },
+  {
+    "Rule": "Infernal Flame, Infernal Flame Jet, Infernal Fireball and Command Demon (Diabolist Spells)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "12",
+    "Link": "PY50:12"
   },
   {
     "Rule": "Death Knight [+50]",
@@ -177630,6 +178300,25 @@
     "Link": "PY50:17"
   },
   {
+    "Rule": "Beyond the Impossible (Divine Favor Above 18)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "18",
+    "Link": "PY50:18"
+  },
+  {
+    "Rule": "Combined Prayers and Dual Prayers (20 points) (Divine Favor Power-Ups)",
+    "Category": [
+      "Divinity",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "18",
+    "Link": "PY50:18"
+  },
+  {
     "Rule": "New Learned Prayers (Divine Favor 16+)",
     "Category": [
       "Divinity"
@@ -177649,6 +178338,44 @@
     "Link": "PY50:18"
   },
   {
+    "Rule": "Updating Existing Prayers (Resurrection and Earthquake as History-Shaping Miracles)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "19",
+    "Link": "PY50:19"
+  },
+  {
+    "Rule": "Super Dungeons (Origins, Giant Vaults, Underground Watercourses, Mapping)",
+    "Category": [
+      "Setting",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "20",
+    "Link": "PY50:20"
+  },
+  {
+    "Rule": "Adventuring in Super-Deep Dungeons (Supplies, Fatigue, Missile Weapons, Boats)",
+    "Category": [
+      "Environment"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "21",
+    "Link": "PY50:21"
+  },
+  {
+    "Rule": "The Caverns of Willowdeep (Super Dungeon Adventure Location)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "21",
+    "Link": "PY50:21"
+  },
+  {
     "Rule": "Underground Travel Move and Fatigue Loss",
     "Category": [
       "Environment"
@@ -177656,6 +178383,16 @@
     "Book": "Pyramid #3/50",
     "Page": "21",
     "Link": "PY50:21"
+  },
+  {
+    "Rule": "Willowdeep Random Encounter Tables (Tunnel, Cave and River Encounters)",
+    "Category": [
+      "Encounters",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "22",
+    "Link": "PY50:22"
   },
   {
     "Rule": "Giant Crab",
@@ -177685,6 +178422,71 @@
     "Link": "PY50:25"
   },
   {
+    "Rule": "Map of Willowdeep",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "26",
+    "Link": "PY50:26"
+  },
+  {
+    "Rule": "Demolisher Gear (Engineer, Gunner and Mad Bomber Loadouts)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "28",
+    "Link": "PY50:28"
+  },
+  {
+    "Rule": "Justiciar Gear (King's Man, Mage Hunter or Watchman and Retriever Loadouts)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "29",
+    "Link": "PY50:29"
+  },
+  {
+    "Rule": "Mentalist Gear (Basic and Well-Armed Mentalist Loadouts)",
+    "Category": [
+      "Gear",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "30",
+    "Link": "PY50:30"
+  },
+  {
+    "Rule": "Monster Slaver Gear (Active Trapper and Lurker Loadouts)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "31",
+    "Link": "PY50:31"
+  },
+  {
+    "Rule": "Musketeer Gear (Bruiser, Gun Bunny and Sniper Loadouts)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "31",
+    "Link": "PY50:31"
+  },
+  {
+    "Rule": "Mystic Knight Gear (Using Knight Loadouts)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "32",
+    "Link": "PY50:32"
+  },
+  {
     "Rule": "Assassin Perks (Bane Brewer)",
     "Category": [
       "Traits"
@@ -177695,6 +178497,15 @@
   },
   {
     "Rule": "Assassin Power-Ups (Backstabber, Focused Fury, Nondetection)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "33",
+    "Link": "PY50:33"
+  },
+  {
+    "Rule": "Weapon Master (Assassin's Weapons) (30 points)",
     "Category": [
       "Traits"
     ],
@@ -177719,6 +178530,15 @@
     "Book": "Pyramid #3/50",
     "Page": "34",
     "Link": "PY50:34"
+  },
+  {
+    "Rule": "From Hell (Monster Suffix, Turns a Monster into a Demon)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/50",
+    "Page": "37",
+    "Link": "PY50:37"
   },
   {
     "Rule": "Abominable and Animated Snowman",
