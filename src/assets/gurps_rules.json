@@ -171291,6 +171291,570 @@
     "Link": "PY1:35"
   },
   {
+    "Rule": "Impulse Control Agency System (Action, Scene, Session, Adventure and Campaign Lengths)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "4",
+    "Link": "PY100:4"
+  },
+  {
+    "Rule": "Enhanced (IP or VP) Refresh and Game Time Enhancement",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "5",
+    "Link": "PY100:5"
+  },
+  {
+    "Rule": "Impulse Points (IP) Advantage (5 points/level)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "5",
+    "Link": "PY100:5"
+  },
+  {
+    "Rule": "Villainous Points (VP) Disadvantage (-5 points/level)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "5",
+    "Link": "PY100:5"
+  },
+  {
+    "Rule": "Decreased (IP or VP) Refresh",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "6",
+    "Link": "PY100:6"
+  },
+  {
+    "Rule": "Spending and Gaining Impulse and Villainous Points",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "6",
+    "Link": "PY100:6"
+  },
+  {
+    "Rule": "Campaign and Character Fidelity (IP Rewards and Penalties Table) and Losing Points",
+    "Category": [
+      "Character Points",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "7",
+    "Link": "PY100:7"
+  },
+  {
+    "Rule": "New Impulse Buys (Big Entrance, Celerity, Default Skill Use, Lucky Break, Etc.)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "7",
+    "Link": "PY100:7"
+  },
+  {
+    "Rule": "Really BAD Impulses (Villainous Points and Basic Abstract Difficulty)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "7",
+    "Link": "PY100:7"
+  },
+  {
+    "Rule": "I'm a Leaf on the Wind! (Impulse Buy, +1 Basic Move per Point)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "8",
+    "Link": "PY100:8"
+  },
+  {
+    "Rule": "The Buck Stops Here (Converting Luck Traits to Impulse and Villainous Points)",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "8",
+    "Link": "PY100:8"
+  },
+  {
+    "Rule": "Roll Bonus and What Goes Around (Impulse Buys)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "9",
+    "Link": "PY100:9"
+  },
+  {
+    "Rule": "Gabbett-Fairfax Mars, .36 Mars (TL6 Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "10",
+    "Link": "PY100:10"
+  },
+  {
+    "Rule": "Mortimer Repeating Pistol, .55 Flintlock (TL5 Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "10",
+    "Link": "PY100:10"
+  },
+  {
+    "Rule": "Orbea Mod 1863, 12×16mm Lefacheux (TL5 Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "10",
+    "Link": "PY100:10"
+  },
+  {
+    "Rule": "H&K CAW, 18.5×76mmB Olin (TL8 Shotgun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "11",
+    "Link": "PY100:11"
+  },
+  {
+    "Rule": "Handguns Table (Infinite Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "11",
+    "Link": "PY100:11"
+  },
+  {
+    "Rule": "Mauser P45, 9×19mm Parabellum (TL7 Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "11",
+    "Link": "PY100:11"
+  },
+  {
+    "Rule": "Red Eye Arms Model 1, .22 LR (TL8 Pistol)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "11",
+    "Link": "PY100:11"
+  },
+  {
+    "Rule": "Glisenti Cei-Rigotti, 6.5×52mm Mannlicher-Carcano (TL6 Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "12",
+    "Link": "PY100:12"
+  },
+  {
+    "Rule": "Mauser StG45, 7.92×33mm Kurz (TL7 Assault Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "12",
+    "Link": "PY100:12"
+  },
+  {
+    "Rule": "Schulhof Modell I, 11.15×58mmR Werndl (TL5 Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "12",
+    "Link": "PY100:12"
+  },
+  {
+    "Rule": "Shotguns Table (Infinite Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "12",
+    "Link": "PY100:12"
+  },
+  {
+    "Rule": "Auto-Ordnance M1918 Persuader, .45 ACP (TL6 Submachine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "13",
+    "Link": "PY100:13"
+  },
+  {
+    "Rule": "Izhmash AS-61, 7.62×55mmB (TL7 Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "13",
+    "Link": "PY100:13"
+  },
+  {
+    "Rule": "Maadi-Griffin Model 92, .50 Browning (TL8 Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "13",
+    "Link": "PY100:13"
+  },
+  {
+    "Rule": "Rifles Table (Infinite Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "13",
+    "Link": "PY100:13"
+  },
+  {
+    "Rule": "Steyr IWS 2000, 14.5×170mmRB Steyr (TL8 Anti-Materiel Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "13",
+    "Link": "PY100:13"
+  },
+  {
+    "Rule": "ARES FMG, 9×19mm Parabellum (TL8 Folding Submachine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "14",
+    "Link": "PY100:14"
+  },
+  {
+    "Rule": "H&K MP11, 4.73×25mm Dynamit-Nobel (TL8 Submachine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "14",
+    "Link": "PY100:14"
+  },
+  {
+    "Rule": "MAN TuF-MG18, 13×92mmSR Mauser (TL6 Machine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "14",
+    "Link": "PY100:14"
+  },
+  {
+    "Rule": "Submachine Guns Table (Infinite Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "14",
+    "Link": "PY100:14"
+  },
+  {
+    "Rule": "FN-Browning BRG-15, 15.5×106mm Browning (TL8 Machine Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "15",
+    "Link": "PY100:15"
+  },
+  {
+    "Rule": "Machine Guns and Ammunition Tables (Infinite Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "15",
+    "Link": "PY100:15"
+  },
+  {
+    "Rule": "Galactic Operations Directorate (GOD, TL12^ Imperial Secret Service Organization)",
+    "Category": [
+      "Organizations",
+      "Space"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "18",
+    "Link": "PY100:18"
+  },
+  {
+    "Rule": "Archangel-Class Special Agents (GOD Operative Template Guidelines)",
+    "Category": [
+      "Templates",
+      "Space"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "19",
+    "Link": "PY100:19"
+  },
+  {
+    "Rule": "Cherubim-Class Courier (TL12^ Starship)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "19",
+    "Link": "PY100:19"
+  },
+  {
+    "Rule": "Yezendi Antimatter Syndicate (TL12 Criminal Organization)",
+    "Category": [
+      "Organizations",
+      "Space"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "20",
+    "Link": "PY100:20"
+  },
+  {
+    "Rule": "Yezendi (20-Point Alien Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Space"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "23",
+    "Link": "PY100:23"
+  },
+  {
+    "Rule": "Yezendi Lenses (Astrologer, Unstarred, Questioner)",
+    "Category": [
+      "Racial Template",
+      "Lens"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "23",
+    "Link": "PY100:23"
+  },
+  {
+    "Rule": "Ultra-Tech Garments Table (TL9+ Clothing Costs and Weights)",
+    "Category": [
+      "Gear",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "24",
+    "Link": "PY100:24"
+  },
+  {
+    "Rule": "Fashion Technologies (Outfit Cost Reaction Bonuses) and Conventional Garments",
+    "Category": [
+      "Gear",
+      "Influence"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "25",
+    "Link": "PY100:25"
+  },
+  {
+    "Rule": "Varicloth, Other Programmable Clothing and Bioplastic (Fashion)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "25",
+    "Link": "PY100:25"
+  },
+  {
+    "Rule": "Force Suit (TL12^ Fashion)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "26",
+    "Link": "PY100:26"
+  },
+  {
+    "Rule": "Other Fashion Materials (Kinetic Fabric, Magnetic Fluid, Video Cloth, Living Garments)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "26",
+    "Link": "PY100:26"
+  },
+  {
+    "Rule": "Responsive Fabric (Fashion)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "26",
+    "Link": "PY100:26"
+  },
+  {
+    "Rule": "Gods of Commerce (Morality, Elements and Special Powers)",
+    "Category": [
+      "Divinity",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "28",
+    "Link": "PY100:28"
+  },
+  {
+    "Rule": "Commerce God Holy Abilities (Charisma, Luck, Serendipity, Etc.)",
+    "Category": [
+      "Divinity",
+      "Traits",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "29",
+    "Link": "PY100:29"
+  },
+  {
+    "Rule": "Roles of Coin (Commerce Clerics and Holy Warriors in Other Roles)",
+    "Category": [
+      "Divinity",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "29",
+    "Link": "PY100:29"
+  },
+  {
+    "Rule": "Tycoon Talent (9 points/level, Commerce God Power Talent)",
+    "Category": [
+      "Talents",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "29",
+    "Link": "PY100:29"
+  },
+  {
+    "Rule": "Commerce Priest Spells (Spell List by Power Investiture)",
+    "Category": [
+      "Spells",
+      "Divinity",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "30",
+    "Link": "PY100:30"
+  },
+  {
+    "Rule": "Commerce Priests (Cleric Template Changes)",
+    "Category": [
+      "Templates",
+      "Divinity",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "30",
+    "Link": "PY100:30"
+  },
+  {
+    "Rule": "James Trima (250-Point Commerce Cleric)",
+    "Category": [
+      "NPCs",
+      "Divinity",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "31",
+    "Link": "PY100:31"
+  },
+  {
+    "Rule": "Expanded Hit Location Effects (Arm, Ear, Face, Feet, Jaw, Hands, Leg, Torso)",
+    "Category": [
+      "Injury",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "32",
+    "Link": "PY100:32"
+  },
+  {
+    "Rule": "Lasting Partial Injuries",
+    "Category": [
+      "Injury"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "32",
+    "Link": "PY100:32"
+  },
+  {
+    "Rule": "Missing Teeth Disadvantage (-1 point/level)",
+    "Category": [
+      "Traits",
+      "Injury"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "32",
+    "Link": "PY100:32"
+  },
+  {
+    "Rule": "Permanent Injury Checks (Realistic Injury, Expanded)",
+    "Category": [
+      "Injury"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "32",
+    "Link": "PY100:32"
+  },
+  {
+    "Rule": "Mouth Guard (TL7) and Ear Flaps (TL6) (Injury Protection)",
+    "Category": [
+      "Gear",
+      "Injury"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "33",
+    "Link": "PY100:33"
+  },
+  {
+    "Rule": "Simplifying Permanent Injuries",
+    "Category": [
+      "Injury"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "33",
+    "Link": "PY100:33"
+  },
+  {
     "Rule": "Chara (Demon)",
     "Category": [
       "Creatures"
@@ -171730,16 +172294,6 @@
   {
     "Rule": "Adventures in Teramancy",
     "Category": [
-      "Setting"
-    ],
-    "Book": "Pyramid #3/109",
-    "Page": "22",
-    "Link": "PY109:22"
-  },
-  {
-    "Rule": "The Teramancers in a Modern Setting",
-    "Category": [
-      "Organizations",
       "Setting"
     ],
     "Book": "Pyramid #3/109",
@@ -172758,16 +173312,6 @@
     "Rule": "Mirror Trap, Earth and Making & Breaking Colleges",
     "Category": [
       "Spells"
-    ],
-    "Book": "Pyramid #3/114",
-    "Page": "21",
-    "Link": "PY114:21"
-  },
-  {
-    "Rule": "Specularii in a Historical Background",
-    "Category": [
-      "Organizations",
-      "Setting"
     ],
     "Book": "Pyramid #3/114",
     "Page": "21",
@@ -174064,6 +174608,297 @@
     "Link": "PY18:36"
   },
   {
+    "Rule": "Aura of Power (Affliction Meta-Enhancement)",
+    "Category": [
+      "Enhancements",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "4",
+    "Link": "PY19:4"
+  },
+  {
+    "Rule": "Aura of Chaos (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "5",
+    "Link": "PY19:5"
+  },
+  {
+    "Rule": "Aura Skills and Aura Techniques (Expand Area)",
+    "Category": [
+      "Auras",
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "5",
+    "Link": "PY19:5"
+  },
+  {
+    "Rule": "Divine Auras of Power (Divine Elements, Auras in Dungeon Fantasy)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "5",
+    "Link": "PY19:5"
+  },
+  {
+    "Rule": "Aura of Cloud-Walking (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "6",
+    "Link": "PY19:6"
+  },
+  {
+    "Rule": "Aura of Courage and Know No Fear Technique (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "6",
+    "Link": "PY19:6"
+  },
+  {
+    "Rule": "Aura of Cowardice (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "7",
+    "Link": "PY19:7"
+  },
+  {
+    "Rule": "Aura of Darkness (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "7",
+    "Link": "PY19:7"
+  },
+  {
+    "Rule": "Aura of Fascination (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "7",
+    "Link": "PY19:7"
+  },
+  {
+    "Rule": "Aura of Focus and Iron Will Technique (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "8",
+    "Link": "PY19:8"
+  },
+  {
+    "Rule": "Aura of Frailty (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "8",
+    "Link": "PY19:8"
+  },
+  {
+    "Rule": "Aura of Free Movement (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "8",
+    "Link": "PY19:8"
+  },
+  {
+    "Rule": "Aura of Illusion (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "8",
+    "Link": "PY19:8"
+  },
+  {
+    "Rule": "Aura of Might and Heroic Strikes Technique (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "9",
+    "Link": "PY19:9"
+  },
+  {
+    "Rule": "Aura of Mortality (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "9",
+    "Link": "PY19:9"
+  },
+  {
+    "Rule": "Aura of Protection (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "9",
+    "Link": "PY19:9"
+  },
+  {
+    "Rule": "Aura of Resistance (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "10",
+    "Link": "PY19:10"
+  },
+  {
+    "Rule": "Aura of True Sight (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "10",
+    "Link": "PY19:10"
+  },
+  {
+    "Rule": "Aura of Vigor (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "10",
+    "Link": "PY19:10"
+  },
+  {
+    "Rule": "Auras of Power: Alternate Builds and Other Sources (Bard-Song, Magical Auras)",
+    "Category": [
+      "Auras",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "10",
+    "Link": "PY19:10"
+  },
+  {
+    "Rule": "Aura of Warding (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "11",
+    "Link": "PY19:11"
+  },
+  {
+    "Rule": "Aura of Water-Walking (Divine Aura of Power)",
+    "Category": [
+      "Divinity",
+      "Auras"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "11",
+    "Link": "PY19:11"
+  },
+  {
+    "Rule": "The Sin Eaters (Systemless Unclean Clerical Calling vs. the Undead)",
+    "Category": [
+      "Divinity",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "12",
+    "Link": "PY19:12"
+  },
+  {
+    "Rule": "The Hymnal of Everhere (Holy Artifact)",
+    "Category": [
+      "Treasure",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "17",
+    "Link": "PY19:17"
+  },
+  {
+    "Rule": "The Seeds of Faith (Holy Artifact That Consecrates Ground)",
+    "Category": [
+      "Treasure",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "18",
+    "Link": "PY19:18"
+  },
+  {
+    "Rule": "The Self-Candle (Holy Artifact)",
+    "Category": [
+      "Treasure",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "20",
+    "Link": "PY19:20"
+  },
+  {
+    "Rule": "Templars: The Fighting Priests (Templar Ranks and Organization)",
+    "Category": [
+      "Organizations",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "26",
+    "Link": "PY19:26"
+  },
+  {
+    "Rule": "Joining a Templar Order (Patron, Duty, Clerical Investment, Religious Rank)",
+    "Category": [
+      "Organizations",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "28",
+    "Link": "PY19:28"
+  },
+  {
+    "Rule": "The Tricks of the Shaman (Faking Spirit Powers, Demonstrations, Physical Proof)",
+    "Category": [
+      "Spirits",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/19",
+    "Page": "32",
+    "Link": "PY19:32"
+  },
+  {
     "Rule": "Phlogiston Arc, Air College",
     "Category": [
       "Spells"
@@ -174915,15 +175750,6 @@
     "Book": "Pyramid #3/36",
     "Page": "21",
     "Link": "PY36:21"
-  },
-  {
-    "Rule": "The Horrific Dungeon (Running a Horror Dungeon Campaign)",
-    "Category": [
-      "Setting"
-    ],
-    "Book": "Pyramid #3/36",
-    "Page": "22",
-    "Link": "PY36:22"
   },
   {
     "Rule": "Rules to Die By (Horror Dungeon GM Techniques)",
@@ -175885,6 +176711,588 @@
     "Book": "Pyramid #3/38",
     "Page": "33",
     "Link": "PY38:33"
+  },
+  {
+    "Rule": "The Society of Siege Sorcerers (Mercenary Siege-Magic Guild)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "4",
+    "Link": "PY4:4"
+  },
+  {
+    "Rule": "Six Strengths of Siegecraft (12-Point Siege Magic Style)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "5",
+    "Link": "PY4:5"
+  },
+  {
+    "Rule": "Society of Siege Sorcerers Ranks and the Six Fortes",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "5",
+    "Link": "PY4:5"
+  },
+  {
+    "Rule": "S3 Wizards (Mass Combat Elements)",
+    "Category": [
+      "Military Elements",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "6",
+    "Link": "PY4:6"
+  },
+  {
+    "Rule": "Six Strengths of Siegecraft Spell Lists (A&T, B&D, CM&CCM, Defense, S&I, Weapons)",
+    "Category": [
+      "Spells",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "7",
+    "Link": "PY4:7"
+  },
+  {
+    "Rule": "Great Deflect Energy and Great Deflect Missile (Secret Spells)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "9",
+    "Link": "PY4:9"
+  },
+  {
+    "Rule": "Mass Resist Acid, Disease, Fire, Lightning and Poison (Secret Spells)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "9",
+    "Link": "PY4:9"
+  },
+  {
+    "Rule": "Defensive Imbuements (Specialties, Categories, Using Defensive Imbuements)",
+    "Category": [
+      "Imbuements"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "10",
+    "Link": "PY4:10"
+  },
+  {
+    "Rule": "Blinding Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "11",
+    "Link": "PY4:11"
+  },
+  {
+    "Rule": "Blunting Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "11",
+    "Link": "PY4:11"
+  },
+  {
+    "Rule": "Dancing Shield (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "11",
+    "Link": "PY4:11"
+  },
+  {
+    "Rule": "Energizing Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "11",
+    "Link": "PY4:11"
+  },
+  {
+    "Rule": "Expand Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "12",
+    "Link": "PY4:12"
+  },
+  {
+    "Rule": "Fireproof Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "12",
+    "Link": "PY4:12"
+  },
+  {
+    "Rule": "Healthful Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "12",
+    "Link": "PY4:12"
+  },
+  {
+    "Rule": "Impenetrable Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "12",
+    "Link": "PY4:12"
+  },
+  {
+    "Rule": "Insulated Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Lighten Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Nullifying Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Padded Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Reinforce Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Resilient Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Restorative Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Rigid Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Sovereign Armor (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "13",
+    "Link": "PY4:13"
+  },
+  {
+    "Rule": "Spiritual Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "14",
+    "Link": "PY4:14"
+  },
+  {
+    "Rule": "Subtle Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "14",
+    "Link": "PY4:14"
+  },
+  {
+    "Rule": "Thunderous Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "14",
+    "Link": "PY4:14"
+  },
+  {
+    "Rule": "Vengeful Defense (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "14",
+    "Link": "PY4:14"
+  },
+  {
+    "Rule": "Widen Shield (Defensive Imbuement Skill)",
+    "Category": [
+      "Imbuements",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "14",
+    "Link": "PY4:14"
+  },
+  {
+    "Rule": "Vulture Squad NPCs (Gervasio Cortina, Anadée, Roque Dávilo, Basic Squad Member)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "16",
+    "Link": "PY4:16"
+  },
+  {
+    "Rule": "Armoring and Arming the Fleet (Stone-Plated Ships, Enhanced Artillery, Steam Cannon)",
+    "Category": [
+      "Vehicles",
+      "Weapons",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "21",
+    "Link": "PY4:21"
+  },
+  {
+    "Rule": "Magic and Naval Warfare: Making the Fleet (Magical Shipbuilding, Essential Wood Ships)",
+    "Category": [
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "21",
+    "Link": "PY4:21"
+  },
+  {
+    "Rule": "Moving the Fleet and Ship Spell Defenses (Magical Propulsion)",
+    "Category": [
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "22",
+    "Link": "PY4:22"
+  },
+  {
+    "Rule": "Fleet Actions (Ship-to-Ship Combat, Carriers, Submarines)",
+    "Category": [
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "23",
+    "Link": "PY4:23"
+  },
+  {
+    "Rule": "Spell Weapons (Spell Arrows for Naval Combat)",
+    "Category": [
+      "Weapons",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "23",
+    "Link": "PY4:23"
+  },
+  {
+    "Rule": "Boarding Actions and Amphibious Assault (Magical Marines)",
+    "Category": [
+      "Combat",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "24",
+    "Link": "PY4:24"
+  },
+  {
+    "Rule": "Fleet Logistics (Food and Water, Resupply Gates, Escape Craft)",
+    "Category": [
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "25",
+    "Link": "PY4:25"
+  },
+  {
+    "Rule": "Battlefield Complications Table",
+    "Category": [
+      "Military Elements",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/4",
+    "Page": "34",
+    "Link": "PY4:34"
+  },
+  {
+    "Rule": "Adelphos Dionysos (Wine-Wizard Brotherhood, 8-Point Magical Style)",
+    "Category": [
+      "Styles",
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "4",
+    "Link": "PY43:4"
+  },
+  {
+    "Rule": "Adelphos Dionysos Spell List (Néo, Próto, Deútero, Tríto, Tétarto, Pémpto)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "6",
+    "Link": "PY43:6"
+  },
+  {
+    "Rule": "Eszencia (Secret Material, Magical Wine Energy Reserve)",
+    "Category": [
+      "Magic",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "8",
+    "Link": "PY43:8"
+  },
+  {
+    "Rule": "Fount of Wine and Oenomancy (Secret Spells)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "8",
+    "Link": "PY43:8"
+  },
+  {
+    "Rule": "Cultists of the Elder Gods (Elder Gods and Morality, Elements, Special Powers)",
+    "Category": [
+      "Divinity",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "9",
+    "Link": "PY43:9"
+  },
+  {
+    "Rule": "Elder Servitor (Summonable Ally) and Elder Divine Element for Divine Servitors",
+    "Category": [
+      "Divinity",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "10",
+    "Link": "PY43:10"
+  },
+  {
+    "Rule": "Thing From Beyond (+0-Point Divine Servitor Lens)",
+    "Category": [
+      "Lens",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "10",
+    "Link": "PY43:10"
+  },
+  {
+    "Rule": "Elder Cleric (+0-Point Lens)",
+    "Category": [
+      "Lens",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "11",
+    "Link": "PY43:11"
+  },
+  {
+    "Rule": "Elder Cultist Spells",
+    "Category": [
+      "Spells",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "11",
+    "Link": "PY43:11"
+  },
+  {
+    "Rule": "Elder Warrior (+0-Point Lens) and Unholy Warriors of the Elder Gods",
+    "Category": [
+      "Lens",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "12",
+    "Link": "PY43:12"
+  },
+  {
+    "Rule": "Bottled Magic: Potions for Ritual Path Magic (Potion Creation, Multiple Types of Alchemy)",
+    "Category": [
+      "Alchemy",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "13",
+    "Link": "PY43:13"
+  },
+  {
+    "Rule": "Alchemical Formulary, Alchemical Ingredients Table and Alchemy Labs (Ritual Path Potions)",
+    "Category": [
+      "Alchemy",
+      "Gear",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "14",
+    "Link": "PY43:14"
+  },
+  {
+    "Rule": "Example Potions (Alchemical Firebomb, Alacrity, Flying, Invulnerability, Undead Bane, Etc.)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "14",
+    "Link": "PY43:14"
+  },
+  {
+    "Rule": "Multiple Ingredients and Using Potions (Ritual Path Potions)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "14",
+    "Link": "PY43:14"
+  },
+  {
+    "Rule": "Ghoul Magic: Dark Rituals of the Urban Cannibal (Grimoire)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "17",
+    "Link": "PY43:17"
+  },
+  {
+    "Rule": "Ghoul Magic Spells (Become Corpse, Devour Memories, Unnatural Appetites, Dark Rebirth)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "18",
+    "Link": "PY43:18"
+  },
+  {
+    "Rule": "The Missioners (Magic-Restoring Agents, Mana From Heaven, Sample Missioners)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "19",
+    "Link": "PY43:19"
+  },
+  {
+    "Rule": "Sorcery Levels (Magic as Technological Progress, SL0-SL12)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "25",
+    "Link": "PY43:25"
+  },
+  {
+    "Rule": "Inventing New Spells, Technomagic and Magical Bugs (Sorcery Levels)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "30",
+    "Link": "PY43:30"
+  },
+  {
+    "Rule": "Quirk and Dirty (Magic Item Quirks)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/43",
+    "Page": "36",
+    "Link": "PY43:36"
   },
   {
     "Rule": "Changeling, 200 pts",
@@ -177198,6 +178606,246 @@
     "Link": "PY57:7"
   },
   {
+    "Rule": "Thresholds (What Is a Threshold, Threshold Examples)",
+    "Category": [
+      "Supernatural",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "4",
+    "Link": "PY58:4"
+  },
+  {
+    "Rule": "Determining a Threshold's Strength (Permanent and Temporary Modifiers)",
+    "Category": [
+      "Supernatural",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "5",
+    "Link": "PY58:5"
+  },
+  {
+    "Rule": "What a Threshold Protects and How (Natural Places and Houses of Worship)",
+    "Category": [
+      "Supernatural",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "6",
+    "Link": "PY58:6"
+  },
+  {
+    "Rule": "Apotropes (Bells, Horseshoes, Mirrors, Plants, Salt, Talismans, Wind Chimes)",
+    "Category": [
+      "Supernatural",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "7",
+    "Link": "PY58:7"
+  },
+  {
+    "Rule": "Bad-Place Conversion Table, Madness in the Floorboards and This House Is Clean",
+    "Category": [
+      "Supernatural",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "9",
+    "Link": "PY58:9"
+  },
+  {
+    "Rule": "Paranormal Presence and Threshold Monster Traits (Dread, Susceptible, Weakness, Etc.)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "9",
+    "Link": "PY58:9"
+  },
+  {
+    "Rule": "Claim to Hospitality (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "11",
+    "Link": "PY58:11"
+  },
+  {
+    "Rule": "Legal Enforcement Powers and Legal Immunity (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "12",
+    "Link": "PY58:12"
+  },
+  {
+    "Rule": "Rank (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "12",
+    "Link": "PY58:12"
+  },
+  {
+    "Rule": "Reputation and Criminal Record? (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "12",
+    "Link": "PY58:12"
+  },
+  {
+    "Rule": "Professional Discounts (Traits for Town)",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "13",
+    "Link": "PY58:13"
+  },
+  {
+    "Rule": "Status (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "13",
+    "Link": "PY58:13"
+  },
+  {
+    "Rule": "Tenure (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "14",
+    "Link": "PY58:14"
+  },
+  {
+    "Rule": "Who Gets What? and A Monster's Life for Me (Traits for Town)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "14",
+    "Link": "PY58:14"
+  },
+  {
+    "Rule": "Belial's Bastards (Supernatural Motorcycle Club, Key Members)",
+    "Category": [
+      "Organizations",
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "15",
+    "Link": "PY58:15"
+  },
+  {
+    "Rule": "Monster Cabals in Monster Hunters (Den of Monsters, Grand Conspiracy, Occult Order, Etc.)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "20",
+    "Link": "PY58:20"
+  },
+  {
+    "Rule": "Cabalistic Ties (The Cabal as Contacts, Enemies, Patrons, Allies or Members)",
+    "Category": [
+      "Organizations",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "21",
+    "Link": "PY58:21"
+  },
+  {
+    "Rule": "Cabalistic Frames (Cabal Campaign Frames)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "23",
+    "Link": "PY58:23"
+  },
+  {
+    "Rule": "Cabalist (15-Point Motivational Lens)",
+    "Category": [
+      "Lens"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "24",
+    "Link": "PY58:24"
+  },
+  {
+    "Rule": "Kinds of Cabalists and Cabalistic Hunters (Monster Hunters Templates as Cabalists)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "24",
+    "Link": "PY58:24"
+  },
+  {
+    "Rule": "Hermetic Ritual Path Magic (Magical Modifiers, Rolling for Decans, Trade Secrets)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "26",
+    "Link": "PY58:26"
+  },
+  {
+    "Rule": "Ritual Preparations and Traditional Trappings (Hermetic Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "27",
+    "Link": "PY58:27"
+  },
+  {
+    "Rule": "Jack \"Hack\" Czarny (455-Point Angry Wraith Cop, The Wraith of Precinct 13)",
+    "Category": [
+      "NPCs",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "30",
+    "Link": "PY58:30"
+  },
+  {
+    "Rule": "Festivals of the Unknown (Holiday Generation Tables)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "31",
+    "Link": "PY58:31"
+  },
+  {
+    "Rule": "City Botches (Urban Critical Spell Failure Table)",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/58",
+    "Page": "38",
+    "Link": "PY58:38"
+  },
+  {
     "Rule": "Compulsive Sexual Activity [-5 or -10]",
     "Category": [
       "Traits"
@@ -177272,15 +178920,6 @@
     "Book": "Pyramid #3/60",
     "Page": "6",
     "Link": "PY60:6"
-  },
-  {
-    "Rule": "High-Tech Dungeon Crawl (Modern Gun-Toting Delvers in a Fantasy Dungeon)",
-    "Category": [
-      "Setting"
-    ],
-    "Book": "Pyramid #3/60",
-    "Page": "15",
-    "Link": "PY60:15"
   },
   {
     "Rule": "Dungeonmobile (Electric All-Terrain Golf Cart Vehicle Stats)",
@@ -178359,6 +179998,453 @@
     "Link": "PY64:36"
   },
   {
+    "Rule": "Book Magic With Ritual Path Magic (Book Skills and Grimoires)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "4",
+    "Link": "PY66:4"
+  },
+  {
+    "Rule": "Summon Code Monkey (Book of Shadow Code Ritual)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "4",
+    "Link": "PY66:4"
+  },
+  {
+    "Rule": "Digital Grimoires (Ugh, Hardcopy!)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "5",
+    "Link": "PY66:5"
+  },
+  {
+    "Rule": "Divine Favor and Ritual Path Magic (Daily Devotion, Cast This for Me, Help Me Cast This)",
+    "Category": [
+      "Divinity",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "5",
+    "Link": "PY66:5"
+  },
+  {
+    "Rule": "Effect-Shaping Ritual Path Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "6",
+    "Link": "PY66:6"
+  },
+  {
+    "Rule": "Invocation Mastery and Mystical Battery (Ritual Path Learned Prayers)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "6",
+    "Link": "PY66:6"
+  },
+  {
+    "Rule": "Other Systems With Ritual Path Magic (Clerical Path Magic, Ley Lines, Raw Magic, Etc.)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "7",
+    "Link": "PY66:7"
+  },
+  {
+    "Rule": "Effect-Shaping Traits (Ritual Adept, Ritual Mastery, Focused Aptitude, Rote Technique)",
+    "Category": [
+      "Traits",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "8",
+    "Link": "PY66:8"
+  },
+  {
+    "Rule": "High Craft (Craft-Mage Perk and Craft Magic)",
+    "Category": [
+      "Magic",
+      "Crafting"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "8",
+    "Link": "PY66:8"
+  },
+  {
+    "Rule": "Spontaneous Combustion (Ritual Path Ritual)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "8",
+    "Link": "PY66:8"
+  },
+  {
+    "Rule": "Animate Toy (High Craft Ritual)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "9",
+    "Link": "PY66:9"
+  },
+  {
+    "Rule": "Charms 'R' Us (Stacking Multiple Charms)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "9",
+    "Link": "PY66:9"
+  },
+  {
+    "Rule": "Ritual Path Magical Styles",
+    "Category": [
+      "Magic",
+      "Styles"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "9",
+    "Link": "PY66:9"
+  },
+  {
+    "Rule": "Ritual Path Magic Perks (Adjustable Spell, Blocking Spell Mastery, Life-Force Burn, Etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "10",
+    "Link": "PY66:10"
+  },
+  {
+    "Rule": "Accommodating Magic, Discreet Ritual and Object Channel (Ritual Path Perks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "11",
+    "Link": "PY66:11"
+  },
+  {
+    "Rule": "I Am a Place of Power (Control (Magic) and Mana Enhancer (Place of Power))",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "11",
+    "Link": "PY66:11"
+  },
+  {
+    "Rule": "Path Realm (10 Points/Level)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "12",
+    "Link": "PY66:12"
+  },
+  {
+    "Rule": "Ritual Powers (Incantations and Incantation Mandatory Modifiers Table)",
+    "Category": [
+      "Powers",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "12",
+    "Link": "PY66:12"
+  },
+  {
+    "Rule": "Ritual Symbols (Finger-Traced, Written Symbols, Symbol Tokens, Imbued Tokens)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "13",
+    "Link": "PY66:13"
+  },
+  {
+    "Rule": "Spellslinger (25-Point Ritual Path Advantage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "14",
+    "Link": "PY66:14"
+  },
+  {
+    "Rule": "Druidic Turf (5 or 7 Points) and Narrow, Standard and Broad Traditions",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "16",
+    "Link": "PY66:16"
+  },
+  {
+    "Rule": "Easy Refill, Improved Cap, Natural Alchemist, Natural Thaumaturge (Ritual Path Perks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "17",
+    "Link": "PY66:17"
+  },
+  {
+    "Rule": "Magery Limitations (Charms or Elixirs Only, Limited Scope, Restricted Conditionals)",
+    "Category": [
+      "Limitations",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "17",
+    "Link": "PY66:17"
+  },
+  {
+    "Rule": "A Talent for the Arts (Ritual Path Talent Rules)",
+    "Category": [
+      "Talents",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "18",
+    "Link": "PY66:18"
+  },
+  {
+    "Rule": "Limited Magery and Limited Ritual Adept",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "18",
+    "Link": "PY66:18"
+  },
+  {
+    "Rule": "Speed-Casting (Ritual Path Technique)",
+    "Category": [
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "18",
+    "Link": "PY66:18"
+  },
+  {
+    "Rule": "Ritual Path Talents: Anatomist, Conduit, Crafter, Dark Walker, Insight, Introspection, Mentor",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "19",
+    "Link": "PY66:19"
+  },
+  {
+    "Rule": "Ritual Path Talents: Mortalist, Mystic, Neuromancer, Nourisher, Pararchaeologist, Etc.",
+    "Category": [
+      "Talents"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "19",
+    "Link": "PY66:19"
+  },
+  {
+    "Rule": "Core Specialties and Path Specialties (Optional Ritual Path Specialization)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "20",
+    "Link": "PY66:20"
+  },
+  {
+    "Rule": "Path Focus (6 Points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "20",
+    "Link": "PY66:20"
+  },
+  {
+    "Rule": "Path to Talents Table",
+    "Category": [
+      "Talents",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "20",
+    "Link": "PY66:20"
+  },
+  {
+    "Rule": "Azure Dragon Rituals (Horoscope, Astral Telescope, Falling Star, Celestial Coachman)",
+    "Category": [
+      "Spells"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "23",
+    "Link": "PY66:23"
+  },
+  {
+    "Rule": "Industrial Enchantment: Creating a Production Line",
+    "Category": [
+      "Magic",
+      "Crafting"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "25",
+    "Link": "PY66:25"
+  },
+  {
+    "Rule": "Operating a Production Line (Production-Line Operation Table)",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "25",
+    "Link": "PY66:25"
+  },
+  {
+    "Rule": "Line Enchantment (13-Point Magical Style)",
+    "Category": [
+      "Styles",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "26",
+    "Link": "PY66:26"
+  },
+  {
+    "Rule": "Line Mage (125-Point Template) and Industrial Enchanter Job",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "27",
+    "Link": "PY66:27"
+  },
+  {
+    "Rule": "Melissa Straithairn (150-Point Sample Line Mage)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "28",
+    "Link": "PY66:28"
+  },
+  {
+    "Rule": "The Material Difference: Resource Farming (Enchantment Energy From Materials)",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "29",
+    "Link": "PY66:29"
+  },
+  {
+    "Rule": "Abilities for Material Enchanters and Material Enchanter (DF Wizard Lens)",
+    "Category": [
+      "Lens",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "30",
+    "Link": "PY66:30"
+  },
+  {
+    "Rule": "Identifying and Extracting Magical Materials",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "30",
+    "Link": "PY66:30"
+  },
+  {
+    "Rule": "Sample Materials Table (Enchanting Materials, Dangers and Monsters by College)",
+    "Category": [
+      "Magic",
+      "Material",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "31",
+    "Link": "PY66:31"
+  },
+  {
+    "Rule": "Distilling Essences and Recycling Magic Items",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "32",
+    "Link": "PY66:32"
+  },
+  {
+    "Rule": "Essences Not Essential (Optional Rule)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "32",
+    "Link": "PY66:32"
+  },
+  {
+    "Rule": "Handling Magical Materials and Enchanter's Labs",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "32",
+    "Link": "PY66:32"
+  },
+  {
+    "Rule": "Material Enchanting (Recipes, Intrinsic Energy, Spells and Casting)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "33",
+    "Link": "PY66:33"
+  },
+  {
+    "Rule": "Paying of Yourself (Temporary and Lasting Enchantment Costs)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "34",
+    "Link": "PY66:34"
+  },
+  {
+    "Rule": "Repercussive Rituals and Voice of Phobos (Ritual)",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "38",
+    "Link": "PY66:38"
+  },
+  {
     "Rule": "Magical Desert Flora (Oasis, Grass, Weeds, etc.)",
     "Category": [
       "Environment",
@@ -179042,15 +181128,6 @@
     "Rule": "Fetusoid (Living Room Symbiote)",
     "Category": [
       "Creatures"
-    ],
-    "Book": "Pyramid #3/76",
-    "Page": "23",
-    "Link": "PY76:23"
-  },
-  {
-    "Rule": "Living Room Origins (Leviathans, Alchemical Constructs, Temple of Flesh, Alien Bioship)",
-    "Category": [
-      "Setting"
     ],
     "Book": "Pyramid #3/76",
     "Page": "23",
@@ -179925,6 +182002,265 @@
     "Book": "Pyramid #3/83",
     "Page": "35",
     "Link": "PY83:35"
+  },
+  {
+    "Rule": "Base Location, Size and Capacity (Exotic Locations)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "4",
+    "Link": "PY86:4"
+  },
+  {
+    "Rule": "What's in a Lair? (Base and Headquarters Design System)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "4",
+    "Link": "PY86:4"
+  },
+  {
+    "Rule": "Base Staff, Tech Level, Legality Class and Quality",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "5",
+    "Link": "PY86:5"
+  },
+  {
+    "Rule": "Mapping It (Typical Room Cubic and Square Footage Table)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "5",
+    "Link": "PY86:5"
+  },
+  {
+    "Rule": "Aspected High TL (High TL With Limited Accessibility)",
+    "Category": [
+      "Traits",
+      "Limitations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "6",
+    "Link": "PY86:6"
+  },
+  {
+    "Rule": "Base Creation, Repair and Upkeep Cost and Time",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "6",
+    "Link": "PY86:6"
+  },
+  {
+    "Rule": "Base Available Resources Range and Patron and Enemy Values",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "7",
+    "Link": "PY86:7"
+  },
+  {
+    "Rule": "Base Barrier, Increased Damage Resistance and Intrusion Countermeasures",
+    "Category": [
+      "Setting",
+      "Traps"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "8",
+    "Link": "PY86:8"
+  },
+  {
+    "Rule": "Base Structure and Fortifications (HP, DR, Wall Thickness)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "8",
+    "Link": "PY86:8"
+  },
+  {
+    "Rule": "Base Concealment (Extradimensional, Hidden, Screened)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "9",
+    "Link": "PY86:9"
+  },
+  {
+    "Rule": "Base Life Support, Self-Repairing and Structural Reinforcement",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "9",
+    "Link": "PY86:9"
+  },
+  {
+    "Rule": "Base Security (Physical Security, Identity Verification, Intrusion Detection Systems)",
+    "Category": [
+      "Setting",
+      "Electronics"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "9",
+    "Link": "PY86:9"
+  },
+  {
+    "Rule": "Base Fixtures (Bunker, Comm Suite, Damper Room, Facility, Ops Center, Power Pool)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "10",
+    "Link": "PY86:10"
+  },
+  {
+    "Rule": "Base Fixtures (Shielded Area, Training Facility, Power Supply, Vehicular Access)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "11",
+    "Link": "PY86:11"
+  },
+  {
+    "Rule": "The Lofty Heights (Sample Magical Base)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "12",
+    "Link": "PY86:12"
+  },
+  {
+    "Rule": "Assistance Requests and Organizations Table (DF Guilds ARs by Organization Type)",
+    "Category": [
+      "Organizations",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "14",
+    "Link": "PY86:14"
+  },
+  {
+    "Rule": "Extradimensional Facilities (10-Point Organizational Trait)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "14",
+    "Link": "PY86:14"
+  },
+  {
+    "Rule": "Faerie Court (Boardroom and Curia Stats and DF Guilds Write-Up)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "14",
+    "Link": "PY86:14"
+  },
+  {
+    "Rule": "The Most Worshipful Royal Society of Teratologists (Monster-Studying Sages)",
+    "Category": [
+      "Organizations",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "18",
+    "Link": "PY86:18"
+  },
+  {
+    "Rule": "Royal Society of Teratologists (Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "20",
+    "Link": "PY86:20"
+  },
+  {
+    "Rule": "Using the Society and Pricing Monster Knowledge (Help Wanted Notices)",
+    "Category": [
+      "Organizations",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "22",
+    "Link": "PY86:22"
+  },
+  {
+    "Rule": "Merlin Hall (Royal Wizardry School, Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "24",
+    "Link": "PY86:24"
+  },
+  {
+    "Rule": "Mistress Blake's Establishment (School for Thieves, Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "25",
+    "Link": "PY86:25"
+  },
+  {
+    "Rule": "Accelerated Learning (Extended Version)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "26",
+    "Link": "PY86:26"
+  },
+  {
+    "Rule": "Nikola Tesla High School (Mad-Science School, Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "26",
+    "Link": "PY86:26"
+  },
+  {
+    "Rule": "The Shining Temple of the Autumn Wind (City Stats and Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "27",
+    "Link": "PY86:27"
+  },
+  {
+    "Rule": "Knights Templar c. 1130, c. 1250 and Present Day (Boardroom and Curia Stats)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Pyramid #3/86",
+    "Page": "29",
+    "Link": "PY86:29"
   },
   {
     "Rule": "Havens and Hells (Dungeon Fantasy Setting, Respawning Heroes, No Money)",
