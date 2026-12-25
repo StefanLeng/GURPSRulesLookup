@@ -8539,6 +8539,60 @@
     "Link": "B160"
   },
   {
+    "Rule": "Great Vow (Hunt a Given Foe Until You Destroy It) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
+    "Rule": "Major Vow (Own No More Than Your Horse Can Carry) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
+    "Rule": "Major Vow (Use No Edged Weapons) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
+    "Rule": "Minor Vow (Chastity) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
+    "Rule": "Minor Vow (Silence During Daylight Hours) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
+    "Rule": "Minor Vow (Vegetarianism) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
     "Rule": "Vulnerability",
     "Category": [
       "Traits"
@@ -171724,9 +171778,27 @@
     "Link": "PY100:26"
   },
   {
+    "Rule": "Code of Honor (Merchant's) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "28",
+    "Link": "PY100:28"
+  },
+  {
     "Rule": "Gods of Commerce (Morality, Elements and Special Powers)",
     "Category": [
       "Divinity"
+    ],
+    "Book": "Pyramid #3/100",
+    "Page": "28",
+    "Link": "PY100:28"
+  },
+  {
+    "Rule": "Vow (Tithing) [-5]",
+    "Category": [
+      "Traits"
     ],
     "Book": "Pyramid #3/100",
     "Page": "28",
@@ -171858,6 +171930,16 @@
     "Link": "PY100:33"
   },
   {
+    "Rule": "Mushroom Monks (Chosen of Phoze Goblin Cultists)",
+    "Category": [
+      "Creatures",
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "14",
+    "Link": "PY101:14"
+  },
+  {
     "Rule": "Chara (Demon)",
     "Category": [
       "Creatures"
@@ -171912,8 +171994,38 @@
     "Link": "PY101:20"
   },
   {
+    "Rule": "Easy to Read New Modifiers (Extreme Reactions, Heart on Your Sleeve, Physical Reactions)",
+    "Category": [
+      "Enhancements",
+      "Limitations",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "21",
+    "Link": "PY101:21"
+  },
+  {
     "Rule": "Compulsive Comedy",
     "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "22",
+    "Link": "PY101:22"
+  },
+  {
+    "Rule": "Indefatigable (30 Points, Immune to Fatigue from Physical Exertion)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "22",
+    "Link": "PY101:22"
+  },
+  {
+    "Rule": "Karmic (Special Limitation for Cursed or Unluckiness)",
+    "Category": [
+      "Limitations",
       "Traits"
     ],
     "Book": "Pyramid #3/101",
@@ -171928,6 +172040,52 @@
     "Book": "Pyramid #3/101",
     "Page": "23",
     "Link": "PY101:23"
+  },
+  {
+    "Rule": "Animated Exit (10/20/30/40 Points, Animate Ability)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "23",
+    "Link": "PY101:23"
+  },
+  {
+    "Rule": "Big Back Pocket (11.8 Points/Level, Animate Ability)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "23",
+    "Link": "PY101:23"
+  },
+  {
+    "Rule": "Don't Mind The Drop (10 Points, Animate Ability)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "23",
+    "Link": "PY101:23"
+  },
+  {
+    "Rule": "Make 'Em Laugh (24-54 Points, Animate Ability)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "23",
+    "Link": "PY101:23"
+  },
+  {
+    "Rule": "Comedic (Power Modifier Limitation for Animates)",
+    "Category": [
+      "Limitations",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/101",
+    "Page": "24",
+    "Link": "PY101:24"
   },
   {
     "Rule": "Perfect Comic Timing",
@@ -180495,6 +180653,63 @@
     "Link": "PY61:14"
   },
   {
+    "Rule": "Known Spells and Magery (Sorcery) (Sorcery Traits)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "4",
+    "Link": "PY63:4"
+  },
+  {
+    "Rule": "Sorcerous Empowerment (18 Points for Level 1, +9 per Level)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "4",
+    "Link": "PY63:4"
+  },
+  {
+    "Rule": "The Power of Sorcery (Advantage-Based Spellcasting)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "4",
+    "Link": "PY63:4"
+  },
+  {
+    "Rule": "Casting Sorcery Spells and Simultaneous Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "5",
+    "Link": "PY63:5"
+  },
+  {
+    "Rule": "Alternative Rituals (Sorcery Casting Variants)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "6",
+    "Link": "PY63:6"
+  },
+  {
+    "Rule": "Improvised Magic and Improvisational Limits (Sorcery)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "6",
+    "Link": "PY63:6"
+  },
+  {
     "Rule": "20 Developed Fire Sorcery Spells",
     "Category": [
       "Magic"
@@ -180502,6 +180717,453 @@
     "Book": "Pyramid #3/63",
     "Page": "7",
     "Link": "PY63:7"
+  },
+  {
+    "Rule": "Buffing (Sorcery Spells That Enhance Others)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Cold (Sorcery, 16 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Create Fire (Sorcery, 8 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Deflect Energy (Sorcery, 49 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Explosive Fireball (Sorcery, 9 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Extinguish Fire (Sorcery, 15 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "7",
+    "Link": "PY63:7"
+  },
+  {
+    "Rule": "Fast Fire (Sorcery, 65 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "8",
+    "Link": "PY63:8"
+  },
+  {
+    "Rule": "Fireball (Sorcery, 4 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "8",
+    "Link": "PY63:8"
+  },
+  {
+    "Rule": "Fireproof (Sorcery, 24 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "8",
+    "Link": "PY63:8"
+  },
+  {
+    "Rule": "Flame Jet (Sorcery, 5 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "8",
+    "Link": "PY63:8"
+  },
+  {
+    "Rule": "Heat (Sorcery, 16 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "8",
+    "Link": "PY63:8"
+  },
+  {
+    "Rule": "Ignite Fire (Sorcery, 1 or 3 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Mana Levels and Sorcery",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Phantom Flame (Sorcery, 22 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Rain of Fire (Sorcery, 15 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Resist Cold (Sorcery, 53 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Resist Fire (Sorcery, 53 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Seek Fire (Sorcery, 19 or 24 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "9",
+    "Link": "PY63:9"
+  },
+  {
+    "Rule": "Inventing New Sorcery Spells",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "10",
+    "Link": "PY63:10"
+  },
+  {
+    "Rule": "Shape Fire (Sorcery, 19 Points/Level)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "10",
+    "Link": "PY63:10"
+  },
+  {
+    "Rule": "Slow Fire (Sorcery, 45 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "10",
+    "Link": "PY63:10"
+  },
+  {
+    "Rule": "Smoke (Sorcery, 19 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "10",
+    "Link": "PY63:10"
+  },
+  {
+    "Rule": "Warmth (Sorcery, 24 Points)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "10",
+    "Link": "PY63:10"
+  },
+  {
+    "Rule": "Jumper (Pocket Dimension) (Lord of Your Own Domain)",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "11",
+    "Link": "PY63:11"
+  },
+  {
+    "Rule": "Access Regulation, Gyroscopic, Faster Concentration, Improved (Pocket Dimension Enhancements)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "12",
+    "Link": "PY63:12"
+  },
+  {
+    "Rule": "Larger Size, Malleable Physics, Matter Creation, Reconfigurable (Pocket Dimension)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "12",
+    "Link": "PY63:12"
+  },
+  {
+    "Rule": "Bewildering Landscape and Temporal Discrepancy (Pocket Dimension Limitations)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "13",
+    "Link": "PY63:13"
+  },
+  {
+    "Rule": "Supporting Advantages for Pocket Dimensions (Control and Create, Warp)",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "13",
+    "Link": "PY63:13"
+  },
+  {
+    "Rule": "Temporal Control and Tunnel (Pocket Dimension Enhancements)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "13",
+    "Link": "PY63:13"
+  },
+  {
+    "Rule": "Dependency (Disfiguring) and Pocket Dimension Delusions (\"I Am a God\")",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "14",
+    "Link": "PY63:14"
+  },
+  {
+    "Rule": "Domain (Power) and Domain Talent (10 Points/Level)",
+    "Category": [
+      "Powers",
+      "Talents"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "14",
+    "Link": "PY63:14"
+  },
+  {
+    "Rule": "Psi-Realm (New Psionic Power Ability, 65-275 Points)",
+    "Category": [
+      "Psionic Powers",
+      "Psionics"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "14",
+    "Link": "PY63:14"
+  },
+  {
+    "Rule": "Psi-Realm Techniques (Bulk Compensation, Chronal Authority, Creation)",
+    "Category": [
+      "Psionics",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "15",
+    "Link": "PY63:15"
+  },
+  {
+    "Rule": "Pocket Dimension Campaigns (Banestorm, Dungeon Fantasy, Infinite Worlds, Monster Hunters)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "16",
+    "Link": "PY63:16"
+  },
+  {
+    "Rule": "Psi-Realm Techniques (Dimensional Firewall, Escherscape, Teleport-Jump, Tunneling)",
+    "Category": [
+      "Psionics",
+      "Techniques"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "16",
+    "Link": "PY63:16"
+  },
+  {
+    "Rule": "Walter \"Wally\" Tierney (3,020-Point Pocket Dimension Lord)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "17",
+    "Link": "PY63:17"
+  },
+  {
+    "Rule": "Igor-1 (Mad Science Worldline, Infinite Worlds)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "19",
+    "Link": "PY63:19"
+  },
+  {
+    "Rule": "Ubercogs (Igor-1 Enhanced Inventors, 25-60 Point Trait Package)",
+    "Category": [
+      "Traits",
+      "Templates"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "20",
+    "Link": "PY63:20"
+  },
+  {
+    "Rule": "Cloud City (TL6+1^ Contragravity City)",
+    "Category": [
+      "Vehicles"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "21",
+    "Link": "PY63:21"
+  },
+  {
+    "Rule": "Count Stratos (Igor-1 Case Study)",
+    "Category": [
+      "NPCs",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "21",
+    "Link": "PY63:21"
+  },
+  {
+    "Rule": "Arado Reichsflugscheiben (TL6+1^ Flying Disc) and Sonic Cannon",
+    "Category": [
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "22",
+    "Link": "PY63:22"
+  },
+  {
+    "Rule": "The Infinite Aisles (Cross-Timeline Store Chain)",
+    "Category": [
+      "Setting",
+      "Services"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "24",
+    "Link": "PY63:24"
+  },
+  {
+    "Rule": "Patchwork-1 (City-State Worldline, Infinite Worlds)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "26",
+    "Link": "PY63:26"
+  },
+  {
+    "Rule": "Neapolis and Namnetodunon (Patchwork City Stats)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "27",
+    "Link": "PY63:27"
+  },
+  {
+    "Rule": "Stormbomb-1 (Banestorm Superweapon Worldline, Infinite Worlds)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "32",
+    "Link": "PY63:32"
+  },
+  {
+    "Rule": "Simultaneous Spells and Dual Prayers (Odds and Ends)",
+    "Category": [
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/63",
+    "Page": "39",
+    "Link": "PY63:39"
   },
   {
     "Rule": "Aristocrat (Swashbuckler Variant Template, 250 Points)",
@@ -181111,6 +181773,16 @@
     "Link": "PY66:20"
   },
   {
+    "Rule": "Tempered by Fire and True Traveler (Ritual Path Talents, 5 Points/Level)",
+    "Category": [
+      "Talents",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/66",
+    "Page": "20",
+    "Link": "PY66:20"
+  },
+  {
     "Rule": "Azure Dragon Rituals (Horoscope, Astral Telescope, Falling Star, Celestial Coachman)",
     "Category": [
       "Spells"
@@ -181265,7 +181937,17 @@
     "Link": "PY66:38"
   },
   {
-    "Rule": "Magical Desert Flora (Oasis, Grass, Weeds, etc.)",
+    "Rule": "Freezing Nettles, Managrass, Mirage Flowers and Obscure Grass (Magic Desert Flora)",
+    "Category": [
+      "Environment",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "4",
+    "Link": "PY68:4"
+  },
+  {
+    "Rule": "Siren Weed, Striding Tamarisk and Wineroot (Magic Desert Flora)",
     "Category": [
       "Environment",
       "Magic"
@@ -181284,9 +181966,27 @@
     "Link": "PY68:5"
   },
   {
+    "Rule": "Dry Toad",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "5",
+    "Link": "PY68:5"
+  },
+  {
     "Rule": "Flickering Jackals, Fossil Ceratopsians",
     "Category": [
       "Creatures"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "5",
+    "Link": "PY68:5"
+  },
+  {
+    "Rule": "Shifting Sands (Magic Desert)",
+    "Category": [
+      "Environment"
     ],
     "Book": "Pyramid #3/68",
     "Page": "5",
@@ -181311,7 +182011,25 @@
     "Link": "PY68:6"
   },
   {
-    "Rule": "Magical Desert, Wind: Petrifying, Scouring, Travel, Confusion",
+    "Rule": "Metal Scarabs, Prophetic Vultures and True Camels (Other Magic Desert Animals)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "6",
+    "Link": "PY68:6"
+  },
+  {
+    "Rule": "Sand Mites (Swarm)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "6",
+    "Link": "PY68:6"
+  },
+  {
+    "Rule": "Magical Desert, Wind: Petrifying, Scouring, Traveling, Confusion",
     "Category": [
       "Environment"
     ],
@@ -181329,7 +182047,7 @@
     "Link": "PY68:7"
   },
   {
-    "Rule": "Perfecting Rites of the Shaded Woodlands Magical Style",
+    "Rule": "Perfecting Rites of the Shaded Woodlands (10-Point Dark Elf Magical Style)",
     "Category": [
       "Styles",
       "Magic"
@@ -181339,9 +182057,9 @@
     "Link": "PY68:8"
   },
   {
-    "Rule": "Perfecting Rites of the Shaded Woodlands Magic Items",
+    "Rule": "Essential Wood Weapons, Amber Powerstones and Shadestaff (Shaded Woodlands Items)",
     "Category": [
-      "Styles",
+      "Gear",
       "Magic"
     ],
     "Book": "Pyramid #3/68",
@@ -181367,6 +182085,25 @@
     "Book": "Pyramid #3/68",
     "Page": "9",
     "Link": "PY68:9"
+  },
+  {
+    "Rule": "Powerstone Strength Table (Amber Powerstones)",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "9",
+    "Link": "PY68:9"
+  },
+  {
+    "Rule": "Fendaril Thelathalurien (345-Point Dark Elf Mage)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "10",
+    "Link": "PY68:10"
   },
   {
     "Rule": "Perfecting Rites of the Shaded Woodlands Secret Spells",
@@ -181424,7 +182161,7 @@
     "Link": "PY68:12"
   },
   {
-    "Rule": "Mercury (Mercurium: Invention, Panacea, Tongues)",
+    "Rule": "Mercury: Escape, Greed, Invention, Light Fingers, Panacea, Swiftness, Tongues, Transmutation",
     "Category": [
       "Elements"
     ],
@@ -181433,7 +182170,7 @@
     "Link": "PY68:13"
   },
   {
-    "Rule": "Silver (Argentum: Fertility, Illumination, Lunacy)",
+    "Rule": "Silver (Argentum: Fertility, Illumination, Lunacy, Tides, Vision)",
     "Category": [
       "Elements"
     ],
@@ -181442,7 +182179,7 @@
     "Link": "PY68:13"
   },
   {
-    "Rule": "Copper (Cuprum: Attractiveness, Lecherousness, Love)",
+    "Rule": "Copper (Cuprum: Attractiveness, Concord, Grace, Lecherousness, Love)",
     "Category": [
       "Elements"
     ],
@@ -181451,7 +182188,7 @@
     "Link": "PY68:14"
   },
   {
-    "Rule": "Gold (Aurum: Focus, Foresight, Principality)",
+    "Rule": "Gold (Aurum: Focus, Foresight, Illumination, Incorruption, Principality, Vainglory)",
     "Category": [
       "Elements"
     ],
@@ -181460,7 +182197,7 @@
     "Link": "PY68:15"
   },
   {
-    "Rule": "Iron (Ferrum: Constancy, Fortitude, Fury)",
+    "Rule": "Iron (Ferrum: Constancy, Fortitude, Fury, Invulnerability, Panic, Striking)",
     "Category": [
       "Elements"
     ],
@@ -181469,7 +182206,7 @@
     "Link": "PY68:15"
   },
   {
-    "Rule": "Lead (Plumbum: Aging, Resistance, Sloth)",
+    "Rule": "Lead (Plumbum: Aging, Corrosion Resistance, Heaviness, Resistance, Sloth)",
     "Category": [
       "Elements"
     ],
@@ -181478,13 +182215,552 @@
     "Link": "PY68:16"
   },
   {
-    "Rule": "Tin (Stannum: Majesty, Might, Opulence)",
+    "Rule": "Tin (Stannum: Gluttony, Majesty, Might, Opulence, Toughening)",
     "Category": [
       "Elements"
     ],
     "Book": "Pyramid #3/68",
     "Page": "16",
     "Link": "PY68:16"
+  },
+  {
+    "Rule": "Dark of the Woods (Swyngate Manor Adventure Outline)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "18",
+    "Link": "PY68:18"
+  },
+  {
+    "Rule": "Nature Power (Environmental, Mana Sensitive, Pact (Forest Guardian's), Power Modifier)",
+    "Category": [
+      "Powers",
+      "Limitations"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "24",
+    "Link": "PY68:24"
+  },
+  {
+    "Rule": "Dead Branch Falling (21 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Plant Control Talent (5 Points/Level)",
+    "Category": [
+      "Talents",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Poisonous Creepers (20 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Pollen Cloud (26 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Rotten Stench (31 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Skin of Nettles (22 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Wall of Thorns (22 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "25",
+    "Link": "PY68:25"
+  },
+  {
+    "Rule": "Forest Guardian Lens (8 Points)",
+    "Category": [
+      "Lens",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Forest Guardian's Stealth (10 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Gift of Water (19 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Parrying Branch (5 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Skin of Bark (12 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Willful Vines (27 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "26",
+    "Link": "PY68:26"
+  },
+  {
+    "Rule": "Forest Mist (21 Points) and Undergrowth Distraction (9 Points) (Nature Powers)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "27",
+    "Link": "PY68:27"
+  },
+  {
+    "Rule": "Unwelcome Walkers Below (28 Points, Nature Power)",
+    "Category": [
+      "Powers",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "27",
+    "Link": "PY68:27"
+  },
+  {
+    "Rule": "Elemental Influence (Druidic), Magery (Life-Force), Power Investiture (High Druidic)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "29",
+    "Link": "PY68:29"
+  },
+  {
+    "Rule": "Magical Talents for Wilderness Spellcasters",
+    "Category": [
+      "Talents",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "29",
+    "Link": "PY68:29"
+  },
+  {
+    "Rule": "Elemental Druid Lens (Dungeon Fantasy)",
+    "Category": [
+      "Lens",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "30",
+    "Link": "PY68:30"
+  },
+  {
+    "Rule": "Elemental Druidic Spells, Arts and Power-Ups",
+    "Category": [
+      "Spells",
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "30",
+    "Link": "PY68:30"
+  },
+  {
+    "Rule": "High Druid Lens (Dungeon Fantasy)",
+    "Category": [
+      "Lens",
+      "Magic",
+      "Divinity"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "31",
+    "Link": "PY68:31"
+  },
+  {
+    "Rule": "Nature's Strength Revisited",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "31",
+    "Link": "PY68:31"
+  },
+  {
+    "Rule": "High Druidic Spells, Arts and Power-Ups",
+    "Category": [
+      "Spells",
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "32",
+    "Link": "PY68:32"
+  },
+  {
+    "Rule": "Life-Force Wizard Lens, Spells and Power-Ups (Dungeon Fantasy)",
+    "Category": [
+      "Lens",
+      "Spells",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/68",
+    "Page": "33",
+    "Link": "PY68:33"
+  },
+  {
+    "Rule": "Archetypes (Agile, Brainy, Brawny, Versatile) (Pointless Slaying)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "4",
+    "Link": "PY72:4"
+  },
+  {
+    "Rule": "Pointless Slaying and Looting (Building Delvers Without Character Points)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "4",
+    "Link": "PY72:4"
+  },
+  {
+    "Rule": "Major Abilities (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "5",
+    "Link": "PY72:5"
+  },
+  {
+    "Rule": "Minor Abilities (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "6",
+    "Link": "PY72:6"
+  },
+  {
+    "Rule": "New Abilities and Greater Abilities (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "6",
+    "Link": "PY72:6"
+  },
+  {
+    "Rule": "Heroic Flaws (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "7",
+    "Link": "PY72:7"
+  },
+  {
+    "Rule": "Optional Rule: Exchanges (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "8",
+    "Link": "PY72:8"
+  },
+  {
+    "Rule": "Wildcards and Wildcard List (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Skills"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "9",
+    "Link": "PY72:9"
+  },
+  {
+    "Rule": "Optional Rule: Closed Spell Lists (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "11",
+    "Link": "PY72:11"
+  },
+  {
+    "Rule": "Under the Hood (Point Costs of Pointless Slaying Abilities and Wildcards)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "12",
+    "Link": "PY72:12"
+  },
+  {
+    "Rule": "Destiny Points and Improvement in Play (Pointless Slaying and Looting)",
+    "Category": [
+      "Character Creation",
+      "Character Points"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "13",
+    "Link": "PY72:13"
+  },
+  {
+    "Rule": "Dungeons of Mars (Planetary Romance Dungeon Fantasy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "14",
+    "Link": "PY72:14"
+  },
+  {
+    "Rule": "Exotic Powers and Lost Technology (Martian Technology and Power Sources)",
+    "Category": [
+      "Setting",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "15",
+    "Link": "PY72:15"
+  },
+  {
+    "Rule": "Martian Weapons Table, Armor and Other Powers (Dungeons of Mars)",
+    "Category": [
+      "Weapons",
+      "Armor",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "16",
+    "Link": "PY72:16"
+  },
+  {
+    "Rule": "Expert Skill (Advanced Technology)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "17",
+    "Link": "PY72:17"
+  },
+  {
+    "Rule": "Martian Characters (Fighters, Spellcasters and Nonhuman Races)",
+    "Category": [
+      "Characters",
+      "Setting"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "17",
+    "Link": "PY72:17"
+  },
+  {
+    "Rule": "The Martians (First Race, Lowland, Upland, Cave and Sand Martians) and the Azurites",
+    "Category": [
+      "Setting",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "19",
+    "Link": "PY72:19"
+  },
+  {
+    "Rule": "Martian Creatures (Sand-Sharks, Riding-Lizards, Night Horrors) and Martian Monsters",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "20",
+    "Link": "PY72:20"
+  },
+  {
+    "Rule": "Blob (250-Point Monster Template) and Blob Power-Ups",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "22",
+    "Link": "PY72:22"
+  },
+  {
+    "Rule": "Monster Characters (From the Bottom Up)",
+    "Category": [
+      "Characters",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "22",
+    "Link": "PY72:22"
+  },
+  {
+    "Rule": "Cave Ape (-10-Point Racial Template) and Cave Ape Power-Ups",
+    "Category": [
+      "Racial Template",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "23",
+    "Link": "PY72:23"
+  },
+  {
+    "Rule": "Dragon (250-Point Monster Template) and Dragon Power-Ups",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "23",
+    "Link": "PY72:23"
+  },
+  {
+    "Rule": "Lich (+5-Point Monster Template) and Lich Power-Ups",
+    "Category": [
+      "Racial Template",
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "24",
+    "Link": "PY72:24"
+  },
+  {
+    "Rule": "Scorpiman (+125-Point Monster Template) and Scorpiman Power-Ups",
+    "Category": [
+      "Racial Template",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "24",
+    "Link": "PY72:24"
+  },
+  {
+    "Rule": "Specter (+188-Point Monster Template) and Specter Power-Ups",
+    "Category": [
+      "Racial Template",
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "24",
+    "Link": "PY72:24"
+  },
+  {
+    "Rule": "Unknowable Thing (250-Point Monster Template) and Unknowable Thing Power-Ups",
+    "Category": [
+      "Templates",
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "25",
+    "Link": "PY72:25"
+  },
+  {
+    "Rule": "Vampire (+125-Point Monster Template) and Vampire Power-Ups",
+    "Category": [
+      "Racial Template",
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "25",
+    "Link": "PY72:25"
+  },
+  {
+    "Rule": "Monster Campaigns (From the Bottom Up)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "26",
+    "Link": "PY72:26"
+  },
+  {
+    "Rule": "Good Dungeons (Why Good Guys Lurk Underground, Why Raid Them)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "27",
+    "Link": "PY72:27"
   },
   {
     "Rule": "Imitator PC Template",
@@ -181525,6 +182801,25 @@
     "Link": "PY72:31"
   },
   {
+    "Rule": "Shapeshifting New Enhancement and Imitator Prerequisite Chain",
+    "Category": [
+      "Enhancements",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "32",
+    "Link": "PY72:32"
+  },
+  {
+    "Rule": "Chimerical (New Equipment Modifier)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "33",
+    "Link": "PY72:33"
+  },
+  {
     "Rule": "Imitator Power-Ups",
     "Category": [
       "Traits"
@@ -181534,6 +182829,34 @@
     "Link": "PY72:33"
   },
   {
+    "Rule": "Impersonator (5 Points/Level), Racial Emulation (45 Points), Secret Stash (Imitator)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "33",
+    "Link": "PY72:33"
+  },
+  {
+    "Rule": "Video-Game Tropes (Achievements Unlocked, 5' Corridors, Dots on a Map, Quick Save)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "34",
+    "Link": "PY72:34"
+  },
+  {
+    "Rule": "Leveling Up Your Sword and Über Powers (Video-Game Tropes)",
+    "Category": [
+      "Weapons",
+      "Traits"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "35",
+    "Link": "PY72:35"
+  },
+  {
     "Rule": "New Power-Up: Bane Weaponry",
     "Category": [
       "Traits"
@@ -181541,6 +182864,26 @@
     "Book": "Pyramid #3/72",
     "Page": "35",
     "Link": "PY72:35"
+  },
+  {
+    "Rule": "Essence Harvest Table (Eating Souls for Fun and Profit)",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "36",
+    "Link": "PY72:36"
+  },
+  {
+    "Rule": "Illogical Loot and Revive, Restore, and Rejuvenate (Video-Game Tropes)",
+    "Category": [
+      "Treasure",
+      "Medical"
+    ],
+    "Book": "Pyramid #3/72",
+    "Page": "36",
+    "Link": "PY72:36"
   },
   {
     "Rule": "A Familiar Path (Familiars)",
@@ -182219,6 +183562,95 @@
     "Link": "PY78:17"
   },
   {
+    "Rule": "Dungeon Brewmasters (Creating Concoctions, Standard Brewing, Eh, Close Enough)",
+    "Category": [
+      "Alchemy",
+      "Crafting"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "4",
+    "Link": "PY82:4"
+  },
+  {
+    "Rule": "Alchemy Labs (New Equipment, Dungeon Brewmasters)",
+    "Category": [
+      "Alchemy",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "5",
+    "Link": "PY82:5"
+  },
+  {
+    "Rule": "Simplified Ingredients, Fast Brewing and Instant Brewing (Dungeon Brewmasters)",
+    "Category": [
+      "Alchemy",
+      "Crafting"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "5",
+    "Link": "PY82:5"
+  },
+  {
+    "Rule": "Alchemist (0-Point Template, Dungeon Brewmasters)",
+    "Category": [
+      "Templates",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "6",
+    "Link": "PY82:6"
+  },
+  {
+    "Rule": "Brewing Results and Other Types of Brews (Dungeon Brewmasters)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "6",
+    "Link": "PY82:6"
+  },
+  {
+    "Rule": "Alchemical Traits (Quick Gadgeteer, Gizmos, Formulary)",
+    "Category": [
+      "Traits",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "7",
+    "Link": "PY82:7"
+  },
+  {
+    "Rule": "Alchemist Lens (+50 Points)",
+    "Category": [
+      "Lens",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "7",
+    "Link": "PY82:7"
+  },
+  {
+    "Rule": "Brewer's Eye (12 Points) and Draught of Power (22 Points/Level) (Alchemist Power-Ups)",
+    "Category": [
+      "Traits",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "7",
+    "Link": "PY82:7"
+  },
+  {
+    "Rule": "Litmus Test (11 Points), Mixology (Variable), Toxicity Training (1 Point) (Alchemist)",
+    "Category": [
+      "Traits",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "8",
+    "Link": "PY82:8"
+  },
+  {
     "Rule": "Sorcerer Template adapted to Dungeon Fantasy",
     "Category": [
       "Templates"
@@ -182226,6 +183658,16 @@
     "Book": "Pyramid #3/82",
     "Page": "9",
     "Link": "PY82:9"
+  },
+  {
+    "Rule": "Accelerated Casting (10 Points), Inextinguishable Power (5 Points), Magical Bolt (Sorcerer)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "10",
+    "Link": "PY82:10"
   },
   {
     "Rule": "Becoming a Sorcerer, Sorcerer Lens",
@@ -182247,6 +183689,16 @@
     "Link": "PY82:10"
   },
   {
+    "Rule": "Magical Lineages (Air-Touched, Angel-Touched, Demon-Touched, Dragon-Touched, Earth-Touched)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "10",
+    "Link": "PY82:10"
+  },
+  {
     "Rule": "Sorcerer Power-Ups",
     "Category": [
       "Traits",
@@ -182257,6 +183709,26 @@
     "Link": "PY82:10"
   },
   {
+    "Rule": "Blistering Touch and Puff of Smoke (New Sorcerer Perks)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "11",
+    "Link": "PY82:11"
+  },
+  {
+    "Rule": "Magical Lineages (Elder-Touched, Elf-Touched)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "11",
+    "Link": "PY82:11"
+  },
+  {
     "Rule": "Sorcerer Cantrips",
     "Category": [
       "Traits",
@@ -182265,6 +183737,36 @@
     "Book": "Pyramid #3/82",
     "Page": "11",
     "Link": "PY82:11"
+  },
+  {
+    "Rule": "Damage, Lightning and Mental Stun (More Sorcery Spells, Dungeon Fantasy)",
+    "Category": [
+      "Magic",
+      "Powers"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "12",
+    "Link": "PY82:12"
+  },
+  {
+    "Rule": "Magical Lineages (Fae-Touched, Fate-Touched, Fire-Touched, Water-Touched)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "12",
+    "Link": "PY82:12"
+  },
+  {
+    "Rule": "Secret Teleportation Spell (28 Points) and Sorcerous Mastery (Variable) (Sorcerer Power-Ups)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "12",
+    "Link": "PY82:12"
   },
   {
     "Rule": "Sorcery in Dungeon Fantasy and Sorcery Power Modifier",
@@ -182285,6 +183787,214 @@
     "Book": "Pyramid #3/82",
     "Page": "13",
     "Link": "PY82:13"
+  },
+  {
+    "Rule": "Gryphon's Shaft and Reaper (Eight Artifacts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "14",
+    "Link": "PY82:14"
+  },
+  {
+    "Rule": "Lovely Orb of Tymoa and the Soul Drum of Niklos Thunderhand (Eight Artifacts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "15",
+    "Link": "PY82:15"
+  },
+  {
+    "Rule": "A Bottle of White Death, the Dryad's Spear, Jared's Potion of Immortality (Artifacts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "16",
+    "Link": "PY82:16"
+  },
+  {
+    "Rule": "Fire Witch's Umbrella (Eight Artifacts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "17",
+    "Link": "PY82:17"
+  },
+  {
+    "Rule": "What Is a Relic? (Monster Hunters Relics, Power Pool, Qualities, Price)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "19",
+    "Link": "PY82:19"
+  },
+  {
+    "Rule": "Angel's Feather (Monster Hunters Relic)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "20",
+    "Link": "PY82:20"
+  },
+  {
+    "Rule": "Eternal Peacemaker (Monster Hunters Relic)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "21",
+    "Link": "PY82:21"
+  },
+  {
+    "Rule": "Fizzoo Ward Magic Bubbles (Monster Hunters Relic)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "22",
+    "Link": "PY82:22"
+  },
+  {
+    "Rule": "Relic-Bearer (15-Point Motivational Lens)",
+    "Category": [
+      "Lens"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "22",
+    "Link": "PY82:22"
+  },
+  {
+    "Rule": "Holy Grail and Grand Grimoire (Monster Hunters Relics)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "23",
+    "Link": "PY82:23"
+  },
+  {
+    "Rule": "Laser Focus for My Laser Spell (Focuser Table)",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "24",
+    "Link": "PY82:24"
+  },
+  {
+    "Rule": "X-Ray Specs (Monster Hunters Relic)",
+    "Category": [
+      "Treasure",
+      "Supernatural"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "25",
+    "Link": "PY82:25"
+  },
+  {
+    "Rule": "Instruments of Enchantment (Medieval Instruments, Instrumental Affinities)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "26",
+    "Link": "PY82:26"
+  },
+  {
+    "Rule": "Devotional Enchantment and Harmony of the Spheres (Musical Magic Affinities)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "28",
+    "Link": "PY82:28"
+  },
+  {
+    "Rule": "Damsel's Alicorn and DoomBellows (Enchanted Instruments)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "29",
+    "Link": "PY82:29"
+  },
+  {
+    "Rule": "Dryad Fingers, Heart of the Ancestors, Orchestra in a Box, Ultimus Claves (Instruments)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "30",
+    "Link": "PY82:30"
+  },
+  {
+    "Rule": "Alchemist's Talisman (For the Alchemist Only)",
+    "Category": [
+      "Alchemy",
+      "Treasure"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "35",
+    "Link": "PY82:35"
+  },
+  {
+    "Rule": "Alchemical Amulets (Aesculapius, Aphrodite's, Atlas', Boreas', Delphi's)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "37",
+    "Link": "PY82:37"
+  },
+  {
+    "Rule": "Alchemical Amulets (Hector's, Hydra, Mermaid's, Steropes', Tyche's)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "37",
+    "Link": "PY82:37"
+  },
+  {
+    "Rule": "Alchemical Talismans (Apollo's, Ares', Chiron's, Daedalus', Erebus', Heracles')",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "37",
+    "Link": "PY82:37"
+  },
+  {
+    "Rule": "Alchemical Talismans (Hermes' Lesser, Hermes', Hermes' Greater, Trimegistus')",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Pyramid #3/82",
+    "Page": "37",
+    "Link": "PY82:37"
   },
   {
     "Rule": "Champion Archetypes, Pointless (Sage, Scout, Slayer, Hunter-of-All-Trades)",
