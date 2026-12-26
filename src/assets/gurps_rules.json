@@ -3930,6 +3930,348 @@
     "Link": "ATE2:36"
   },
   {
+    "Rule": "Sparrial Common Learned Skills and Optional Traits (Albinism, Cultural Familiarity, SM)",
+    "Category": [
+      "Racial Template",
+      "Traits"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "4",
+    "Link": "AS4"
+  },
+  {
+    "Rule": "Sparrial Racial Template (24 Points)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "4",
+    "Link": "AS4"
+  },
+  {
+    "Rule": "Professional Skill (Weaving) and Professional Skill (Wickerwork)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "5",
+    "Link": "AS5"
+  },
+  {
+    "Rule": "Social Modifiers for Dominance (Sparrial Will Modifiers vs. Influence Skills)",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "6",
+    "Link": "AS6"
+  },
+  {
+    "Rule": "The Smell's the Thing (Appearance, Charisma, Random and Species Scent Reaction Modifiers)",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "6",
+    "Link": "AS6"
+  },
+  {
+    "Rule": "Sparrial Tech Levels",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "7",
+    "Link": "AS7"
+  },
+  {
+    "Rule": "Variant Sparrials (Optional Advantages, Subjugated, Allied, Primitive, Fantasy Sparrials)",
+    "Category": [
+      "Racial Template",
+      "Lens"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "7",
+    "Link": "AS7"
+  },
+  {
+    "Rule": "Charisma (Smell-Based) and Smell-Based Reverse Charisma",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "8",
+    "Link": "AS8"
+  },
+  {
+    "Rule": "Sparrial Advantages (Basic Speed, Single-Minded, Other Common and Stereotypical Advantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "8",
+    "Link": "AS8"
+  },
+  {
+    "Rule": "Sparrial Disadvantages (Physical Disadvantages, Wealth, Common and Uncommon Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "8",
+    "Link": "AS8"
+  },
+  {
+    "Rule": "Yrth, Dungeon Fantasy (34-Point Template) and Magi-Tech Sparrials",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "8",
+    "Link": "AS8"
+  },
+  {
+    "Rule": "Detect Lies (Sparrial Scent-Based Lie Detection)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "9",
+    "Link": "AS9"
+  },
+  {
+    "Rule": "Ssaralooro (4-Point Sparrial Martial Arts Style, Sparrial Judo)",
+    "Category": [
+      "Styles",
+      "Combat"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "9",
+    "Link": "AS9"
+  },
+  {
+    "Rule": "Biting Mastery (Ssaralooro Perk) and Other Appropriate Traits for Ssararo",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "10",
+    "Link": "AS10"
+  },
+  {
+    "Rule": "Clairosmia (13 Points for Level 1, New ESP Ability)",
+    "Category": [
+      "Psionic Powers",
+      "Psionics"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "10",
+    "Link": "AS10"
+  },
+  {
+    "Rule": "Sparrial Psionics (Suggested Psionic Abilities Table)",
+    "Category": [
+      "Psionics",
+      "Reference"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "10",
+    "Link": "AS10"
+  },
+  {
+    "Rule": "Sparrial Spells (Suggested Basic Set Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "10",
+    "Link": "AS10"
+  },
+  {
+    "Rule": "Sparrial Pilot (100-Point Template)",
+    "Category": [
+      "Templates",
+      "Professions"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "11",
+    "Link": "AS11"
+  },
+  {
+    "Rule": "Sparrial Pilot Lenses (One-Person Ship, Scout or Prospector, Smuggler)",
+    "Category": [
+      "Lens",
+      "Professions"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "11",
+    "Link": "AS11"
+  },
+  {
+    "Rule": "Code of Honor (Gentleman Thief's) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "12",
+    "Link": "AS12"
+  },
+  {
+    "Rule": "Leerlaounoora (140-Point Sparrial Cat Burglar, the Cheerful Bandit)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "12",
+    "Link": "AS12"
+  },
+  {
+    "Rule": "Templates from GURPS Space for Sparrials (Criminals, Ordinary Spacers)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "12",
+    "Link": "AS12"
+  },
+  {
+    "Rule": "Sparrial Cultural Familiarities and Languages",
+    "Category": [
+      "Traits",
+      "Characters"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "14",
+    "Link": "AS14"
+  },
+  {
+    "Rule": "The Gauntlet (Sparrial Mob Justice)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "16",
+    "Link": "AS16"
+  },
+  {
+    "Rule": "Family Ties (Kin-by-Choice as Allies, Dependents and Patrons)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "18",
+    "Link": "AS18"
+  },
+  {
+    "Rule": "Sparrial Adventure Seeds (Busted!, It Takes a Thief)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "18",
+    "Link": "AS18"
+  },
+  {
+    "Rule": "Sparrial Lockpicks, Security and Defenses",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "21",
+    "Link": "AS21"
+  },
+  {
+    "Rule": "Adjusting for Sparrial SM (Gear Weight and Cost Factor Table)",
+    "Category": [
+      "Gear",
+      "Reference"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "22",
+    "Link": "AS22"
+  },
+  {
+    "Rule": "Customizing Gear for Sparrials (Space Suits, Seating, Heavy Weaponry)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "22",
+    "Link": "AS22"
+  },
+  {
+    "Rule": "Sparrial Clothing Table (Bandolier, Belt, Harness, Hat/Hood, Poncho, Sandals, Web Gear)",
+    "Category": [
+      "Gear",
+      "Armor",
+      "Reference"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "23",
+    "Link": "AS23"
+  },
+  {
+    "Rule": "Chiourra (-73 Points, Gliding Snakelike Hunting Animal)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "24",
+    "Link": "AS24"
+  },
+  {
+    "Rule": "Nuleou (Sparrion Livestock)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "25",
+    "Link": "AS25"
+  },
+  {
+    "Rule": "Rachou Gear (Ear-Reins, Food on a Stick, Harness, Harness Bags, Stirrups)",
+    "Category": [
+      "Gear",
+      "Mounts"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "26",
+    "Link": "AS26"
+  },
+  {
+    "Rule": "Rauachon (17 Points, Rachou Riding Mount)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "26",
+    "Link": "AS26"
+  },
+  {
+    "Rule": "Chorialooa (TL11^ Sparrial Freighter)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "27",
+    "Link": "AS27"
+  },
+  {
+    "Rule": "Customizing Sparrial Ships (Enhanced Systems, Four-Finger Discount, Sparrion Armor)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Aliens: Sparrials",
+    "Page": "28",
+    "Link": "AS28"
+  },
+  {
     "Rule": "Lingua Francas, Trade Languages, and Lost Cultures (+2 to History)",
     "Category": [
       "Skills",
@@ -75611,7 +75953,45 @@
     "Link": "DFSCSM43"
   },
   {
-    "Rule": "Coin Denomination Table",
+    "Rule": "What's the Damage Bonus for \"Shiny\"? (Practical Uses of Treasure Details)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "3",
+    "Link": "DFT1:3"
+  },
+  {
+    "Rule": "Coin Composition Table (Lead, Iron, Copper, Billon, Silver, Tumbaga, Electrum, Gold, Gem)",
+    "Category": [
+      "Currency",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "4",
+    "Link": "DFT1:4"
+  },
+  {
+    "Rule": "Coin Hoards",
+    "Category": [
+      "Currency",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "5",
+    "Link": "DFT1:5"
+  },
+  {
+    "Rule": "Coin Purity and Denominations",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "5",
+    "Link": "DFT1:5"
+  },
+  {
+    "Rule": "Coin Denominations Table",
     "Category": [
       "Currency",
       "Reference"
@@ -75621,17 +76001,36 @@
     "Link": "DFT1:6"
   },
   {
-    "Rule": "Coin Size Table",
+    "Rule": "Coin Sizes Table",
     "Category": [
       "Currency",
       "Reference"
     ],
     "Book": "Dungeon Fantasy Treasures 1",
-    "Page": "7",
-    "Link": "DFT1:7"
+    "Page": "6",
+    "Link": "DFT1:6"
   },
   {
-    "Rule": "Coin Weights and Ingots",
+    "Rule": "Roll Your Own Coins and Other Material Values (Orichalcum, Organics, Porcelain, Stone)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "6",
+    "Link": "DFT1:6"
+  },
+  {
+    "Rule": "\"How Big Is It?\" (Coin Diameters by Denomination)",
+    "Category": [
+      "Currency",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "8",
+    "Link": "DFT1:8"
+  },
+  {
+    "Rule": "Big Money and Really Big Money (Ingots, Talents and Rai Stones)",
     "Category": [
       "Currency"
     ],
@@ -75640,7 +76039,26 @@
     "Link": "DFT1:8"
   },
   {
-    "Rule": "Coin Condition",
+    "Rule": "Coin Shape and Treatment and Coin Shape Table",
+    "Category": [
+      "Currency",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "8",
+    "Link": "DFT1:8"
+  },
+  {
+    "Rule": "Exact Coin Weights (Coins for Measuring Small Weights)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "8",
+    "Link": "DFT1:8"
+  },
+  {
+    "Rule": "Coin Condition (Rough, Clipped, Marked, Pierced, Hollow, Sharpened, Overstrike)",
     "Category": [
       "Currency"
     ],
@@ -75649,7 +76067,77 @@
     "Link": "DFT1:9"
   },
   {
-    "Rule": "Counting Coins",
+    "Rule": "Guessing Coin ($15,000, Magic Coin)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "9",
+    "Link": "DFT1:9"
+  },
+  {
+    "Rule": "Lucky Coin ($7,500, Magic Coin)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "9",
+    "Link": "DFT1:9"
+  },
+  {
+    "Rule": "Money Armor (Magic Silver-Coin Scale Armor)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "9",
+    "Link": "DFT1:9"
+  },
+  {
+    "Rule": "Twins of Felonious Displacement ($10,000, Magic Coins)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "9",
+    "Link": "DFT1:9"
+  },
+  {
+    "Rule": "Coin Condition Table",
+    "Category": [
+      "Currency",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "10",
+    "Link": "DFT1:10"
+  },
+  {
+    "Rule": "Coin Decoration (Motifs, Issuers and Coin Reputations)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "10",
+    "Link": "DFT1:10"
+  },
+  {
+    "Rule": "Combat Coins (Sharpened Coins as Thrown Weapons)",
+    "Category": [
+      "Weapons",
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "10",
+    "Link": "DFT1:10"
+  },
+  {
+    "Rule": "Counting (Counting Coins and Valuing a Coin Hoard)",
     "Category": [
       "Currency",
       "Physical Act",
@@ -75658,6 +76146,1109 @@
     "Book": "Dungeon Fantasy Treasures 1",
     "Page": "11",
     "Link": "DFT1:11"
+  },
+  {
+    "Rule": "Folding Money (Paper Money and Promissory Notes)",
+    "Category": [
+      "Currency",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "11",
+    "Link": "DFT1:11"
+  },
+  {
+    "Rule": "Hell Money (Spirit-Offering Banknotes)",
+    "Category": [
+      "Currency",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "11",
+    "Link": "DFT1:11"
+  },
+  {
+    "Rule": "Bad Pennies (Cursed Coin Hoards)",
+    "Category": [
+      "Currency",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "12",
+    "Link": "DFT1:12"
+  },
+  {
+    "Rule": "Currency Systems (Fantasy Coinage Systems)",
+    "Category": [
+      "Currency"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "12",
+    "Link": "DFT1:12"
+  },
+  {
+    "Rule": "Motifs Tables (Animals, Monsters and Unnatural Creatures, People)",
+    "Category": [
+      "Treasure",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "13",
+    "Link": "DFT1:13"
+  },
+  {
+    "Rule": "Motifs Tables (Places, Items and Objects, Symbols and Patterns, Scenes)",
+    "Category": [
+      "Treasure",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "14",
+    "Link": "DFT1:14"
+  },
+  {
+    "Rule": "Color Table and Monster Colors (Monster-Derived Pigments)",
+    "Category": [
+      "Treasure",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "15",
+    "Link": "DFT1:15"
+  },
+  {
+    "Rule": "Fasteners Table (Buttons, Buckles, Laces, Pins, Toggles)",
+    "Category": [
+      "Treasure",
+      "Reference",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "15",
+    "Link": "DFT1:15"
+  },
+  {
+    "Rule": "Attacking Fasteners (Targeting Buckles, Laces and Buttons)",
+    "Category": [
+      "Combat",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "16",
+    "Link": "DFT1:16"
+  },
+  {
+    "Rule": "Fabrics Table (Plain Weave to Velvet, with Cost Factors)",
+    "Category": [
+      "Treasure",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "16",
+    "Link": "DFT1:16"
+  },
+  {
+    "Rule": "Fabric Out of Space (Four-Dimensional Cloth)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "17",
+    "Link": "DFT1:17"
+  },
+  {
+    "Rule": "Implausible Materials Table (Blood, Cloud/Mist, Darkness, Flame, Ice, Moonbeams, Tears)",
+    "Category": [
+      "Treasure",
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "17",
+    "Link": "DFT1:17"
+  },
+  {
+    "Rule": "Advanced Social Studies and Making History (Culture-Specific Item Styles)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "19",
+    "Link": "DFT1:19"
+  },
+  {
+    "Rule": "Doublehard Glass (+59 CF, Ethnic Cool Gear)",
+    "Category": [
+      "Material",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "20",
+    "Link": "DFT1:20"
+  },
+  {
+    "Rule": "Orcish Sawtooth Blades (+1 CF, Ethnic Cool Gear)",
+    "Category": [
+      "Weapons",
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "20",
+    "Link": "DFT1:20"
+  },
+  {
+    "Rule": "Sample Cultures (North Steppe Orcish Hordes, Translucent City, Yellow Mountain Kingdom)",
+    "Category": [
+      "Treasure",
+      "Setting"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "20",
+    "Link": "DFT1:20"
+  },
+  {
+    "Rule": "Yellow Mountain Helmet Level ($80, Ethnic Cool Gear)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Treasures 1",
+    "Page": "20",
+    "Link": "DFT1:20"
+  },
+  {
+    "Rule": "If You Have to Ask (Pricing Epic Treasures) and Making It Epic",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "3",
+    "Link": "DFT2:3"
+  },
+  {
+    "Rule": "Blade of Destiny (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "4",
+    "Link": "DFT2:4"
+  },
+  {
+    "Rule": "Concussive Mace (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "4",
+    "Link": "DFT2:4"
+  },
+  {
+    "Rule": "Inerrant Bow and Arrows (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "4",
+    "Link": "DFT2:4"
+  },
+  {
+    "Rule": "King's Spear (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "4",
+    "Link": "DFT2:4"
+  },
+  {
+    "Rule": "High-Powered Weapon Enchantments (Accuracy, Defending Weapon, Puissance Above +3)",
+    "Category": [
+      "Treasure",
+      "Weapons",
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "5",
+    "Link": "DFT2:5"
+  },
+  {
+    "Rule": "Shadow Daggers (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "5",
+    "Link": "DFT2:5"
+  },
+  {
+    "Rule": "Sky-Breaking Halberd (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "5",
+    "Link": "DFT2:5"
+  },
+  {
+    "Rule": "Very Expensive Weapons (Solid Gold, Platinum-Coated and Solid Platinum Weapons)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "5",
+    "Link": "DFT2:5"
+  },
+  {
+    "Rule": "Whirlwind Sword (Epic Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "5",
+    "Link": "DFT2:5"
+  },
+  {
+    "Rule": "Armor of the Perfect Suitability (Epic Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "6",
+    "Link": "DFT2:6"
+  },
+  {
+    "Rule": "Centarmor (Epic Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "6",
+    "Link": "DFT2:6"
+  },
+  {
+    "Rule": "Encompassing Armors (Burning Panoply, Cladding-in-Iron, Glacial Armor, Mantle of Storms)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "6",
+    "Link": "DFT2:6"
+  },
+  {
+    "Rule": "Encompassing Armors (Mountainheart Armor, Vineshield, Woodside Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "7",
+    "Link": "DFT2:7"
+  },
+  {
+    "Rule": "Variable Armor (Epic Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "7",
+    "Link": "DFT2:7"
+  },
+  {
+    "Rule": "Very Expensive Armor (Solid Gold, Platinum-Coated and Solid Platinum Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "7",
+    "Link": "DFT2:7"
+  },
+  {
+    "Rule": "Clockwork Vehicles (Clockwork Chariot and Clockwork Wagon)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "8",
+    "Link": "DFT2:8"
+  },
+  {
+    "Rule": "Dragon Boat (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "8",
+    "Link": "DFT2:8"
+  },
+  {
+    "Rule": "Dungeon Torpedo (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "8",
+    "Link": "DFT2:8"
+  },
+  {
+    "Rule": "Marvelous Crab (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "8",
+    "Link": "DFT2:8"
+  },
+  {
+    "Rule": "Nightmare Phaeton (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "9",
+    "Link": "DFT2:9"
+  },
+  {
+    "Rule": "Royal Carriage (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "9",
+    "Link": "DFT2:9"
+  },
+  {
+    "Rule": "Sun Chariot (Epic Vehicle)",
+    "Category": [
+      "Treasure",
+      "Vehicles"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "9",
+    "Link": "DFT2:9"
+  },
+  {
+    "Rule": "Berserker's Mushrooms (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "10",
+    "Link": "DFT2:10"
+  },
+  {
+    "Rule": "Cloudmaster (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "10",
+    "Link": "DFT2:10"
+  },
+  {
+    "Rule": "Cornucopia (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "10",
+    "Link": "DFT2:10"
+  },
+  {
+    "Rule": "Dragon Rig (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "11",
+    "Link": "DFT2:11"
+  },
+  {
+    "Rule": "Excellent Tablets (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "11",
+    "Link": "DFT2:11"
+  },
+  {
+    "Rule": "Forest Clarion (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "11",
+    "Link": "DFT2:11"
+  },
+  {
+    "Rule": "Grand Library (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "11",
+    "Link": "DFT2:11"
+  },
+  {
+    "Rule": "Omnigates (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "11",
+    "Link": "DFT2:11"
+  },
+  {
+    "Rule": "Panopticon Set (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "Raiser-of-Mountains (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "Removable Gap (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "Sarcophagus of Revival (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "Spell Magnifier (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "Universal Tool (Fabulous Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 2",
+    "Page": "12",
+    "Link": "DFT2:12"
+  },
+  {
+    "Rule": "A Matter of Cost (Value of Felltower Artifacts)",
+    "Category": [
+      "Treasure"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "3",
+    "Link": "DFT3:3"
+  },
+  {
+    "Rule": "Agar's Wand (Intelligent Orichalcum Shortsword)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "4",
+    "Link": "DFT3:4"
+  },
+  {
+    "Rule": "Atregex's Arrows (Horizon Arrows and Slayer Arrows)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "4",
+    "Link": "DFT3:4"
+  },
+  {
+    "Rule": "Atregex's Armaments (Example Item Set)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "5",
+    "Link": "DFT3:5"
+  },
+  {
+    "Rule": "Atregex's Bow (Horizon Bow)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "5",
+    "Link": "DFT3:5"
+  },
+  {
+    "Rule": "Magical Item Sets",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "5",
+    "Link": "DFT3:5"
+  },
+  {
+    "Rule": "Atregex's Spear (Longslayer)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "6",
+    "Link": "DFT3:6"
+  },
+  {
+    "Rule": "Bad Influences (Stacking Disadvantages from Magic Items)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "6",
+    "Link": "DFT3:6"
+  },
+  {
+    "Rule": "Frenzy (Berserker Axe)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "6",
+    "Link": "DFT3:6"
+  },
+  {
+    "Rule": "Grimslaughter (Broadsword)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "7",
+    "Link": "DFT3:7"
+  },
+  {
+    "Rule": "Malice (Cursed Rapier)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "7",
+    "Link": "DFT3:7"
+  },
+  {
+    "Rule": "Shieldslayer and Hjalmarr's Shieldslayer (Throwing Axe)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "8",
+    "Link": "DFT3:8"
+  },
+  {
+    "Rule": "Sigurd's Sword (Dragon-Slaying Bastard Sword)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "8",
+    "Link": "DFT3:8"
+  },
+  {
+    "Rule": "The Razor (Dismembering Shortsword)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "8",
+    "Link": "DFT3:8"
+  },
+  {
+    "Rule": "Universal Sword (Shape-Changing Blade)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "9",
+    "Link": "DFT3:9"
+  },
+  {
+    "Rule": "Vampiric Thorns (Blood-Draining Arrows)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "9",
+    "Link": "DFT3:9"
+  },
+  {
+    "Rule": "Buckler of Warding (and Medium and Large Shields of Warding)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "10",
+    "Link": "DFT3:10"
+  },
+  {
+    "Rule": "Executioner's Hood (and Apprentice and Master Torturer's Hoods)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "10",
+    "Link": "DFT3:10"
+  },
+  {
+    "Rule": "Fountain Shield (Liquid-Spraying Shield)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "10",
+    "Link": "DFT3:10"
+  },
+  {
+    "Rule": "Gorilla Gloves",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "11",
+    "Link": "DFT3:11"
+  },
+  {
+    "Rule": "Magescale (Wizardly Scale Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "11",
+    "Link": "DFT3:11"
+  },
+  {
+    "Rule": "Dehydrated Elixirs (Potion Pills)",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "12",
+    "Link": "DFT3:12"
+  },
+  {
+    "Rule": "Giant Strength (Potion)",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "12",
+    "Link": "DFT3:12"
+  },
+  {
+    "Rule": "Hero's Brew (Potion)",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "12",
+    "Link": "DFT3:12"
+  },
+  {
+    "Rule": "Antimagical Bracelet (and Lesser Versions)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "13",
+    "Link": "DFT3:13"
+  },
+  {
+    "Rule": "Expired Potions and Expired Potion Table",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "13",
+    "Link": "DFT3:13"
+  },
+  {
+    "Rule": "Mana Gout (Potion)",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "13",
+    "Link": "DFT3:13"
+  },
+  {
+    "Rule": "Super-Hero's Brew (Potion)",
+    "Category": [
+      "Treasure",
+      "Consumables",
+      "Alchemy"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "13",
+    "Link": "DFT3:13"
+  },
+  {
+    "Rule": "Bishop's Cross (and Priest's Cross, Savior's Cross)",
+    "Category": [
+      "Treasure",
+      "Divinity",
+      "Undead"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "14",
+    "Link": "DFT3:14"
+  },
+  {
+    "Rule": "Curses! (Cursed Magic Items)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "14",
+    "Link": "DFT3:14"
+  },
+  {
+    "Rule": "Deadly Ring (Cursed Ring)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "14",
+    "Link": "DFT3:14"
+  },
+  {
+    "Rule": "Graceful Gloves",
+    "Category": [
+      "Treasure",
+      "Armor",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "14",
+    "Link": "DFT3:14"
+  },
+  {
+    "Rule": "Potion Ring",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "15",
+    "Link": "DFT3:15"
+  },
+  {
+    "Rule": "Protective Ring (and Generous, Most Splendid Protective Rings)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "15",
+    "Link": "DFT3:15"
+  },
+  {
+    "Rule": "Rune of Impact",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Consumables"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "15",
+    "Link": "DFT3:15"
+  },
+  {
+    "Rule": "Statuette of the Death Goddess",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "15",
+    "Link": "DFT3:15"
+  },
+  {
+    "Rule": "Death Goddess (Six-Armed Construct)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "16",
+    "Link": "DFT3:16"
+  },
+  {
+    "Rule": "Stubborn Ring (Cursed Ring)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "16",
+    "Link": "DFT3:16"
+  },
+  {
+    "Rule": "Wand of Electricity (and Wands of Cold, Fire and Stone)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 3",
+    "Page": "16",
+    "Link": "DFT3:16"
+  },
+  {
+    "Rule": "Artifact Format (Power Item, Suggested Origins, Properties, Variations)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "3",
+    "Link": "DFT4:3"
+  },
+  {
+    "Rule": "Beast Suit (Furry Bodysuit)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "3",
+    "Link": "DFT4:3"
+  },
+  {
+    "Rule": "Changeling Blanket (Invisibility and Silence Blanket)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "3",
+    "Link": "DFT4:3"
+  },
+  {
+    "Rule": "Crackling Blade (and Cold Snap, Thunder Blade, Wildfire, Dragon's Breath)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "4",
+    "Link": "DFT4:4"
+  },
+  {
+    "Rule": "Devil's Horns (Attached Demon Horns)",
+    "Category": [
+      "Treasure",
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "5",
+    "Link": "DFT4:5"
+  },
+  {
+    "Rule": "Faerie Britches (Climate-Adapting Clothing)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "5",
+    "Link": "DFT4:5"
+  },
+  {
+    "Rule": "Headsman's Hood (Blind Maximum-Damage Attacks)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "6",
+    "Link": "DFT4:6"
+  },
+  {
+    "Rule": "Lifesaving Scalpel (and Sickle of Life)",
+    "Category": [
+      "Treasure",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "6",
+    "Link": "DFT4:6"
+  },
+  {
+    "Rule": "Mixing a Nice, Strong Blessing (Designing Double-Edged Artifacts)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "7",
+    "Link": "DFT4:7"
+  },
+  {
+    "Rule": "Ouch! (Limb-Crippling Large Knife)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "7",
+    "Link": "DFT4:7"
+  },
+  {
+    "Rule": "Plodding Plate (DR 12 Armor)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "8",
+    "Link": "DFT4:8"
+  },
+  {
+    "Rule": "Ring of Degeneration",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "8",
+    "Link": "DFT4:8"
+  },
+  {
+    "Rule": "Minor, Lesser and Greater Rings of Degeneration",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "9",
+    "Link": "DFT4:9"
+  },
+  {
+    "Rule": "Rod of Resuscitation (Raise Dead Rod)",
+    "Category": [
+      "Treasure",
+      "Magic",
+      "Medical"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "9",
+    "Link": "DFT4:9"
+  },
+  {
+    "Rule": "Shield of Sacrifice (Attack-Drawing Shield)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "9",
+    "Link": "DFT4:9"
+  },
+  {
+    "Rule": "Ultimate Weapon (Shape-Shifting Melee Weapon)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Dungeon Fantasy Treasures 4",
+    "Page": "10",
+    "Link": "DFT4:10"
   },
   {
     "Rule": "Infernal Zones (Healing Spells -1 to -3, Fire Spells +1 to +3, Druidic Magic Penalty)",
@@ -193524,6 +195115,16 @@
     "Link": "S59"
   },
   {
+    "Rule": "The Swashbuckler Option (Why Melee Weapons Still Matter in Space)",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Space",
+    "Page": "61",
+    "Link": "S61"
+  },
+  {
     "Rule": "Weapons and Defenses Technology Areas (Space)",
     "Category": [
       "Weapons",
@@ -193557,8 +195158,8 @@
       "Reference"
     ],
     "Book": "Space",
-    "Page": "74",
-    "Link": "S74"
+    "Page": "77",
+    "Link": "S77"
   },
   {
     "Rule": "World Type Table",
@@ -193566,8 +195167,8 @@
       "Reference"
     ],
     "Book": "Space",
-    "Page": "74",
-    "Link": "S74"
+    "Page": "77",
+    "Link": "S77"
   },
   {
     "Rule": "Atmosphere Types and Toxicity Rules",
@@ -193579,13 +195180,32 @@
     "Link": "S78"
   },
   {
+    "Rule": "Categories Table (Atmospheric Pressure Categories)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "78",
+    "Link": "S78"
+  },
+  {
     "Rule": "Marginal Atmospheres Table",
     "Category": [
       "Reference"
     ],
     "Book": "Space",
-    "Page": "80",
-    "Link": "S80"
+    "Page": "81",
+    "Link": "S81"
+  },
+  {
+    "Rule": "Average Surface Temperature Table",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "83",
+    "Link": "S83"
   },
   {
     "Rule": "World Climate Table",
@@ -193597,8 +195217,38 @@
     "Link": "S83"
   },
   {
-    "Rule": "Habitability Modifiers Table",
+    "Rule": "Temperature Factors Table",
     "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "84",
+    "Link": "S84"
+  },
+  {
+    "Rule": "Size Constraints Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "85",
+    "Link": "S85"
+  },
+  {
+    "Rule": "World Density Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "85",
+    "Link": "S85"
+  },
+  {
+    "Rule": "Pressure Factors Table",
+    "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
@@ -193615,8 +195265,28 @@
     "Link": "S87"
   },
   {
-    "Rule": "Colony Population Table",
+    "Rule": "Habitability Modifiers Table",
     "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "88",
+    "Link": "S88"
+  },
+  {
+    "Rule": "Habitability for Aliens (Alien Homeworld Habitability)",
+    "Category": [
+      "Setting",
+      "Creatures"
+    ],
+    "Book": "Space",
+    "Page": "89",
+    "Link": "S89"
+  },
+  {
+    "Rule": "Affinity Modifiers Table",
+    "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
@@ -193624,13 +195294,115 @@
     "Link": "S91"
   },
   {
-    "Rule": "Society Types Table",
+    "Rule": "Carrying Capacity Table (World Population)",
     "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "91",
+    "Link": "S91"
+  },
+  {
+    "Rule": "Tech Level Table (World Design)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "91",
+    "Link": "S91"
+  },
+  {
+    "Rule": "Colony Population Table",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "92",
+    "Link": "S92"
+  },
+  {
+    "Rule": "Population Table (World Design)",
+    "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
     "Page": "93",
     "Link": "S93"
+  },
+  {
+    "Rule": "Society Types Table",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "94",
+    "Link": "S94"
+  },
+  {
+    "Rule": "Special Conditions Table (Society Type)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "94",
+    "Link": "S94"
+  },
+  {
+    "Rule": "World Unity Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "94",
+    "Link": "S94"
+  },
+  {
+    "Rule": "Base Per-Capita Income Table",
+    "Category": [
+      "Setting",
+      "Reference",
+      "Currency"
+    ],
+    "Book": "Space",
+    "Page": "95",
+    "Link": "S95"
+  },
+  {
+    "Rule": "Estimating Trade Volume and Space Traffic (Trade Routes)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Space",
+    "Page": "95",
+    "Link": "S95"
+  },
+  {
+    "Rule": "Income Modifiers Table (World Economics)",
+    "Category": [
+      "Setting",
+      "Reference",
+      "Currency"
+    ],
+    "Book": "Space",
+    "Page": "95",
+    "Link": "S95"
+  },
+  {
+    "Rule": "Typical Wealth Table (World Economics)",
+    "Category": [
+      "Setting",
+      "Reference",
+      "Currency"
+    ],
+    "Book": "Space",
+    "Page": "95",
+    "Link": "S95"
   },
   {
     "Rule": "Generating Star Systems Overview",
@@ -193642,8 +195414,29 @@
     "Link": "S100"
   },
   {
-    "Rule": "Stellar Evolution Table",
+    "Rule": "Multiple Stars Table",
     "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "100",
+    "Link": "S100"
+  },
+  {
+    "Rule": "Stellar Mass Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "101",
+    "Link": "S101"
+  },
+  {
+    "Rule": "Stellar Age Table",
+    "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
@@ -193651,13 +195444,42 @@
     "Link": "S102"
   },
   {
-    "Rule": "Eccentricity Table",
+    "Rule": "Stellar Evolution Table",
     "Category": [
       "Reference"
     ],
     "Book": "Space",
-    "Page": "108",
-    "Link": "S108"
+    "Page": "103",
+    "Link": "S103"
+  },
+  {
+    "Rule": "Eccentricity Table (Companion Star Orbits)",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "105",
+    "Link": "S105"
+  },
+  {
+    "Rule": "Orbital Separation Table (Companion Stars)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "105",
+    "Link": "S105"
+  },
+  {
+    "Rule": "Arrangement Table (First Planets)",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "107",
+    "Link": "S107"
   },
   {
     "Rule": "Orbital Spacing Table",
@@ -193665,8 +195487,8 @@
       "Reference"
     ],
     "Book": "Space",
-    "Page": "108",
-    "Link": "S108"
+    "Page": "109",
+    "Link": "S109"
   },
   {
     "Rule": "Gas Giant Placement Table",
@@ -193687,26 +195509,39 @@
     "Link": "S110"
   },
   {
-    "Rule": "Average Surface Temperature Table",
+    "Rule": "Orbit Contents Table",
     "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
-    "Page": "114",
-    "Link": "S114"
+    "Page": "110",
+    "Link": "S110"
   },
   {
-    "Rule": "Temperature Factors Table",
+    "Rule": "Moon Size Table",
     "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
-    "Page": "114",
-    "Link": "S114"
+    "Page": "112",
+    "Link": "S112"
   },
   {
-    "Rule": "Rotation Period Table",
+    "Rule": "World Type Assignment Table",
     "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "113",
+    "Link": "S113"
+  },
+  {
+    "Rule": "Eccentricity Table (Planetary Orbits)",
+    "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
@@ -193714,13 +195549,72 @@
     "Link": "S116"
   },
   {
+    "Rule": "Rotation Period Table",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "117",
+    "Link": "S117"
+  },
+  {
+    "Rule": "Special Rotation Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "117",
+    "Link": "S117"
+  },
+  {
+    "Rule": "Axial Tilt Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "118",
+    "Link": "S118"
+  },
+  {
+    "Rule": "Volcanic Activity Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "119",
+    "Link": "S119"
+  },
+  {
+    "Rule": "Tectonic Activity Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "120",
+    "Link": "S120"
+  },
+  {
+    "Rule": "Colonial Requirements Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "122",
+    "Link": "S122"
+  },
+  {
     "Rule": "Secondary Outpost Placement Table",
     "Category": [
       "Reference"
     ],
     "Book": "Space",
-    "Page": "123",
-    "Link": "S123"
+    "Page": "122",
+    "Link": "S122"
   },
   {
     "Rule": "Special Cases (Tide-Lock, Red Dwarf, Rogue Worlds)",
@@ -193732,6 +195626,16 @@
     "Link": "S124"
   },
   {
+    "Rule": "Tide-Locked Worlds Average Temperature Table",
+    "Category": [
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "125",
+    "Link": "S125"
+  },
+  {
     "Rule": "Massive Stars Table",
     "Category": [
       "Reference"
@@ -193741,13 +195645,23 @@
     "Link": "S126"
   },
   {
-    "Rule": "Brown Dwarf Evolution Table",
+    "Rule": "Brown Dwarf Mass Table and Brown Dwarf Base Parameters Table",
     "Category": [
+      "Setting",
       "Reference"
     ],
     "Book": "Space",
     "Page": "128",
     "Link": "S128"
+  },
+  {
+    "Rule": "Brown Dwarf Evolution Table",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "129",
+    "Link": "S129"
   },
   {
     "Rule": "Terraformed Worlds",
@@ -193778,6 +195692,17 @@
     "Link": "S138"
   },
   {
+    "Rule": "Alien Creation I (Type of Life, Chemical Basis)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "140",
+    "Link": "S140"
+  },
+  {
     "Rule": "Alien Creation Sequence Overview",
     "Category": [
       "Setting",
@@ -193786,6 +195711,17 @@
     "Book": "Space",
     "Page": "140",
     "Link": "S140"
+  },
+  {
+    "Rule": "Alien Creation II (Habitat and Trophic Level)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "143",
+    "Link": "S143"
   },
   {
     "Rule": "Alien Anatomy and Mobility",
@@ -193798,6 +195734,61 @@
     "Link": "S146"
   },
   {
+    "Rule": "Alien Creation III (Primary and Secondary Locomotion)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "149",
+    "Link": "S149"
+  },
+  {
+    "Rule": "Alien Creation IV (Size Category, Size Class and Weight)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "151",
+    "Link": "S151"
+  },
+  {
+    "Rule": "Alien Creation V (Symmetry, Limbs, Tails, Manipulators, Skeleton)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "154",
+    "Link": "S154"
+  },
+  {
+    "Rule": "Alien Creation VI (Skin, Breathing, Temperature Regulation, Growth)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "157",
+    "Link": "S157"
+  },
+  {
+    "Rule": "Alien Creation VII (Sexes, Gestation, Reproductive Strategy)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "161",
+    "Link": "S161"
+  },
+  {
     "Rule": "Alien Senses and Communication",
     "Category": [
       "Setting",
@@ -193806,6 +195797,17 @@
     "Book": "Space",
     "Page": "161",
     "Link": "S161"
+  },
+  {
+    "Rule": "Alien Creation VIII (Senses: Vision, Hearing, Touch, Taste/Smell)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "164",
+    "Link": "S164"
   },
   {
     "Rule": "Special Abilities (Alien)",
@@ -193836,6 +195838,39 @@
     "Book": "Space",
     "Page": "167",
     "Link": "S167"
+  },
+  {
+    "Rule": "Alien Creation IX (Intelligence, Mating Behavior, Social Organization)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "168",
+    "Link": "S168"
+  },
+  {
+    "Rule": "Alien Creation X (Mental Qualities: Chauvinism, Concentration, Curiosity, Egoism)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "169",
+    "Link": "S169"
+  },
+  {
+    "Rule": "Alien Creation X (Empathy, Gregariousness, Imagination, Playfulness, Suspicion)",
+    "Category": [
+      "Creatures",
+      "Setting",
+      "Reference"
+    ],
+    "Book": "Space",
+    "Page": "170",
+    "Link": "S170"
   },
   {
     "Rule": "Economics (Space Setting)",
@@ -193874,6 +195909,26 @@
     "Link": "S189"
   },
   {
+    "Rule": "How Much Military Rank? (Military Rank for Space Forces)",
+    "Category": [
+      "Traits",
+      "Military Elements"
+    ],
+    "Book": "Space",
+    "Page": "189",
+    "Link": "S189"
+  },
+  {
+    "Rule": "Interstellar Anarchy (Patchwork States, Failed States, Anarchist Utopias)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "190",
+    "Link": "S190"
+  },
+  {
     "Rule": "Interstellar Government Types Overview",
     "Category": [
       "Setting"
@@ -193881,6 +195936,140 @@
     "Book": "Space",
     "Page": "190",
     "Link": "S190"
+  },
+  {
+    "Rule": "Interstellar Alliance (Government, Military, Law and Order)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "191",
+    "Link": "S191"
+  },
+  {
+    "Rule": "Interstellar Federation (Government, Military, Law and Order)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "193",
+    "Link": "S193"
+  },
+  {
+    "Rule": "Corporate State (Interstellar Government)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "195",
+    "Link": "S195"
+  },
+  {
+    "Rule": "Interstellar Empire (Government, Military, Law and Order)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "197",
+    "Link": "S197"
+  },
+  {
+    "Rule": "Alien Governments (Hive Minds, Machine Civilizations) and Alternate Empires",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "199",
+    "Link": "S199"
+  },
+  {
+    "Rule": "Planetary Governments (Codominion, Conscription, One-Party State, Plutocracy, Psiocracy)",
+    "Category": [
+      "Setting",
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "201",
+    "Link": "S201"
+  },
+  {
+    "Rule": "Government Organizations (Diplomatic Corps, Trade Commission, Mercenary Regulatory Agency)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "202",
+    "Link": "S202"
+  },
+  {
+    "Rule": "Government Organizations (Navy, Office of Colonial Affairs, Patrol)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "203",
+    "Link": "S203"
+  },
+  {
+    "Rule": "Government Organizations (Postal Authority, Security and Intelligence Agency, Survey Service)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "204",
+    "Link": "S204"
+  },
+  {
+    "Rule": "Private Organizations (Alien Rights League, Corporations, Free Trade League, Mercenaries)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "205",
+    "Link": "S205"
+  },
+  {
+    "Rule": "Private Organizations (The Organization, Psionic Studies Institute, Universities)",
+    "Category": [
+      "Organizations"
+    ],
+    "Book": "Space",
+    "Page": "206",
+    "Link": "S206"
+  },
+  {
+    "Rule": "Startown (Spaceport Districts)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "206",
+    "Link": "S206"
+  },
+  {
+    "Rule": "Adventure Seeds (Bounty Hunters, Colonists, Criminals, Diplomats, Explorers)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Space",
+    "Page": "212",
+    "Link": "S212"
+  },
+  {
+    "Rule": "Adventure Seeds (Goons, Mercenaries, Merchants, Navy, Patrol, Prospectors, Scientists, Spies)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Space",
+    "Page": "213",
+    "Link": "S213"
   },
   {
     "Rule": "3D Spatial Sense (also Basic page 34)",
