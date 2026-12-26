@@ -13581,6 +13581,35 @@
     "Link": "B228"
   },
   {
+    "Rule": "Creating Techniques (Defaults, Difficulty, Maximum Level)",
+    "Category": [
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "229",
+    "Link": "B229"
+  },
+  {
+    "Rule": "Back Kick Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "230",
+    "Link": "B230"
+  },
+  {
+    "Rule": "Dual-Weapon Attack Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "230",
+    "Link": "B230"
+  },
+  {
     "Rule": "Technique Cost Table",
     "Category": [
       "Reference",
@@ -13591,8 +13620,69 @@
     "Link": "B230"
   },
   {
+    "Rule": "Finger Lock Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "231",
+    "Link": "B231"
+  },
+  {
+    "Rule": "Ground Fighting Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "231",
+    "Link": "B231"
+  },
+  {
+    "Rule": "Horse Archery Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques",
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "231",
+    "Link": "B231"
+  },
+  {
+    "Rule": "Jump Kick Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "231",
+    "Link": "B231"
+  },
+  {
+    "Rule": "Kicking Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "231",
+    "Link": "B231"
+  },
+  {
     "Rule": "Double Defaults and Techniques",
     "Category": [
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "232",
+    "Link": "B232"
+  },
+  {
+    "Rule": "Off-Hand Weapon Training Technique (Hard)",
+    "Category": [
+      "Combat",
       "Techniques"
     ],
     "Book": "Basic",
@@ -13607,6 +13697,135 @@
     "Book": "Basic",
     "Page": "232",
     "Link": "B232"
+  },
+  {
+    "Rule": "Sweep Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "232",
+    "Link": "B232"
+  },
+  {
+    "Rule": "Whirlwind Attack Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "232",
+    "Link": "B232"
+  },
+  {
+    "Rule": "Impersonate Technique (Average)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Lifesaving Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Motion-Picture Camera Technique (Average)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "No-Landing Extraction Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques",
+      "Vehicles"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Rope Up Technique (Average)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Scaling Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Set Trap Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Slip Handcuffs Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Work by Touch Technique (Hard)",
+    "Category": [
+      "Skills",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "233",
+    "Link": "B233"
+  },
+  {
+    "Rule": "Casting Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "235",
+    "Link": "B235"
+  },
+  {
+    "Rule": "Learning Magic (Spells as Skills, Magery Prerequisites)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "235",
+    "Link": "B235"
   },
   {
     "Rule": "Magic Items and Enchantments Aren't Dispelled but Don't Function in No Mana Zones",
@@ -13628,7 +13847,127 @@
     "Link": "B235"
   },
   {
+    "Rule": "Critical Spell Failure Table",
+    "Category": [
+      "Reference",
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "236",
+    "Link": "B236"
+  },
+  {
+    "Rule": "Distraction and Injury While Casting Spells (Will-3 to Continue)",
+    "Category": [
+      "Magic",
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "236",
+    "Link": "B236"
+  },
+  {
+    "Rule": "Energy Cost of Spells (Reduced by High Skill)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "236",
+    "Link": "B236"
+  },
+  {
+    "Rule": "Time Required to Cast Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "236",
+    "Link": "B236"
+  },
+  {
+    "Rule": "Burning HP to Power Spells",
+    "Category": [
+      "Magic",
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Canceling Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Duration of Spells and Maintaining Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Limits on Effect (Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Magery and Effect (Exceeding Spell Level Limits)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Magic Rituals (Gestures and Speech, Reduced by Skill Level)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "237",
+    "Link": "B237"
+  },
+  {
+    "Rule": "Casting Spells While Maintaining Other Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "238",
+    "Link": "B238"
+  },
+  {
     "Rule": "Ceremonial Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "238",
+    "Link": "B238"
+  },
+  {
+    "Rule": "Extra Energy in Ceremonial Magic (Skill Bonus)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "238",
+    "Link": "B238"
+  },
+  {
+    "Rule": "High Skill and Cost to Maintain Spells",
     "Category": [
       "Magic"
     ],
@@ -15128,6 +15467,16 @@
     "Link": "B263"
   },
   {
+    "Rule": "Prices ($ as a Baseline Currency Unit)",
+    "Category": [
+      "Currency",
+      "Gear"
+    ],
+    "Book": "Basic",
+    "Page": "264",
+    "Link": "B264"
+  },
+  {
     "Rule": "Cost of Living",
     "Category": [
       "Setting"
@@ -15137,9 +15486,39 @@
     "Link": "B265"
   },
   {
+    "Rule": "Inns, Hotels, and Other Temporary Accommodations",
+    "Category": [
+      "Services",
+      "Setting"
+    ],
+    "Book": "Basic",
+    "Page": "265",
+    "Link": "B265"
+  },
+  {
+    "Rule": "Legality Class (LC0-LC4)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "267",
+    "Link": "B267"
+  },
+  {
     "Rule": "Armor Divisor Explanation",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "268",
+    "Link": "B268"
+  },
+  {
+    "Rule": "Weapon Statistics (Damage, Reach, Parry, Acc, Range, RoF, Shots, ST, Bulk, Rcl, LC)",
+    "Category": [
+      "Weapons",
+      "Reference"
     ],
     "Book": "Basic",
     "Page": "268",
@@ -16347,9 +16726,27 @@
     "Link": "B276"
   },
   {
+    "Rule": "Bodkin Points (TL3, Arrows and Bolts, Armor Divisor 2)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "277",
+    "Link": "B277"
+  },
+  {
     "Rule": "Hand Grenades and Incendiaries Table",
     "Category": [
       "Reference",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "277",
+    "Link": "B277"
+  },
+  {
+    "Rule": "Ranged Weapon Quality (Fine Bows, Crossbows, Blowpipes)",
+    "Category": [
       "Weapons"
     ],
     "Book": "Basic",
@@ -16365,6 +16762,55 @@
     "Book": "Basic",
     "Page": "278",
     "Link": "B278"
+  },
+  {
+    "Rule": "Pistol and Submachine Gun Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "278",
+    "Link": "B278"
+  },
+  {
+    "Rule": "Smartgun Electronics (TL8)",
+    "Category": [
+      "Weapons",
+      "Electronics"
+    ],
+    "Book": "Basic",
+    "Page": "278",
+    "Link": "B278"
+  },
+  {
+    "Rule": "Rifle and Shotgun Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "279",
+    "Link": "B279"
+  },
+  {
+    "Rule": "Firearm Quality (Fine and Very Fine Firearms)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "280",
+    "Link": "B280"
+  },
+  {
+    "Rule": "Ultra-Tech Firearm Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "280",
+    "Link": "B280"
   },
   {
     "Rule": "Heavy Weapon Table",
@@ -16855,6 +17301,16 @@
     "Link": "B284"
   },
   {
+    "Rule": "High- and Ultra-Tech Armor Table",
+    "Category": [
+      "Reference",
+      "Armor"
+    ],
+    "Book": "Basic",
+    "Page": "284",
+    "Link": "B284"
+  },
+  {
     "Rule": "Leather Cap (TL1, Skull, DR 1 Flex., $32, Neg. Weight. LC4)",
     "Category": [
       "Armor"
@@ -17125,10 +17581,28 @@
     "Link": "B285"
   },
   {
+    "Rule": "Armor Reaction Penalty (-2 for Face or Head Covered)",
+    "Category": [
+      "Armor"
+    ],
+    "Book": "Basic",
+    "Page": "286",
+    "Link": "B286"
+  },
+  {
     "Rule": "Barding Horse Armor Table",
     "Category": [
       "Reference",
       "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "286",
+    "Link": "B286"
+  },
+  {
+    "Rule": "Donning and Removing Armor (3 Seconds per Piece)",
+    "Category": [
+      "Armor"
     ],
     "Book": "Basic",
     "Page": "286",
@@ -17298,6 +17772,16 @@
     "Category": [
       "Combat",
       "Physical Act"
+    ],
+    "Book": "Basic",
+    "Page": "287",
+    "Link": "B287"
+  },
+  {
+    "Rule": "Carrying Weapons and Other Gear (One Item per Hand)",
+    "Category": [
+      "Gear",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "287",
@@ -18627,6 +19111,16 @@
     "Link": "B324"
   },
   {
+    "Rule": "Character Point-Powered Abilities",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Basic",
+    "Page": "325",
+    "Link": "B325"
+  },
+  {
     "Rule": "Injury Tolerance (Expanded Options)",
     "Category": [
       "Traits"
@@ -18658,6 +19152,15 @@
     "Rule": "Foresight",
     "Category": [
       "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "326",
+    "Link": "B326"
+  },
+  {
+    "Rule": "Slow Recharge and Special Recharge (Energy Reserve Limitations)",
+    "Category": [
+      "Limitations"
     ],
     "Book": "Basic",
     "Page": "326",
@@ -18701,9 +19204,78 @@
     "Link": "B327"
   },
   {
-    "Rule": "New Perks (Alternative Feints, Dabbler, Equipment Bond, etc.)",
+    "Rule": "Alternative Feints Perk",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Classic Features Perk",
     "Category": [
       "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Controllable Disadvantage Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Cutting-Edge Training Perk",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Dabbler Perk (Eight Related Skills at Default+1)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Equipment Bond Perk",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Improvised Weapons Perk",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "328",
+    "Link": "B328"
+  },
+  {
+    "Rule": "Influence Shticks Perk",
+    "Category": [
+      "Traits",
+      "Influence"
     ],
     "Book": "Basic",
     "Page": "328",
@@ -18719,13 +19291,98 @@
     "Link": "B328"
   },
   {
-    "Rule": "New Perks (Off-Hand Training, Strongbow, Weapon Bond)",
+    "Rule": "Either/Or Limitations",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "No Nuisance Rolls Perk",
     "Category": [
       "Traits"
     ],
     "Book": "Basic",
     "Page": "329",
     "Link": "B329"
+  },
+  {
+    "Rule": "Off-Hand Training Perk",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "Social Perks (Citizenship, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "Strongbow Perk",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "Unusual Background Perks (Extra Option, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "Weapon Bond Perk",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "329",
+    "Link": "B329"
+  },
+  {
+    "Rule": "Affects Others Enhancement (+50% per Person)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Basic",
+    "Page": "330",
+    "Link": "B330"
+  },
+  {
+    "Rule": "Costs Hit Points Limitation",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "330",
+    "Link": "B330"
+  },
+  {
+    "Rule": "Fixed Duration Modifier (+0%)",
+    "Category": [
+      "Enhancements",
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "330",
+    "Link": "B330"
   },
   {
     "Rule": "Limiting Limitations on Disadvantages",
@@ -18755,6 +19412,24 @@
     "Link": "B331"
   },
   {
+    "Rule": "Maximum Duration Limitation",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "331",
+    "Link": "B331"
+  },
+  {
+    "Rule": "Minimum Duration Limitation",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "331",
+    "Link": "B331"
+  },
+  {
     "Rule": "Power Modifiers",
     "Category": [
       "Traits"
@@ -18762,6 +19437,42 @@
     "Book": "Basic",
     "Page": "331",
     "Link": "B331"
+  },
+  {
+    "Rule": "Reduced Duration Limitation",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "332",
+    "Link": "B332"
+  },
+  {
+    "Rule": "Reliable Enhancement (+5% per +1)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Basic",
+    "Page": "332",
+    "Link": "B332"
+  },
+  {
+    "Rule": "Requires (Attribute) Roll Limitation",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Basic",
+    "Page": "332",
+    "Link": "B332"
+  },
+  {
+    "Rule": "Switchable Enhancement (+10%)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Basic",
+    "Page": "332",
+    "Link": "B332"
   },
   {
     "Rule": "Acrobatic Stand",
@@ -18782,6 +19493,35 @@
     "Link": "B333"
   },
   {
+    "Rule": "Bonuses for Wildcard Skills (Relative Skill Level as Bonus)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "333",
+    "Link": "B333"
+  },
+  {
+    "Rule": "Close Combat Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "334",
+    "Link": "B334"
+  },
+  {
+    "Rule": "Evade Technique (Average)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "334",
+    "Link": "B334"
+  },
+  {
     "Rule": "Head Butt",
     "Category": [
       "Techniques"
@@ -18800,6 +19540,36 @@
     "Link": "B334"
   },
   {
+    "Rule": "Wrench (Limb) Technique (Hard)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Basic",
+    "Page": "334",
+    "Link": "B334"
+  },
+  {
+    "Rule": "Pricing Rank (2 to 10 Points per Level)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Basic",
+    "Page": "337",
+    "Link": "B337"
+  },
+  {
+    "Rule": "Pulling Rank (Rank in a Supporting Organization)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Basic",
+    "Page": "337",
+    "Link": "B337"
+  },
+  {
     "Rule": "Basic Assistance Rolls",
     "Category": [
       "Traits"
@@ -18807,6 +19577,56 @@
     "Book": "Basic",
     "Page": "338",
     "Link": "B338"
+  },
+  {
+    "Rule": "Patron-to-Rank Table",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "338",
+    "Link": "B338"
+  },
+  {
+    "Rule": "Rank-to-Patron Table",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "338",
+    "Link": "B338"
+  },
+  {
+    "Rule": "Assistance Rolls Table",
+    "Category": [
+      "Reference",
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "339",
+    "Link": "B339"
+  },
+  {
+    "Rule": "Privilege vs. Assistance",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Basic",
+    "Page": "340",
+    "Link": "B340"
+  },
+  {
+    "Rule": "Sample Assistance (Bailout, Cash, Cover-Up, False ID, Safehouse, Warrant, etc.)",
+    "Category": [
+      "Traits",
+      "Organizations"
+    ],
+    "Book": "Basic",
+    "Page": "340",
+    "Link": "B340"
   },
   {
     "Rule": "Tech Level and Skill Availability",
@@ -18840,6 +19660,16 @@
     "Rule": "Fine Quality Weapons",
     "Category": [
       "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "342",
+    "Link": "B342"
+  },
+  {
+    "Rule": "Flat-Cost Signature Gear Perk",
+    "Category": [
+      "Traits",
+      "Gear"
     ],
     "Book": "Basic",
     "Page": "342",
@@ -19480,6 +20310,24 @@
     "Link": "B362"
   },
   {
+    "Rule": "Free Actions (Talk, Maintain Spells, Crouch, Drop an Item)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "363",
+    "Link": "B363"
+  },
+  {
+    "Rule": "Multiple Maneuvers and Full-Turn Maneuvers",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "363",
+    "Link": "B363"
+  },
+  {
     "Rule": "Turn Sequence",
     "Category": [
       "Combat"
@@ -19955,9 +20803,29 @@
     "Link": "B372"
   },
   {
+    "Rule": "Target's Range and Speed (Rule-of-Thumb Range Penalties)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "372",
+    "Link": "B372"
+  },
+  {
     "Rule": "Missile Weapon Attacks",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "373",
+    "Link": "B373"
+  },
+  {
+    "Rule": "Rapid Fire Bonus to Hit Table",
+    "Category": [
+      "Reference",
+      "Combat",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "373",
@@ -20003,6 +20871,16 @@
     "Rule": "Dodging",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "374",
+    "Link": "B374"
+  },
+  {
+    "Rule": "Shields and Defense Bonus (DB)",
+    "Category": [
+      "Combat",
+      "Armor"
     ],
     "Book": "Basic",
     "Page": "374",
@@ -20272,6 +21150,15 @@
     "Link": "B379"
   },
   {
+    "Rule": "Fast Damage Resolution for Multiple Hits",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "379",
+    "Link": "B379"
+  },
+  {
     "Rule": "Flexible Armor",
     "Category": [
       "Combat",
@@ -20338,6 +21225,15 @@
   },
   {
     "Rule": "Critical Hits and Misses",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "381",
+    "Link": "B381"
+  },
+  {
+    "Rule": "Critical Success on Defense Rolls",
     "Category": [
       "Combat"
     ],
@@ -21138,6 +22034,16 @@
     "Link": "B397"
   },
   {
+    "Rule": "Mount Loss of Control Table",
+    "Category": [
+      "Reference",
+      "Mounts"
+    ],
+    "Book": "Basic",
+    "Page": "397",
+    "Link": "B397"
+  },
+  {
     "Rule": "Mounted Defense, a Mounted Rider Can Use Any Active Defense",
     "Category": [
       "Mounts",
@@ -21218,6 +22124,16 @@
     "Category": [
       "Mounts",
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "398",
+    "Link": "B398"
+  },
+  {
+    "Rule": "Flight Ceiling",
+    "Category": [
+      "Combat",
+      "Environment"
     ],
     "Book": "Basic",
     "Page": "398",
@@ -21432,6 +22348,26 @@
     "Link": "B400"
   },
   {
+    "Rule": "Breaking a Weapon",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "401",
+    "Link": "B401"
+  },
+  {
+    "Rule": "Defending Your Weapon",
+    "Category": [
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "401",
+    "Link": "B401"
+  },
+  {
     "Rule": "Disarming an Opponent",
     "Category": [
       "Combat"
@@ -21453,6 +22389,16 @@
     "Rule": "Pulling Punches",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "401",
+    "Link": "B401"
+  },
+  {
+    "Rule": "Strangulation and Smothering",
+    "Category": [
+      "Combat",
+      "Injury"
     ],
     "Book": "Basic",
     "Page": "401",
@@ -21550,6 +22496,15 @@
   },
   {
     "Rule": "Special Unarmed Combat Techniques",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "403",
+    "Link": "B403"
+  },
+  {
+    "Rule": "Typical Distances for Combat at Different Levels (Stairs, Chairs, Tables)",
     "Category": [
       "Combat"
     ],
@@ -21706,6 +22661,15 @@
     "Link": "B405"
   },
   {
+    "Rule": "Liquids in the Face",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "405",
+    "Link": "B405"
+  },
+  {
     "Rule": "Picks Special Melee Rules",
     "Category": [
       "Combat"
@@ -21765,6 +22729,16 @@
     "Rule": "Cover from Ranged Fire",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "407",
+    "Link": "B407"
+  },
+  {
+    "Rule": "Firearm Malfunction Table (Misfire, Stoppage, Explosion)",
+    "Category": [
+      "Reference",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "407",
@@ -21992,6 +22966,16 @@
     "Book": "Basic",
     "Page": "411",
     "Link": "B411"
+  },
+  {
+    "Rule": "Bipods (Prone Shooter Treats Weapon as Braced)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "Basic",
+    "Page": "412",
+    "Link": "B412"
   },
   {
     "Rule": "Firearm Accessories",
@@ -22255,9 +23239,38 @@
     "Link": "B417"
   },
   {
+    "Rule": "Cinematic Knockback",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "417",
+    "Link": "B417"
+  },
+  {
     "Rule": "Dual Weapon Attacks",
     "Category": [
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "417",
+    "Link": "B417"
+  },
+  {
+    "Rule": "Flesh Wounds (Cinematic Rule)",
+    "Category": [
+      "Combat",
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "417",
+    "Link": "B417"
+  },
+  {
+    "Rule": "Infinite Ammunition (Cinematic Rule)",
+    "Category": [
+      "Combat",
+      "Weapons"
     ],
     "Book": "Basic",
     "Page": "417",
@@ -22585,9 +23598,29 @@
     "Link": "B424"
   },
   {
+    "Rule": "Treating Shock",
+    "Category": [
+      "Injury",
+      "Medical"
+    ],
+    "Book": "Basic",
+    "Page": "424",
+    "Link": "B424"
+  },
+  {
     "Rule": "Medical Help",
     "Category": [
       "Afflictions",
+      "Medical"
+    ],
+    "Book": "Basic",
+    "Page": "425",
+    "Link": "B425"
+  },
+  {
+    "Rule": "Medical Help Table (Frequency of Rolls and Patients per Doctor by TL)",
+    "Category": [
+      "Reference",
       "Medical"
     ],
     "Book": "Basic",
@@ -22632,6 +23665,15 @@
     "Link": "B426"
   },
   {
+    "Rule": "Fatigue from Running or Swimming",
+    "Category": [
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "426",
+    "Link": "B426"
+  },
+  {
     "Rule": "Fatigue Loss from Battles Longer than Ten Seconds",
     "Category": [
       "Injury"
@@ -22653,6 +23695,15 @@
     "Rule": "Missed Sleep",
     "Category": [
       "Physical Act",
+      "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "426",
+    "Link": "B426"
+  },
+  {
+    "Rule": "Overexertion (FP Cost)",
+    "Category": [
       "Injury"
     ],
     "Book": "Basic",
@@ -23377,6 +24428,15 @@
     "Link": "B440"
   },
   {
+    "Rule": "Hallucinogens",
+    "Category": [
+      "Poison"
+    ],
+    "Book": "Basic",
+    "Page": "440",
+    "Link": "B440"
+  },
+  {
     "Rule": "Hangovers from Drinking",
     "Category": [
       "Poison",
@@ -23404,6 +24464,15 @@
     "Book": "Basic",
     "Page": "440",
     "Link": "B440"
+  },
+  {
+    "Rule": "Depressants",
+    "Category": [
+      "Poison"
+    ],
+    "Book": "Basic",
+    "Page": "441",
+    "Link": "B441"
   },
   {
     "Rule": "Overdosing on Drugs",
@@ -23442,7 +24511,25 @@
     "Link": "B443"
   },
   {
+    "Rule": "Immunity and Susceptibility (Disease)",
+    "Category": [
+      "Afflictions"
+    ],
+    "Book": "Basic",
+    "Page": "443",
+    "Link": "B443"
+  },
+  {
     "Rule": "Age and Aging",
+    "Category": [
+      "Afflictions"
+    ],
+    "Book": "Basic",
+    "Page": "444",
+    "Link": "B444"
+  },
+  {
+    "Rule": "Artificial Youth",
     "Category": [
       "Afflictions"
     ],
@@ -24563,6 +25650,16 @@
     "Link": "B498"
   },
   {
+    "Rule": "Time Use Sheets (Between-Session Activities)",
+    "Category": [
+      "Character Points",
+      "Activities"
+    ],
+    "Book": "Basic",
+    "Page": "499",
+    "Link": "B499"
+  },
+  {
     "Rule": "Control Rating",
     "Category": [
       "Reference"
@@ -24581,6 +25678,15 @@
     "Link": "B506"
   },
   {
+    "Rule": "Law Enforcement and Jail (Arrest, Jail, Bail)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Basic",
+    "Page": "507",
+    "Link": "B507"
+  },
+  {
     "Rule": "Legality",
     "Category": [
       "Reference"
@@ -24588,6 +25694,44 @@
     "Book": "Basic",
     "Page": "507",
     "Link": "B507"
+  },
+  {
+    "Rule": "Spell Legality (Legality Class for Spells)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Basic",
+    "Page": "507",
+    "Link": "B507"
+  },
+  {
+    "Rule": "Trials (by Ordeal, Combat, Judge, or Adversarial)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Basic",
+    "Page": "507",
+    "Link": "B507"
+  },
+  {
+    "Rule": "Bribery (of Judges at Trial)",
+    "Category": [
+      "Setting",
+      "Influence"
+    ],
+    "Book": "Basic",
+    "Page": "508",
+    "Link": "B508"
+  },
+  {
+    "Rule": "Criminal Punishment",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Basic",
+    "Page": "508",
+    "Link": "B508"
   },
   {
     "Rule": "Society and Government Types",
@@ -24716,6 +25860,15 @@
     "Link": "B516"
   },
   {
+    "Rule": "Finding a Hireling (Weekly IQ Roll)",
+    "Category": [
+      "Activities"
+    ],
+    "Book": "Basic",
+    "Page": "517",
+    "Link": "B517"
+  },
+  {
     "Rule": "Hirelings",
     "Category": [
       "Setting",
@@ -24733,6 +25886,15 @@
     "Book": "Basic",
     "Page": "517",
     "Link": "B517"
+  },
+  {
+    "Rule": "Finding a Job (Weekly IQ Roll, City Size Modifiers)",
+    "Category": [
+      "Activities"
+    ],
+    "Book": "Basic",
+    "Page": "518",
+    "Link": "B518"
   },
   {
     "Rule": "Loyalty of Hirelings",
@@ -25059,6 +26221,16 @@
     "Category": [
       "Reference",
       "NPCs"
+    ],
+    "Book": "Basic",
+    "Page": "562",
+    "Link": "B562"
+  },
+  {
+    "Rule": "Requests for Information (Reaction Table)",
+    "Category": [
+      "Influence",
+      "Reference"
     ],
     "Book": "Basic",
     "Page": "562",
@@ -155431,10 +156603,29 @@
     "Link": "MH4:22"
   },
   {
+    "Rule": "Universal Changes and Issues (Cinematic Traits, Skills in a Science Game)",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "5",
+    "Link": "MH5:5"
+  },
+  {
     "Rule": "Motivational Lenses and Champion Upgrade Lenses",
     "Category": [
       "Templates",
       "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "6",
+    "Link": "MH5:6"
+  },
+  {
+    "Rule": "Unraveling Your Obsession (Monster Hunters)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "6",
@@ -155449,6 +156640,44 @@
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "7",
     "Link": "MH5:7"
+  },
+  {
+    "Rule": "Changes to Existing Skills (Esoteric Medicine, Occultism, Theology)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "7",
+    "Link": "MH5:7"
+  },
+  {
+    "Rule": "Know Thy Alien (Know Thy Enemy Categories for Aliens)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "7",
+    "Link": "MH5:7"
+  },
+  {
+    "Rule": "Magical Specialists (Custom Path Skill Loadouts)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "8",
+    "Link": "MH5:8"
+  },
+  {
+    "Rule": "More Psychotronics (Fear Extractor, Jump Beacon, Null-Field Generator, Psi-Impeder Helmet)",
+    "Category": [
+      "Gear",
+      "Psionics"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "9",
+    "Link": "MH5:9"
   },
   {
     "Rule": "Handy Sage (Lens)",
@@ -155471,6 +156700,16 @@
     "Link": "MH5:10"
   },
   {
+    "Rule": "NBC Suit (Monster Hunters)",
+    "Category": [
+      "Armor",
+      "Gear"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "10",
+    "Link": "MH5:10"
+  },
+  {
     "Rule": "Slayer Sage (Lens)",
     "Category": [
       "Templates",
@@ -155479,6 +156718,16 @@
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "10",
     "Link": "MH5:10"
+  },
+  {
+    "Rule": "Born to Be Wired (Technomage Talent)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "11",
+    "Link": "MH5:11"
   },
   {
     "Rule": "Focused Warrior (Lens)",
@@ -155501,6 +156750,52 @@
     "Link": "MH5:11"
   },
   {
+    "Rule": "Campaign Types (Defenders of Earth, Interstellar Immigrants, Space Cops)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "12",
+    "Link": "MH5:12"
+  },
+  {
+    "Rule": "The Technomage (Technomagic Overview)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "14",
+    "Link": "MH5:14"
+  },
+  {
+    "Rule": "Beyond Skills (Magical Advantages for Technomages)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "15",
+    "Link": "MH5:15"
+  },
+  {
+    "Rule": "Hacking Reality (Law of Sympathy in Technomagic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "15",
+    "Link": "MH5:15"
+  },
+  {
+    "Rule": "Fairer Bonuses (Bestows a Bonus or Penalty Modifier)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "16",
+    "Link": "MH5:16"
+  },
+  {
     "Rule": "Programmed Scripts for Technomagic",
     "Category": [
       "Electronics",
@@ -155511,11 +156806,87 @@
     "Link": "MH5:16"
   },
   {
+    "Rule": "Interactive Scripts and Limits on Scripts",
+    "Category": [
+      "Magic",
+      "Software"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "17",
+    "Link": "MH5:17"
+  },
+  {
+    "Rule": "On-the-Fly Rituals (Technomagic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "18",
+    "Link": "MH5:18"
+  },
+  {
+    "Rule": "Realistic Timing (Loading Scripts)",
+    "Category": [
+      "Magic",
+      "Software"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "18",
+    "Link": "MH5:18"
+  },
+  {
+    "Rule": "The Power of Place (Technomagic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "18",
+    "Link": "MH5:18"
+  },
+  {
+    "Rule": "Conditional Rituals (Technomagic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "19",
+    "Link": "MH5:19"
+  },
+  {
+    "Rule": "Hand-Coding (Technomagic Without Computers)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "19",
+    "Link": "MH5:19"
+  },
+  {
+    "Rule": "Techno-Alchemy (Technomagic Elixirs)",
+    "Category": [
+      "Magic",
+      "Alchemy"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "19",
+    "Link": "MH5:19"
+  },
+  {
     "Rule": "Computer Table for Technomagic, Complexity and Cost",
     "Category": [
       "Reference",
       "Electronics",
       "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "20",
+    "Link": "MH5:20"
+  },
+  {
+    "Rule": "Hardware and Computer Accessories (Technomagic)",
+    "Category": [
+      "Gear",
+      "Electronics"
     ],
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "20",
@@ -155561,6 +156932,135 @@
     "Link": "MH5:21"
   },
   {
+    "Rule": "Mods and Hacks (Upgrading Technomagic Hardware and Software)",
+    "Category": [
+      "Magic",
+      "Software"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "22",
+    "Link": "MH5:22"
+  },
+  {
+    "Rule": "Shared Grimoire Table",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "22",
+    "Link": "MH5:22"
+  },
+  {
+    "Rule": "Where Strange Forces Intersect (Magic vs. Technomagic, Ubiquity vs. Rarity)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "22",
+    "Link": "MH5:22"
+  },
+  {
+    "Rule": "Dual-Casting (RPM and Technomagic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "23",
+    "Link": "MH5:23"
+  },
+  {
+    "Rule": "Transferring Charms",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "23",
+    "Link": "MH5:23"
+  },
+  {
+    "Rule": "Alien Antipathy (Greys, Nordics and Reptoids)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "25",
+    "Link": "MH5:25"
+  },
+  {
+    "Rule": "Morphology Inducer (Basic and Advanced)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "25",
+    "Link": "MH5:25"
+  },
+  {
+    "Rule": "Technology (Alien Tech in Monster Hunters)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "25",
+    "Link": "MH5:25"
+  },
+  {
+    "Rule": "Alien Spaceships (Monster Hunters)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "26",
+    "Link": "MH5:26"
+  },
+  {
+    "Rule": "Devourers (Alien Gel Organisms)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "26",
+    "Link": "MH5:26"
+  },
+  {
+    "Rule": "Devourer Gels (One-, Two-, Three-, Five-, 10- and 100-Person)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "27",
+    "Link": "MH5:27"
+  },
+  {
+    "Rule": "Formerly Human Shell (Devourer Victim)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "27",
+    "Link": "MH5:27"
+  },
+  {
+    "Rule": "Further Devourers (Scaling Gels)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "29",
+    "Link": "MH5:29"
+  },
+  {
+    "Rule": "Greys (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "29",
+    "Link": "MH5:29"
+  },
+  {
     "Rule": "Grey (Inhuman Alien Template) [0]",
     "Category": [
       "Racial Template"
@@ -155568,6 +157068,105 @@
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "30",
     "Link": "MH5:30"
+  },
+  {
+    "Rule": "Terrifying Tech (Grey Technology)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "30",
+    "Link": "MH5:30"
+  },
+  {
+    "Rule": "Grey (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "31",
+    "Link": "MH5:31"
+  },
+  {
+    "Rule": "Grey Lenses (Psychokinetic, Scientist)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "31",
+    "Link": "MH5:31"
+  },
+  {
+    "Rule": "Insectoids (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "32",
+    "Link": "MH5:32"
+  },
+  {
+    "Rule": "Unwilling Surrogates (Insectoid Reproduction)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "32",
+    "Link": "MH5:32"
+  },
+  {
+    "Rule": "Androids (Alien Robots)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "33",
+    "Link": "MH5:33"
+  },
+  {
+    "Rule": "Insectoid (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "33",
+    "Link": "MH5:33"
+  },
+  {
+    "Rule": "Baby Insectoid and Venom Zombie",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "34",
+    "Link": "MH5:34"
+  },
+  {
+    "Rule": "Nordics (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "34",
+    "Link": "MH5:34"
+  },
+  {
+    "Rule": "New Weapon Options (Caseless ETC, Superfine, Vibroblade)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "35",
+    "Link": "MH5:35"
+  },
+  {
+    "Rule": "Nordic (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "36",
+    "Link": "MH5:36"
   },
   {
     "Rule": "Nordic (Inhuman Alien Template) [200]",
@@ -155579,6 +157178,33 @@
     "Link": "MH5:37"
   },
   {
+    "Rule": "Phasites (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "37",
+    "Link": "MH5:37"
+  },
+  {
+    "Rule": "Phasite (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "38",
+    "Link": "MH5:38"
+  },
+  {
+    "Rule": "Reptoids (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "39",
+    "Link": "MH5:39"
+  },
+  {
     "Rule": "Reptoid (Inhuman Alien Template) [200]",
     "Category": [
       "Racial Template"
@@ -155588,6 +157214,24 @@
     "Link": "MH5:40"
   },
   {
+    "Rule": "Reptoid (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "41",
+    "Link": "MH5:41"
+  },
+  {
+    "Rule": "Stalkers (Alien Race)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "41",
+    "Link": "MH5:41"
+  },
+  {
     "Rule": "Stalker (Inhuman Alien Template) [200]",
     "Category": [
       "Racial Template"
@@ -155595,6 +157239,94 @@
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "42",
     "Link": "MH5:42"
+  },
+  {
+    "Rule": "Stalker (Monster Stats)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "43",
+    "Link": "MH5:43"
+  },
+  {
+    "Rule": "The Hunter's Code (Stalker Honor Code)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "43",
+    "Link": "MH5:43"
+  },
+  {
+    "Rule": "Microbes and Plagues (Alien Infections)",
+    "Category": [
+      "Afflictions",
+      "Medical"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "44",
+    "Link": "MH5:44"
+  },
+  {
+    "Rule": "Upgrade Via Acquisition (Salvaging Alien Gear)",
+    "Category": [
+      "Gear",
+      "Crafting"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "44",
+    "Link": "MH5:44"
+  },
+  {
+    "Rule": "Brain Flu (Alien Infection)",
+    "Category": [
+      "Afflictions",
+      "Medical"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "45",
+    "Link": "MH5:45"
+  },
+  {
+    "Rule": "Cybercytes (Alien Infection)",
+    "Category": [
+      "Afflictions",
+      "Medical"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "45",
+    "Link": "MH5:45"
+  },
+  {
+    "Rule": "Husk Virus (Alien Infection)",
+    "Category": [
+      "Afflictions",
+      "Medical"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "46",
+    "Link": "MH5:46"
+  },
+  {
+    "Rule": "A Thin Veneer of Plausibility (Sci-Fi Explanations for Monsters)",
+    "Category": [
+      "Creatures",
+      "Setting"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "47",
+    "Link": "MH5:47"
+  },
+  {
+    "Rule": "Traits to Toss (Converting Supernatural Monsters)",
+    "Category": [
+      "Creatures",
+      "Traits"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "48",
+    "Link": "MH5:48"
   },
   {
     "Rule": "Animated Servitor",
