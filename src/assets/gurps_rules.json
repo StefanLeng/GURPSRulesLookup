@@ -5226,6 +5226,15 @@
     "Link": "B18"
   },
   {
+    "Rule": "Skinny, Overweight, Fat and Very Fat (Build)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "18",
+    "Link": "B18"
+  },
+  {
     "Rule": "Water Move is Basic Move/5 rounded down",
     "Category": [
       "Physical Act"
@@ -5235,6 +5244,15 @@
     "Link": "B18"
   },
   {
+    "Rule": "Dwarfism (-1 SM)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "19",
+    "Link": "B19"
+  },
+  {
     "Rule": "Size Modifier Table",
     "Category": [
       "Attributes"
@@ -5242,6 +5260,24 @@
     "Book": "Basic",
     "Page": "19",
     "Link": "B19"
+  },
+  {
+    "Rule": "Gigantism (+1 SM)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "20",
+    "Link": "B20"
+  },
+  {
+    "Rule": "Appearance Variants (Androgynous, Impressive, Universal, Off-the-Shelf Looks)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "21",
+    "Link": "B21"
   },
   {
     "Rule": "Fashion Sense",
@@ -5271,6 +5307,42 @@
     "Link": "B21"
   },
   {
+    "Rule": "Low TL",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "22",
+    "Link": "B22"
+  },
+  {
+    "Rule": "Odious Personal Habits",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "22",
+    "Link": "B22"
+  },
+  {
+    "Rule": "Pitiable",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "22",
+    "Link": "B22"
+  },
+  {
+    "Rule": "Unnatural Features",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "22",
+    "Link": "B22"
+  },
+  {
     "Rule": "Cultural Familiarity",
     "Category": [
       "Attributes",
@@ -5282,6 +5354,25 @@
     "Link": "B23"
   },
   {
+    "Rule": "High TL",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "23",
+    "Link": "B23"
+  },
+  {
+    "Rule": "Language Comprehension Levels (None, Broken, Accented, Native)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Basic",
+    "Page": "24",
+    "Link": "B24"
+  },
+  {
     "Rule": "Literacy and Illiteracy",
     "Category": [
       "Skills"
@@ -5291,6 +5382,55 @@
     "Link": "B24"
   },
   {
+    "Rule": "Wealth Levels (Dead Broke to Multimillionaire)",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Basic",
+    "Page": "25",
+    "Link": "B25"
+  },
+  {
+    "Rule": "Debt",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Basic",
+    "Page": "26",
+    "Link": "B26"
+  },
+  {
+    "Rule": "Independent Income",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Basic",
+    "Page": "26",
+    "Link": "B26"
+  },
+  {
+    "Rule": "Reputation (Reaction Modifier, People Affected, Frequency of Recognition)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "26",
+    "Link": "B26"
+  },
+  {
+    "Rule": "Trading Points for Money",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Basic",
+    "Page": "26",
+    "Link": "B26"
+  },
+  {
     "Rule": "Tech Level and Starting Wealth",
     "Category": [
       "Attributes"
@@ -5298,6 +5438,33 @@
     "Book": "Basic",
     "Page": "27",
     "Link": "B27"
+  },
+  {
+    "Rule": "Status",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "28",
+    "Link": "B28"
+  },
+  {
+    "Rule": "Rank (Temporary Rank, Courtesy Rank)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "29",
+    "Link": "B29"
+  },
+  {
+    "Rule": "Rank Types (Administrative, Merchant, Military, Police, Religious Rank)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "30",
+    "Link": "B30"
   },
   {
     "Rule": "Symbols Beside Traits and What They Represent",
@@ -5326,6 +5493,15 @@
     "Book": "Basic",
     "Page": "33",
     "Link": "B33"
+  },
+  {
+    "Rule": "360° Vision",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "34",
+    "Link": "B34"
   },
   {
     "Rule": "Absolute Direction (3D Spatial Sense, 10 CP)",
@@ -5545,6 +5721,15 @@
     "Link": "B41"
   },
   {
+    "Rule": "Very Blessed [20] and Heroic Feats [10] (Blessed Variants)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "41",
+    "Link": "B41"
+  },
+  {
     "Rule": "Clairsentience",
     "Category": [
       "Traits"
@@ -5616,6 +5801,24 @@
     "Book": "Basic",
     "Page": "43",
     "Link": "B43"
+  },
+  {
+    "Rule": "Talons [8] and Long Talons [11] (Claws)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "43",
+    "Link": "B43"
+  },
+  {
+    "Rule": "Contact Group",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "44",
+    "Link": "B44"
   },
   {
     "Rule": "Contacts",
@@ -5771,6 +5974,33 @@
     "Link": "B48"
   },
   {
+    "Rule": "Discriminatory Hearing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "49",
+    "Link": "B49"
+  },
+  {
+    "Rule": "Discriminatory Smell",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "49",
+    "Link": "B49"
+  },
+  {
+    "Rule": "Discriminatory Taste",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "49",
+    "Link": "B49"
+  },
+  {
     "Rule": "Doesn't Breathe (Gills, Oxygen Absorption, Oxygen Storage)",
     "Category": [
       "Traits"
@@ -5798,6 +6028,24 @@
     "Link": "B50"
   },
   {
+    "Rule": "Dominance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "50",
+    "Link": "B50"
+  },
+  {
+    "Rule": "Duplication",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "50",
+    "Link": "B50"
+  },
+  {
     "Rule": "Eidetic Memory",
     "Category": [
       "Traits"
@@ -5807,7 +6055,25 @@
     "Link": "B51"
   },
   {
+    "Rule": "Elastic Skin",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "51",
+    "Link": "B51"
+  },
+  {
     "Rule": "Empathy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "51",
+    "Link": "B51"
+  },
+  {
+    "Rule": "Enhanced Defenses (Enhanced Block, Dodge, Parry)",
     "Category": [
       "Traits"
     ],
@@ -5844,6 +6110,15 @@
   },
   {
     "Rule": "Extended Lifespan",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "53",
+    "Link": "B53"
+  },
+  {
+    "Rule": "Extra Arms",
     "Category": [
       "Traits"
     ],
@@ -6035,7 +6310,34 @@
     "Link": "B58"
   },
   {
+    "Rule": "Hard to Subdue",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "59",
+    "Link": "B59"
+  },
+  {
     "Rule": "Healing, Faith Healing, Xenohealing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "59",
+    "Link": "B59"
+  },
+  {
+    "Rule": "Hermaphromorph",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "59",
+    "Link": "B59"
+  },
+  {
+    "Rule": "High Manual Dexterity",
     "Category": [
       "Traits"
     ],
@@ -6071,6 +6373,15 @@
     "Link": "B59"
   },
   {
+    "Rule": "Hyperspectral Vision",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "60",
+    "Link": "B60"
+  },
+  {
     "Rule": "Illuminated",
     "Category": [
       "Traits"
@@ -6081,6 +6392,15 @@
   },
   {
     "Rule": "Improved G-Tolerance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "60",
+    "Link": "B60"
+  },
+  {
+    "Rule": "Indomitable",
     "Category": [
       "Traits"
     ],
@@ -6102,6 +6422,15 @@
     "Category": [
       "Traits",
       "Combat"
+    ],
+    "Book": "Basic",
+    "Page": "61",
+    "Link": "B61"
+  },
+  {
+    "Rule": "Injury Tolerance (No Blood, No Brain, No Eyes, No Head, No Neck, No Vitals)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Basic",
     "Page": "61",
@@ -6154,6 +6483,15 @@
     "Link": "B64"
   },
   {
+    "Rule": "Language Talent",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "65",
+    "Link": "B65"
+  },
+  {
     "Rule": "Legal Enforcement Powers",
     "Category": [
       "Traits"
@@ -6164,6 +6502,15 @@
   },
   {
     "Rule": "Legal Immunity",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "65",
+    "Link": "B65"
+  },
+  {
+    "Rule": "Legal Immunity: Bardic Immunity and Diplomatic Immunity",
     "Category": [
       "Traits"
     ],
@@ -6188,6 +6535,15 @@
     "Book": "Basic",
     "Page": "65",
     "Link": "B65"
+  },
+  {
+    "Rule": "Extraordinary Luck [30] and Ridiculous Luck [60]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "66",
+    "Link": "B66"
   },
   {
     "Rule": "Lightning Calculator",
@@ -6260,6 +6616,17 @@
     "Category": [
       "Traits",
       "Magic"
+    ],
+    "Book": "Basic",
+    "Page": "67",
+    "Link": "B67"
+  },
+  {
+    "Rule": "Magery Variants (Dance, Dark-Aspected, Day-Aspected, Night-Aspected, One College, Solitary)",
+    "Category": [
+      "Traits",
+      "Magic",
+      "Limitations"
     ],
     "Book": "Basic",
     "Page": "67",
@@ -6368,7 +6735,25 @@
     "Link": "B71"
   },
   {
+    "Rule": "Nictitating Membrane",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "71",
+    "Link": "B71"
+  },
+  {
     "Rule": "Obscure (Defensive, Extended, Ranged, Stealthy, Always On)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "72",
+    "Link": "B72"
+  },
+  {
+    "Rule": "Oracle",
     "Category": [
       "Traits"
     ],
@@ -6386,6 +6771,33 @@
     "Link": "B72"
   },
   {
+    "Rule": "Payload",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "74",
+    "Link": "B74"
+  },
+  {
+    "Rule": "Penetrating Vision",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "74",
+    "Link": "B74"
+  },
+  {
+    "Rule": "Perfect Balance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "74",
+    "Link": "B74"
+  },
+  {
     "Rule": "Peripheral Vision",
     "Category": [
       "Traits"
@@ -6393,6 +6805,15 @@
     "Book": "Basic",
     "Page": "74",
     "Link": "B74"
+  },
+  {
+    "Rule": "Permeation",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "75",
+    "Link": "B75"
   },
   {
     "Rule": "Plant Empathy",
@@ -6431,6 +6852,15 @@
     "Link": "B77"
   },
   {
+    "Rule": "Pressure Support",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "77",
+    "Link": "B77"
+  },
+  {
     "Rule": "Psi Static",
     "Category": [
       "Traits",
@@ -6439,6 +6869,33 @@
     "Book": "Basic",
     "Page": "78",
     "Link": "B78"
+  },
+  {
+    "Rule": "Puppet",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "78",
+    "Link": "B78"
+  },
+  {
+    "Rule": "Racial Memory",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "78",
+    "Link": "B78"
+  },
+  {
+    "Rule": "Radiation Tolerance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "79",
+    "Link": "B79"
   },
   {
     "Rule": "Rapid Healing",
@@ -6459,10 +6916,28 @@
     "Link": "B79"
   },
   {
+    "Rule": "Reawakened",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "80",
+    "Link": "B80"
+  },
+  {
     "Rule": "Recovery (from unconsciousness, 1/60th)",
     "Category": [
       "Traits",
       "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "80",
+    "Link": "B80"
+  },
+  {
+    "Rule": "Reduced Consumption (and Cast-Iron Stomach)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Basic",
     "Page": "80",
@@ -6479,7 +6954,25 @@
     "Link": "B80"
   },
   {
+    "Rule": "Regrowth",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "80",
+    "Link": "B80"
+  },
+  {
     "Rule": "Scanning Sense",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "81",
+    "Link": "B81"
+  },
+  {
+    "Rule": "Scanning Sense Types (Radar, Imaging Radar, Ladar, Para-Radar, Sonar)",
     "Category": [
       "Traits"
     ],
@@ -6498,6 +6991,33 @@
   },
   {
     "Rule": "Alternate Form(s)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "83",
+    "Link": "B83"
+  },
+  {
+    "Rule": "See Invisible",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "83",
+    "Link": "B83"
+  },
+  {
+    "Rule": "Sensitive Touch",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "83",
+    "Link": "B83"
+  },
+  {
+    "Rule": "Serendipity",
     "Category": [
       "Traits"
     ],
@@ -6543,6 +7063,24 @@
     "Link": "B84"
   },
   {
+    "Rule": "Shrinking",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "85",
+    "Link": "B85"
+  },
+  {
+    "Rule": "Signature Gear",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "85",
+    "Link": "B85"
+  },
+  {
     "Rule": "Silence",
     "Category": [
       "Traits"
@@ -6561,6 +7099,15 @@
     "Link": "B85"
   },
   {
+    "Rule": "Slippery",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "85",
+    "Link": "B85"
+  },
+  {
     "Rule": "Snatcher, Getting Items from Alternate Worlds",
     "Category": [
       "Traits"
@@ -6568,6 +7115,24 @@
     "Book": "Basic",
     "Page": "86",
     "Link": "B86"
+  },
+  {
+    "Rule": "Social Chameleon",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "86",
+    "Link": "B86"
+  },
+  {
+    "Rule": "Social Regard (Feared, Respected, Venerated)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "87",
+    "Link": "B87"
   },
   {
     "Rule": "Speak Underwater",
@@ -6586,6 +7151,51 @@
     "Book": "Basic",
     "Page": "87",
     "Link": "B87"
+  },
+  {
+    "Rule": "Speak with Plants",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "87",
+    "Link": "B87"
+  },
+  {
+    "Rule": "Special Rapport",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "88",
+    "Link": "B88"
+  },
+  {
+    "Rule": "Spines",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "88",
+    "Link": "B88"
+  },
+  {
+    "Rule": "Spirit Empathy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "88",
+    "Link": "B88"
+  },
+  {
+    "Rule": "Stretching",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "88",
+    "Link": "B88"
   },
   {
     "Rule": "Striker",
@@ -6617,6 +7227,60 @@
     "Link": "B89"
   },
   {
+    "Rule": "Subsonic Hearing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
+    "Rule": "Subsonic Speech",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
+    "Rule": "Super Climbing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
+    "Rule": "Super Jump",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
+    "Rule": "Super Luck",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
+    "Rule": "Supernatural Durability",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "89",
+    "Link": "B89"
+  },
+  {
     "Rule": "Talent",
     "Category": [
       "Traits",
@@ -6625,6 +7289,36 @@
     "Book": "Basic",
     "Page": "89",
     "Link": "B89"
+  },
+  {
+    "Rule": "Animal Friend Talent [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
+  },
+  {
+    "Rule": "Artificer Talent [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
+  },
+  {
+    "Rule": "Business Acumen Talent [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
   },
   {
     "Rule": "Cost of Talents",
@@ -6637,9 +7331,69 @@
     "Link": "B90"
   },
   {
+    "Rule": "Gifted Artist Talent [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
+  },
+  {
+    "Rule": "Healer Talent [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
+  },
+  {
+    "Rule": "Mathematical Ability Talent [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "90",
+    "Link": "B90"
+  },
+  {
+    "Rule": "Musical Ability Talent [5/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "91",
+    "Link": "B91"
+  },
+  {
+    "Rule": "Outdoorsman Talent [10/level]",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Basic",
+    "Page": "91",
+    "Link": "B91"
+  },
+  {
     "Rule": "Sharp Teeth, Sharp Beak, Fangs",
     "Category": [
       "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "91",
+    "Link": "B91"
+  },
+  {
+    "Rule": "Smooth Operator Talent [15/level]",
+    "Category": [
+      "Traits",
+      "Talents"
     ],
     "Book": "Basic",
     "Page": "91",
@@ -6671,6 +7425,60 @@
     "Book": "Basic",
     "Page": "92",
     "Link": "B92"
+  },
+  {
+    "Rule": "Temperature Control",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "92",
+    "Link": "B92"
+  },
+  {
+    "Rule": "Temperature Tolerance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "93",
+    "Link": "B93"
+  },
+  {
+    "Rule": "Temporal Inertia",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "93",
+    "Link": "B93"
+  },
+  {
+    "Rule": "Tenure",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "93",
+    "Link": "B93"
+  },
+  {
+    "Rule": "Terrain Adaptation",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "93",
+    "Link": "B93"
+  },
+  {
+    "Rule": "Terror",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "93",
+    "Link": "B93"
   },
   {
     "Rule": "Trained by a Master",
@@ -6881,6 +7689,15 @@
   },
   {
     "Rule": "Perks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "100",
+    "Link": "B100"
+  },
+  {
+    "Rule": "Zeroed",
     "Category": [
       "Traits"
     ],
@@ -7855,6 +8672,42 @@
     "Link": "B123"
   },
   {
+    "Rule": "Bad Back",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "123",
+    "Link": "B123"
+  },
+  {
+    "Rule": "Bad Grip",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "123",
+    "Link": "B123"
+  },
+  {
+    "Rule": "Bad Sight (Nearsighted or Farsighted)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "123",
+    "Link": "B123"
+  },
+  {
+    "Rule": "Bad Smell",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "124",
+    "Link": "B124"
+  },
+  {
     "Rule": "Bad Temper",
     "Category": [
       "Traits"
@@ -7900,6 +8753,15 @@
     "Link": "B125"
   },
   {
+    "Rule": "Bully",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "125",
+    "Link": "B125"
+  },
+  {
     "Rule": "Callous",
     "Category": [
       "Traits"
@@ -7907,6 +8769,51 @@
     "Book": "Basic",
     "Page": "125",
     "Link": "B125"
+  },
+  {
+    "Rule": "Cannot Learn",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "125",
+    "Link": "B125"
+  },
+  {
+    "Rule": "Cannot Speak (and Mute)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "125",
+    "Link": "B125"
+  },
+  {
+    "Rule": "Charitable",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "125",
+    "Link": "B125"
+  },
+  {
+    "Rule": "Chronic Depression",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "126",
+    "Link": "B126"
+  },
+  {
+    "Rule": "Chronic Pain",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "126",
+    "Link": "B126"
   },
   {
     "Rule": "Chummy",
@@ -7936,6 +8843,69 @@
     "Link": "B127"
   },
   {
+    "Rule": "Code of Honor (Chivalry) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Code of Honor (Gentleman's) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Code of Honor (Pirate's) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Code of Honor (Professional) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Code of Honor (Soldier's) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Cold-Blooded",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
+    "Rule": "Colorblindness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "127",
+    "Link": "B127"
+  },
+  {
     "Rule": "Combat Paralysis",
     "Category": [
       "Traits"
@@ -7952,6 +8922,87 @@
     "Book": "Basic",
     "Page": "128",
     "Link": "B128"
+  },
+  {
+    "Rule": "Compulsive Carousing [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "128",
+    "Link": "B128"
+  },
+  {
+    "Rule": "Compulsive Gambling [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "128",
+    "Link": "B128"
+  },
+  {
+    "Rule": "Compulsive Generosity [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "128",
+    "Link": "B128"
+  },
+  {
+    "Rule": "Compulsive Lying [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "128",
+    "Link": "B128"
+  },
+  {
+    "Rule": "Compulsive Spending [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "129",
+    "Link": "B129"
+  },
+  {
+    "Rule": "Compulsive Vowing [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "129",
+    "Link": "B129"
+  },
+  {
+    "Rule": "Confused",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "129",
+    "Link": "B129"
+  },
+  {
+    "Rule": "Cowardice",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "129",
+    "Link": "B129"
+  },
+  {
+    "Rule": "Deafness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "129",
+    "Link": "B129"
   },
   {
     "Rule": "Decreased Time Rate",
@@ -7999,6 +9050,42 @@
     "Link": "B131"
   },
   {
+    "Rule": "Disciplines of Faith (Asceticism) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
+    "Rule": "Disciplines of Faith (Monasticism) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
+    "Rule": "Disciplines of Faith (Mysticism) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
+    "Rule": "Disciplines of Faith (Ritualism) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
     "Rule": "Disciplines of Faith Disadvantage",
     "Category": [
       "Traits"
@@ -8008,7 +9095,25 @@
     "Link": "B132"
   },
   {
+    "Rule": "Disturbing Voice",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
     "Rule": "Divine Curse Disadvantage",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "132",
+    "Link": "B132"
+  },
+  {
+    "Rule": "Draining",
     "Category": [
       "Traits"
     ],
@@ -8033,6 +9138,24 @@
     "Book": "Basic",
     "Page": "133",
     "Link": "B133"
+  },
+  {
+    "Rule": "Dyslexia",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "134",
+    "Link": "B134"
+  },
+  {
+    "Rule": "Easy to Kill",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "134",
+    "Link": "B134"
   },
   {
     "Rule": "Easy to Read Disadvantage",
@@ -8062,6 +9185,60 @@
     "Link": "B135"
   },
   {
+    "Rule": "Enemy Types (Evil Twin, Rival, Watcher, Hunter)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "135",
+    "Link": "B135"
+  },
+  {
+    "Rule": "Epilepsy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
+    "Rule": "Extra Sleep",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
+    "Rule": "Fanaticism (and Extreme Fanaticism)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
+    "Rule": "Fearfulness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
+    "Rule": "Flashbacks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
     "Rule": "Fragile Disadvantage",
     "Category": [
       "Traits"
@@ -8069,6 +9246,60 @@
     "Book": "Basic",
     "Page": "136",
     "Link": "B136"
+  },
+  {
+    "Rule": "Fragile Types (Brittle, Combustible, Explosive, Flammable, Unnatural)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "136",
+    "Link": "B136"
+  },
+  {
+    "Rule": "Frightens Animals",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "137",
+    "Link": "B137"
+  },
+  {
+    "Rule": "G-Intolerance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "137",
+    "Link": "B137"
+  },
+  {
+    "Rule": "Gluttony",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "137",
+    "Link": "B137"
+  },
+  {
+    "Rule": "Greed",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "137",
+    "Link": "B137"
+  },
+  {
+    "Rule": "Guilt Complex",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "137",
+    "Link": "B137"
   },
   {
     "Rule": "Gullibility Disadvantage",
@@ -8080,7 +9311,25 @@
     "Link": "B137"
   },
   {
+    "Rule": "Ham-Fisted",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "138",
+    "Link": "B138"
+  },
+  {
     "Rule": "Hard of Hearing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "138",
+    "Link": "B138"
+  },
+  {
+    "Rule": "Hemophilia",
     "Category": [
       "Traits"
     ],
@@ -8116,6 +9365,15 @@
     "Link": "B138"
   },
   {
+    "Rule": "Horizontal",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "139",
+    "Link": "B139"
+  },
+  {
     "Rule": "Hunchback",
     "Category": [
       "Traits"
@@ -8126,6 +9384,15 @@
   },
   {
     "Rule": "Impulsiveness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "139",
+    "Link": "B139"
+  },
+  {
+    "Rule": "Increased Consumption",
     "Category": [
       "Traits"
     ],
@@ -8170,7 +9437,52 @@
     "Link": "B140"
   },
   {
+    "Rule": "Innumerate",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "140",
+    "Link": "B140"
+  },
+  {
+    "Rule": "Insomniac",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "140",
+    "Link": "B140"
+  },
+  {
+    "Rule": "Intolerance",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "140",
+    "Link": "B140"
+  },
+  {
+    "Rule": "Invertebrate",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "140",
+    "Link": "B140"
+  },
+  {
     "Rule": "Jealousy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "140",
+    "Link": "B140"
+  },
+  {
+    "Rule": "Killjoy",
     "Category": [
       "Traits"
     ],
@@ -8206,6 +9518,24 @@
     "Link": "B141"
   },
   {
+    "Rule": "Lame Types (Crippled Legs, Missing Legs, Legless, Paraplegic)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "141",
+    "Link": "B141"
+  },
+  {
+    "Rule": "Total Klutz",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "141",
+    "Link": "B141"
+  },
+  {
     "Rule": "Laziness",
     "Category": [
       "Traits"
@@ -8216,6 +9546,15 @@
   },
   {
     "Rule": "Lecherousness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "142",
+    "Link": "B142"
+  },
+  {
+    "Rule": "Lifebane",
     "Category": [
       "Traits"
     ],
@@ -8296,6 +9635,15 @@
     "Link": "B143"
   },
   {
+    "Rule": "Manic-Depressive",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "143",
+    "Link": "B143"
+  },
+  {
     "Rule": "Megalomania",
     "Category": [
       "Traits"
@@ -8332,6 +9680,24 @@
     "Link": "B144"
   },
   {
+    "Rule": "Mundane Background",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "144",
+    "Link": "B144"
+  },
+  {
+    "Rule": "Neurological Disorder",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "144",
+    "Link": "B144"
+  },
+  {
     "Rule": "Night Blindness",
     "Category": [
       "Traits"
@@ -8359,6 +9725,69 @@
     "Link": "B145"
   },
   {
+    "Rule": "No Fine Manipulators (and No Manipulators)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "145",
+    "Link": "B145"
+  },
+  {
+    "Rule": "No Legs (Aerial, Aquatic, Semi-Aquatic, Sessile)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "145",
+    "Link": "B145"
+  },
+  {
+    "Rule": "No Sense of Humor",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "146",
+    "Link": "B146"
+  },
+  {
+    "Rule": "No Sense of Smell/Taste",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "146",
+    "Link": "B146"
+  },
+  {
+    "Rule": "Nocturnal",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "146",
+    "Link": "B146"
+  },
+  {
+    "Rule": "Noisy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "146",
+    "Link": "B146"
+  },
+  {
+    "Rule": "Non-Iconographic",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "146",
+    "Link": "B146"
+  },
+  {
     "Rule": "Oblivious",
     "Category": [
       "Traits"
@@ -8384,6 +9813,15 @@
     "Book": "Basic",
     "Page": "146",
     "Link": "B146"
+  },
+  {
+    "Rule": "One Arm",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "147",
+    "Link": "B147"
   },
   {
     "Rule": "One-Eye Disadvantage",
@@ -8414,6 +9852,69 @@
   },
   {
     "Rule": "Pacifism",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Pacifism (Cannot Harm Innocents) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Pacifism (Cannot Kill) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Pacifism (Reluctant Killer) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Pacifism (Self-Defense Only) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Pacifism (Total Nonviolence) [-30]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Paranoia",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "148",
+    "Link": "B148"
+  },
+  {
+    "Rule": "Phantom Voices (Annoying, Disturbing, Diabolical)",
     "Category": [
       "Traits"
     ],
@@ -8620,6 +10121,24 @@
     "Link": "B150"
   },
   {
+    "Rule": "Pyromania",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
+    "Rule": "Quadriplegic",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "150",
+    "Link": "B150"
+  },
+  {
     "Rule": "Reprogrammable",
     "Category": [
       "Traits"
@@ -8701,6 +10220,15 @@
     "Link": "B151"
   },
   {
+    "Rule": "Restricted Vision",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "151",
+    "Link": "B151"
+  },
+  {
     "Rule": "Revulsion",
     "Category": [
       "Traits"
@@ -8710,6 +10238,15 @@
     "Link": "B151"
   },
   {
+    "Rule": "Sadism",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "152",
+    "Link": "B152"
+  },
+  {
     "Rule": "Secret",
     "Category": [
       "Traits"
@@ -8717,6 +10254,24 @@
     "Book": "Basic",
     "Page": "152",
     "Link": "B152"
+  },
+  {
+    "Rule": "Secret Identity",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "153",
+    "Link": "B153"
+  },
+  {
+    "Rule": "Self-Destruct",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "153",
+    "Link": "B153"
   },
   {
     "Rule": "Selfish",
@@ -8737,6 +10292,15 @@
     "Link": "B153"
   },
   {
+    "Rule": "Semi-Upright",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "153",
+    "Link": "B153"
+  },
+  {
     "Rule": "Sense of Duty",
     "Category": [
       "Traits"
@@ -8744,6 +10308,24 @@
     "Book": "Basic",
     "Page": "153",
     "Link": "B153"
+  },
+  {
+    "Rule": "Short Attention Span",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "153",
+    "Link": "B153"
+  },
+  {
+    "Rule": "Short Lifespan",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "154",
+    "Link": "B154"
   },
   {
     "Rule": "Shyness",
@@ -8764,7 +10346,43 @@
     "Link": "B154"
   },
   {
+    "Rule": "Sleepy",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "154",
+    "Link": "B154"
+  },
+  {
+    "Rule": "Slow Eater",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "154",
+    "Link": "B154"
+  },
+  {
+    "Rule": "Slow Healing",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "154",
+    "Link": "B154"
+  },
+  {
     "Rule": "Slow Riser",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Disease",
     "Category": [
       "Traits"
     ],
@@ -8782,7 +10400,106 @@
     "Link": "B155"
   },
   {
+    "Rule": "Social Stigma (Criminal Record) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Disowned) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Excommunicated) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Ignorant) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Minority Group) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Monster) [-15]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Second-Class Citizen) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Subjugated) [-20]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "155",
+    "Link": "B155"
+  },
+  {
+    "Rule": "Social Stigma (Uneducated) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "156",
+    "Link": "B156"
+  },
+  {
+    "Rule": "Social Stigma (Valuable Property) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "156",
+    "Link": "B156"
+  },
+  {
     "Rule": "Space Sickness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "156",
+    "Link": "B156"
+  },
+  {
+    "Rule": "Split Personality",
     "Category": [
       "Traits"
     ],
@@ -8798,6 +10515,24 @@
     "Book": "Basic",
     "Page": "156",
     "Link": "B156"
+  },
+  {
+    "Rule": "Stress Atavism",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "156",
+    "Link": "B156"
+  },
+  {
+    "Rule": "Stubbornness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "157",
+    "Link": "B157"
   },
   {
     "Rule": "Stuttering",
@@ -8818,6 +10553,24 @@
     "Link": "B157"
   },
   {
+    "Rule": "Supernatural Features (No Body Heat, No Reflection, No Shadow, Pallor)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "157",
+    "Link": "B157"
+  },
+  {
+    "Rule": "Supersensitive",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "158",
+    "Link": "B158"
+  },
+  {
     "Rule": "Susceptible",
     "Category": [
       "Traits"
@@ -8834,6 +10587,24 @@
     "Book": "Basic",
     "Page": "158",
     "Link": "B158"
+  },
+  {
+    "Rule": "Timesickness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "158",
+    "Link": "B158"
+  },
+  {
+    "Rule": "Trademark",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "159",
+    "Link": "B159"
   },
   {
     "Rule": "Trickster",
@@ -8863,7 +10634,34 @@
     "Link": "B160"
   },
   {
+    "Rule": "Unhealing (Partial or Total)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "160",
+    "Link": "B160"
+  },
+  {
     "Rule": "Unluckiness",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "160",
+    "Link": "B160"
+  },
+  {
+    "Rule": "Unusual Biochemistry",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "160",
+    "Link": "B160"
+  },
+  {
+    "Rule": "Very Unfit",
     "Category": [
       "Traits"
     ],
@@ -8944,6 +10742,15 @@
     "Link": "B161"
   },
   {
+    "Rule": "Weak Bite",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Basic",
+    "Page": "161",
+    "Link": "B161"
+  },
+  {
     "Rule": "Weakness",
     "Category": [
       "Traits"
@@ -8984,6 +10791,15 @@
     "Category": [
       "Traits",
       "Injury"
+    ],
+    "Book": "Basic",
+    "Page": "162",
+    "Link": "B162"
+  },
+  {
+    "Rule": "Xenophilia",
+    "Category": [
+      "Traits"
     ],
     "Book": "Basic",
     "Page": "162",
@@ -36466,7 +38282,27 @@
     "Link": "DF12:4"
   },
   {
+    "Rule": "Dual Ready (Ninja Perk)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "5",
+    "Link": "DF12:5"
+  },
+  {
     "Rule": "Killing Strike Power (Dungeon Fantasy)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "5",
+    "Link": "DF12:5"
+  },
+  {
+    "Rule": "Lethal Weapon (Ninja Ability) [7]",
     "Category": [
       "Traits",
       "Combat"
@@ -36485,9 +38321,65 @@
     "Link": "DF12:5"
   },
   {
+    "Rule": "One With Shadows (Ninja Ability) [21]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "6",
+    "Link": "DF12:6"
+  },
+  {
+    "Rule": "Shadow Walker (Ninja Ability) [50]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "6",
+    "Link": "DF12:6"
+  },
+  {
+    "Rule": "Shifting Visage (Ninja Ability) [16]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "6",
+    "Link": "DF12:6"
+  },
+  {
+    "Rule": "Ninja Ability Table (Abilities and Prerequisites by Way)",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "7",
+    "Link": "DF12:7"
+  },
+  {
     "Rule": "Vow (Ninja Secrecy) (Dungeon Fantasy)",
     "Category": [
       "Traits"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "7",
+    "Link": "DF12:7"
+  },
+  {
+    "Rule": "Vow (Own No More Than What Can Be Carried) (Ninja) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Dungeon Fantasy 12",
+    "Page": "7",
+    "Link": "DF12:7"
+  },
+  {
+    "Rule": "Weapon Master (Ninja Weapons) [35]",
+    "Category": [
+      "Traits",
+      "Combat"
     ],
     "Book": "Dungeon Fantasy 12",
     "Page": "7",
@@ -43922,6 +45814,24 @@
     "Link": "DF3:12"
   },
   {
+    "Rule": "Air-Infused (Racial Template) [75]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "13",
+    "Link": "DF3:13"
+  },
+  {
+    "Rule": "Earth-Infused (Racial Template) [75]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "13",
+    "Link": "DF3:13"
+  },
+  {
     "Rule": "Elementally Infused PCs",
     "Category": [
       "Traits"
@@ -43931,9 +45841,27 @@
     "Link": "DF3:13"
   },
   {
+    "Rule": "Fire-Infused (Racial Template) [75]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "13",
+    "Link": "DF3:13"
+  },
+  {
     "Rule": "Infernal Gifts (Infernal Perk)",
     "Category": [
       "Traits"
+    ],
+    "Book": "Dungeon Fantasy 3",
+    "Page": "13",
+    "Link": "DF3:13"
+  },
+  {
+    "Rule": "Water-Infused (Racial Template) [75]",
+    "Category": [
+      "Racial Template"
     ],
     "Book": "Dungeon Fantasy 3",
     "Page": "13",
@@ -150215,6 +152143,15 @@
     "Link": "MH1:25"
   },
   {
+    "Rule": "Brave (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
     "Rule": "Close to Heaven",
     "Category": [
       "Traits",
@@ -150235,7 +152172,34 @@
     "Link": "MH1:25"
   },
   {
+    "Rule": "Equipment Bond (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Improvised Weapons (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
     "Rule": "New Perks",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Off-Hand Weapon Training (Perk)",
     "Category": [
       "Traits"
     ],
@@ -150254,10 +152218,55 @@
     "Link": "MH1:25"
   },
   {
+    "Rule": "Quick Reload (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Ritual Adept [40]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Ritual Mastery (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
     "Rule": "Suitable Disadvantages",
     "Category": [
       "Traits",
       "Reference"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Trademark Move (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters 1: Champions",
+    "Page": "25",
+    "Link": "MH1:25"
+  },
+  {
+    "Rule": "Weapon Bond (Perk)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Monster Hunters 1: Champions",
     "Page": "25",
@@ -153422,6 +155431,76 @@
     "Link": "MH4:22"
   },
   {
+    "Rule": "Motivational Lenses and Champion Upgrade Lenses",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "6",
+    "Link": "MH5:6"
+  },
+  {
+    "Rule": "Alien Bioenhancement (Power Modifier, -10%)",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "7",
+    "Link": "MH5:7"
+  },
+  {
+    "Rule": "Handy Sage (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "10",
+    "Link": "MH5:10"
+  },
+  {
+    "Rule": "Holy Sage (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "10",
+    "Link": "MH5:10"
+  },
+  {
+    "Rule": "Slayer Sage (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "10",
+    "Link": "MH5:10"
+  },
+  {
+    "Rule": "Focused Warrior (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "11",
+    "Link": "MH5:11"
+  },
+  {
+    "Rule": "Technosage (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "11",
+    "Link": "MH5:11"
+  },
+  {
     "Rule": "Programmed Scripts for Technomagic",
     "Category": [
       "Electronics",
@@ -153437,6 +155516,15 @@
       "Reference",
       "Electronics",
       "Magic"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "20",
+    "Link": "MH5:20"
+  },
+  {
+    "Rule": "Overclocked (Perk)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "20",
@@ -153471,6 +155559,42 @@
     "Book": "Monster Hunters 5: Applied Xenology",
     "Page": "21",
     "Link": "MH5:21"
+  },
+  {
+    "Rule": "Grey (Inhuman Alien Template) [0]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "30",
+    "Link": "MH5:30"
+  },
+  {
+    "Rule": "Nordic (Inhuman Alien Template) [200]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "37",
+    "Link": "MH5:37"
+  },
+  {
+    "Rule": "Reptoid (Inhuman Alien Template) [200]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "40",
+    "Link": "MH5:40"
+  },
+  {
+    "Rule": "Stalker (Inhuman Alien Template) [200]",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Monster Hunters 5: Applied Xenology",
+    "Page": "42",
+    "Link": "MH5:42"
   },
   {
     "Rule": "Animated Servitor",
@@ -153693,6 +155817,15 @@
     "Link": "MHPU1:7"
   },
   {
+    "Rule": "Archery! and Fist! (New Wildcard Skills)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "8",
+    "Link": "MHPU1:8"
+  },
+  {
     "Rule": "Monster Expert",
     "Category": [
       "Combat",
@@ -153784,6 +155917,15 @@
     "Link": "MHPU1:11"
   },
   {
+    "Rule": "Enhanced Critical (Utility Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "11",
+    "Link": "MHPU1:11"
+  },
+  {
     "Rule": "I Got That",
     "Category": [
       "Skills",
@@ -153813,6 +155955,15 @@
     "Book": "Monster Hunters Power-Ups 1",
     "Page": "12",
     "Link": "MHPU1:12"
+  },
+  {
+    "Rule": "Bullet With Your Name On It (Commando Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "13",
+    "Link": "MHPU1:13"
   },
   {
     "Rule": "Commando Perks",
@@ -153845,6 +155996,15 @@
     "Link": "MHPU1:13"
   },
   {
+    "Rule": "Semiautomagic Bullet (Commando Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "13",
+    "Link": "MHPU1:13"
+  },
+  {
     "Rule": "Very Rapid Healing Optional Rule (Monster Hunters)",
     "Category": [
       "Injury",
@@ -153853,6 +156013,15 @@
     "Book": "Monster Hunters Power-Ups 1",
     "Page": "13",
     "Link": "MHPU1:13"
+  },
+  {
+    "Rule": "It's a Very Distinctive (Sound/Monster/Etc.) (Sage Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "14",
+    "Link": "MHPU1:14"
   },
   {
     "Rule": "Magical Expert (Monster Hunters)",
@@ -153905,6 +156074,42 @@
     "Link": "MHPU1:15"
   },
   {
+    "Rule": "Fight Smarter, Not Harder (Sage Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "15",
+    "Link": "MHPU1:15"
+  },
+  {
+    "Rule": "Knowledge Is the Best Defense (Sage Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "15",
+    "Link": "MHPU1:15"
+  },
+  {
+    "Rule": "Precision Strike (Sage Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "15",
+    "Link": "MHPU1:15"
+  },
+  {
+    "Rule": "Sage Advice (Sage Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "15",
+    "Link": "MHPU1:15"
+  },
+  {
     "Rule": "Speed Researcher",
     "Category": [
       "Skills",
@@ -153948,6 +156153,15 @@
       "Traits",
       "Gear",
       "Mechanism"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "17",
+    "Link": "MHPU1:17"
+  },
+  {
+    "Rule": "Fancy Meeting You Here! (Sleuth Perk)",
+    "Category": [
+      "Traits"
     ],
     "Book": "Monster Hunters Power-Ups 1",
     "Page": "17",
@@ -154015,6 +156229,62 @@
     "Link": "MHPU1:19"
   },
   {
+    "Rule": "Archery Warrior (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "20",
+    "Link": "MHPU1:20"
+  },
+  {
+    "Rule": "Fist and Foot Warrior (Lens)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "20",
+    "Link": "MHPU1:20"
+  },
+  {
+    "Rule": "Insider Glance (Techie Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "20",
+    "Link": "MHPU1:20"
+  },
+  {
+    "Rule": "Psychotronic Gunner (Techie Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "20",
+    "Link": "MHPU1:20"
+  },
+  {
+    "Rule": "The Hook Up (Techie Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "20",
+    "Link": "MHPU1:20"
+  },
+  {
+    "Rule": "Blade Fencer (Warrior Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "21",
+    "Link": "MHPU1:21"
+  },
+  {
     "Rule": "Blurred Attack",
     "Category": [
       "Combat",
@@ -154053,6 +156323,33 @@
     "Book": "Monster Hunters Power-Ups 1",
     "Page": "21",
     "Link": "MHPU1:21"
+  },
+  {
+    "Rule": "Equilibrist (Warrior Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "22",
+    "Link": "MHPU1:22"
+  },
+  {
+    "Rule": "Esoteric Material Bond (Dryadic Fusion, Touch of Iron, Silver Soul, Flame Heart and More)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "22",
+    "Link": "MHPU1:22"
+  },
+  {
+    "Rule": "Make It Work (Warrior Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Monster Hunters Power-Ups 1",
+    "Page": "22",
+    "Link": "MHPU1:22"
   },
   {
     "Rule": "Weapon Specialist (Monster Hunters)",
@@ -197231,6 +199528,15 @@
     "Book": "Social Engineering: Back to School",
     "Page": "14",
     "Link": "SEBS14"
+  },
+  {
+    "Rule": "Time-Server (Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Back to School",
+    "Page": "15",
+    "Link": "SEBS15"
   },
   {
     "Rule": "Dream Rehearsal Technique (Hard)",
