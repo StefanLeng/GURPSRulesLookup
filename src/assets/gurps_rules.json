@@ -5107,6 +5107,211 @@
     "Link": "ACT7:10"
   },
   {
+    "Rule": "City Search Modifier Uses (BAD, Chases, Cover-Ups, Finding Things)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "4",
+    "Link": "ACT9:4"
+  },
+  {
+    "Rule": "Reversed Search Modifier (City Size as a Penalty Where Bigger Is Worse)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "4",
+    "Link": "ACT9:4"
+  },
+  {
+    "Rule": "WMD Casualties by City Population (Nukes 1dx10%, Makeshift Devices, Bio/Chem/Dirty)",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "4",
+    "Link": "ACT9:4"
+  },
+  {
+    "Rule": "City Search Modifier Uses (Hiding in Crowds, Information, Lifts, Noise, Training)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "5",
+    "Link": "ACT9:5"
+  },
+  {
+    "Rule": "City Terrain Effects (Survival Specialty, Move, Tracking, Terrain Dangers)",
+    "Category": [
+      "Environment",
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "5",
+    "Link": "ACT9:5"
+  },
+  {
+    "Rule": "Extended Search Modifier (+4 at 500,000 to +7 at 10,000,000+ Population)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "5",
+    "Link": "ACT9:5"
+  },
+  {
+    "Rule": "Rabble-Rousing Crowd Will (13 - Search Modifier, Minimum Will 10)",
+    "Category": [
+      "Influence"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "5",
+    "Link": "ACT9:5"
+  },
+  {
+    "Rule": "City Appearance Modifiers (BAD, Stealth Bonus, Commercial Travel)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "6",
+    "Link": "ACT9:6"
+  },
+  {
+    "Rule": "City Hygiene Modifiers (Outbreaks, Disease and Yuck Resistance Rolls)",
+    "Category": [
+      "Medical",
+      "Environment"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "6",
+    "Link": "ACT9:6"
+  },
+  {
+    "Rule": "Language Comprehension Penalties for Action Tasks (Broken -3, Accented -1)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "6",
+    "Link": "ACT9:6"
+  },
+  {
+    "Rule": "City Literacy Levels (Literacy Rates, Research Penalties, Pictogram Signage)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "7",
+    "Link": "ACT9:7"
+  },
+  {
+    "Rule": "City Tech Level Penalties (Obtaining Gear, Local Networks, Security Bonuses)",
+    "Category": [
+      "Gear",
+      "Electronics"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "7",
+    "Link": "ACT9:7"
+  },
+  {
+    "Rule": "City Wealth Effects (Bribe Amounts, Freelancer Upkeep and Pay, Cash Assistance)",
+    "Category": [
+      "Resources"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "7",
+    "Link": "ACT9:7"
+  },
+  {
+    "Rule": "City Government Types for Action Adventures (Anarchy, Dictatorship, Oligarchy, Free Cities)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "8",
+    "Link": "ACT9:8"
+  },
+  {
+    "Rule": "City Status Range and Social Skills (Streetwise vs. Savoir-Faire Substitutes)",
+    "Category": [
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "8",
+    "Link": "ACT9:8"
+  },
+  {
+    "Rule": "City Military Resources as Patron or Enemy Value (and BAD)",
+    "Category": [
+      "Traits",
+      "Calculations"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "10",
+    "Link": "ACT9:10"
+  },
+  {
+    "Rule": "Control Rating as BAD or Assistance Penalty (-CR+LC for Illegal Gear)",
+    "Category": [
+      "Setting",
+      "Gear"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "10",
+    "Link": "ACT9:10"
+  },
+  {
+    "Rule": "Corruption as Bonus to Shady Dealings and as BAD",
+    "Category": [
+      "Influence",
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "10",
+    "Link": "ACT9:10"
+  },
+  {
+    "Rule": "Defense Bonus as Penalty to Illicit City Entry (DB/2, Full DB if Alerted)",
+    "Category": [
+      "Military Elements",
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "10",
+    "Link": "ACT9:10"
+  },
+  {
+    "Rule": "Combining BAD from Multiple City Stats (Too BAD?)",
+    "Category": [
+      "Calculations",
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "11",
+    "Link": "ACT9:11"
+  },
+  {
+    "Rule": "Sample Action Cities with City Stats (Camp 23, Mozli, Tazhicheng, Tomorrow, Urbopolis, Ves)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Action 9: The City",
+    "Page": "12",
+    "Link": "ACT9:12"
+  },
+  {
     "Rule": "Doc (Post-Apocalypse)",
     "Category": [
       "Templates",
@@ -178671,6 +178876,512 @@
     "Link": "PU9:44"
   },
   {
+    "Rule": "Psionics Glossary (Latent Psi, Parapsychology, Psionics, Psychotronics)",
+    "Category": [
+      "Psionics",
+      "Reference"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "4",
+    "Link": "PC4"
+  },
+  {
+    "Rule": "Old-Time Psi (Replacing Psychotronics Vulnerability in the Psionic Power Modifier)",
+    "Category": [
+      "Psionics",
+      "Limitations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "5",
+    "Link": "PC5"
+  },
+  {
+    "Rule": "Psychobotanics (Natural Psychotronic Preparations, Cold Iron and Salt)",
+    "Category": [
+      "Psionics",
+      "Alchemy"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "5",
+    "Link": "PC5"
+  },
+  {
+    "Rule": "Victorian Psi (Charisma Required, Talent Limited by Charisma Level)",
+    "Category": [
+      "Psionics",
+      "Talents"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "5",
+    "Link": "PC5"
+  },
+  {
+    "Rule": "Contacting Spirits (Medium, Channeling, or Spirit Communication as Psi Prerequisite)",
+    "Category": [
+      "Psionics",
+      "Spirits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "6",
+    "Link": "PC6"
+  },
+  {
+    "Rule": "Observer Effect (Psi Turns Latent When Scientifically Observed)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "7",
+    "Link": "PC7"
+  },
+  {
+    "Rule": "Psychical Testing (Zener Cards, EEG, Expert Skill (Psionics)+4, Detecting Latent Psi)",
+    "Category": [
+      "Psionics",
+      "Skills"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "7",
+    "Link": "PC7"
+  },
+  {
+    "Rule": "Sources of Psionic Potential (Universal Latency, Genetics, Intervention, Focused Mind)",
+    "Category": [
+      "Psionics",
+      "Character Creation"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "8",
+    "Link": "PC8"
+  },
+  {
+    "Rule": "Brain Grafts (Transplanting Psionic Talent, Surgery -15 at TL7, HT-1 to Assimilate)",
+    "Category": [
+      "Psionics",
+      "Medical"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "9",
+    "Link": "PC9"
+  },
+  {
+    "Rule": "Dain Bramage (Losing Psionic Abilities from Brain Trauma)",
+    "Category": [
+      "Psionics",
+      "Injury"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "9",
+    "Link": "PC9"
+  },
+  {
+    "Rule": "Psi Triggers (Adrenaline Shock, Altered Consciousness, Training, Special Souls)",
+    "Category": [
+      "Psionics",
+      "Character Creation"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "9",
+    "Link": "PC9"
+  },
+  {
+    "Rule": "Psionic Institutes (Schools for Training Psis)",
+    "Category": [
+      "Psionics",
+      "Organizations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "10",
+    "Link": "PC10"
+  },
+  {
+    "Rule": "Psi Ability Selection Methods (Closed List, Fuzzy Abilities, Open Abilities, Open Powers)",
+    "Category": [
+      "Psionics",
+      "Character Creation"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "11",
+    "Link": "PC11"
+  },
+  {
+    "Rule": "Psionic Powers Optional Rules Checklist (Decisions, Decisions)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "11",
+    "Link": "PC11"
+  },
+  {
+    "Rule": "Adjusting the Psionic Power Modifier for Power Options (+/-5%)",
+    "Category": [
+      "Psionics",
+      "Powers",
+      "Calculations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "12",
+    "Link": "PC12"
+  },
+  {
+    "Rule": "Esoteric Skills and Imbuement Skills as Psi (Psychic Warriors, IQ/VH)",
+    "Category": [
+      "Psionics",
+      "Skills",
+      "Imbuements"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "12",
+    "Link": "PC12"
+  },
+  {
+    "Rule": "Psionic Skills and Reliable (Bundling Reliable 6 into Psionic Modifier, +20%)",
+    "Category": [
+      "Psionics",
+      "Skills",
+      "Enhancements"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "12",
+    "Link": "PC12"
+  },
+  {
+    "Rule": "Psionic Power Level (Psi Points as an Add-On, Halved Power Level Guidelines)",
+    "Category": [
+      "Psionics",
+      "Character Points"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "13",
+    "Link": "PC13"
+  },
+  {
+    "Rule": "Starting Range of Psi Abilities (One Ability, One Power, Unrestricted)",
+    "Category": [
+      "Psionics",
+      "Character Creation"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "13",
+    "Link": "PC13"
+  },
+  {
+    "Rule": "Unusual Background (Psi) Cost Steps (Public Awareness, Frequency, Limits)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "13",
+    "Link": "PC13"
+  },
+  {
+    "Rule": "Latent Psionic Powers (Talent Without Abilities, or Ability as Potential Advantage)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "14",
+    "Link": "PC14"
+  },
+  {
+    "Rule": "Psionic Talent and Skill Caps (Default 4 Levels, Up to 10 in Over-the-Top Games)",
+    "Category": [
+      "Psionics",
+      "Talents"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "14",
+    "Link": "PC14"
+  },
+  {
+    "Rule": "Psi Frequency Levels (Very Rare 1 per 100,000,000 to Ubiquitous)",
+    "Category": [
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "15",
+    "Link": "PC15"
+  },
+  {
+    "Rule": "Debunkers (Quester, Skeptic, Gainsayer)",
+    "Category": [
+      "Psionics",
+      "NPCs"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "16",
+    "Link": "PC16"
+  },
+  {
+    "Rule": "Public Awareness of Psi (Suspected, Denied, Unknown, Acknowledged)",
+    "Category": [
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "16",
+    "Link": "PC16"
+  },
+  {
+    "Rule": "Public Reaction to Psi (Fear, Acceptance, Deference, Social Stigma or Social Regard)",
+    "Category": [
+      "Psionics",
+      "Setting",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "18",
+    "Link": "PC18"
+  },
+  {
+    "Rule": "Secret (Psi) Valuation Guidelines",
+    "Category": [
+      "Traits",
+      "Psionics",
+      "Calculations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "18",
+    "Link": "PC18"
+  },
+  {
+    "Rule": "Social Stigma (Telepath) [-5]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "18",
+    "Link": "PC18"
+  },
+  {
+    "Rule": "Customizing the Astral Plane (Inner and Outer Planes)",
+    "Category": [
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "19",
+    "Link": "PC19"
+  },
+  {
+    "Rule": "Psionic Campaign Frames (Discovery, Improvement, Hiding, Power, Responsibility)",
+    "Category": [
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "19",
+    "Link": "PC19"
+  },
+  {
+    "Rule": "Psi vs. Other Powers (Anti-Psi vs. Magic, Converting Abilities)",
+    "Category": [
+      "Psionics",
+      "Powers"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "21",
+    "Link": "PC21"
+  },
+  {
+    "Rule": "Psi Across Worlds (No Psi Level, Psis in Infinity Unlimited)",
+    "Category": [
+      "Psionics",
+      "Setting"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "24",
+    "Link": "PC24"
+  },
+  {
+    "Rule": "Easily Resisted (-5% per Level, Psionic Limitation)",
+    "Category": [
+      "Psionics",
+      "Limitations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "25",
+    "Link": "PC25"
+  },
+  {
+    "Rule": "Cosmic (No Rule of 16) Enhancement (+50%, Irresistible Psi)",
+    "Category": [
+      "Psionics",
+      "Enhancements"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "26",
+    "Link": "PC26"
+  },
+  {
+    "Rule": "Godlike Psi (Cosmic Power, Limited Scope, Psi, -10%)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "26",
+    "Link": "PC26"
+  },
+  {
+    "Rule": "Infallible Psi (Cosmic, No Die Roll Required, Psionic Modifier +90%)",
+    "Category": [
+      "Psionics",
+      "Enhancements"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "26",
+    "Link": "PC26"
+  },
+  {
+    "Rule": "Progressive Psi (Bonus Points Earmarked for Psi)",
+    "Category": [
+      "Psionics",
+      "Character Points"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "26",
+    "Link": "PC26"
+  },
+  {
+    "Rule": "Achilles' Heel (Disadvantages and Limitations to Rein In Godlike Psis)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "27",
+    "Link": "PC27"
+  },
+  {
+    "Rule": "Easy to Read Psychic (+100%) and Psychic Only (+0%) Enhancements",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "27",
+    "Link": "PC27"
+  },
+  {
+    "Rule": "Telepaths and Mental Screens (Reflexive, Uncontrollable Mind Reading)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "27",
+    "Link": "PC27"
+  },
+  {
+    "Rule": "Psi and Detect Lies (Empathy +3, Mind Reading +4, Mental Control Roll)",
+    "Category": [
+      "Psionics",
+      "Skills"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "28",
+    "Link": "PC28"
+  },
+  {
+    "Rule": "Precognition Certainty and Clarity (Which Future?)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "29",
+    "Link": "PC29"
+  },
+  {
+    "Rule": "Taking Over NPCs with Psi (Subtle, Blatant, and Complete Takeovers)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "29",
+    "Link": "PC29"
+  },
+  {
+    "Rule": "Anti-Psi Prevalence (Unconscious Anti-Psis, Anti-Psi Perks in the Population)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "31",
+    "Link": "PC31"
+  },
+  {
+    "Rule": "Psi Range Limits (Skill -3 on Size and Speed/Range Table)",
+    "Category": [
+      "Psionics",
+      "Calculations"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "31",
+    "Link": "PC31"
+  },
+  {
+    "Rule": "Skeptic Perk Crowd Penalties (Psi Penalty When Watched by Many People)",
+    "Category": [
+      "Psionics",
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "31",
+    "Link": "PC31"
+  },
+  {
+    "Rule": "Psi Gear (Offensive and Defensive Psychotronics)",
+    "Category": [
+      "Psionics",
+      "Gear"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "32",
+    "Link": "PC32"
+  },
+  {
+    "Rule": "Don't Drink the Water (Psi-Suppressing Drugs in the Water Supply)",
+    "Category": [
+      "Psionics",
+      "Consumables"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "33",
+    "Link": "PC33"
+  },
+  {
+    "Rule": "Psi Drugs (Psychotronic Drugs, Psi Blockers and Enhancers)",
+    "Category": [
+      "Psionics",
+      "Consumables"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "33",
+    "Link": "PC33"
+  },
+  {
+    "Rule": "Code of Honor (Psychic's) [-10]",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "34",
+    "Link": "PC34"
+  },
+  {
+    "Rule": "Detecting Psi Use (Psi Sense, Psi-Tech, Mundane Detection Per and IQ-4 Rolls)",
+    "Category": [
+      "Psionics"
+    ],
+    "Book": "Psionic Campaigns",
+    "Page": "35",
+    "Link": "PC35"
+  },
+  {
     "Rule": "Defining Psionic Powers Abilities and PMs",
     "Category": [
       "Attributes",
@@ -183173,6 +183884,112 @@
     "Link": "PY101:24"
   },
   {
+    "Rule": "Quest Mosaics (Linking Delves into Campaign Arcs with Keystones and Touchstones)",
+    "Category": [
+      "Setting",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "18",
+    "Link": "PY104:18"
+  },
+  {
+    "Rule": "Quest Clock (Pacing Sessions: Combat, Interaction, Puzzles, Table Talk)",
+    "Category": [
+      "Setting",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "21",
+    "Link": "PY104:21"
+  },
+  {
+    "Rule": "Quest Keystone and Touchstone Tables (Person, Place, Thing, Event)",
+    "Category": [
+      "Reference",
+      "Setting",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "21",
+    "Link": "PY104:21"
+  },
+  {
+    "Rule": "Quest Person Tables (Adventurer, Profession, Race, Monster)",
+    "Category": [
+      "Reference",
+      "NPCs",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "22",
+    "Link": "PY104:22"
+  },
+  {
+    "Rule": "Quest Place Tables (Terrain, Location Key Feature, Distance)",
+    "Category": [
+      "Reference",
+      "Setting",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "22",
+    "Link": "PY104:22"
+  },
+  {
+    "Rule": "Quest Event Tables (Good, Bad, and Mundane Events)",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "23",
+    "Link": "PY104:23"
+  },
+  {
+    "Rule": "Quest Thing Table (Abstract and Concrete MacGuffins)",
+    "Category": [
+      "Reference",
+      "Treasure",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "23",
+    "Link": "PY104:23"
+  },
+  {
+    "Rule": "Quest Complication Table",
+    "Category": [
+      "Reference",
+      "Encounters",
+      "DFRPG"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "25",
+    "Link": "PY104:25"
+  },
+  {
+    "Rule": "Heroic Background Generator (13 Steps: Birthplace to Prior Experience)",
+    "Category": [
+      "Characters",
+      "Character Creation"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "27",
+    "Link": "PY104:27"
+  },
+  {
+    "Rule": "Heroic Background Subtables (Orphan, Nonhuman Race, Evildoer, Grim Fate, Dark Prophecy, etc.)",
+    "Category": [
+      "Reference",
+      "Characters"
+    ],
+    "Book": "Pyramid #3/104",
+    "Page": "30",
+    "Link": "PY104:30"
+  },
+  {
     "Rule": "Alchemical Associations (What Each BRYW Process Represents)",
     "Category": [
       "Alchemy"
@@ -185757,6 +186574,110 @@
     "Book": "Pyramid #3/118",
     "Page": "36",
     "Link": "PY118:36"
+  },
+  {
+    "Rule": "Werewolf Stats, Wolf Form and Human Form (Monster Hunters 3 Variant)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "9",
+    "Link": "PY119:9"
+  },
+  {
+    "Rule": "Bear Trap (Hidden Leg Trap, Dodge-6, 1d-2 cr, Halves Move, ST 10 to Break Free)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "11",
+    "Link": "PY119:11"
+  },
+  {
+    "Rule": "Shotgun Shell Tripwire Trap (1d+1 pi, Traps-2 to Detect)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "12",
+    "Link": "PY119:12"
+  },
+  {
+    "Rule": "Bladed Ladder Trap (Attic Ladder with Blades, 1d+2 imp)",
+    "Category": [
+      "Traps"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "13",
+    "Link": "PY119:13"
+  },
+  {
+    "Rule": "Book Viability Table (Condition of Found Books and Records)",
+    "Category": [
+      "Reference",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "16",
+    "Link": "PY119:16"
+  },
+  {
+    "Rule": "Handling Fragile Books (DX, Archaeology, Connoisseur (Books), or Scrounging)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "16",
+    "Link": "PY119:16"
+  },
+  {
+    "Rule": "Paper Degradation Modifiers (Paper Type, Time, Temperature, Moisture, Pollutants, Radiation)",
+    "Category": [
+      "Environment",
+      "Gear"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "17",
+    "Link": "PY119:17"
+  },
+  {
+    "Rule": "Batbot (Bat-Sized Robot Security Drone)",
+    "Category": [
+      "Creatures",
+      "Electronics"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "21",
+    "Link": "PY119:21"
+  },
+  {
+    "Rule": "Mutant Devil's Weed (Zombie's Weed, Hallucinogenic Pollen Plant)",
+    "Category": [
+      "Creatures",
+      "Poison"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "23",
+    "Link": "PY119:23"
+  },
+  {
+    "Rule": "Zombie Repellent (Repels Zombies Perk, Slow Toxin)",
+    "Category": [
+      "Consumables",
+      "Undead"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "24",
+    "Link": "PY119:24"
+  },
+  {
+    "Rule": "Tamed Zombie Uses (Battle Zombies, Bomb Zombies, Zombie Treadmills, Zombie Scarecrows)",
+    "Category": [
+      "Undead"
+    ],
+    "Book": "Pyramid #3/119",
+    "Page": "25",
+    "Link": "PY119:25"
   },
   {
     "Rule": "Quintessence (QN)",
@@ -196843,6 +197764,886 @@
     "Book": "Pyramid #4/1",
     "Page": "9",
     "Link": "PY4-1:9"
+  },
+  {
+    "Rule": "Lesser Gentry (DF Social Lens, 34 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "4",
+    "Link": "PY4-4:4"
+  },
+  {
+    "Rule": "Patrician (DF Social Lens, 58 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "4",
+    "Link": "PY4-4:4"
+  },
+  {
+    "Rule": "Bad Example (DF Social Lens, 30 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Diplomat (DF Social Lens, 24 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Dubious Character (DF Social Lens, 4 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Fixer (DF Social Lens, 12 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Go-Between (DF Social Lens, 9 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Social Lenses for Dungeon Fantasy (Who Should Buy These Lenses?)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "5",
+    "Link": "PY4-4:5"
+  },
+  {
+    "Rule": "Interrogator (DF Social Lens, 5 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "6",
+    "Link": "PY4-4:6"
+  },
+  {
+    "Rule": "Official (DF Social Lens, 51 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "6",
+    "Link": "PY4-4:6"
+  },
+  {
+    "Rule": "Party Animal (DF Social Lens, 5 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "6",
+    "Link": "PY4-4:6"
+  },
+  {
+    "Rule": "Party Monster (DF Social Lens, 28 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "6",
+    "Link": "PY4-4:6"
+  },
+  {
+    "Rule": "Average Admirer (DF Social Lens, 8 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Captain (DF Social Lens, 16 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Love Machine (DF Social Lens, 25 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Regular Pal (DF Social Lens, 4 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Serjeant (DF Social Lens, 6 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Social Scientist (DF Social Lens, 10 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Trader (DF Social Lens, 18 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "7",
+    "Link": "PY4-4:7"
+  },
+  {
+    "Rule": "Ice Divine Element (DF Clerics and Holy Abilities)",
+    "Category": [
+      "Divinity",
+      "Elements"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "8",
+    "Link": "PY4-4:8"
+  },
+  {
+    "Rule": "Time Divine Element (DF Clerics and Holy Abilities)",
+    "Category": [
+      "Divinity",
+      "Elements"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "9",
+    "Link": "PY4-4:9"
+  },
+  {
+    "Rule": "Clerics of Ice (Spell List by Power Investiture)",
+    "Category": [
+      "Divinity",
+      "Spells",
+      "Templates"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "10",
+    "Link": "PY4-4:10"
+  },
+  {
+    "Rule": "Ice Holy Warriors and Druids (Template Changes)",
+    "Category": [
+      "Divinity",
+      "Templates"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "10",
+    "Link": "PY4-4:10"
+  },
+  {
+    "Rule": "Clerics of Time and Fate (Spell List by Power Investiture)",
+    "Category": [
+      "Divinity",
+      "Spells",
+      "Templates"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "12",
+    "Link": "PY4-4:12"
+  },
+  {
+    "Rule": "Time and Fate Holy Warriors (Template Changes)",
+    "Category": [
+      "Divinity",
+      "Templates"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "12",
+    "Link": "PY4-4:12"
+  },
+  {
+    "Rule": "Generating Rumors (Dungeon Fantasy)",
+    "Category": [
+      "Setting",
+      "Encounters"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "13",
+    "Link": "PY4-4:13"
+  },
+  {
+    "Rule": "Finding a Sage (Hireling Search)",
+    "Category": [
+      "NPCs",
+      "Services"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "14",
+    "Link": "PY4-4:14"
+  },
+  {
+    "Rule": "Gathering Rumors (Skill Rolls Between Delves)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "14",
+    "Link": "PY4-4:14"
+  },
+  {
+    "Rule": "Multiple and Random Rumors",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "14",
+    "Link": "PY4-4:14"
+  },
+  {
+    "Rule": "Generating Details (Sage Research Results)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "15",
+    "Link": "PY4-4:15"
+  },
+  {
+    "Rule": "Hiring Sages (Daily, Weekly, Monthly Rates)",
+    "Category": [
+      "NPCs",
+      "Services"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "15",
+    "Link": "PY4-4:15"
+  },
+  {
+    "Rule": "Bacon of Restoration (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "16",
+    "Link": "PY4-4:16"
+  },
+  {
+    "Rule": "Faeblade (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "16",
+    "Link": "PY4-4:16"
+  },
+  {
+    "Rule": "Faerie Mead (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Consumables"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "17",
+    "Link": "PY4-4:17"
+  },
+  {
+    "Rule": "Heartseeker (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "17",
+    "Link": "PY4-4:17"
+  },
+  {
+    "Rule": "Mana Apple (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Consumables"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "17",
+    "Link": "PY4-4:17"
+  },
+  {
+    "Rule": "Ring of the Faerie Monarch (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "18",
+    "Link": "PY4-4:18"
+  },
+  {
+    "Rule": "Seerstone (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "19",
+    "Link": "PY4-4:19"
+  },
+  {
+    "Rule": "Shield of Cu Chulainn (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Armor"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "19",
+    "Link": "PY4-4:19"
+  },
+  {
+    "Rule": "Tathlum (Faerie Artifact)",
+    "Category": [
+      "Treasure",
+      "Weapons"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "19",
+    "Link": "PY4-4:19"
+  },
+  {
+    "Rule": "Underwater Pressure and Breathing (Dungeon Fantasy)",
+    "Category": [
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "20",
+    "Link": "PY4-4:20"
+  },
+  {
+    "Rule": "Spells Underwater (Dungeon Fantasy)",
+    "Category": [
+      "Spells",
+      "Environment"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "21",
+    "Link": "PY4-4:21"
+  },
+  {
+    "Rule": "Aquatic and Amphibious Racial Lenses (+5 and +25 Points)",
+    "Category": [
+      "Racial Template",
+      "Lens"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "22",
+    "Link": "PY4-4:22"
+  },
+  {
+    "Rule": "Underwater Equipment (Bows, Crossbows, Mirrored Shields)",
+    "Category": [
+      "Gear",
+      "Environment"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "22",
+    "Link": "PY4-4:22"
+  },
+  {
+    "Rule": "Underwater Combat Power-Up (4/6/10 Points)",
+    "Category": [
+      "Traits",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "23",
+    "Link": "PY4-4:23"
+  },
+  {
+    "Rule": "Underwater Template Adjustments (Dungeon Divers)",
+    "Category": [
+      "Templates",
+      "Environment"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "23",
+    "Link": "PY4-4:23"
+  },
+  {
+    "Rule": "Fighting Your Own Duplicate (Doubles and Doppelgangers)",
+    "Category": [
+      "Encounters",
+      "Creatures"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "24",
+    "Link": "PY4-4:24"
+  },
+  {
+    "Rule": "Telling a Duplicate from the Original (You Can't Tell Us Apart)",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "24",
+    "Link": "PY4-4:24"
+  },
+  {
+    "Rule": "Spell Backfires That Create Duplicates (Erifkcab!)",
+    "Category": [
+      "Magic",
+      "Encounters"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "25",
+    "Link": "PY4-4:25"
+  },
+  {
+    "Rule": "Adjusting the Challenge of Duplicate Encounters",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "26",
+    "Link": "PY4-4:26"
+  },
+  {
+    "Rule": "Orbs of Power (General Traits, Mastery, Drawbacks)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "28",
+    "Link": "PY4-4:28"
+  },
+  {
+    "Rule": "Orb of Arcanum (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "29",
+    "Link": "PY4-4:29"
+  },
+  {
+    "Rule": "Orb of Augury (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "29",
+    "Link": "PY4-4:29"
+  },
+  {
+    "Rule": "Spiritual Distortion (New Disadvantage) and Soul-Cleansing",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "29",
+    "Link": "PY4-4:29"
+  },
+  {
+    "Rule": "Orb of Demonology (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "30",
+    "Link": "PY4-4:30"
+  },
+  {
+    "Rule": "Orb of Elementalism (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "31",
+    "Link": "PY4-4:31"
+  },
+  {
+    "Rule": "Orb of Mesmerism (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "31",
+    "Link": "PY4-4:31"
+  },
+  {
+    "Rule": "Orb of Necromancy (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "31",
+    "Link": "PY4-4:31"
+  },
+  {
+    "Rule": "Orb of Transfiguration (Orb of Power)",
+    "Category": [
+      "Treasure",
+      "Magic"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "31",
+    "Link": "PY4-4:31"
+  },
+  {
+    "Rule": "Alchemical Ability Talent",
+    "Category": [
+      "Traits",
+      "Talents",
+      "Alchemy"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "34",
+    "Link": "PY4-4:34"
+  },
+  {
+    "Rule": "Alchemists' Guild Ranks (Apprentice to Guildmaster)",
+    "Category": [
+      "Alchemy",
+      "Organizations"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "34",
+    "Link": "PY4-4:34"
+  },
+  {
+    "Rule": "A Fine Line (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "40",
+    "Link": "PY4-4:40"
+  },
+  {
+    "Rule": "Abort/Retry/Fail? (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "40",
+    "Link": "PY4-4:40"
+  },
+  {
+    "Rule": "Backdoor (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "40",
+    "Link": "PY4-4:40"
+  },
+  {
+    "Rule": "Daemon Copilot (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "40",
+    "Link": "PY4-4:40"
+  },
+  {
+    "Rule": "Digital Virus (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "Fatal Exception (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "Gas, Food, Lodging (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "Infinite Fuel (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "Instant Troubleshooting (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "Software Charms (Technomagic Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Software"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "41",
+    "Link": "PY4-4:41"
+  },
+  {
+    "Rule": "It'll Buff Right Out (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Leech Power (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Lockscreen (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Machine Control (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Mana Hotspot (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Technology as a Power Source for Ritual Path Magic (Leech Power Table)",
+    "Category": [
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "42",
+    "Link": "PY4-4:42"
+  },
+  {
+    "Rule": "Mechanic's Bane (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "43",
+    "Link": "PY4-4:43"
+  },
+  {
+    "Rule": "Mx. Mana (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "43",
+    "Link": "PY4-4:43"
+  },
+  {
+    "Rule": "Phreak (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "43",
+    "Link": "PY4-4:43"
+  },
+  {
+    "Rule": "Shadow Profile (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "43",
+    "Link": "PY4-4:43"
+  },
+  {
+    "Rule": "Sorcerous Scanner (Technomagic Ritual Path Magic Spell)",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Electronics"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "43",
+    "Link": "PY4-4:43"
+  },
+  {
+    "Rule": "Fate-Bender (DF Template, 250 Points)",
+    "Category": [
+      "Templates",
+      "Professions"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "44",
+    "Link": "PY4-4:44"
+  },
+  {
+    "Rule": "Fate-Bender Advantage (0 Points)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "46",
+    "Link": "PY4-4:46"
+  },
+  {
+    "Rule": "Impulse Points (Fate-Bender, 5 Points per Level)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "46",
+    "Link": "PY4-4:46"
+  },
+  {
+    "Rule": "Impulse Points Refresh Rate (10 Points per Level)",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Pyramid #4/4",
+    "Page": "47",
+    "Link": "PY4-4:47"
   },
   {
     "Rule": "Aulos, City in the Sky (Flying City Setting)",
