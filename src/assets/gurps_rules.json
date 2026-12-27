@@ -1801,6 +1801,752 @@
     "Link": "ACT2:47"
   },
   {
+    "Rule": "Wise Master (Action Lens, 20 Points)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "4",
+    "Link": "ACT3:4"
+  },
+  {
+    "Rule": "Big Guy (Action Martial Artist, 250 Points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "5",
+    "Link": "ACT3:5"
+  },
+  {
+    "Rule": "Fast Guy (Action Martial Artist, 250 Points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "6",
+    "Link": "ACT3:6"
+  },
+  {
+    "Rule": "Ninja (Action Martial Artist, 250 Points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "8",
+    "Link": "ACT3:8"
+  },
+  {
+    "Rule": "Traceur (Action Martial Artist, 250 Points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "9",
+    "Link": "ACT3:9"
+  },
+  {
+    "Rule": "Weapon Master (Action Martial Artist, 250 Points)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "11",
+    "Link": "ACT3:11"
+  },
+  {
+    "Rule": "Arm ST for Martial Artists (Up to 2 Levels)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Blunt Claws for Martial Artists (+1 per Die Punching)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Damage Resistance (Limited, Crushing) for Martial Artists",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Enhanced Defenses for Martial Artists (Up to 3 Levels)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Extra Attack for Martial Artists",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Lifting ST for Martial Artists (Grappling Only)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "13",
+    "Link": "ACT3:13"
+  },
+  {
+    "Rule": "Striker (Crushing, Shin Limitation -20%)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Striking ST (Assassination, -60%)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Strong Chi Talent (5 Points per Level)",
+    "Category": [
+      "Traits",
+      "Talents"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Trained by a Master (Action Martial Arts Benefits)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Trained by a Master (Evasion, -50%)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Weapon Master (Action Martial Arts Benefits, Ninja Weapons)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Zeroed (Ninja) (10 Points)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "14",
+    "Link": "ACT3:14"
+  },
+  {
+    "Rule": "Acrobatic Feints Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Acrobatic Kicks Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Combat Pole-Vaulting Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Compact Frame Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Cowpoker Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Deadly Pose Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Dirty Fighting Perk (1-3 Levels)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Finishing Move Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Focused Fury Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "High-Heeled Heroine Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "High-Heeled Hurt Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Iron Hands Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Trademark Move Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Urban Jungle Gym Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "15",
+    "Link": "ACT3:15"
+  },
+  {
+    "Rule": "Acrobatic Stand Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Balancing Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Disappear Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Dive n' Roll Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Elbow Drop Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Evade Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Pre-Priced Techniques (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "16",
+    "Link": "ACT3:16"
+  },
+  {
+    "Rule": "Finishing Moves (Suitable Techniques)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Flying Jump Kick Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Ground Fighting Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Leg Lock Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Lethal Kick Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Lethal Strike Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Piledriver Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "17",
+    "Link": "ACT3:17"
+  },
+  {
+    "Rule": "Proxy Fighting Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Rappelling Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Roll with Blow Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Running Climb Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Skidding Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Sliding Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Spinning Kick Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "Spinning Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "18",
+    "Link": "ACT3:18"
+  },
+  {
+    "Rule": "How Much Damage Do I Do? (Martial-Arts Damage Cheat Sheet)",
+    "Category": [
+      "Combat",
+      "Calculations"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Spinning Punch Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Stamp Kick Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Sweeping Kick Technique (Action)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Toe Flip Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Uppercut Technique",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "19",
+    "Link": "ACT3:19"
+  },
+  {
+    "Rule": "Dressing to Kill (Holdout Penalties, Ninja Suit)",
+    "Category": [
+      "Gear",
+      "Armor"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "20",
+    "Link": "ACT3:20"
+  },
+  {
+    "Rule": "Martial-Arts Melee Weapon Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "20",
+    "Link": "ACT3:20"
+  },
+  {
+    "Rule": "Martial-Arts Weapon Options (Disguised, Fine, Styled, Very Fine)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "20",
+    "Link": "ACT3:20"
+  },
+  {
+    "Rule": "Deadly and Knockout Poison (Action)",
+    "Category": [
+      "Poison"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "22",
+    "Link": "ACT3:22"
+  },
+  {
+    "Rule": "Martial-Arts Ranged Weapon Table",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "22",
+    "Link": "ACT3:22"
+  },
+  {
+    "Rule": "Acrobatic Stand (Forgo Defense for +4)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Acrobatics Galore (Acrobatic Parries and Multiple Acrobatic Defenses)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Bear Hugs",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Bonk! (Smashing Two Foes' Heads Together)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Don't Shoot! (Convincing Gunmen Not to Fire)",
+    "Category": [
+      "Combat",
+      "Influence"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Extra Effort in Combat (Flurry of Blows, Mighty Blows)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "23",
+    "Link": "ACT3:23"
+  },
+  {
+    "Rule": "Extra Steps (Trading Attacks for Steps)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "24",
+    "Link": "ACT3:24"
+  },
+  {
+    "Rule": "Kayo (Knocking Out from Behind)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "24",
+    "Link": "ACT3:24"
+  },
+  {
+    "Rule": "Multiple Fast-Draws",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "24",
+    "Link": "ACT3:24"
+  },
+  {
+    "Rule": "Ranged Rapid Strike (Action)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "24",
+    "Link": "ACT3:24"
+  },
+  {
+    "Rule": "Some Bulletproof Advice (Martial Artists vs. Guns)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "24",
+    "Link": "ACT3:24"
+  },
+  {
+    "Rule": "Techniques as New Options (0-Point Techniques)",
+    "Category": [
+      "Combat",
+      "Techniques"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "25",
+    "Link": "ACT3:25"
+  },
+  {
+    "Rule": "Very Rapid Strike",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Action 3: Furious Fists",
+    "Page": "25",
+    "Link": "ACT3:25"
+  },
+  {
     "Rule": "Basic Action Template (BAT)",
     "Category": [
       "Templates"
@@ -3111,6 +3857,755 @@
     "Book": "Action 4: Specialists",
     "Page": "34",
     "Link": "ACT4:34"
+  },
+  {
+    "Rule": "Damage Bonuses for Scary Scenery (Dramatic Danger, BAD Stuff)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "4",
+    "Link": "ACT5:4"
+  },
+  {
+    "Rule": "Knockback into Hazards",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "4",
+    "Link": "ACT5:4"
+  },
+  {
+    "Rule": "Pushing a Grappled Foe into Danger (Manhandling)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "4",
+    "Link": "ACT5:4"
+  },
+  {
+    "Rule": "Readying Hazards as Weapons (Take-Out)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "4",
+    "Link": "ACT5:4"
+  },
+  {
+    "Rule": "Body Armor vs. Environmental Hazards",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "5",
+    "Link": "ACT5:5"
+  },
+  {
+    "Rule": "Judo Throw into Hazards",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "5",
+    "Link": "ACT5:5"
+  },
+  {
+    "Rule": "Luring Foes into Danger with Banter (Trickery)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "5",
+    "Link": "ACT5:5"
+  },
+  {
+    "Rule": "Missed Slams near Hazards (Overshooting)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "5",
+    "Link": "ACT5:5"
+  },
+  {
+    "Rule": "Railings, Fences, and Parapets (Safety First!)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "5",
+    "Link": "ACT5:5"
+  },
+  {
+    "Rule": "Heights and Falling Down the Stairs",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "6",
+    "Link": "ACT5:6"
+  },
+  {
+    "Rule": "Knockback into Walls and Solid Objects (Wham!)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "6",
+    "Link": "ACT5:6"
+  },
+  {
+    "Rule": "Shoving Victims Through Doors",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "6",
+    "Link": "ACT5:6"
+  },
+  {
+    "Rule": "Furniture as Hazards and Improvised Weapons",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "7",
+    "Link": "ACT5:7"
+  },
+  {
+    "Rule": "Questionable Construction (Rickety Floors, Sagging Ceilings, Wobbly Walls)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "7",
+    "Link": "ACT5:7"
+  },
+  {
+    "Rule": "Allergic Reactions to Plants (Sniffle)",
+    "Category": [
+      "Hazard",
+      "Afflictions"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "8",
+    "Link": "ACT5:8"
+  },
+  {
+    "Rule": "Dangerous Plants (Tangles, Thorns, Stinging and Poisonous Plants)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "8",
+    "Link": "ACT5:8"
+  },
+  {
+    "Rule": "Hazardous Chemicals (Identification, Quantity, and Effects Table)",
+    "Category": [
+      "Hazard",
+      "Poison"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "9",
+    "Link": "ACT5:9"
+  },
+  {
+    "Rule": "Showing Off Skills to Exploit a Scene (Don't Try This at Home)",
+    "Category": [
+      "Hazard",
+      "Skills"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "10",
+    "Link": "ACT5:10"
+  },
+  {
+    "Rule": "Spotting Exploitable Hazards (Looking for Trouble)",
+    "Category": [
+      "Hazard",
+      "Skills"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "10",
+    "Link": "ACT5:10"
+  },
+  {
+    "Rule": "Exploitable Scenery in Combat (Fortunately, There's a Table Saw)",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "11",
+    "Link": "ACT5:11"
+  },
+  {
+    "Rule": "Skill-Based Mischief and Distractions (Causing Problems)",
+    "Category": [
+      "Hazard",
+      "Skills"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "11",
+    "Link": "ACT5:11"
+  },
+  {
+    "Rule": "Electrical Hazards (Shocking Damage Table, Bad Wiring, Bare Wires)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "12",
+    "Link": "ACT5:12"
+  },
+  {
+    "Rule": "Bathtub Accidents (Electrocution in Water)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "13",
+    "Link": "ACT5:13"
+  },
+  {
+    "Rule": "Farm Implements as Weapons",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "13",
+    "Link": "ACT5:13"
+  },
+  {
+    "Rule": "Farm Machinery Hazards",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "14",
+    "Link": "ACT5:14"
+  },
+  {
+    "Rule": "Household Items as Hazards and Weapons",
+    "Category": [
+      "Hazard",
+      "Combat"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "15",
+    "Link": "ACT5:15"
+  },
+  {
+    "Rule": "Spray-Can Flamethrower",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "15",
+    "Link": "ACT5:15"
+  },
+  {
+    "Rule": "Heat Sources and Burns (Hot Stuff Damage Table)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "16",
+    "Link": "ACT5:16"
+  },
+  {
+    "Rule": "Industrial Machinery Hazards",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "17",
+    "Link": "ACT5:17"
+  },
+  {
+    "Rule": "Stopping a Dangerous Machine (Killswitch)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "17",
+    "Link": "ACT5:17"
+  },
+  {
+    "Rule": "Dumpster Dangers and Garbage Trucks",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "18",
+    "Link": "ACT5:18"
+  },
+  {
+    "Rule": "Industrial Site Dangers",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "18",
+    "Link": "ACT5:18"
+  },
+  {
+    "Rule": "Garbage Compactors, Shredders, and Dumps",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "19",
+    "Link": "ACT5:19"
+  },
+  {
+    "Rule": "Kitchen Utensils as Weapons",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "19",
+    "Link": "ACT5:19"
+  },
+  {
+    "Rule": "Kitchen Appliance Hazards (Blenders, Garbage Disposals, Freezers)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "20",
+    "Link": "ACT5:20"
+  },
+  {
+    "Rule": "Spices as Irritants",
+    "Category": [
+      "Hazard",
+      "Afflictions"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "20",
+    "Link": "ACT5:20"
+  },
+  {
+    "Rule": "Broken Glass and Bottles as Weapons",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "21",
+    "Link": "ACT5:21"
+  },
+  {
+    "Rule": "Kitchen Heat Hazards (Griddles, Hot Liquids, Microwaves)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "21",
+    "Link": "ACT5:21"
+  },
+  {
+    "Rule": "Throwing Someone Through a Window (Hard Crack)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "21",
+    "Link": "ACT5:21"
+  },
+  {
+    "Rule": "Impalement on Sharp Scenery (He Got the Point)",
+    "Category": [
+      "Hazard",
+      "Injury"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "22",
+    "Link": "ACT5:22"
+  },
+  {
+    "Rule": "Medical Equipment Hazards (Defibrillators, Scalpels, Surgical Lasers)",
+    "Category": [
+      "Hazard",
+      "Medical"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "22",
+    "Link": "ACT5:22"
+  },
+  {
+    "Rule": "Pharmacy and Radiology Hazards (MRI Scanners, X-Ray Machines)",
+    "Category": [
+      "Hazard",
+      "Medical"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "22",
+    "Link": "ACT5:22"
+  },
+  {
+    "Rule": "Knocking Foes into Water, Icy Water, and Cement Shoes",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "23",
+    "Link": "ACT5:23"
+  },
+  {
+    "Rule": "Shipboard and Diving Hazards (Ropes, Winches, Nets, Air Tanks)",
+    "Category": [
+      "Hazard",
+      "Vehicles"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "24",
+    "Link": "ACT5:24"
+  },
+  {
+    "Rule": "Fireworks as Weapons (Firecrackers, Roman Candles, Bottle Rockets)",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "25",
+    "Link": "ACT5:25"
+  },
+  {
+    "Rule": "Flares, Propane Tanks, and Wrecked Vehicles as Explosives",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "25",
+    "Link": "ACT5:25"
+  },
+  {
+    "Rule": "Construction and Mining Explosives",
+    "Category": [
+      "Hazard",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "26",
+    "Link": "ACT5:26"
+  },
+  {
+    "Rule": "Pipes (Steam, Cryogenic, and Pipeline Hazards)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "26",
+    "Link": "ACT5:26"
+  },
+  {
+    "Rule": "Weird Science Hazards (Labs, Death Rays, Mind Control, Mutants)",
+    "Category": [
+      "Hazard",
+      "Setting"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "27",
+    "Link": "ACT5:27"
+  },
+  {
+    "Rule": "Logging Tools as Weapons (Axes, Chainsaws)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "28",
+    "Link": "ACT5:28"
+  },
+  {
+    "Rule": "Falling Trees and Rolling Logs (Timber!)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "29",
+    "Link": "ACT5:29"
+  },
+  {
+    "Rule": "Mining Hazards (Pickaxes, Mining Machines, Ore Crushers)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "29",
+    "Link": "ACT5:29"
+  },
+  {
+    "Rule": "Cave-Ins (Mines)",
+    "Category": [
+      "Hazard",
+      "Environment"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "30",
+    "Link": "ACT5:30"
+  },
+  {
+    "Rule": "Oil Drilling Hazards (Derricks)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "30",
+    "Link": "ACT5:30"
+  },
+  {
+    "Rule": "Sports Gear Table (Bats, Clubs, Sticks as Weapons)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "31",
+    "Link": "ACT5:31"
+  },
+  {
+    "Rule": "Thrown Sports Balls as Weapons",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "31",
+    "Link": "ACT5:31"
+  },
+  {
+    "Rule": "Track and Field Weapons (Javelin, Discus, Hammer)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "32",
+    "Link": "ACT5:32"
+  },
+  {
+    "Rule": "Hand Tools as Weapons (Handcrafted)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "33",
+    "Link": "ACT5:33"
+  },
+  {
+    "Rule": "Nail Guns as Weapons",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "34",
+    "Link": "ACT5:34"
+  },
+  {
+    "Rule": "Power Tool Hazards (Big Saws, Drill Presses, Lathes)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "34",
+    "Link": "ACT5:34"
+  },
+  {
+    "Rule": "Safety Equipment as Weapons (Fire Extinguishers, Fire Axes, Fire Hoses)",
+    "Category": [
+      "Hazard",
+      "Gear"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "34",
+    "Link": "ACT5:34"
+  },
+  {
+    "Rule": "Emergency Equipment as Weapons (Jaws of Death, Rescue Axe, Ladders)",
+    "Category": [
+      "Hazard",
+      "Gear"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "35",
+    "Link": "ACT5:35"
+  },
+  {
+    "Rule": "Vehicle Safety Gear Misuse (Airbags, Ejection Seats, Seatbelts)",
+    "Category": [
+      "Hazard",
+      "Vehicles"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "35",
+    "Link": "ACT5:35"
+  },
+  {
+    "Rule": "Getting Hit by Trains, Trucks, and Big Vehicles",
+    "Category": [
+      "Hazard",
+      "Vehicles"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "36",
+    "Link": "ACT5:36"
+  },
+  {
+    "Rule": "Pushing Victims into Vehicle Engines",
+    "Category": [
+      "Hazard",
+      "Vehicles"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "36",
+    "Link": "ACT5:36"
+  },
+  {
+    "Rule": "Construction Site Hazards (Machinery, Jackhammers, Rebar, Cement)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "37",
+    "Link": "ACT5:37"
+  },
+  {
+    "Rule": "Vehicle Crew Combat Options (Driving Dangerously)",
+    "Category": [
+      "Combat",
+      "Vehicles"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "37",
+    "Link": "ACT5:37"
+  },
+  {
+    "Rule": "Turning Big Hazards on the Villains (Plot Devices)",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "38",
+    "Link": "ACT5:38"
+  },
+  {
+    "Rule": "Luring Villains into a Trap",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "39",
+    "Link": "ACT5:39"
+  },
+  {
+    "Rule": "Disgusting Hazards and Humiliation",
+    "Category": [
+      "Hazard",
+      "Afflictions"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "40",
+    "Link": "ACT5:40"
+  },
+  {
+    "Rule": "Dangerous Animals Table",
+    "Category": [
+      "Reference",
+      "Creatures",
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "41",
+    "Link": "ACT5:41"
+  },
+  {
+    "Rule": "Sickening Substances (Compost, Manure, Sewage, Spoiled Food)",
+    "Category": [
+      "Hazard",
+      "Afflictions"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "41",
+    "Link": "ACT5:41"
+  },
+  {
+    "Rule": "Luring Animals onto Enemies",
+    "Category": [
+      "Hazard",
+      "Creatures"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "42",
+    "Link": "ACT5:42"
+  },
+  {
+    "Rule": "Zoo Hazards (Cages, Shark Tanks, Bees, Snakes)",
+    "Category": [
+      "Hazard",
+      "Creatures"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "42",
+    "Link": "ACT5:42"
+  },
+  {
+    "Rule": "Dangers by Location (Airport, Backwoods, Docks, Hospital, etc.)",
+    "Category": [
+      "Hazard",
+      "Setting"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "44",
+    "Link": "ACT5:44"
+  },
+  {
+    "Rule": "Placing Hazards in a Scene",
+    "Category": [
+      "Hazard",
+      "Setting"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "45",
+    "Link": "ACT5:45"
+  },
+  {
+    "Rule": "Dangers Suited to Each Action Template",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Action 5: Dictionary of Danger",
+    "Page": "47",
+    "Link": "ACT5:47"
   },
   {
     "Rule": "Vehicle Table (Tricked-Out Rides)",
@@ -198166,6 +199661,1259 @@
     "Link": "PDFC163"
   },
   {
+    "Rule": "Realm Size Table (Realm Size Value by Area)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "4",
+    "Link": "RM4"
+  },
+  {
+    "Rule": "Realm Management Glossary",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "5",
+    "Link": "RM5"
+  },
+  {
+    "Rule": "Negative Resource Points (Management Skill Roll Each Turn)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "6",
+    "Link": "RM6"
+  },
+  {
+    "Rule": "Resource Points (RP) for Realms",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "6",
+    "Link": "RM6"
+  },
+  {
+    "Rule": "Agriculture Points (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "7",
+    "Link": "RM7"
+  },
+  {
+    "Rule": "Splitting Agriculture Points (Animal Husbandry and Farming, Optional Rule)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "7",
+    "Link": "RM7"
+  },
+  {
+    "Rule": "Splitting Workforce Points (Mental and Physical, Optional Rule)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "7",
+    "Link": "RM7"
+  },
+  {
+    "Rule": "Natural Resources Points (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "8",
+    "Link": "RM8"
+  },
+  {
+    "Rule": "Nonhuman Labor and Exotic Resources (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "8",
+    "Link": "RM8"
+  },
+  {
+    "Rule": "Workforce Points (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "8",
+    "Link": "RM8"
+  },
+  {
+    "Rule": "Luxury/Precious Goods Points (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "9",
+    "Link": "RM9"
+  },
+  {
+    "Rule": "Realm Cultural Traits",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "9",
+    "Link": "RM9"
+  },
+  {
+    "Rule": "Realm Technology Level (Raising TL in Play)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "9",
+    "Link": "RM9"
+  },
+  {
+    "Rule": "Carrying Capacity Table (Population per Square Mile by TL)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "10",
+    "Link": "RM10"
+  },
+  {
+    "Rule": "Realm Inhabitant Racial Traits (+1% Realm Value per 5 Points)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "10",
+    "Link": "RM10"
+  },
+  {
+    "Rule": "Citizen Loyalty (Disastrous to Excellent)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "11",
+    "Link": "RM11"
+  },
+  {
+    "Rule": "Infrastructure Rating (IR0-IR6)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "11",
+    "Link": "RM11"
+  },
+  {
+    "Rule": "Conformity Rating (ConR0-ConR6)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "13",
+    "Link": "RM13"
+  },
+  {
+    "Rule": "Openness Rating (OR0-OR6)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "13",
+    "Link": "RM13"
+  },
+  {
+    "Rule": "Split Realm Ratings",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "13",
+    "Link": "RM13"
+  },
+  {
+    "Rule": "Anarchy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "14",
+    "Link": "RM14"
+  },
+  {
+    "Rule": "Government Types (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "14",
+    "Link": "RM14"
+  },
+  {
+    "Rule": "Aristocracy and Thaumatocracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "15",
+    "Link": "RM15"
+  },
+  {
+    "Rule": "Athenian Democracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "15",
+    "Link": "RM15"
+  },
+  {
+    "Rule": "Autocracy/Dictatorship (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "15",
+    "Link": "RM15"
+  },
+  {
+    "Rule": "Bureaucracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "15",
+    "Link": "RM15"
+  },
+  {
+    "Rule": "Caste (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "16",
+    "Link": "RM16"
+  },
+  {
+    "Rule": "Clan/Tribal (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "16",
+    "Link": "RM16"
+  },
+  {
+    "Rule": "New, Merged, Variant, and Weird Government Types",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "16",
+    "Link": "RM16"
+  },
+  {
+    "Rule": "Colonialism (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "17",
+    "Link": "RM17"
+  },
+  {
+    "Rule": "Non-Independent Realms (Tributary, Vassal, Protectorate, Territory, etc.)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "17",
+    "Link": "RM17"
+  },
+  {
+    "Rule": "Corporate State (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "18",
+    "Link": "RM18"
+  },
+  {
+    "Rule": "Cybercracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "18",
+    "Link": "RM18"
+  },
+  {
+    "Rule": "Feudal (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "18",
+    "Link": "RM18"
+  },
+  {
+    "Rule": "Kritarchy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "18",
+    "Link": "RM18"
+  },
+  {
+    "Rule": "Meritocracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "19",
+    "Link": "RM19"
+  },
+  {
+    "Rule": "Military Government (Realm Government)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "19",
+    "Link": "RM19"
+  },
+  {
+    "Rule": "Oligarchy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "19",
+    "Link": "RM19"
+  },
+  {
+    "Rule": "Plutocracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "19",
+    "Link": "RM19"
+  },
+  {
+    "Rule": "Representative Democracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "19",
+    "Link": "RM19"
+  },
+  {
+    "Rule": "Capitalism (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "20",
+    "Link": "RM20"
+  },
+  {
+    "Rule": "Economy Types (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "20",
+    "Link": "RM20"
+  },
+  {
+    "Rule": "Technocracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "20",
+    "Link": "RM20"
+  },
+  {
+    "Rule": "Theocracy (Realm Government)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "20",
+    "Link": "RM20"
+  },
+  {
+    "Rule": "Communism (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Mercantilism (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Mixed and Other Economies (Composite, Criminal, Palatial, Slave, Subsistence, etc.)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Post-Scarcity/Utopian (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Socialism (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Traditional (Realm Economy)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "21",
+    "Link": "RM21"
+  },
+  {
+    "Rule": "Education Rating (ER0-ER6)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "22",
+    "Link": "RM22"
+  },
+  {
+    "Rule": "Realm Defense Bonus and Terrain",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "22",
+    "Link": "RM22"
+  },
+  {
+    "Rule": "Habitability (Disastrous to Excellent)",
+    "Category": [
+      "Setting",
+      "Environment"
+    ],
+    "Book": "Realm Management",
+    "Page": "23",
+    "Link": "RM23"
+  },
+  {
+    "Rule": "Realm Management Skill (Reliable/Unreliable, Facile/Very Facile)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "23",
+    "Link": "RM23"
+  },
+  {
+    "Rule": "Realms of Faith (Religion in Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "23",
+    "Link": "RM23"
+  },
+  {
+    "Rule": "Able Populace (Realm Enhancement, +25% or +50%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "24",
+    "Link": "RM24"
+  },
+  {
+    "Rule": "Base Reaction-Time Modifier Table (Realms)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "24",
+    "Link": "RM24"
+  },
+  {
+    "Rule": "Admired/Hated (Realm Modifier, +/-5% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Advanced/Obsolete Infrastructure (Realm Modifier, +/-25% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Appearance (Realm Modifier)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Clear Routes (Realm Enhancement, +10% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Conventional/Unconventional Populace (Realm Modifier, +/-2% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Defensible Terrain (Realm Enhancement, +10% per +1 DB)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Educated/Uneducated Populace (Realm Modifier, +/-10% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Famous for (Archetype) (Realm Modifier)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Fertile Territory (Realm Enhancement, +15% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Habitable/Uninhabitable Land (Realm Modifier, +/-10% per Step)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Heavy Taxation (Realm Enhancement, +5% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "High/Low TL (Realm Modifier, +/-25% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Higher/Lower Carrying Capacity (Realm Modifier, +/-5%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Higher/Lower Quality of Life (Realm Modifier, +/-25% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Ideal Climate (Realm Enhancement, +10% or +50%)",
+    "Category": [
+      "Setting",
+      "Environment"
+    ],
+    "Book": "Realm Management",
+    "Page": "25",
+    "Link": "RM25"
+  },
+  {
+    "Rule": "Broad-Minded/Chauvinistic Populace (Realm Limitation, -2% or -5%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Corrupt (Realm Limitation, -10% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Independent Revenue Stream (Realm Enhancement, +1% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Loyal/Disloyal Citizenry (Realm Modifier, +/-15% per Step)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Maneuver Mastery (Realm Enhancement, +20% per Maneuver)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Quick/Slow Deployment (Realm Modifier, +/-20% per Level)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Reduced/Increased Consumption (Realm Modifier, +/-25% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Reflexive/Inactive Realm (Realm Modifier, +/-5% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Renewing Resource (Realm Enhancement, +10% per +1)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Reserve (Type) (Realm Enhancement, +10% per Level)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Secure Society (Realm Enhancement, +10% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Unique Resource (Realm Enhancement, +100%)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "26",
+    "Link": "RM26"
+  },
+  {
+    "Rule": "Hard-Power Oriented (Realm Limitation, -5%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Hostile Climate (Realm Limitation, -5% or -25%)",
+    "Category": [
+      "Setting",
+      "Environment"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "In Debt (Realm Limitation, -1% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Indefensible Terrain (Realm Limitation, -5% per -1 DB)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Inefficient (Realm Limitation, -15% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Infertile Territory (Realm Limitation, -20% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Light Taxation (Realm Limitation, -5% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Loose Society (Realm Limitation, -15% per Level)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Mothballed Military (Realm Limitation, -2% per Level)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Scarce Resource (Realm Limitation, -25% per Type)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Soft-Power Oriented (Realm Limitation, -10%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "27",
+    "Link": "RM27"
+  },
+  {
+    "Rule": "Realms as Patrons or Enemies (Point Value)",
+    "Category": [
+      "Setting",
+      "Traits"
+    ],
+    "Book": "Realm Management",
+    "Page": "28",
+    "Link": "RM28"
+  },
+  {
+    "Rule": "Social Resonance (Realm Reputation)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "28",
+    "Link": "RM28"
+  },
+  {
+    "Rule": "Superstitious Populace (Realm Limitation, -5%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "28",
+    "Link": "RM28"
+  },
+  {
+    "Rule": "Unrecognized (Realm Limitation, -5% or -10%)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "28",
+    "Link": "RM28"
+  },
+  {
+    "Rule": "Realm Value (Formula)",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Realm Management",
+    "Page": "29",
+    "Link": "RM29"
+  },
+  {
+    "Rule": "Starting Reaction Rolls for Realms",
+    "Category": [
+      "Setting",
+      "Influence"
+    ],
+    "Book": "Realm Management",
+    "Page": "29",
+    "Link": "RM29"
+  },
+  {
+    "Rule": "Characters and Realm Value (Optional Rule)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "30",
+    "Link": "RM30"
+  },
+  {
+    "Rule": "Military Resources and Military Budget Factor (Realms)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "30",
+    "Link": "RM30"
+  },
+  {
+    "Rule": "PC-Founded Realms (Optional Rule)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "30",
+    "Link": "RM30"
+  },
+  {
+    "Rule": "Realm Revenue and Revenue Factor",
+    "Category": [
+      "Setting",
+      "Calculations"
+    ],
+    "Book": "Realm Management",
+    "Page": "30",
+    "Link": "RM30"
+  },
+  {
+    "Rule": "Time to Found a Realm (Optional Rule)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "30",
+    "Link": "RM30"
+  },
+  {
+    "Rule": "Inhabitants' Status and Wealth (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "31",
+    "Link": "RM31"
+  },
+  {
+    "Rule": "Starting Revenue (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "31",
+    "Link": "RM31"
+  },
+  {
+    "Rule": "Multiple Maneuvers (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "32",
+    "Link": "RM32"
+  },
+  {
+    "Rule": "The Wheel (Realm Turn Sequence)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "32",
+    "Link": "RM32"
+  },
+  {
+    "Rule": "Allocate Resources Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "33",
+    "Link": "RM33"
+  },
+  {
+    "Rule": "Bluff Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "33",
+    "Link": "RM33"
+  },
+  {
+    "Rule": "Demolish Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "33",
+    "Link": "RM33"
+  },
+  {
+    "Rule": "Do Nothing Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "33",
+    "Link": "RM33"
+  },
+  {
+    "Rule": "Nuanced Maneuvers (Aggressive, Conservative, Wary)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "33",
+    "Link": "RM33"
+  },
+  {
+    "Rule": "Gather/Extract Maneuver (Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "34",
+    "Link": "RM34"
+  },
+  {
+    "Rule": "Improve Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "34",
+    "Link": "RM34"
+  },
+  {
+    "Rule": "Significant Assistance Actions (Optional Rule, Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "34",
+    "Link": "RM34"
+  },
+  {
+    "Rule": "Manufacture Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "35",
+    "Link": "RM35"
+  },
+  {
+    "Rule": "Marshal Manpower Maneuver (Realms)",
+    "Category": [
+      "Setting",
+      "Military Elements"
+    ],
+    "Book": "Realm Management",
+    "Page": "35",
+    "Link": "RM35"
+  },
+  {
+    "Rule": "Negotiate Maneuver and Negotiate Outcome Table (Realms)",
+    "Category": [
+      "Setting",
+      "Influence"
+    ],
+    "Book": "Realm Management",
+    "Page": "35",
+    "Link": "RM35"
+  },
+  {
+    "Rule": "Plan Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "36",
+    "Link": "RM36"
+  },
+  {
+    "Rule": "Reconnoiter Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "36",
+    "Link": "RM36"
+  },
+  {
+    "Rule": "Sabotage Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "36",
+    "Link": "RM36"
+  },
+  {
+    "Rule": "Threaten Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "36",
+    "Link": "RM36"
+  },
+  {
+    "Rule": "Buying/Selling Resource Points in Play",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "37",
+    "Link": "RM37"
+  },
+  {
+    "Rule": "Non-Scaling Resources (Optional Rule, Realms)",
+    "Category": [
+      "Resources",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "37",
+    "Link": "RM37"
+  },
+  {
+    "Rule": "Trade Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "37",
+    "Link": "RM37"
+  },
+  {
+    "Rule": "Wait Maneuver (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "37",
+    "Link": "RM37"
+  },
+  {
+    "Rule": "Disruptions Table (Realms)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "38",
+    "Link": "RM38"
+  },
+  {
+    "Rule": "Using Disruptions as Attacks (Four Horsemen Writ Large)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "40",
+    "Link": "RM40"
+  },
+  {
+    "Rule": "Windfalls Table (Realms)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "41",
+    "Link": "RM41"
+  },
+  {
+    "Rule": "Expansion and Growth (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "45",
+    "Link": "RM45"
+  },
+  {
+    "Rule": "Revolution and Dissolution (Realms)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "45",
+    "Link": "RM45"
+  },
+  {
+    "Rule": "Realm Design Form",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Realm Management",
+    "Page": "52",
+    "Link": "RM52"
+  },
+  {
     "Rule": "Shield Essentials (Active Defense, Cover, Offensive Action)",
     "Category": [
       "DFRPG",
@@ -201433,6 +204181,813 @@
     "Book": "Social Engineering: Back to School",
     "Page": "33",
     "Link": "SEBS33"
+  },
+  {
+    "Rule": "Contacts (Expanded Rules, Skill Steps 12/15/18/21)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "4",
+    "Link": "SEKC4"
+  },
+  {
+    "Rule": "Unusual Connections (+1 Point for Supernatural Contacts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "4",
+    "Link": "SEKC4"
+  },
+  {
+    "Rule": "Contact Group (Expanded Rules)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "5",
+    "Link": "SEKC5"
+  },
+  {
+    "Rule": "Contact, Ally, or Patron? (Choosing the Right Trait)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "5",
+    "Link": "SEKC5"
+  },
+  {
+    "Rule": "Contacts! (Cinematic Contact, Cost x3)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "5",
+    "Link": "SEKC5"
+  },
+  {
+    "Rule": "Organized and Disparate Contact Groups",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "5",
+    "Link": "SEKC5"
+  },
+  {
+    "Rule": "Connection Points (ConP) for Contacts!",
+    "Category": [
+      "Traits",
+      "Character Points"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "6",
+    "Link": "SEKC6"
+  },
+  {
+    "Rule": "Contacts as Favors (1/5 Cost per Favor Owed)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "6",
+    "Link": "SEKC6"
+  },
+  {
+    "Rule": "Friend of the Week (Modular Ability for Contacts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "6",
+    "Link": "SEKC6"
+  },
+  {
+    "Rule": "Sharing the Load (Shared Contacts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "6",
+    "Link": "SEKC6"
+  },
+  {
+    "Rule": "Broad Scope Enhancement (+50% or +100%, Contact Groups)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Convince Me Limitation (-10%, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Disparate Enhancement (+25%, Contacts)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Friends in High Places (Higher Contact Skill for 500+ Point PCs)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Highly Accessible Enhancement (+25% per Level, Contacts)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Inaccessible Limitation (-10% per Level, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Low-Skill Contacts (Skill 3-9, Fractional Cost)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "Patient Enhancement (+20% per Level, Contacts)",
+    "Category": [
+      "Enhancements"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "7",
+    "Link": "SEKC7"
+  },
+  {
+    "Rule": "A Friend in Need Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Friend on the Inside Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "I Owe You One Quirk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Impatient Limitation (-10% per Level, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Less Helpful Limitation (-10% to -80%, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Limited Scope Limitation (-50% or -75%, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Reciprocal Limitation (-50%, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Secured Channel Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Single-Purpose Contact Perk",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "8",
+    "Link": "SEKC8"
+  },
+  {
+    "Rule": "Secret Limitation (-50%, Contacts)",
+    "Category": [
+      "Limitations"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "9",
+    "Link": "SEKC9"
+  },
+  {
+    "Rule": "Connections Without Contacts (Overlapping Traits, Jobs as Contact Groups)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "10",
+    "Link": "SEKC10"
+  },
+  {
+    "Rule": "Secret Information from Contacts (Knowledge Level by Skill, Rumors)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "11",
+    "Link": "SEKC11"
+  },
+  {
+    "Rule": "Convenient Information from Contacts (+5 to -5)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "12",
+    "Link": "SEKC12"
+  },
+  {
+    "Rule": "Information Synthesis (Contacts Solving Mysteries)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "12",
+    "Link": "SEKC12"
+  },
+  {
+    "Rule": "Organized Knowledge (Contact Group Institutional Information)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "12",
+    "Link": "SEKC12"
+  },
+  {
+    "Rule": "Alternative to Rejection (Penalized Favor Rolls)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "13",
+    "Link": "SEKC13"
+  },
+  {
+    "Rule": "Do Me a Favor (Quick, Nonhazardous, Inexpensive Criteria)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "13",
+    "Link": "SEKC13"
+  },
+  {
+    "Rule": "Assembling a Group (Crowd Size by Contact Skill)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "14",
+    "Link": "SEKC14"
+  },
+  {
+    "Rule": "Repeated Requests for Favors",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "14",
+    "Link": "SEKC14"
+  },
+  {
+    "Rule": "Types of Favors (Authorization, Covert Assistance, Material Aid, etc.)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "14",
+    "Link": "SEKC14"
+  },
+  {
+    "Rule": "Unexpected Difficulties (Favors Harder Than Expected)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "14",
+    "Link": "SEKC14"
+  },
+  {
+    "Rule": "Complementary Skills (Optional Rule)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "15",
+    "Link": "SEKC15"
+  },
+  {
+    "Rule": "Maybe You Know My Friend? (Name-Dropping, +2 to Reactions)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "15",
+    "Link": "SEKC15"
+  },
+  {
+    "Rule": "Employment Opportunities (Jobs and Hirelings Through Contacts)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "16",
+    "Link": "SEKC16"
+  },
+  {
+    "Rule": "Getting in the Door (Invitations to Exclusive Events)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "16",
+    "Link": "SEKC16"
+  },
+  {
+    "Rule": "Violence Favors (Thugs, Professionals, and Experts)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "16",
+    "Link": "SEKC16"
+  },
+  {
+    "Rule": "Artillery Support (Contact Favor)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "17",
+    "Link": "SEKC17"
+  },
+  {
+    "Rule": "Contact Help Outside Their Skill (One or Two Steps Lower)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "17",
+    "Link": "SEKC17"
+  },
+  {
+    "Rule": "Riots (Inciting and Directing a Riot)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "17",
+    "Link": "SEKC17"
+  },
+  {
+    "Rule": "Boosting Contact Skill (Bribery, Time Spent, Complementary Rolls)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "18",
+    "Link": "SEKC18"
+  },
+  {
+    "Rule": "Contact Group Skill by Organization Power",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "18",
+    "Link": "SEKC18"
+  },
+  {
+    "Rule": "Contact Convenience Levels (Extremely Convenient to Incredibly Inconvenient)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "19",
+    "Link": "SEKC19"
+  },
+  {
+    "Rule": "Contact Reliability Levels Explained",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "19",
+    "Link": "SEKC19"
+  },
+  {
+    "Rule": "Frequency of Appearance Effects on Contact Convenience",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "19",
+    "Link": "SEKC19"
+  },
+  {
+    "Rule": "Managing Risk (Threatening Contacts, Detecting Betrayal, False Information)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "20",
+    "Link": "SEKC20"
+  },
+  {
+    "Rule": "Bad Behavior Toward Contacts (Reliability Loss)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "21",
+    "Link": "SEKC21"
+  },
+  {
+    "Rule": "Building Connections (Gaining New Contacts in Play)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "21",
+    "Link": "SEKC21"
+  },
+  {
+    "Rule": "From Contact to Ally or Patron",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "22",
+    "Link": "SEKC22"
+  },
+  {
+    "Rule": "Improving Contacts (Frequency, Reliability, and Skill)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "22",
+    "Link": "SEKC22"
+  },
+  {
+    "Rule": "Common Contact Skills (Individual and Group)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "23",
+    "Link": "SEKC23"
+  },
+  {
+    "Rule": "Advocacy Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "24",
+    "Link": "SEKC24"
+  },
+  {
+    "Rule": "Aid Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "24",
+    "Link": "SEKC24"
+  },
+  {
+    "Rule": "Artistic/Entertainment Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "25",
+    "Link": "SEKC25"
+  },
+  {
+    "Rule": "Business/Commercial Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "25",
+    "Link": "SEKC25"
+  },
+  {
+    "Rule": "Criminal/Street Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "26",
+    "Link": "SEKC26"
+  },
+  {
+    "Rule": "Cultural/Ethnic Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "26",
+    "Link": "SEKC26"
+  },
+  {
+    "Rule": "Enforcement/Security Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "27",
+    "Link": "SEKC27"
+  },
+  {
+    "Rule": "Fraternal Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "27",
+    "Link": "SEKC27"
+  },
+  {
+    "Rule": "Government Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "28",
+    "Link": "SEKC28"
+  },
+  {
+    "Rule": "High Society Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "29",
+    "Link": "SEKC29"
+  },
+  {
+    "Rule": "Hobby Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "29",
+    "Link": "SEKC29"
+  },
+  {
+    "Rule": "Investigative Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "30",
+    "Link": "SEKC30"
+  },
+  {
+    "Rule": "Low Class Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "30",
+    "Link": "SEKC30"
+  },
+  {
+    "Rule": "Martial Arts Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "31",
+    "Link": "SEKC31"
+  },
+  {
+    "Rule": "Medical Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "32",
+    "Link": "SEKC32"
+  },
+  {
+    "Rule": "Military Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "32",
+    "Link": "SEKC32"
+  },
+  {
+    "Rule": "News Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "33",
+    "Link": "SEKC33"
+  },
+  {
+    "Rule": "Occult Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "33",
+    "Link": "SEKC33"
+  },
+  {
+    "Rule": "Outdoors Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "34",
+    "Link": "SEKC34"
+  },
+  {
+    "Rule": "Powered Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "35",
+    "Link": "SEKC35"
+  },
+  {
+    "Rule": "Regional Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "36",
+    "Link": "SEKC36"
+  },
+  {
+    "Rule": "Religious Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "36",
+    "Link": "SEKC36"
+  },
+  {
+    "Rule": "Research Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "37",
+    "Link": "SEKC37"
+  },
+  {
+    "Rule": "Secret and Voluntary Contacts (Category Overlays)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "37",
+    "Link": "SEKC37"
+  },
+  {
+    "Rule": "Teaching Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "37",
+    "Link": "SEKC37"
+  },
+  {
+    "Rule": "Current Affairs Contacts (Proactive News)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "38",
+    "Link": "SEKC38"
+  },
+  {
+    "Rule": "Design Skill Contacts (Inventions as Favors)",
+    "Category": [
+      "Traits",
+      "Gear"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "38",
+    "Link": "SEKC38"
+  },
+  {
+    "Rule": "Technical/Trade Contacts (Category)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "38",
+    "Link": "SEKC38"
+  },
+  {
+    "Rule": "Expert and Professional Skill Contacts",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "39",
+    "Link": "SEKC39"
+  },
+  {
+    "Rule": "Research Skill Contacts (Time and Obscurity Modifiers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "39",
+    "Link": "SEKC39"
+  },
+  {
+    "Rule": "Teaching Skill Contacts (Temporary Skill, Training Montage)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Social Engineering: Keeping in Contact",
+    "Page": "39",
+    "Link": "SEKC39"
   },
   {
     "Rule": "Pulling Rank (Using Rank as an Effective Patron)",
@@ -210707,6 +214262,238 @@
     "Book": "Tales of the Solar Patrol",
     "Page": "47",
     "Link": "TSP47"
+  },
+  {
+    "Rule": "Types of Character Templates (Occupational, Dramatic, Cultural)",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "4",
+    "Link": "TT1:4"
+  },
+  {
+    "Rule": "Optional, Mandatory, Limited, and Prescriptive Templates",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "5",
+    "Link": "TT1:5"
+  },
+  {
+    "Rule": "Attribute Levels Table (Crippling to Superhuman)",
+    "Category": [
+      "Reference",
+      "Attributes",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "9",
+    "Link": "TT1:9"
+  },
+  {
+    "Rule": "No Discounts (Template Cost Equals Total of Its Traits)",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "9",
+    "Link": "TT1:9"
+  },
+  {
+    "Rule": "Typical Template Costs (Cultural, Occupational, Elite)",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "9",
+    "Link": "TT1:9"
+  },
+  {
+    "Rule": "Designing NPC Templates",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "12",
+    "Link": "TT1:12"
+  },
+  {
+    "Rule": "Skill Levels Table (Novice to Master)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "12",
+    "Link": "TT1:12"
+  },
+  {
+    "Rule": "Optimization (Buying Attributes and Talents Instead of Skills)",
+    "Category": [
+      "Character Creation",
+      "Character Points"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "13",
+    "Link": "TT1:13"
+  },
+  {
+    "Rule": "Skill Tiers (Primary, Secondary, and Background Skills)",
+    "Category": [
+      "Templates",
+      "Skills"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "13",
+    "Link": "TT1:13"
+  },
+  {
+    "Rule": "Everyman Traits (Skills Every Adventurer Needs)",
+    "Category": [
+      "Templates",
+      "Skills",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "17",
+    "Link": "TT1:17"
+  },
+  {
+    "Rule": "Jack of All Trades Template (Generalist Niche)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "17",
+    "Link": "TT1:17"
+  },
+  {
+    "Rule": "Niche Protection",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "18",
+    "Link": "TT1:18"
+  },
+  {
+    "Rule": "Modular Templates (Base Template Plus Modules)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "21",
+    "Link": "TT1:21"
+  },
+  {
+    "Rule": "Lenses (Mini-Templates Added to Templates)",
+    "Category": [
+      "Templates",
+      "Lens"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "25",
+    "Link": "TT1:25"
+  },
+  {
+    "Rule": "Implied Taboo Traits (Templates)",
+    "Category": [
+      "Templates",
+      "Traits"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "28",
+    "Link": "TT1:28"
+  },
+  {
+    "Rule": "Zero-Cost Unusual Backgrounds (Template-Only Abilities)",
+    "Category": [
+      "Templates",
+      "Traits"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "28",
+    "Link": "TT1:28"
+  },
+  {
+    "Rule": "Higher Purpose as a Template Trait (Optional Levels)",
+    "Category": [
+      "Templates",
+      "Traits"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "29",
+    "Link": "TT1:29"
+  },
+  {
+    "Rule": "Template-Optimal Talents, Perks, Modifiers, and Wildcard Skills",
+    "Category": [
+      "Templates",
+      "Traits"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "29",
+    "Link": "TT1:29"
+  },
+  {
+    "Rule": "Character Improvement Options (Template-Guided, Lens-Mediated, Power-Ups)",
+    "Category": [
+      "Templates",
+      "Character Points"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "32",
+    "Link": "TT1:32"
+  },
+  {
+    "Rule": "Soldier Template (50 Points, TL8)",
+    "Category": [
+      "Templates",
+      "Military Elements"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "33",
+    "Link": "TT1:33"
+  },
+  {
+    "Rule": "NCO and Officer Lenses (Soldier Template)",
+    "Category": [
+      "Templates",
+      "Lens",
+      "Military Elements"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "34",
+    "Link": "TT1:34"
+  },
+  {
+    "Rule": "Matching Traits to Challenges (Trait Suggestions for 30 Adventure Roles)",
+    "Category": [
+      "Templates",
+      "Character Creation"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "35",
+    "Link": "TT1:35"
+  },
+  {
+    "Rule": "Combined Challenges Table (Common Niche Combinations)",
+    "Category": [
+      "Reference",
+      "Templates"
+    ],
+    "Book": "Template Toolkit 1: Characters",
+    "Page": "43",
+    "Link": "TT1:43"
   },
   {
     "Rule": "Animated Character Meta-Trait",
