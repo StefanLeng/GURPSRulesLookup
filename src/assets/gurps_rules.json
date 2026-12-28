@@ -6303,6 +6303,25 @@
     "Link": "AALS5"
   },
   {
+    "Rule": "Magery in Nonhumans (Banestorm)",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Banestorm",
+    "Page": "24",
+    "Link": "BS24"
+  },
+  {
+    "Rule": "Managing Mana Shifts (Random Mana Level Changes)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Banestorm",
+    "Page": "24",
+    "Link": "BS24"
+  },
+  {
     "Rule": "Banestorm Spells",
     "Category": [
       "Setting",
@@ -6313,6 +6332,16 @@
     "Link": "BS25"
   },
   {
+    "Rule": "Magical Diseases (Vampirism Contagion and Mana Effects)",
+    "Category": [
+      "Afflictions",
+      "Magic"
+    ],
+    "Book": "Banestorm",
+    "Page": "28",
+    "Link": "BS28"
+  },
+  {
     "Rule": "Feudalism in Ytarria",
     "Category": [
       "Setting"
@@ -6320,6 +6349,46 @@
     "Book": "Banestorm",
     "Page": "45",
     "Link": "BS45"
+  },
+  {
+    "Rule": "Starting Points (Banestorm Power Levels)",
+    "Category": [
+      "Character Points",
+      "Setting"
+    ],
+    "Book": "Banestorm",
+    "Page": "182",
+    "Link": "BS182"
+  },
+  {
+    "Rule": "Advantages for Banestorm Campaigns",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Banestorm",
+    "Page": "183",
+    "Link": "BS183"
+  },
+  {
+    "Rule": "Disadvantages for Banestorm Campaigns",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Banestorm",
+    "Page": "185",
+    "Link": "BS185"
+  },
+  {
+    "Rule": "Skills for Banestorm Campaigns",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Banestorm",
+    "Page": "186",
+    "Link": "BS186"
   },
   {
     "Rule": "What Cost of Living Gets You",
@@ -6575,6 +6644,46 @@
     "Link": "BS201"
   },
   {
+    "Rule": "Assassin",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "202",
+    "Link": "BS202"
+  },
+  {
+    "Rule": "Bard",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "203",
+    "Link": "BS203"
+  },
+  {
+    "Rule": "Battle Wizard",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "204",
+    "Link": "BS204"
+  },
+  {
+    "Rule": "Bounty Hunter",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "204",
+    "Link": "BS204"
+  },
+  {
     "Rule": "Charlatan",
     "Category": [
       "Templates"
@@ -6604,6 +6713,16 @@
     "Link": "BS206"
   },
   {
+    "Rule": "Freelance Wizard",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "207",
+    "Link": "BS207"
+  },
+  {
     "Rule": "Healer",
     "Category": [
       "Templates",
@@ -6622,6 +6741,16 @@
     "Book": "Banestorm",
     "Page": "208",
     "Link": "BS208"
+  },
+  {
+    "Rule": "Martial Artist",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "209",
+    "Link": "BS209"
   },
   {
     "Rule": "Mercenary",
@@ -6644,7 +6773,27 @@
     "Link": "BS210"
   },
   {
+    "Rule": "Michaelite",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "211",
+    "Link": "BS211"
+  },
+  {
     "Rule": "Mystic",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "212",
+    "Link": "BS212"
+  },
+  {
+    "Rule": "Northern Barbarian",
     "Category": [
       "Templates",
       "NPCs"
@@ -6662,6 +6811,26 @@
     "Book": "Banestorm",
     "Page": "214",
     "Link": "BS214"
+  },
+  {
+    "Rule": "Priest-Wizard",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "214",
+    "Link": "BS214"
+  },
+  {
+    "Rule": "Swashbuckler",
+    "Category": [
+      "Templates",
+      "NPCs"
+    ],
+    "Book": "Banestorm",
+    "Page": "215",
+    "Link": "BS215"
   },
   {
     "Rule": "Underground Engineer",
@@ -6706,6 +6875,15 @@
     "Link": "BS217"
   },
   {
+    "Rule": "Basilisks",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Banestorm",
+    "Page": "219",
+    "Link": "BS219"
+  },
+  {
     "Rule": "Bushwolves",
     "Category": [
       "Creatures"
@@ -6722,6 +6900,25 @@
     "Book": "Banestorm",
     "Page": "220",
     "Link": "BS220"
+  },
+  {
+    "Rule": "Demons (Banestorm)",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Banestorm",
+    "Page": "220",
+    "Link": "BS220"
+  },
+  {
+    "Rule": "Gryphons",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Banestorm",
+    "Page": "221",
+    "Link": "BS221"
   },
   {
     "Rule": "Harpies, Hellsharks",
@@ -6825,7 +7022,7 @@
     "Link": "BS227"
   },
   {
-    "Rule": "Domestic Animals (Camels, Horses, Blacksheep)",
+    "Rule": "Domestic Animals (Camels, Cattle, Hardings, Horses, Milkfish, Blacksheep)",
     "Category": [
       "Creatures"
     ],
@@ -6834,7 +7031,7 @@
     "Link": "BS228"
   },
   {
-    "Rule": "Dragon PCs",
+    "Rule": "Dragons as PCs",
     "Category": [
       "Creatures"
     ],
@@ -36045,6 +36242,2177 @@
     "Book": "Disasters: Meltdown and Fallout",
     "Page": "24",
     "Link": "DMF24"
+  },
+  {
+    "Rule": "Languages (Discworld)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "16",
+    "Link": "DW16"
+  },
+  {
+    "Rule": "Technology on the Disc",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "17",
+    "Link": "DW17"
+  },
+  {
+    "Rule": "Travel (Discworld)",
+    "Category": [
+      "Setting",
+      "Vehicles"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "18",
+    "Link": "DW18"
+  },
+  {
+    "Rule": "Currencies (Discworld)",
+    "Category": [
+      "Setting",
+      "Currency"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "20",
+    "Link": "DW20"
+  },
+  {
+    "Rule": "Converting Existing Characters (from Earlier Editions)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "23",
+    "Link": "DW23"
+  },
+  {
+    "Rule": "Starting Points and the Comedy Factor (Discworld)",
+    "Category": [
+      "Character Points",
+      "Character Creation"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "23",
+    "Link": "DW23"
+  },
+  {
+    "Rule": "Technology Level (Discworld)",
+    "Category": [
+      "Setting",
+      "Character Creation"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "30",
+    "Link": "DW30"
+  },
+  {
+    "Rule": "Culture (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "32",
+    "Link": "DW32"
+  },
+  {
+    "Rule": "Wealth and Starting Funds (Discworld)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "33",
+    "Link": "DW33"
+  },
+  {
+    "Rule": "Importance (Clerical Investment, Legal Enforcement Powers, Legal Immunity, Rank)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "34",
+    "Link": "DW34"
+  },
+  {
+    "Rule": "Special Cases for Status (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "38",
+    "Link": "DW38"
+  },
+  {
+    "Rule": "Advantages (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "41",
+    "Link": "DW41"
+  },
+  {
+    "Rule": "Channelling",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "42",
+    "Link": "DW42"
+  },
+  {
+    "Rule": "Empathic Abilities (Animal Empathy, Empathy, Sensitive, Spirit Empathy)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "42",
+    "Link": "DW42"
+  },
+  {
+    "Rule": "Luck Advantages (Daredevil, Luck, Serendipity)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "43",
+    "Link": "DW43"
+  },
+  {
+    "Rule": "Mad Medicine",
+    "Category": [
+      "Traits",
+      "Medical"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "44",
+    "Link": "DW44"
+  },
+  {
+    "Rule": "Magery (Discworld)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "44",
+    "Link": "DW44"
+  },
+  {
+    "Rule": "Mental Gifts (Absolute Direction, Eidetic Memory, Lightning Calculator)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "45",
+    "Link": "DW45"
+  },
+  {
+    "Rule": "Patchwork Man",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "45",
+    "Link": "DW45"
+  },
+  {
+    "Rule": "Superior Staff",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "47",
+    "Link": "DW47"
+  },
+  {
+    "Rule": "Tenure",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "48",
+    "Link": "DW48"
+  },
+  {
+    "Rule": "Unnoticed",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "48",
+    "Link": "DW48"
+  },
+  {
+    "Rule": "Perks (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "49",
+    "Link": "DW49"
+  },
+  {
+    "Rule": "Voice of Command",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "49",
+    "Link": "DW49"
+  },
+  {
+    "Rule": "Archaic Training (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Assassin in Good Standing (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Bare-Chestedness (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Blade-Proof (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Check the Exits (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Climatic Emphasis (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Cobblestone Sense (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "50",
+    "Link": "DW50"
+  },
+  {
+    "Rule": "Crossbow Safety (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "51",
+    "Link": "DW51"
+  },
+  {
+    "Rule": "Divine News-Feed (Perk)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "51",
+    "Link": "DW51"
+  },
+  {
+    "Rule": "Hyper-Specialisation (Perk)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "51",
+    "Link": "DW51"
+  },
+  {
+    "Rule": "Oggham Reader (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "52",
+    "Link": "DW52"
+  },
+  {
+    "Rule": "Secret Name (Perk)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "52",
+    "Link": "DW52"
+  },
+  {
+    "Rule": "Self-Styling Hair (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "52",
+    "Link": "DW52"
+  },
+  {
+    "Rule": "Statuesque (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "52",
+    "Link": "DW52"
+  },
+  {
+    "Rule": "There on Call (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "52",
+    "Link": "DW52"
+  },
+  {
+    "Rule": "Disadvantages (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "53",
+    "Link": "DW53"
+  },
+  {
+    "Rule": "Mitigated Disadvantages",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "53",
+    "Link": "DW53"
+  },
+  {
+    "Rule": "Understands the Librarian (Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "53",
+    "Link": "DW53"
+  },
+  {
+    "Rule": "Wordless Influence (Perk)",
+    "Category": [
+      "Traits",
+      "Influence"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "53",
+    "Link": "DW53"
+  },
+  {
+    "Rule": "Code of Honour (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "56",
+    "Link": "DW56"
+  },
+  {
+    "Rule": "Mental Limitations (Clueless, and Other Grouped Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "61",
+    "Link": "DW61"
+  },
+  {
+    "Rule": "Obsessive Ideas (Fanaticism, and Other Grouped Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "62",
+    "Link": "DW62"
+  },
+  {
+    "Rule": "Physical Problems (Bad Grip, Bad Sight, and Other Grouped Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "63",
+    "Link": "DW63"
+  },
+  {
+    "Rule": "Poor Impulse Control (Bad Temper, and Other Grouped Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "64",
+    "Link": "DW64"
+  },
+  {
+    "Rule": "Unsociable Flaws (No Sense of Humour, Selfish, and Others)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "65",
+    "Link": "DW65"
+  },
+  {
+    "Rule": "Virtuous Flaws (Charitable, and Other Grouped Disadvantages)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "65",
+    "Link": "DW65"
+  },
+  {
+    "Rule": "Autocondimentor (Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "66",
+    "Link": "DW66"
+  },
+  {
+    "Rule": "Quirks (Discworld)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "66",
+    "Link": "DW66"
+  },
+  {
+    "Rule": "Giggles a Lot (Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "67",
+    "Link": "DW67"
+  },
+  {
+    "Rule": "No Staff (Quirk)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "68",
+    "Link": "DW68"
+  },
+  {
+    "Rule": "Terrifying Singer (Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "68",
+    "Link": "DW68"
+  },
+  {
+    "Rule": "Skill List (Discworld)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "70",
+    "Link": "DW70"
+  },
+  {
+    "Rule": "Combat Sports",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "72",
+    "Link": "DW72"
+  },
+  {
+    "Rule": "Improvised Communication Skills",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "74",
+    "Link": "DW74"
+  },
+  {
+    "Rule": "Magical Cheating (Games of Luck or Skill)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "74",
+    "Link": "DW74"
+  },
+  {
+    "Rule": "Magic Skill (Discworld)",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "76",
+    "Link": "DW76"
+  },
+  {
+    "Rule": "Magical Forms Skills",
+    "Category": [
+      "Skills",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "76",
+    "Link": "DW76"
+  },
+  {
+    "Rule": "Racial Advantages (Discworld)",
+    "Category": [
+      "Traits",
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "85",
+    "Link": "DW85"
+  },
+  {
+    "Rule": "Supernaturally Powered Beings",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "92",
+    "Link": "DW92"
+  },
+  {
+    "Rule": "Boredom Immunity (Racial Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "93",
+    "Link": "DW93"
+  },
+  {
+    "Rule": "Fully Dressed Resurrection (Racial Perk)",
+    "Category": [
+      "Traits",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "93",
+    "Link": "DW93"
+  },
+  {
+    "Rule": "Racial Perks (Discworld)",
+    "Category": [
+      "Traits",
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "93",
+    "Link": "DW93"
+  },
+  {
+    "Rule": "Arcane Automaton",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "94",
+    "Link": "DW94"
+  },
+  {
+    "Rule": "Heartbeat Counter (Racial Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "94",
+    "Link": "DW94"
+  },
+  {
+    "Rule": "Racial Disadvantages (Discworld)",
+    "Category": [
+      "Traits",
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "94",
+    "Link": "DW94"
+  },
+  {
+    "Rule": "Recognised Divinity (Racial Perk)",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "94",
+    "Link": "DW94"
+  },
+  {
+    "Rule": "Unfazed by Size (Racial Perk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "94",
+    "Link": "DW94"
+  },
+  {
+    "Rule": "Dread/Fixation",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "95",
+    "Link": "DW95"
+  },
+  {
+    "Rule": "Faith Maintenance",
+    "Category": [
+      "Traits",
+      "Divinity"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "95",
+    "Link": "DW95"
+  },
+  {
+    "Rule": "Troll Brain",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "97",
+    "Link": "DW97"
+  },
+  {
+    "Rule": "Racial Quirks (Discworld)",
+    "Category": [
+      "Traits",
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "98",
+    "Link": "DW98"
+  },
+  {
+    "Rule": "Uncontrollable Appetite",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "98",
+    "Link": "DW98"
+  },
+  {
+    "Rule": "Unnaturally Fragile",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "98",
+    "Link": "DW98"
+  },
+  {
+    "Rule": "Brawling Society (Racial Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "99",
+    "Link": "DW99"
+  },
+  {
+    "Rule": "Doggy Responses (Racial Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "99",
+    "Link": "DW99"
+  },
+  {
+    "Rule": "Silver Aversion (Racial Quirk)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "99",
+    "Link": "DW99"
+  },
+  {
+    "Rule": "Dwarfs (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "100",
+    "Link": "DW100"
+  },
+  {
+    "Rule": "Gargoyles (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "100",
+    "Link": "DW100"
+  },
+  {
+    "Rule": "Banshees (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "101",
+    "Link": "DW101"
+  },
+  {
+    "Rule": "Gnomes and Pictsies (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "101",
+    "Link": "DW101"
+  },
+  {
+    "Rule": "Elf-Kin (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "102",
+    "Link": "DW102"
+  },
+  {
+    "Rule": "Goblins (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "102",
+    "Link": "DW102"
+  },
+  {
+    "Rule": "Gnolls (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "103",
+    "Link": "DW103"
+  },
+  {
+    "Rule": "Golems (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "104",
+    "Link": "DW104"
+  },
+  {
+    "Rule": "Supernatural Personifications as Characters",
+    "Category": [
+      "Racial Template",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "104",
+    "Link": "DW104"
+  },
+  {
+    "Rule": "Sapient Animals (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "106",
+    "Link": "DW106"
+  },
+  {
+    "Rule": "Trolls (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "107",
+    "Link": "DW107"
+  },
+  {
+    "Rule": "Vampires (Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "109",
+    "Link": "DW109"
+  },
+  {
+    "Rule": "Werewolves and Wolfmen (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "114",
+    "Link": "DW114"
+  },
+  {
+    "Rule": "Yetis (Racial Template)",
+    "Category": [
+      "Racial Template"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "114",
+    "Link": "DW114"
+  },
+  {
+    "Rule": "Zombies (Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "116",
+    "Link": "DW116"
+  },
+  {
+    "Rule": "Mummies (Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "117",
+    "Link": "DW117"
+  },
+  {
+    "Rule": "Animated Skeletons (Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "119",
+    "Link": "DW119"
+  },
+  {
+    "Rule": "Occupational Templates (Low-, Medium-, and High-Powered Characters)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "119",
+    "Link": "DW119"
+  },
+  {
+    "Rule": "Agatean Tourist (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "120",
+    "Link": "DW120"
+  },
+  {
+    "Rule": "Alchemist (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "120",
+    "Link": "DW120"
+  },
+  {
+    "Rule": "Bandit (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "121",
+    "Link": "DW121"
+  },
+  {
+    "Rule": "Clacks Field Engineer (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "121",
+    "Link": "DW121"
+  },
+  {
+    "Rule": "Émigré Gnome (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "121",
+    "Link": "DW121"
+  },
+  {
+    "Rule": "Entertainer (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "122",
+    "Link": "DW122"
+  },
+  {
+    "Rule": "Fool/Clown (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "122",
+    "Link": "DW122"
+  },
+  {
+    "Rule": "Fourecksian Backpacker (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "123",
+    "Link": "DW123"
+  },
+  {
+    "Rule": "Journalist (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "123",
+    "Link": "DW123"
+  },
+  {
+    "Rule": "Medium (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "124",
+    "Link": "DW124"
+  },
+  {
+    "Rule": "Merchant/Entrepreneur (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "124",
+    "Link": "DW124"
+  },
+  {
+    "Rule": "Noble (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "125",
+    "Link": "DW125"
+  },
+  {
+    "Rule": "Peasant (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "126",
+    "Link": "DW126"
+  },
+  {
+    "Rule": "Priest (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "126",
+    "Link": "DW126"
+  },
+  {
+    "Rule": "Ruffian (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "127",
+    "Link": "DW127"
+  },
+  {
+    "Rule": "Student Wizard (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "128",
+    "Link": "DW128"
+  },
+  {
+    "Rule": "Trainee Witch (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "128",
+    "Link": "DW128"
+  },
+  {
+    "Rule": "Tribesman (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "129",
+    "Link": "DW129"
+  },
+  {
+    "Rule": "Barbarian Hero Wannabe (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "130",
+    "Link": "DW130"
+  },
+  {
+    "Rule": "Career Soldier (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "131",
+    "Link": "DW131"
+  },
+  {
+    "Rule": "Dark Clerk (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "131",
+    "Link": "DW131"
+  },
+  {
+    "Rule": "Dark Lord Wannabe (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "132",
+    "Link": "DW132"
+  },
+  {
+    "Rule": "Engineer-Inventor (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "133",
+    "Link": "DW133"
+  },
+  {
+    "Rule": "Graduate Wizard (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "133",
+    "Link": "DW133"
+  },
+  {
+    "Rule": "Guild Thief (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "134",
+    "Link": "DW134"
+  },
+  {
+    "Rule": "Hick Troll (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "135",
+    "Link": "DW135"
+  },
+  {
+    "Rule": "Highwayman (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "135",
+    "Link": "DW135"
+  },
+  {
+    "Rule": "Hublands Monk (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "136",
+    "Link": "DW136"
+  },
+  {
+    "Rule": "Magician/Thaumaturgist (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "137",
+    "Link": "DW137"
+  },
+  {
+    "Rule": "Fairy Godmothers (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "138",
+    "Link": "DW138"
+  },
+  {
+    "Rule": "Village Witch (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "138",
+    "Link": "DW138"
+  },
+  {
+    "Rule": "Watchman (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "138",
+    "Link": "DW138"
+  },
+  {
+    "Rule": "Assassin (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "140",
+    "Link": "DW140"
+  },
+  {
+    "Rule": "Igor (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "140",
+    "Link": "DW140"
+  },
+  {
+    "Rule": "Pictsie (Pixie) (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "141",
+    "Link": "DW141"
+  },
+  {
+    "Rule": "Senior Wizard (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "142",
+    "Link": "DW142"
+  },
+  {
+    "Rule": "Serious Witch (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "143",
+    "Link": "DW143"
+  },
+  {
+    "Rule": "Small God (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "144",
+    "Link": "DW144"
+  },
+  {
+    "Rule": "Tough Troll (Occupational Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "145",
+    "Link": "DW145"
+  },
+  {
+    "Rule": "Arms Control (Weapon Laws)",
+    "Category": [
+      "Gear",
+      "Setting"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "147",
+    "Link": "DW147"
+  },
+  {
+    "Rule": "Travel Costs (Discworld)",
+    "Category": [
+      "Gear",
+      "Services"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "147",
+    "Link": "DW147"
+  },
+  {
+    "Rule": "Cost of Living, Food and Drink, and Clothes (Discworld)",
+    "Category": [
+      "Gear",
+      "Services"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "148",
+    "Link": "DW148"
+  },
+  {
+    "Rule": "Improvised Monster-Slaying Weapons",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "150",
+    "Link": "DW150"
+  },
+  {
+    "Rule": "Melee Weapon Table (Discworld)",
+    "Category": [
+      "Weapons",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "151",
+    "Link": "DW151"
+  },
+  {
+    "Rule": "Melee Weapon Quality (Discworld)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "152",
+    "Link": "DW152"
+  },
+  {
+    "Rule": "Dwarf Bread Weapons",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "153",
+    "Link": "DW153"
+  },
+  {
+    "Rule": "Thrown Weapon Table and Thrown Weapon Quality (Discworld)",
+    "Category": [
+      "Weapons",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "153",
+    "Link": "DW153"
+  },
+  {
+    "Rule": "Missile Weapon Table (Discworld)",
+    "Category": [
+      "Weapons",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "154",
+    "Link": "DW154"
+  },
+  {
+    "Rule": "Ammunition Costs and Missile Weapon Quality (Discworld)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "155",
+    "Link": "DW155"
+  },
+  {
+    "Rule": "Armour Table (Discworld)",
+    "Category": [
+      "Armor",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "155",
+    "Link": "DW155"
+  },
+  {
+    "Rule": "Artillery (Discworld)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "155",
+    "Link": "DW155"
+  },
+  {
+    "Rule": "Camping and Travel Gear, Assorted Tools and Equipment (Discworld)",
+    "Category": [
+      "Gear",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "156",
+    "Link": "DW156"
+  },
+  {
+    "Rule": "Magical Gear (Discworld)",
+    "Category": [
+      "Gear",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "157",
+    "Link": "DW157"
+  },
+  {
+    "Rule": "Broomsticks",
+    "Category": [
+      "Gear",
+      "Magic",
+      "Vehicles"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "158",
+    "Link": "DW158"
+  },
+  {
+    "Rule": "Sapient Pearwood",
+    "Category": [
+      "Gear",
+      "Magic",
+      "Material"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "158",
+    "Link": "DW158"
+  },
+  {
+    "Rule": "Demon-Based Devices",
+    "Category": [
+      "Gear",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "159",
+    "Link": "DW159"
+  },
+  {
+    "Rule": "Flying Carpets",
+    "Category": [
+      "Gear",
+      "Magic",
+      "Vehicles"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "160",
+    "Link": "DW160"
+  },
+  {
+    "Rule": "Thaumometers",
+    "Category": [
+      "Gear",
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "160",
+    "Link": "DW160"
+  },
+  {
+    "Rule": "Unusual Sizes and Shapes (Gear for Nonhumans)",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "161",
+    "Link": "DW161"
+  },
+  {
+    "Rule": "Living Expenses for Nonhumans",
+    "Category": [
+      "Gear",
+      "Services"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "162",
+    "Link": "DW162"
+  },
+  {
+    "Rule": "Shapeshifter Garments",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "162",
+    "Link": "DW162"
+  },
+  {
+    "Rule": "Throwing Distance and Damage Table (Discworld)",
+    "Category": [
+      "Physical Act",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "169",
+    "Link": "DW169"
+  },
+  {
+    "Rule": "Reaction Table (Discworld)",
+    "Category": [
+      "Influence",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "172",
+    "Link": "DW172"
+  },
+  {
+    "Rule": "Characters With Jobs (Monthly Pay)",
+    "Category": [
+      "Resources"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "173",
+    "Link": "DW173"
+  },
+  {
+    "Rule": "Untrained Fighters",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "175",
+    "Link": "DW175"
+  },
+  {
+    "Rule": "Size Modifiers, Reach, and Weapons",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "176",
+    "Link": "DW176"
+  },
+  {
+    "Rule": "Relative Sizes in Combat (Optional Rule)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "179",
+    "Link": "DW179"
+  },
+  {
+    "Rule": "Drinking (Drunkenness Scale, Recovering from Drunkenness)",
+    "Category": [
+      "Afflictions",
+      "Consumables"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "187",
+    "Link": "DW187"
+  },
+  {
+    "Rule": "Klatchian Coffee and Knurdness",
+    "Category": [
+      "Consumables",
+      "Afflictions"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "187",
+    "Link": "DW187"
+  },
+  {
+    "Rule": "Instant Cures for Drunks and Knurdness",
+    "Category": [
+      "Afflictions",
+      "Consumables"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "188",
+    "Link": "DW188"
+  },
+  {
+    "Rule": "Ageing (Discworld)",
+    "Category": [
+      "Attributes"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "189",
+    "Link": "DW189"
+  },
+  {
+    "Rule": "Basic Abilities for Magic-Workers (Magery, Magic Skill, Magical Forms, Magic Points)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "191",
+    "Link": "DW191"
+  },
+  {
+    "Rule": "The Wizard's Staff",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "192",
+    "Link": "DW192"
+  },
+  {
+    "Rule": "Arbitrary Limitations and Staffs and Personal Style",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "193",
+    "Link": "DW193"
+  },
+  {
+    "Rule": "Long-Distance Modifiers (Discworld Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "194",
+    "Link": "DW194"
+  },
+  {
+    "Rule": "Spell Skill Modifiers (General and Situational)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "194",
+    "Link": "DW194"
+  },
+  {
+    "Rule": "Spell Power Rules (General Power Rules)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "195",
+    "Link": "DW195"
+  },
+  {
+    "Rule": "Witch Magic Power and Other Power Sources",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "196",
+    "Link": "DW196"
+  },
+  {
+    "Rule": "Mirror Magic",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "197",
+    "Link": "DW197"
+  },
+  {
+    "Rule": "Casting Time (Discworld Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "198",
+    "Link": "DW198"
+  },
+  {
+    "Rule": "Magical Success and Failure, Resisted Spells, Missile Spells",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "199",
+    "Link": "DW199"
+  },
+  {
+    "Rule": "Maintaining Spells and Untrained Casting",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "200",
+    "Link": "DW200"
+  },
+  {
+    "Rule": "Ritual Casting (Discworld Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "200",
+    "Link": "DW200"
+  },
+  {
+    "Rule": "Magical Fumble Table",
+    "Category": [
+      "Magic",
+      "Reference"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "201",
+    "Link": "DW201"
+  },
+  {
+    "Rule": "The Forms: Divination",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "202",
+    "Link": "DW202"
+  },
+  {
+    "Rule": "The Forms: Elementalism",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "202",
+    "Link": "DW202"
+  },
+  {
+    "Rule": "Standardised Spells",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "203",
+    "Link": "DW203"
+  },
+  {
+    "Rule": "The Forms: Magianism",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "204",
+    "Link": "DW204"
+  },
+  {
+    "Rule": "Spell-Like Effects",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "205",
+    "Link": "DW205"
+  },
+  {
+    "Rule": "The Forms: Necromancy",
+    "Category": [
+      "Magic",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "206",
+    "Link": "DW206"
+  },
+  {
+    "Rule": "The Forms: Physiomancy",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "207",
+    "Link": "DW207"
+  },
+  {
+    "Rule": "The Forms: Psychomancy",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "209",
+    "Link": "DW209"
+  },
+  {
+    "Rule": "Naming Spells",
+    "Category": [
+      "Magic",
+      "Spells"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "210",
+    "Link": "DW210"
+  },
+  {
+    "Rule": "The Forms: Sortilege",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "211",
+    "Link": "DW211"
+  },
+  {
+    "Rule": "Nonmagical Fortune-Telling",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "212",
+    "Link": "DW212"
+  },
+  {
+    "Rule": "Subtle Duelling in Magic",
+    "Category": [
+      "Magic",
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "213",
+    "Link": "DW213"
+  },
+  {
+    "Rule": "The Forms: Summonation",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "213",
+    "Link": "DW213"
+  },
+  {
+    "Rule": "Multiple-Form Effects",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "216",
+    "Link": "DW216"
+  },
+  {
+    "Rule": "Flashy Duelling in Magic",
+    "Category": [
+      "Magic",
+      "Combat"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "217",
+    "Link": "DW217"
+  },
+  {
+    "Rule": "Creating NPCs (Discworld)",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "218",
+    "Link": "DW218"
+  },
+  {
+    "Rule": "Buying Success",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "219",
+    "Link": "DW219"
+  },
+  {
+    "Rule": "Character Improvement (Discworld)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "219",
+    "Link": "DW219"
+  },
+  {
+    "Rule": "Types of Magic-Workers (Wizards, Witches, and Others)",
+    "Category": [
+      "Magic",
+      "Professions"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "271",
+    "Link": "DW271"
+  },
+  {
+    "Rule": "Familiars",
+    "Category": [
+      "Magic",
+      "Traits"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "273",
+    "Link": "DW273"
+  },
+  {
+    "Rule": "Exploiting the Laws of Reality (Props, Conservation Laws)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "274",
+    "Link": "DW274"
+  },
+  {
+    "Rule": "Headology",
+    "Category": [
+      "Magic",
+      "Influence"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "274",
+    "Link": "DW274"
+  },
+  {
+    "Rule": "Magic Items and Magic Weapons (Discworld)",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "275",
+    "Link": "DW275"
+  },
+  {
+    "Rule": "Octiron",
+    "Category": [
+      "Magic",
+      "Material"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "275",
+    "Link": "DW275"
+  },
+  {
+    "Rule": "Enchantment by Use",
+    "Category": [
+      "Magic",
+      "Gear"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "276",
+    "Link": "DW276"
+  },
+  {
+    "Rule": "Magic Levels (Aspected Magic, Temporary Increases, Lower Magic)",
+    "Category": [
+      "Magic",
+      "Environment"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "277",
+    "Link": "DW277"
+  },
+  {
+    "Rule": "Witchcraft",
+    "Category": [
+      "Magic",
+      "Professions"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "289",
+    "Link": "DW289"
+  },
+  {
+    "Rule": "Alchemists",
+    "Category": [
+      "Alchemy",
+      "Professions"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "290",
+    "Link": "DW290"
+  },
+  {
+    "Rule": "The Power of Belief (Gods)",
+    "Category": [
+      "Divinity"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "297",
+    "Link": "DW297"
+  },
+  {
+    "Rule": "Religious Rank and Priests",
+    "Category": [
+      "Divinity",
+      "Professions"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "302",
+    "Link": "DW302"
+  },
+  {
+    "Rule": "Demons (Discworld)",
+    "Category": [
+      "Supernatural",
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "303",
+    "Link": "DW303"
+  },
+  {
+    "Rule": ".303 Bookworm and Ambiguous Puzuma",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "352",
+    "Link": "DW352"
+  },
+  {
+    "Rule": "Creature Details (Discworld Animals)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "352",
+    "Link": "DW352"
+  },
+  {
+    "Rule": "Camels, Cats, and Crocodiles (Discworld)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "353",
+    "Link": "DW353"
+  },
+  {
+    "Rule": "Curious Squid and Dogs (Discworld)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "354",
+    "Link": "DW354"
+  },
+  {
+    "Rule": "Drop Bears, Elephants, and Fourecksian Emus",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "355",
+    "Link": "DW355"
+  },
+  {
+    "Rule": "Equestrian Equipment (Discworld)",
+    "Category": [
+      "Gear",
+      "Mounts"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "356",
+    "Link": "DW356"
+  },
+  {
+    "Rule": "Horses and Mules (Discworld)",
+    "Category": [
+      "Creatures",
+      "Mounts"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "356",
+    "Link": "DW356"
+  },
+  {
+    "Rule": "Disc Flora",
+    "Category": [
+      "Creatures",
+      "Environment"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "357",
+    "Link": "DW357"
+  },
+  {
+    "Rule": "Kangaroos, Pointless Albatross, and Quantum Weather Butterfly",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "357",
+    "Link": "DW357"
+  },
+  {
+    "Rule": "Salamanders, Turtles, Vermine, and Wolves (Discworld)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "358",
+    "Link": "DW358"
+  },
+  {
+    "Rule": "Troll Animals",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "358",
+    "Link": "DW358"
+  },
+  {
+    "Rule": "Dragons (Swamp Dragons, Supersonic Swamp Dragons, Moon Dragons)",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "359",
+    "Link": "DW359"
+  },
+  {
+    "Rule": "Bogeymen (Discworld)",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "361",
+    "Link": "DW361"
+  },
+  {
+    "Rule": "Dryads",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "362",
+    "Link": "DW362"
+  },
+  {
+    "Rule": "Elves (Elf Nature, Elf Powers, Elf-Shot, Typical Elf, Elf Royalty)",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "362",
+    "Link": "DW362"
+  },
+  {
+    "Rule": "Elfland Animals",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "365",
+    "Link": "DW365"
+  },
+  {
+    "Rule": "Genies",
+    "Category": [
+      "Creatures",
+      "Supernatural"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "365",
+    "Link": "DW365"
+  },
+  {
+    "Rule": "Ghosts (Discworld)",
+    "Category": [
+      "Creatures",
+      "Undead"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "366",
+    "Link": "DW366"
+  },
+  {
+    "Rule": "Rarities and Unique Creatures",
+    "Category": [
+      "Creatures"
+    ],
+    "Book": "Discworld Roleplaying Game",
+    "Page": "366",
+    "Link": "DW366"
   },
   {
     "Rule": "Crawling Wyrm",
@@ -115926,6 +118294,16 @@
     "Link": "IW6"
   },
   {
+    "Rule": "Parachronic Theory (Quantum Levels, Many Worlds Interpretation)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "20",
+    "Link": "IW20"
+  },
+  {
     "Rule": "Personal Equipment (Infinite Worlds)",
     "Category": [
       "Gear"
@@ -116057,6 +118435,15 @@
     "Link": "IW82"
   },
   {
+    "Rule": "Empty Worlds (Alternate World Type)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "83",
+    "Link": "IW83"
+  },
+  {
     "Rule": "Infinity's World Classes",
     "Category": [
       "Reference",
@@ -116083,6 +118470,43 @@
     "Book": "Infinite Worlds",
     "Page": "88",
     "Link": "IW88"
+  },
+  {
+    "Rule": "Challenge Worlds (Alternate World Type)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "94",
+    "Link": "IW94"
+  },
+  {
+    "Rule": "History, Already in Progress (Creating Alternate Histories: Direction, Decision, Development)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "96",
+    "Link": "IW96"
+  },
+  {
+    "Rule": "Timeline Shifting Table (Effects of Changing History)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "104",
+    "Link": "IW104"
+  },
+  {
+    "Rule": "Try to Change the World (Altering Alternate Worlds)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "105",
+    "Link": "IW105"
   },
   {
     "Rule": "Armada-2 (Infinite Worlds)",
@@ -116508,6 +118932,15 @@
     "Link": "IW153"
   },
   {
+    "Rule": "Paradox Solutions (Temporal Physics)",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "154",
+    "Link": "IW154"
+  },
+  {
     "Rule": "Paradoxes",
     "Category": [
       "Reference"
@@ -116515,6 +118948,42 @@
     "Book": "Infinite Worlds",
     "Page": "154",
     "Link": "IW154"
+  },
+  {
+    "Rule": "Other Useful Postulates (Temporal Physics)",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "156",
+    "Link": "IW156"
+  },
+  {
+    "Rule": "Talking to Yourself (Meeting Your Past or Future Self)",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "157",
+    "Link": "IW157"
+  },
+  {
+    "Rule": "Communication and Observation Across Time",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "158",
+    "Link": "IW158"
+  },
+  {
+    "Rule": "The Observer Effect (Observed Events Cannot Be Changed)",
+    "Category": [
+      "Reference"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "159",
+    "Link": "IW159"
   },
   {
     "Rule": "Time Viewers",
@@ -116534,6 +119003,15 @@
     "Book": "Infinite Worlds",
     "Page": "162",
     "Link": "IW162"
+  },
+  {
+    "Rule": "Time Travel Dangers",
+    "Category": [
+      "Hazard"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "164",
+    "Link": "IW164"
   },
   {
     "Rule": "Physical Projection (Infinite Worlds)",
@@ -116581,6 +119059,25 @@
     "Link": "IW169"
   },
   {
+    "Rule": "Advantages for Infinite Worlds Campaigns",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "172",
+    "Link": "IW172"
+  },
+  {
+    "Rule": "Fugue (Duplication for Time-Jumpers)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "173",
+    "Link": "IW173"
+  },
+  {
     "Rule": "Jumper (Infinite Worlds)",
     "Category": [
       "Traits"
@@ -116588,6 +119085,82 @@
     "Book": "Infinite Worlds",
     "Page": "174",
     "Link": "IW174"
+  },
+  {
+    "Rule": "Spirit-Jumper (New Version of Jumper)",
+    "Category": [
+      "Traits",
+      "Supernatural"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "174",
+    "Link": "IW174"
+  },
+  {
+    "Rule": "Possession for Mental Time or World Travel",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "176",
+    "Link": "IW176"
+  },
+  {
+    "Rule": "Temporal Inertia in Time-Travel Campaigns",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "177",
+    "Link": "IW177"
+  },
+  {
+    "Rule": "Disadvantages for Infinite Worlds Campaigns",
+    "Category": [
+      "Traits",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "178",
+    "Link": "IW178"
+  },
+  {
+    "Rule": "Clients, Researchers, etc., as Dependents",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "179",
+    "Link": "IW179"
+  },
+  {
+    "Rule": "Evil Twin (Enemy Variant)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "180",
+    "Link": "IW180"
+  },
+  {
+    "Rule": "McFly's Syndrome (Unique Special Enhancement)",
+    "Category": [
+      "Traits",
+      "Enhancements"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "181",
+    "Link": "IW181"
+  },
+  {
+    "Rule": "Skills for Infinite Worlds Campaigns",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "181",
+    "Link": "IW181"
   },
   {
     "Rule": "Timesickness (Infinite Worlds)",
@@ -116881,6 +119454,16 @@
     "Link": "IW199"
   },
   {
+    "Rule": "Time Corps Mechanics (Time Travel Rules)",
+    "Category": [
+      "Setting",
+      "Mechanism"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "218",
+    "Link": "IW218"
+  },
+  {
     "Rule": "Time Agent Equipment (Infinite Worlds)",
     "Category": [
       "Gear"
@@ -116888,6 +119471,259 @@
     "Book": "Infinite Worlds",
     "Page": "222",
     "Link": "IW222"
+  },
+  {
+    "Rule": "Detecting Interventions (Time Corps)",
+    "Category": [
+      "Setting",
+      "Skills"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "224",
+    "Link": "IW224"
+  },
+  {
+    "Rule": "Changing History (Time Corps)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds",
+    "Page": "225",
+    "Link": "IW225"
+  },
+  {
+    "Rule": "Cyrano (Psionic Musketeers on Mars World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "3",
+    "Link": "IWLW3"
+  },
+  {
+    "Rule": "Etheria (Victorian Ether-Ship World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "5",
+    "Link": "IWLW5"
+  },
+  {
+    "Rule": "Iskander-2 (Alexander's Hegemony World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "7",
+    "Link": "IWLW7"
+  },
+  {
+    "Rule": "The Nine Worlds (Norse Realms: Midgard, Asgard, Jotunheim, etc.)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "9",
+    "Link": "IWLW9"
+  },
+  {
+    "Rule": "Siva-5 (Biotech India World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "13",
+    "Link": "IWLW13"
+  },
+  {
+    "Rule": "Steel (AI-Ruled Robot Apocalypse World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Lost Worlds",
+    "Page": "15",
+    "Link": "IWLW15"
+  },
+  {
+    "Rule": "Ancient Egyptian Cultural Familiarity (Penalties Between Eras)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "3",
+    "Link": "IWOW3"
+  },
+  {
+    "Rule": "Ancient Egyptian Languages (Old, Middle, Late Egyptian, Demotic, Coptic)",
+    "Category": [
+      "Skills",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "4",
+    "Link": "IWOW4"
+  },
+  {
+    "Rule": "Bronze Age Dating Problems (Egyptian Chronology)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "4",
+    "Link": "IWOW4"
+  },
+  {
+    "Rule": "Some Interesting Dates (Ancient Egypt Timeline, 5500 B.C. to Roman Conquest)",
+    "Category": [
+      "Reference",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "4",
+    "Link": "IWOW4"
+  },
+  {
+    "Rule": "Osiris-6 (Pyramid-Building Old Kingdom World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "6",
+    "Link": "IWOW6"
+  },
+  {
+    "Rule": "Osiris-3 (Akhenaten's Egypt World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "7",
+    "Link": "IWOW7"
+  },
+  {
+    "Rule": "Osiris-7 (Cleopatra Triumphant World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "9",
+    "Link": "IWOW9"
+  },
+  {
+    "Rule": "Alexandrian Technology (TL(2+1) Ancient Science)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: The Osiris Worlds",
+    "Page": "10",
+    "Link": "IWOW10"
+  },
+  {
+    "Rule": "Duzakh (Vampire-Ruled Etruscan World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "3",
+    "Link": "IWWH3"
+  },
+  {
+    "Rule": "Gotha-Z (Zombie Apocalypse World)",
+    "Category": [
+      "Setting",
+      "Undead"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "6",
+    "Link": "IWWH6"
+  },
+  {
+    "Rule": "Gotha-Z Zombies (Zombie Stats)",
+    "Category": [
+      "Undead",
+      "Creatures"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "7",
+    "Link": "IWWH7"
+  },
+  {
+    "Rule": "Gothic-2 (Frankenstein Alchemical Aristocracy World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "10",
+    "Link": "IWWH10"
+  },
+  {
+    "Rule": "Frankenstein Treatment (Alchemical-Galvanic Body Upgrade, $142,500)",
+    "Category": [
+      "Medical",
+      "Traits"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "11",
+    "Link": "IWWH11"
+  },
+  {
+    "Rule": "Kaiserreich-4 (Od-Science Robot Reich World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "14",
+    "Link": "IWWH14"
+  },
+  {
+    "Rule": "Maschinenmenschen (Od-Powered Robots and Androids)",
+    "Category": [
+      "Mechanism",
+      "Creatures"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "16",
+    "Link": "IWWH16"
+  },
+  {
+    "Rule": "Taft-1 (Hypergeometric Sorcery World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "19",
+    "Link": "IWWH19"
+  },
+  {
+    "Rule": "Magic on Taft-1 (Hypergeometrical Superscience Magic)",
+    "Category": [
+      "Magic",
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "21",
+    "Link": "IWWH21"
+  },
+  {
+    "Rule": "Tsarevich (Curse-Plagued Russia World)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "24",
+    "Link": "IWWH24"
+  },
+  {
+    "Rule": "Tsarevich Curse (Onset, Symptoms, and Monster Stats)",
+    "Category": [
+      "Afflictions",
+      "Supernatural"
+    ],
+    "Book": "Infinite Worlds: Worlds of Horror",
+    "Page": "25",
+    "Link": "IWWH25"
   },
   {
     "Rule": "Advanced Native Characters",
@@ -146045,30 +148881,33 @@
     "Link": "MSDM33"
   },
   {
-    "Rule": "Fluidist (Blue Robe)",
+    "Rule": "Fluidist (Blue-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "33",
     "Link": "MSDM33"
   },
   {
-    "Rule": "Iron Mage (Red Robe)",
+    "Rule": "Iron Mage (Red-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "34",
     "Link": "MSDM34"
   },
   {
-    "Rule": "Underworld Mage (Black Robe)",
+    "Rule": "Underworld Mage (Black-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "36",
@@ -146089,37 +148928,41 @@
     "Rule": "Thaumaturgeticist (Yellow-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "37",
     "Link": "MSDM37"
   },
   {
-    "Rule": "Echoist (Green Robe)",
+    "Rule": "Echoist (Green-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "38",
     "Link": "MSDM38"
   },
   {
-    "Rule": "Pentaclist (Orange Robe)",
+    "Rule": "Pentaclist (Orange-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "40",
     "Link": "MSDM40"
   },
   {
-    "Rule": "Mirror-Mage (White Robe)",
+    "Rule": "Mirror-Mage (White-Robe)",
     "Category": [
       "Styles",
-      "Magic"
+      "Magic",
+      "Templates"
     ],
     "Book": "Magical Styles: Dungeon Magic",
     "Page": "41",
@@ -211064,6 +213907,16 @@
     "Link": "S33"
   },
   {
+    "Rule": "Bussard Ramjets",
+    "Category": [
+      "Vehicles",
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "34",
+    "Link": "S34"
+  },
+  {
     "Rule": "Catapults and Mass Drivers",
     "Category": [
       "Vehicles",
@@ -211264,6 +214117,16 @@
     "Link": "S46"
   },
   {
+    "Rule": "Teleporters (Shipboard Systems)",
+    "Category": [
+      "Mechanism",
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "46",
+    "Link": "S46"
+  },
+  {
     "Rule": "Technology Areas Overview (Space)",
     "Category": [
       "Setting"
@@ -211375,6 +214238,16 @@
     "Link": "S67"
   },
   {
+    "Rule": "Distances and Scales (Calculating Interstellar Distances)",
+    "Category": [
+      "Calculations",
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "68",
+    "Link": "S68"
+  },
+  {
     "Rule": "World Design Sequence Overview",
     "Category": [
       "Setting"
@@ -211419,6 +214292,15 @@
     "Book": "Space",
     "Page": "78",
     "Link": "S78"
+  },
+  {
+    "Rule": "Hydrographic Coverage (Step 4, World Design)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "81",
+    "Link": "S81"
   },
   {
     "Rule": "Marginal Atmospheres Table",
@@ -211515,6 +214397,15 @@
     "Link": "S89"
   },
   {
+    "Rule": "Settlement Type (Step 8: Homeworlds, Colonies, and Outposts)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "89",
+    "Link": "S89"
+  },
+  {
     "Rule": "Affinity Modifiers Table",
     "Category": [
       "Setting",
@@ -211554,7 +214445,7 @@
     "Link": "S92"
   },
   {
-    "Rule": "Population Table (World Design)",
+    "Rule": "Outpost Population Table",
     "Category": [
       "Setting",
       "Reference"
@@ -211562,6 +214453,15 @@
     "Book": "Space",
     "Page": "93",
     "Link": "S93"
+  },
+  {
+    "Rule": "Control Rating (Step 12, World Design)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "94",
+    "Link": "S94"
   },
   {
     "Rule": "Society Types Table",
@@ -211634,6 +214534,15 @@
     "Book": "Space",
     "Page": "95",
     "Link": "S95"
+  },
+  {
+    "Rule": "Bases and Installations (Step 14: Spaceport Classes, Naval Bases, Espionage Facilities)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Space",
+    "Page": "96",
+    "Link": "S96"
   },
   {
     "Rule": "Generating Star Systems Overview",
@@ -211902,6 +214811,16 @@
     "Book": "Space",
     "Page": "129",
     "Link": "S129"
+  },
+  {
+    "Rule": "Asteroids and Comets (Trojans, Planet-Crossers, Quasi-Satellites)",
+    "Category": [
+      "Setting",
+      "Environment"
+    ],
+    "Book": "Space",
+    "Page": "130",
+    "Link": "S130"
   },
   {
     "Rule": "Megastructures and Artificial Structures",
@@ -212628,7 +215547,7 @@
     "Link": "S222"
   },
   {
-    "Rule": "Social Stigmat, as it Applies to Psionics, Aliens, Robots (also Basic page 155)",
+    "Rule": "Social Stigma, as it Applies to Psionics, Aliens, Robots (also Basic page 155)",
     "Category": [
       "Traits"
     ],
@@ -212754,7 +215673,7 @@
     "Link": "S224"
   },
   {
-    "Rule": "Linguistics, New Specialization Comparitive, (also Basic page 205)",
+    "Rule": "Linguistics, New Specialization Comparative, (also Basic page 205)",
     "Category": [
       "Skills"
     ],
@@ -220427,6 +223346,24 @@
     "Link": "SP3:74"
   },
   {
+    "Rule": "Supers Campaign Genres (Street-Level, Classic, World-Shakers, Hidden, Weird, Anti-Heroes)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Supers",
+    "Page": "14",
+    "Link": "SU14"
+  },
+  {
+    "Rule": "Supers Campaign Modes (Four-Color, Cinematic, Speculative, Gritty, Noir, Silly)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Supers",
+    "Page": "16",
+    "Link": "SU16"
+  },
+  {
     "Rule": "Power Levels (Supers)",
     "Category": [
       "Character Points",
@@ -220435,6 +223372,16 @@
     "Book": "Supers",
     "Page": "18",
     "Link": "SU18"
+  },
+  {
+    "Rule": "Team Organization Types (Solo Hero, League, Full-Time Team, Legion)",
+    "Category": [
+      "Setting",
+      "NPCs"
+    ],
+    "Book": "Supers",
+    "Page": "19",
+    "Link": "SU19"
   },
   {
     "Rule": "Origins (Supers)",
@@ -220454,6 +223401,15 @@
     "Book": "Supers",
     "Page": "24",
     "Link": "SU24"
+  },
+  {
+    "Rule": "Advantages for Supers Campaigns",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "25",
+    "Link": "SU25"
   },
   {
     "Rule": "Modular Abilities and Modifiers",
@@ -220492,6 +223448,15 @@
     "Link": "SU30"
   },
   {
+    "Rule": "Disadvantages for Supers Campaigns",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "31",
+    "Link": "SU31"
+  },
+  {
     "Rule": "New Disadvantages (Supers)",
     "Category": [
       "Traits"
@@ -220517,6 +223482,16 @@
     "Book": "Supers",
     "Page": "33",
     "Link": "SU33"
+  },
+  {
+    "Rule": "Defense Bonus (Meta-Trait)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Supers",
+    "Page": "34",
+    "Link": "SU34"
   },
   {
     "Rule": "Power Modifiers (Supers)",
@@ -220802,6 +223777,33 @@
     "Link": "SU55"
   },
   {
+    "Rule": "Superspy",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Supers",
+    "Page": "56",
+    "Link": "SU56"
+  },
+  {
+    "Rule": "Techno",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Supers",
+    "Page": "56",
+    "Link": "SU56"
+  },
+  {
+    "Rule": "Weatherworker",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "Supers",
+    "Page": "57",
+    "Link": "SU57"
+  },
+  {
     "Rule": "Attack Abilities (Supers)",
     "Category": [
       "Traits",
@@ -220838,6 +223840,36 @@
     "Book": "Supers",
     "Page": "64",
     "Link": "SU64"
+  },
+  {
+    "Rule": "Multiple Appearance Rolls Table (Shared Allies and Dependents)",
+    "Category": [
+      "Traits",
+      "Reference"
+    ],
+    "Book": "Supers",
+    "Page": "65",
+    "Link": "SU65"
+  },
+  {
+    "Rule": "Trusted Assistants, Sidekicks, and Mentors",
+    "Category": [
+      "Traits",
+      "NPCs"
+    ],
+    "Book": "Supers",
+    "Page": "65",
+    "Link": "SU65"
+  },
+  {
+    "Rule": "Wildcard Skills for Supporting Cast",
+    "Category": [
+      "Skills",
+      "NPCs"
+    ],
+    "Book": "Supers",
+    "Page": "66",
+    "Link": "SU66"
   },
   {
     "Rule": "Personal Relationships",
@@ -220887,6 +223919,25 @@
     "Book": "Supers",
     "Page": "73",
     "Link": "SU73"
+  },
+  {
+    "Rule": "Trademarks, One-Use Devices, and Hybrid Equipment",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Supers",
+    "Page": "74",
+    "Link": "SU74"
+  },
+  {
+    "Rule": "Unusual Backgrounds and Equipment (Inventions, Gadgets, Superscience)",
+    "Category": [
+      "Gear",
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "75",
+    "Link": "SU75"
   },
   {
     "Rule": "Breakability",
@@ -220958,6 +224009,16 @@
     "Link": "SU80"
   },
   {
+    "Rule": "Consumable Signature Gear",
+    "Category": [
+      "Gear",
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "81",
+    "Link": "SU81"
+  },
+  {
     "Rule": "Unique Equipment",
     "Category": [
       "Gear"
@@ -220976,6 +224037,15 @@
     "Link": "SU83"
   },
   {
+    "Rule": "Swinging (Rope and Web Travel)",
+    "Category": [
+      "Physical Act"
+    ],
+    "Book": "Supers",
+    "Page": "84",
+    "Link": "SU84"
+  },
+  {
     "Rule": "Headquarters",
     "Category": [
       "Gear",
@@ -220986,6 +224056,26 @@
     "Link": "SU85"
   },
   {
+    "Rule": "Portals (Warp and Jumper Devices)",
+    "Category": [
+      "Gear",
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "85",
+    "Link": "SU85"
+  },
+  {
+    "Rule": "Pets and Servants (Supers)",
+    "Category": [
+      "NPCs",
+      "Traits"
+    ],
+    "Book": "Supers",
+    "Page": "88",
+    "Link": "SU88"
+  },
+  {
     "Rule": "Magic and Enchanted Items",
     "Category": [
       "Magic",
@@ -220994,6 +224084,15 @@
     "Book": "Supers",
     "Page": "89",
     "Link": "SU89"
+  },
+  {
+    "Rule": "Deathtraps",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Supers",
+    "Page": "93",
+    "Link": "SU93"
   },
   {
     "Rule": "Four-Color Roleplaying",
@@ -221052,10 +224151,39 @@
     "Link": "SU102"
   },
   {
+    "Rule": "Hazards: Corrosion, Decompression, Electric Shock, Heat and Cold, Immersion (Supers)",
+    "Category": [
+      "Injury",
+      "Environment"
+    ],
+    "Book": "Supers",
+    "Page": "103",
+    "Link": "SU103"
+  },
+  {
     "Rule": "Indestructibility",
     "Category": [
       "Traits",
       "Injury"
+    ],
+    "Book": "Supers",
+    "Page": "103",
+    "Link": "SU103"
+  },
+  {
+    "Rule": "Speed Talent and Skill Bonuses (Optional Rule)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "Supers",
+    "Page": "103",
+    "Link": "SU103"
+  },
+  {
+    "Rule": "Time and Work (Many Hands Make Light Work)",
+    "Category": [
+      "Physical Act"
     ],
     "Book": "Supers",
     "Page": "103",
@@ -221103,6 +224231,16 @@
     "Rule": "Invention (Supers)",
     "Category": [
       "Traits",
+      "Crafting"
+    ],
+    "Book": "Supers",
+    "Page": "111",
+    "Link": "SU111"
+  },
+  {
+    "Rule": "Sabotage (Invention)",
+    "Category": [
+      "Skills",
       "Crafting"
     ],
     "Book": "Supers",
@@ -221213,6 +224351,16 @@
     "Link": "SU118"
   },
   {
+    "Rule": "No One Dies (Optional Rule)",
+    "Category": [
+      "Combat",
+      "Injury"
+    ],
+    "Book": "Supers",
+    "Page": "118",
+    "Link": "SU118"
+  },
+  {
     "Rule": "One-Man Armies",
     "Category": [
       "Combat"
@@ -221255,6 +224403,17 @@
     "Category": [
       "Combat",
       "Injury"
+    ],
+    "Book": "Supers",
+    "Page": "121",
+    "Link": "SU121"
+  },
+  {
+    "Rule": "ST Requirements for Outsized Improvised Weapons",
+    "Category": [
+      "Combat",
+      "Weapons",
+      "Calculations"
     ],
     "Book": "Supers",
     "Page": "121",
@@ -221309,6 +224468,16 @@
     "Link": "SU122"
   },
   {
+    "Rule": "Fists of Steel (Punching Vehicles)",
+    "Category": [
+      "Combat",
+      "Mechanism"
+    ],
+    "Book": "Supers",
+    "Page": "123",
+    "Link": "SU123"
+  },
+  {
     "Rule": "Man Versus Machine",
     "Category": [
       "Combat",
@@ -221333,6 +224502,26 @@
     "Category": [
       "Combat",
       "Injury"
+    ],
+    "Book": "Supers",
+    "Page": "124",
+    "Link": "SU124"
+  },
+  {
+    "Rule": "Lifting and Grappling Vehicles",
+    "Category": [
+      "Combat",
+      "Mechanism"
+    ],
+    "Book": "Supers",
+    "Page": "124",
+    "Link": "SU124"
+  },
+  {
+    "Rule": "Vehicle Benchmarks (Weight, HP, DR, HT)",
+    "Category": [
+      "Combat",
+      "Vehicles"
     ],
     "Book": "Supers",
     "Page": "124",
@@ -221378,6 +224567,16 @@
     "Link": "SU126"
   },
   {
+    "Rule": "Mental Grappling (Telepathic Combat)",
+    "Category": [
+      "Combat",
+      "Psionic Powers"
+    ],
+    "Book": "Supers",
+    "Page": "126",
+    "Link": "SU126"
+  },
+  {
     "Rule": "Speed and Maneuverability (Supers)",
     "Category": [
       "Combat"
@@ -221405,6 +224604,15 @@
     "Book": "Supers",
     "Page": "127",
     "Link": "SU127"
+  },
+  {
+    "Rule": "Number of Supers in a Campaign World (Overall Numbers, Regional Distributions)",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "Supers",
+    "Page": "131",
+    "Link": "SU131"
   },
   {
     "Rule": "Super-Abilities Table",
