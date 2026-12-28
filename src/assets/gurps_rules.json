@@ -114755,6 +114755,1168 @@
     "Link": "H155"
   },
   {
+    "Rule": "Cinematic Rules (Common Cinematic Advantages, Skills, and Combat Rules)",
+    "Category": [
+      "Character Creation",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "10",
+    "Link": "HOW10"
+  },
+  {
+    "Rule": "Choosing a Power Level (Starting Point Totals for Campaigns)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "11",
+    "Link": "HOW11"
+  },
+  {
+    "Rule": "Character Traits (Allowing and Banning Traits in a Campaign)",
+    "Category": [
+      "Traits",
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "12",
+    "Link": "HOW12"
+  },
+  {
+    "Rule": "Competing Disadvantages (Which Self-Control Roll Wins)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "12",
+    "Link": "HOW12"
+  },
+  {
+    "Rule": "Wealth and Status (Setting Starting Wealth and Status)",
+    "Category": [
+      "Resources",
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "13",
+    "Link": "HOW13"
+  },
+  {
+    "Rule": "Character Points in Play (Awarding and Spending Points)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "14",
+    "Link": "HOW14"
+  },
+  {
+    "Rule": "Campaign Planning Form (Using the Form)",
+    "Category": [
+      "Reference",
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "15",
+    "Link": "HOW15"
+  },
+  {
+    "Rule": "Character Concepts, Using Templates, and Who Spends the Points?",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "15",
+    "Link": "HOW15"
+  },
+  {
+    "Rule": "Die Rolls in Play (Open vs. Hidden Rolls)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "15",
+    "Link": "HOW15"
+  },
+  {
+    "Rule": "Final Review (GM Check of New Characters)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "16",
+    "Link": "HOW16"
+  },
+  {
+    "Rule": "Guard (Example Fantasy Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "19",
+    "Link": "HOW19"
+  },
+  {
+    "Rule": "Archer (Example Fantasy Template)",
+    "Category": [
+      "Templates"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "20",
+    "Link": "HOW20"
+  },
+  {
+    "Rule": "Balancing NPCs With the Party",
+    "Category": [
+      "NPCs",
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "26",
+    "Link": "HOW26"
+  },
+  {
+    "Rule": "Sample Low-Tech Guards, Thugs, and Soldiers (NPC Tactics vs. Skilled PCs)",
+    "Category": [
+      "NPCs",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "28",
+    "Link": "HOW28"
+  },
+  {
+    "Rule": "Combat Environment (Terrain, Lighting, and Obstacles in Encounters)",
+    "Category": [
+      "Combat",
+      "Environment",
+      "Encounters"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "29",
+    "Link": "HOW29"
+  },
+  {
+    "Rule": "Combat Balance (Example of Balancing an Encounter)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "33",
+    "Link": "HOW33"
+  },
+  {
+    "Rule": "Lethality (Customizing Combat)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "40",
+    "Link": "HOW40"
+  },
+  {
+    "Rule": "GURPS Martial Arts (Which Martial Arts Rules to Use)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "41",
+    "Link": "HOW41"
+  },
+  {
+    "Rule": "Speed of Play vs. Realism (Light and Quick, Balanced, Most Options)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "41",
+    "Link": "HOW41"
+  },
+  {
+    "Rule": "Hex Maps and Counters (Floor Plans for Combat)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "43",
+    "Link": "HOW43"
+  },
+  {
+    "Rule": "Practice and Arena Matches (Learning the Combat System)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "43",
+    "Link": "HOW43"
+  },
+  {
+    "Rule": "Speeding Up Combat",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "43",
+    "Link": "HOW43"
+  },
+  {
+    "Rule": "Useful Combat Attributes",
+    "Category": [
+      "Attributes",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "43",
+    "Link": "HOW43"
+  },
+  {
+    "Rule": "Scaling for High-Powered Games (Combat)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "44",
+    "Link": "HOW44"
+  },
+  {
+    "Rule": "Useful Combat Skills (Unarmed, Weapons, Shields and Cloaks, Other Skills)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "44",
+    "Link": "HOW44"
+  },
+  {
+    "Rule": "Comparison of Unarmed Combat Skills (Boxing, Brawling, Judo, Karate, Sumo, Wrestling)",
+    "Category": [
+      "Reference",
+      "Skills",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "45",
+    "Link": "HOW45"
+  },
+  {
+    "Rule": "Combat Skill Sets (Low-Tech and High-Tech Examples)",
+    "Category": [
+      "Skills",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "46",
+    "Link": "HOW46"
+  },
+  {
+    "Rule": "The Four Main Melee Styles (One Weapon, Weapon and Shield, Two-Handed, Two Weapons)",
+    "Category": [
+      "Combat",
+      "Styles"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "46",
+    "Link": "HOW46"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Attack and Damage",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "47",
+    "Link": "HOW47"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Defense, Recovery, and Resistance",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "48",
+    "Link": "HOW48"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Luck, Magic, and Psionics",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "49",
+    "Link": "HOW49"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Movement, Size, and Form",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "49",
+    "Link": "HOW49"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Senses and Situational Awareness",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "49",
+    "Link": "HOW49"
+  },
+  {
+    "Rule": "Big and Small Fighters (Size Modifier in Combat)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "50",
+    "Link": "HOW50"
+  },
+  {
+    "Rule": "Useful Combat Advantages: Weapons and Equipment",
+    "Category": [
+      "Traits",
+      "Combat",
+      "Weapons"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "50",
+    "Link": "HOW50"
+  },
+  {
+    "Rule": "Telekinesis in Combat",
+    "Category": [
+      "Powers",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "51",
+    "Link": "HOW51"
+  },
+  {
+    "Rule": "Combat Disadvantages (Crippled or Missing Parts, Chronic Conditions, Senses, Mental)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "52",
+    "Link": "HOW52"
+  },
+  {
+    "Rule": "Magic and Psionics in Combat",
+    "Category": [
+      "Magic",
+      "Psionics",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "53",
+    "Link": "HOW53"
+  },
+  {
+    "Rule": "Improving Attacks: Increased Chance to Hit",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "54",
+    "Link": "HOW54"
+  },
+  {
+    "Rule": "Fighting With Two Weapons",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "55",
+    "Link": "HOW55"
+  },
+  {
+    "Rule": "Improving Attacks: Multiple Attacks",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "55",
+    "Link": "HOW55"
+  },
+  {
+    "Rule": "Improving Attacks: Extra Damage and Special Damage",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "56",
+    "Link": "HOW56"
+  },
+  {
+    "Rule": "Improving Defenses (Bonuses to Defense, Lowering Damage)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "57",
+    "Link": "HOW57"
+  },
+  {
+    "Rule": "Overcoming Attacks (The Enemy's Skill and Weapon)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "57",
+    "Link": "HOW57"
+  },
+  {
+    "Rule": "Overcoming Defenses (The Enemy's Skill: Defenses)",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "58",
+    "Link": "HOW58"
+  },
+  {
+    "Rule": "Expanded Campaign Planning Form",
+    "Category": [
+      "Reference",
+      "Character Creation"
+    ],
+    "Book": "How to Be a GURPS GM",
+    "Page": "67",
+    "Link": "HOW67"
+  },
+  {
+    "Rule": "Why Not Points? (Point Totals Don't Measure Combat Difficulty)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "4",
+    "Link": "HOWCE4"
+  },
+  {
+    "Rule": "Matchmaker, Matchmaker (Balancing Combat Encounters by Key Areas and Game-Changers)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "5",
+    "Link": "HOWCE5"
+  },
+  {
+    "Rule": "Battlefield Environment (Combat Encounters)",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "6",
+    "Link": "HOWCE6"
+  },
+  {
+    "Rule": "Battlefield Scale and Boundaries (Combat Encounters)",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "6",
+    "Link": "HOWCE6"
+  },
+  {
+    "Rule": "Gear and Negations in Encounter Balance",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "6",
+    "Link": "HOWCE6"
+  },
+  {
+    "Rule": "Battlefield Visibility (Combat Encounters)",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "7",
+    "Link": "HOWCE7"
+  },
+  {
+    "Rule": "Lay of the Land (Footing, Obstacles, Relative Height)",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "7",
+    "Link": "HOWCE7"
+  },
+  {
+    "Rule": "To Map or Not to Map? (Theatre of the Mind vs. Tactical Combat)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "7",
+    "Link": "HOWCE7"
+  },
+  {
+    "Rule": "Mounts and Vehicles in Combat Encounters",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Mounts",
+      "Vehicles"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "8",
+    "Link": "HOWCE8"
+  },
+  {
+    "Rule": "Weather, Hazards, and Gravity on the Battlefield",
+    "Category": [
+      "Encounters",
+      "Combat",
+      "Environment",
+      "Hazard"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "8",
+    "Link": "HOWCE8"
+  },
+  {
+    "Rule": "But I'd Be Doing This! (Players Claiming Readiness Before an Ambush)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "9",
+    "Link": "HOWCE9"
+  },
+  {
+    "Rule": "Deliberate Ambush",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "9",
+    "Link": "HOWCE9"
+  },
+  {
+    "Rule": "Surprise Guidelines (Quick Contest of Stealth vs. Senses, Partial and Total Surprise)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "9",
+    "Link": "HOWCE9"
+  },
+  {
+    "Rule": "Hasty Ambush",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "10",
+    "Link": "HOWCE10"
+  },
+  {
+    "Rule": "Wandering Monsters (Random Encounters as Ambushes)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "10",
+    "Link": "HOWCE10"
+  },
+  {
+    "Rule": "What Were You Doing? (Location, Equipment, Posture, Maneuver When Combat Starts)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "10",
+    "Link": "HOWCE10"
+  },
+  {
+    "Rule": "Adjusting the Challenge Mid-Combat (Variable Gear, Variable Abilities, Hidden Danger)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "11",
+    "Link": "HOWCE11"
+  },
+  {
+    "Rule": "It's All Over but the Shouting (Collateral Damage to Objects After Combat)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "12",
+    "Link": "HOWCE12"
+  },
+  {
+    "Rule": "Meta-Violence (Luck, Buying Success, and Other Player Bailouts)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "12",
+    "Link": "HOWCE12"
+  },
+  {
+    "Rule": "Black Box Review (Summarizing Combat Outcomes)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "13",
+    "Link": "HOWCE13"
+  },
+  {
+    "Rule": "Looting After Combat",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "13",
+    "Link": "HOWCE13"
+  },
+  {
+    "Rule": "Time to Rest? (Recovery Between Combat Encounters)",
+    "Category": [
+      "Encounters",
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: Combat Encounters",
+    "Page": "13",
+    "Link": "HOWCE13"
+  },
+  {
+    "Rule": "Omnicompetence (Few PCs Covering Many Roles, With Great Ability Comes Great Power)",
+    "Category": [
+      "Characters",
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "4",
+    "Link": "HOWCH4"
+  },
+  {
+    "Rule": "The One-on-One Campaign (One Player, One GM)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "6",
+    "Link": "HOWCH6"
+  },
+  {
+    "Rule": "Multiple PCs per Player (Management, \"Main,\" and Hive-Mind Problems)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "7",
+    "Link": "HOWCH7"
+  },
+  {
+    "Rule": "Allies? (Do Extra PCs, NPC Extras, and GMPCs Cost Points as Allies?)",
+    "Category": [
+      "Characters",
+      "Traits"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "10",
+    "Link": "HOWCH10"
+  },
+  {
+    "Rule": "NPC Extras (Players Running Henchmen, Group Cohesion, \"Can I Keep Them?\")",
+    "Category": [
+      "NPCs",
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "10",
+    "Link": "HOWCH10"
+  },
+  {
+    "Rule": "GMPCs (GM-Run Player Characters)",
+    "Category": [
+      "NPCs",
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "12",
+    "Link": "HOWCH12"
+  },
+  {
+    "Rule": "The Talent Pool (Stronghold, Roster, and Rotating PCs)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "13",
+    "Link": "HOWCH13"
+  },
+  {
+    "Rule": "Facets and Aspects (Splitting a Few Heroes' Abilities Among Many PCs)",
+    "Category": [
+      "Characters",
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "17",
+    "Link": "HOWCH17"
+  },
+  {
+    "Rule": "Splitting the Party (Running Large Groups)",
+    "Category": [
+      "Characters"
+    ],
+    "Book": "How to Be a GURPS GM: Counting Heads",
+    "Page": "22",
+    "Link": "HOWCH22"
+  },
+  {
+    "Rule": "High-Powered Combat",
+    "Category": [
+      "Combat"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "4",
+    "Link": "HOWHPO4"
+  },
+  {
+    "Rule": "Metagame Traits vs. Impulse Buys (High-Powered Campaigns)",
+    "Category": [
+      "Character Points",
+      "Traits"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "4",
+    "Link": "HOWHPO4"
+  },
+  {
+    "Rule": "Starting Power Level for High-Powered Games (300-500 Points and Up)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "6",
+    "Link": "HOWHPO6"
+  },
+  {
+    "Rule": "Templates and Buckets (Point Allocation Guidelines for High-Point Characters)",
+    "Category": [
+      "Character Creation",
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "6",
+    "Link": "HOWHPO6"
+  },
+  {
+    "Rule": "Alternate Point Rewards (Character Growth in High-Powered Campaigns)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "8",
+    "Link": "HOWHPO8"
+  },
+  {
+    "Rule": "Skills vs. Wildcard Skills (High-Powered Characters)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "8",
+    "Link": "HOWHPO8"
+  },
+  {
+    "Rule": "Point Debt (Adding Forgotten Traits After Play Begins)",
+    "Category": [
+      "Character Points"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "9",
+    "Link": "HOWHPO9"
+  },
+  {
+    "Rule": "Super-Normal vs. Superpowered, and Unusual (Background) for Whom?",
+    "Category": [
+      "Traits",
+      "Powers"
+    ],
+    "Book": "How to Be a GURPS GM: High-Powered Origins",
+    "Page": "10",
+    "Link": "HOWHPO10"
+  },
+  {
+    "Rule": "Improvised NPCs (Roles, Not Rules, Names and Voices, \"Roll and Shout\")",
+    "Category": [
+      "NPCs"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "4",
+    "Link": "HOWI4"
+  },
+  {
+    "Rule": "Reactions for Improvised NPCs (Reaction Rolls)",
+    "Category": [
+      "NPCs",
+      "Influence"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "6",
+    "Link": "HOWI6"
+  },
+  {
+    "Rule": "Random vs. Improvised Encounters",
+    "Category": [
+      "Encounters"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "7",
+    "Link": "HOWI7"
+  },
+  {
+    "Rule": "Improvised Locations (Place Names, What's There, Location Stats)",
+    "Category": [
+      "Environment",
+      "Setting"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "8",
+    "Link": "HOWI8"
+  },
+  {
+    "Rule": "Improvised Items (What Are They Carrying?, What's in the Box?, Random Items)",
+    "Category": [
+      "Treasure",
+      "Gear"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "10",
+    "Link": "HOWI10"
+  },
+  {
+    "Rule": "Improvised Combat (Abstract Balance, Theatre of the Mind, Emergency Measures)",
+    "Category": [
+      "Combat",
+      "Encounters"
+    ],
+    "Book": "How to Be a GURPS GM: Improvising",
+    "Page": "12",
+    "Link": "HOWI12"
+  },
+  {
+    "Rule": "Read Rules, Not Titles (Commonly Misread Traits and Rules: Berserk, Unhealing, Warp, etc.)",
+    "Category": [
+      "Traits",
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: Managing Expectations",
+    "Page": "4",
+    "Link": "HOWME4"
+  },
+  {
+    "Rule": "You Get What You Pay For (Traits Do Only What They Say)",
+    "Category": [
+      "Traits"
+    ],
+    "Book": "How to Be a GURPS GM: Managing Expectations",
+    "Page": "6",
+    "Link": "HOWME6"
+  },
+  {
+    "Rule": "How Good Is Good? (Skill Levels, Success Odds, and Power Creep)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: Managing Expectations",
+    "Page": "9",
+    "Link": "HOWME9"
+  },
+  {
+    "Rule": "No Nuisance Rolls! (When Not to Call for Dice Rolls)",
+    "Category": [
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: Managing Expectations",
+    "Page": "10",
+    "Link": "HOWME10"
+  },
+  {
+    "Rule": "Managing Mini-Games (Self-Contained Subsystems in Play)",
+    "Category": [
+      "Activities"
+    ],
+    "Book": "How to Be a GURPS GM: Managing Expectations",
+    "Page": "13",
+    "Link": "HOWME13"
+  },
+  {
+    "Rule": "Lesser or Greater? (Dividing Lesser and Greater Effects by Path)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "3",
+    "Link": "HOWRPM3"
+  },
+  {
+    "Rule": "\"You Allowed That to Be a Lesser Effect!\" (Fixing Overpowered Spells)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "4",
+    "Link": "HOWRPM4"
+  },
+  {
+    "Rule": "Fairer Bonuses and Penalties (Bestows a Bonus or Penalty)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "4",
+    "Link": "HOWRPM4"
+  },
+  {
+    "Rule": "Spells Based on Technology Level (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "4",
+    "Link": "HOWRPM4"
+  },
+  {
+    "Rule": "Conjuring, Enhancing, and Modifying Weapons (Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Weapons"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "5",
+    "Link": "HOWRPM5"
+  },
+  {
+    "Rule": "Leeching Spells (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "5",
+    "Link": "HOWRPM5"
+  },
+  {
+    "Rule": "When to Add Damage (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "5",
+    "Link": "HOWRPM5"
+  },
+  {
+    "Rule": "When to Use Altered Traits (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "5",
+    "Link": "HOWRPM5"
+  },
+  {
+    "Rule": "\"Over Time\" Damage or Healing (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "6",
+    "Link": "HOWRPM6"
+  },
+  {
+    "Rule": "Margin-Based Effects (Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "6",
+    "Link": "HOWRPM6"
+  },
+  {
+    "Rule": "Buffing Spells Stacking Limit (Optional Rule, Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "7",
+    "Link": "HOWRPM7"
+  },
+  {
+    "Rule": "Limiting World-Changing Spells (Fairy Gold and Similar Abuses)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "7",
+    "Link": "HOWRPM7"
+  },
+  {
+    "Rule": "Magical Skills (Ritual Path Magic Spell Familiarity)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "7",
+    "Link": "HOWRPM7"
+  },
+  {
+    "Rule": "Spell Familiarities (Optional Rule, Ritual Path Magic)",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "7",
+    "Link": "HOWRPM7"
+  },
+  {
+    "Rule": "Controlled (New Spell Modifier, Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "8",
+    "Link": "HOWRPM8"
+  },
+  {
+    "Rule": "Summoned (New Spell Modifier, Ritual Path Magic)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "8",
+    "Link": "HOWRPM8"
+  },
+  {
+    "Rule": "Ritual Path Magic Ultra-Lite (Quick-Start Energy Cost Guidelines)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "9",
+    "Link": "HOWRPM9"
+  },
+  {
+    "Rule": "Agony (Ritual: Greater Destroy Body + Lesser Destroy Body, 126 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Blight (Ritual: Greater Destroy Body, 66 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Burning Blade (Ritual: Greater Create Energy, 75 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Capturing Roots (Ritual: Lesser Control Body, 36 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Fortuitous Weapon (Ritual: Lesser Control Chance, 37 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Resurgence (Ritual: Greater Restore Body, 120 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
+    "Rule": "Soul-Eater (Ritual: Lesser Transform Body ×2, 40 Energy)",
+    "Category": [
+      "Spells",
+      "Magic"
+    ],
+    "Book": "How to Be a GURPS GM: Ritual Path Magic",
+    "Page": "10",
+    "Link": "HOWRPM10"
+  },
+  {
     "Rule": "Infinite Worlds Glossary",
     "Category": [
       "Reference"
@@ -117066,6 +118228,727 @@
     "Book": "Loadouts: Monster Hunters",
     "Page": "24",
     "Link": "LOMH24"
+  },
+  {
+    "Rule": "Gearing Up (Starship Crew Loadouts)",
+    "Category": [
+      "Gear",
+      "Reference",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "4",
+    "Link": "LOSC4"
+  },
+  {
+    "Rule": "How to Read the Loadouts (Starship Crew)",
+    "Category": [
+      "Gear",
+      "Reference",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "4",
+    "Link": "LOSC4"
+  },
+  {
+    "Rule": "Spacer Basic Kit (TL9)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "6",
+    "Link": "LOSC6"
+  },
+  {
+    "Rule": "Commander Loadout (TL9, Wealthy Captain, Multi-Role Commander)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "7",
+    "Link": "LOSC7"
+  },
+  {
+    "Rule": "Lenses for Any Kit (TL9, Computer Workhorse, Planetary Survival, Armed, etc.)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "7",
+    "Link": "LOSC7"
+  },
+  {
+    "Rule": "Power Cells (Starship Crew Loadouts)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "7",
+    "Link": "LOSC7"
+  },
+  {
+    "Rule": "Friendly Fire Control Lens (TL9+, Starship Crew)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "8",
+    "Link": "LOSC8"
+  },
+  {
+    "Rule": "Magazine Costs and Weights (Starship Crew)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "8",
+    "Link": "LOSC8"
+  },
+  {
+    "Rule": "Where Are the Weapons? (Starship Crew Loadouts)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "8",
+    "Link": "LOSC8"
+  },
+  {
+    "Rule": "Helmsman Loadout (TL9, Multi-Role Helmsman)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "9",
+    "Link": "LOSC9"
+  },
+  {
+    "Rule": "Maps in the Space Age (Cartographer Lens)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "9",
+    "Link": "LOSC9"
+  },
+  {
+    "Rule": "Operations Officer Loadout (TL9, Hacker, Multi-Role Operations Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "9",
+    "Link": "LOSC9"
+  },
+  {
+    "Rule": "Demolitions (Demolition Lens, Starship Crew)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "10",
+    "Link": "LOSC10"
+  },
+  {
+    "Rule": "Tactical Officer Loadout (TL9, Multi-Role Tactical Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "10",
+    "Link": "LOSC10"
+  },
+  {
+    "Rule": "Useful Software at TL9",
+    "Category": [
+      "Gear",
+      "Software",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "10",
+    "Link": "LOSC10"
+  },
+  {
+    "Rule": "Engineer Loadout (TL9, Multi-Role Engineer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "11",
+    "Link": "LOSC11"
+  },
+  {
+    "Rule": "Gizmos and Gadgets Aplenty (Undocumented Features)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "11",
+    "Link": "LOSC11"
+  },
+  {
+    "Rule": "Medical Officer Loadout (TL9, Multi-Role Medical Officer)",
+    "Category": [
+      "Gear",
+      "Medical",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "11",
+    "Link": "LOSC11"
+  },
+  {
+    "Rule": "First Aid (First Aid Lens, Starship Crew)",
+    "Category": [
+      "Gear",
+      "Medical",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "12",
+    "Link": "LOSC12"
+  },
+  {
+    "Rule": "Science Officer Loadout (TL9, Multi-Role Science Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "12",
+    "Link": "LOSC12"
+  },
+  {
+    "Rule": "Combining Containers (Space-Saver Lenses)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "13",
+    "Link": "LOSC13"
+  },
+  {
+    "Rule": "Security Officer Loadout (TL9, Weapon Lenses, Battlesuit Trooper, Multi-Role)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "13",
+    "Link": "LOSC13"
+  },
+  {
+    "Rule": "Loadmaster Loadout (TL9, Loader Operator, Multi-Role Loadmaster)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "15",
+    "Link": "LOSC15"
+  },
+  {
+    "Rule": "Hospitality Staff (Hospitality Staff Lens)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "16",
+    "Link": "LOSC16"
+  },
+  {
+    "Rule": "Steward Loadout (TL9, Ship's Cook, Ship's Counselor, Multi-Role Steward)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "16",
+    "Link": "LOSC16"
+  },
+  {
+    "Rule": "Spacer Basic Kit (TL10)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "17",
+    "Link": "LOSC17"
+  },
+  {
+    "Rule": "Lenses for Any Kit (TL10, Computer Workhorse, Planetary Survival, Armed, etc.)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "18",
+    "Link": "LOSC18"
+  },
+  {
+    "Rule": "Commander Loadout (TL10, Wealthy Captain, Multi-Role Commander)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "19",
+    "Link": "LOSC19"
+  },
+  {
+    "Rule": "Helmsman Loadout (TL10, Multi-Role Helmsman)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "19",
+    "Link": "LOSC19"
+  },
+  {
+    "Rule": "Operations Officer Loadout (TL10, Hacker, Multi-Role Operations Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "20",
+    "Link": "LOSC20"
+  },
+  {
+    "Rule": "Tactical Officer Loadout (TL10, Multi-Role Tactical Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "20",
+    "Link": "LOSC20"
+  },
+  {
+    "Rule": "Useful Software at TL10",
+    "Category": [
+      "Gear",
+      "Software",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "20",
+    "Link": "LOSC20"
+  },
+  {
+    "Rule": "Demolition Lens (TL10, Starship Crew)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "21",
+    "Link": "LOSC21"
+  },
+  {
+    "Rule": "Engineer Loadout (TL10, Multi-Role Engineer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "21",
+    "Link": "LOSC21"
+  },
+  {
+    "Rule": "Medical Officer Loadout (TL10, Superscience Medical Officer, Multi-Role Medical Officer)",
+    "Category": [
+      "Gear",
+      "Medical",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "21",
+    "Link": "LOSC21"
+  },
+  {
+    "Rule": "Science Officer Loadout (TL10, Multi-Role Science Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "22",
+    "Link": "LOSC22"
+  },
+  {
+    "Rule": "Security Officer Loadout (TL10, Weapon Lenses, Battlesuit Trooper, Multi-Role)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "23",
+    "Link": "LOSC23"
+  },
+  {
+    "Rule": "Loadmaster Loadout (TL10, Loader Operator, Multi-Role Loadmaster)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "25",
+    "Link": "LOSC25"
+  },
+  {
+    "Rule": "Steward Loadout (TL10, Ship's Cook, Ship's Counselor, Multi-Role Steward)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "25",
+    "Link": "LOSC25"
+  },
+  {
+    "Rule": "That's Entertainment! (Ship's MC Lens)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "26",
+    "Link": "LOSC26"
+  },
+  {
+    "Rule": "Spacer Basic Kit (TL11)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "27",
+    "Link": "LOSC27"
+  },
+  {
+    "Rule": "Fabricators: Gear Made to Order (Replicators)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "28",
+    "Link": "LOSC28"
+  },
+  {
+    "Rule": "Lenses for Any Kit (TL11, Computer Workhorse, Planetary Survival, Armed, etc.)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "28",
+    "Link": "LOSC28"
+  },
+  {
+    "Rule": "Commander Loadout (TL11, Wealthy Captain, Multi-Role Commander)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "29",
+    "Link": "LOSC29"
+  },
+  {
+    "Rule": "Helmsman Loadout (TL11, Multi-Role Helmsman)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "29",
+    "Link": "LOSC29"
+  },
+  {
+    "Rule": "Operations Officer Loadout (TL11, Hacker, Superscience Hacker, Multi-Role Operations Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "30",
+    "Link": "LOSC30"
+  },
+  {
+    "Rule": "Useful Software at TL11",
+    "Category": [
+      "Gear",
+      "Software",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "30",
+    "Link": "LOSC30"
+  },
+  {
+    "Rule": "Engineer Loadout (TL11, Multi-Role Engineer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "31",
+    "Link": "LOSC31"
+  },
+  {
+    "Rule": "Tactical Officer Loadout (TL11, Superscience Tactical Officer, Multi-Role Tactical Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "31",
+    "Link": "LOSC31"
+  },
+  {
+    "Rule": "Medical Officer Loadout (TL11, Superscience Medical Officer, Multi-Role Medical Officer)",
+    "Category": [
+      "Gear",
+      "Medical",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "32",
+    "Link": "LOSC32"
+  },
+  {
+    "Rule": "Science Officer Loadout (TL11, Superscience Science Officer, Multi-Role Science Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "33",
+    "Link": "LOSC33"
+  },
+  {
+    "Rule": "Security Officer Loadout (TL11, Weapon Lenses, Battlesuit Trooper, Multi-Role)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "34",
+    "Link": "LOSC34"
+  },
+  {
+    "Rule": "Loadmaster Loadout (TL11, Loader Operator, Superscience Loadmaster, Multi-Role Loadmaster)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "36",
+    "Link": "LOSC36"
+  },
+  {
+    "Rule": "Steward Loadout (TL11, Chef, Ship's Counselor, Multi-Role Steward)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "36",
+    "Link": "LOSC36"
+  },
+  {
+    "Rule": "Spacer Basic Kit (TL12)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "38",
+    "Link": "LOSC38"
+  },
+  {
+    "Rule": "Lenses for Any Kit (TL12, Computer Workhorse, Planetary Survival, Armed, etc.)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "39",
+    "Link": "LOSC39"
+  },
+  {
+    "Rule": "Commander Loadout (TL12, Wealthy Captain, Superscience Wealthy Captain, Multi-Role Commander)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "40",
+    "Link": "LOSC40"
+  },
+  {
+    "Rule": "Helmsman Loadout (TL12, Multi-Role Helmsman)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "41",
+    "Link": "LOSC41"
+  },
+  {
+    "Rule": "Operations Officer Loadout (TL12, Hacker, Superscience Hacker, Multi-Role Operations Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "41",
+    "Link": "LOSC41"
+  },
+  {
+    "Rule": "Tactical Officer Loadout (TL12, Superscience Tactical Officer, Multi-Role Tactical Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "42",
+    "Link": "LOSC42"
+  },
+  {
+    "Rule": "Useful Software at TL12",
+    "Category": [
+      "Gear",
+      "Software",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "42",
+    "Link": "LOSC42"
+  },
+  {
+    "Rule": "Demolition Lens (TL12, Starship Crew)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "43",
+    "Link": "LOSC43"
+  },
+  {
+    "Rule": "Engineer Loadout (TL12, Superscience Engineer, Multi-Role Engineer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "43",
+    "Link": "LOSC43"
+  },
+  {
+    "Rule": "Medical Officer Loadout (TL12, Superscience Medical Officer, Multi-Role Medical Officer)",
+    "Category": [
+      "Gear",
+      "Medical",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "43",
+    "Link": "LOSC43"
+  },
+  {
+    "Rule": "Science Officer Loadout (TL12, Superscience Science Officer, Multi-Role Science Officer)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "44",
+    "Link": "LOSC44"
+  },
+  {
+    "Rule": "Security Officer Loadout (TL12, Weapon Lenses, Superscience, Battlesuit Trooper, Multi-Role)",
+    "Category": [
+      "Gear",
+      "Weapons",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "45",
+    "Link": "LOSC45"
+  },
+  {
+    "Rule": "Omni-Equipped (Omnicompetent Lens, TL12^)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "46",
+    "Link": "LOSC46"
+  },
+  {
+    "Rule": "Loadmaster Loadout (TL12, Superscience Loadmaster, Multi-Role Loadmaster)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "47",
+    "Link": "LOSC47"
+  },
+  {
+    "Rule": "Steward Loadout (TL12, Chef, Ship's Counselor, Multi-Role Steward)",
+    "Category": [
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "48",
+    "Link": "LOSC48"
+  },
+  {
+    "Rule": "Starship Crew Equipment Sheets (Printable Kit Lists by TL)",
+    "Category": [
+      "Reference",
+      "Gear",
+      "Space"
+    ],
+    "Book": "Loadouts: Starship Crew",
+    "Page": "49",
+    "Link": "LOSC49"
   },
   {
     "Rule": "Bonesetting Hard Technique",
@@ -227697,6 +229580,396 @@
     "Book": "Thaumatology",
     "Page": "261",
     "Link": "T261"
+  },
+  {
+    "Rule": "Conversion Between Path/Book Magic Traditions",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "16",
+    "Link": "TAG16"
+  },
+  {
+    "Rule": "Invocationism (Path/Book Magic Tradition)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "17",
+    "Link": "TAG17"
+  },
+  {
+    "Rule": "Ritual Witchcraft (Path/Book Magic Tradition)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "17",
+    "Link": "TAG17"
+  },
+  {
+    "Rule": "Diabolism (Path/Book Magic Tradition)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "18",
+    "Link": "TAG18"
+  },
+  {
+    "Rule": "Known Diabolism Books (The Hierarch, The Razor's Edge, The Seventh Text, and Others)",
+    "Category": [
+      "Magic",
+      "Treasure"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "18",
+    "Link": "TAG18"
+  },
+  {
+    "Rule": "Laboratory Alchemy (Age of Gold)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "19",
+    "Link": "TAG19"
+  },
+  {
+    "Rule": "Magical \"Herbalism\" (Herb Lore in Age of Gold)",
+    "Category": [
+      "Alchemy",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "19",
+    "Link": "TAG19"
+  },
+  {
+    "Rule": "Weird Science (Where Technology Meets Alchemy)",
+    "Category": [
+      "Skills",
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "20",
+    "Link": "TAG20"
+  },
+  {
+    "Rule": "Magical \"Supers\" (Superhuman Mystery Men)",
+    "Category": [
+      "Powers",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "21",
+    "Link": "TAG21"
+  },
+  {
+    "Rule": "Personal Transformation (Internalizing the Philosopher's Stone)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "21",
+    "Link": "TAG21"
+  },
+  {
+    "Rule": "Ancient Artifacts (Magical Devices as Power Sources)",
+    "Category": [
+      "Powers",
+      "Treasure"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "22",
+    "Link": "TAG22"
+  },
+  {
+    "Rule": "The Alchemically Transformed (Alchemical Origins for Superpowers)",
+    "Category": [
+      "Powers",
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "22",
+    "Link": "TAG22"
+  },
+  {
+    "Rule": "Spirit-Assisted Spell Magic (\"Cooperative\" Spirits, Spells Granted and Cast)",
+    "Category": [
+      "Magic",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "23",
+    "Link": "TAG23"
+  },
+  {
+    "Rule": "Petty Demon",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "24",
+    "Link": "TAG24"
+  },
+  {
+    "Rule": "Arch-Demon",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "25",
+    "Link": "TAG25"
+  },
+  {
+    "Rule": "\"Leader and Assistants\" Teams (Mystery Man Leader, Pulp Adventurer Assistants)",
+    "Category": [
+      "Character Creation"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "27",
+    "Link": "TAG27"
+  },
+  {
+    "Rule": "Magical School Familiarity (Perk)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "29",
+    "Link": "TAG29"
+  },
+  {
+    "Rule": "Style Familiarity (Perk)",
+    "Category": [
+      "Traits",
+      "Styles"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "29",
+    "Link": "TAG29"
+  },
+  {
+    "Rule": "Unrealized Potential (Perk, 1-Point Deposit Toward Magery)",
+    "Category": [
+      "Traits",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "29",
+    "Link": "TAG29"
+  },
+  {
+    "Rule": "Power Level and Enemies (Pulp Adventurers and Mystery Men)",
+    "Category": [
+      "Character Points",
+      "Character Creation"
+    ],
+    "Book": "Thaumatology: Age of Gold",
+    "Page": "39",
+    "Link": "TAG39"
+  },
+  {
+    "Rule": "Medicine and Physician Skill (TL4 Physician in Alchemical Baroque)",
+    "Category": [
+      "Medical",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "5",
+    "Link": "TAB5"
+  },
+  {
+    "Rule": "Formal Magic (Matter and Spirit Magic, Path/Book Magic in Alchemical Baroque)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "10",
+    "Link": "TAB10"
+  },
+  {
+    "Rule": "Known Paths (Path Restrictions and Variants in Alchemical Baroque)",
+    "Category": [
+      "Magic"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "11",
+    "Link": "TAB11"
+  },
+  {
+    "Rule": "Magic Items (Alchemical Baroque)",
+    "Category": [
+      "Magic",
+      "Treasure"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "11",
+    "Link": "TAB11"
+  },
+  {
+    "Rule": "Ritual Magic (Witchcraft) and Ritual Magic (Esoteric Philosophy) Specialties",
+    "Category": [
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "11",
+    "Link": "TAB11"
+  },
+  {
+    "Rule": "Alchemy and Herb Lore Variant Rules (Skill Limits, Herbal Elixir Costs)",
+    "Category": [
+      "Alchemy",
+      "Magic",
+      "Skills"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "12",
+    "Link": "TAB12"
+  },
+  {
+    "Rule": "Other Optional Alchemy Rules (Libraries, Formularies, and Research)",
+    "Category": [
+      "Alchemy"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "12",
+    "Link": "TAB12"
+  },
+  {
+    "Rule": "Flying Vehicles (Alchemical Baroque)",
+    "Category": [
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "13",
+    "Link": "TAB13"
+  },
+  {
+    "Rule": "Levitational Salts (Alchemical Preparation, $3,700 per Dose)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "13",
+    "Link": "TAB13"
+  },
+  {
+    "Rule": "Specific Elixir Variants (Unguents, Unreliable Youth and Regeneration, Dragonslaying)",
+    "Category": [
+      "Alchemy",
+      "Consumables"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "13",
+    "Link": "TAB13"
+  },
+  {
+    "Rule": "The Power of Faith (Religious Symbols and Holy Ground vs. Spirits and Devils)",
+    "Category": [
+      "Divinity",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "14",
+    "Link": "TAB14"
+  },
+  {
+    "Rule": "Ghosts (Alchemical Baroque)",
+    "Category": [
+      "Spirits",
+      "Undead"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "15",
+    "Link": "TAB15"
+  },
+  {
+    "Rule": "Fairy Queens (460 Points)",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "16",
+    "Link": "TAB16"
+  },
+  {
+    "Rule": "Flower Fairies (241 Points)",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "16",
+    "Link": "TAB16"
+  },
+  {
+    "Rule": "Intangible Fairy (New Meta-Trait) [252]",
+    "Category": [
+      "Traits",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "16",
+    "Link": "TAB16"
+  },
+  {
+    "Rule": "Known-Lands Sapient Cat (-33-Point Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Creatures"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "17",
+    "Link": "TAB17"
+  },
+  {
+    "Rule": "Ogres (63-Point Racial Template)",
+    "Category": [
+      "Racial Template",
+      "Creatures"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "17",
+    "Link": "TAB17"
+  },
+  {
+    "Rule": "Arcane and Nature Spirits",
+    "Category": [
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "18",
+    "Link": "TAB18"
+  },
+  {
+    "Rule": "Devils (Alchemical Baroque)",
+    "Category": [
+      "Spirits",
+      "Creatures"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "18",
+    "Link": "TAB18"
+  },
+  {
+    "Rule": "Supernatural Animals (Fairies in Animal Form)",
+    "Category": [
+      "Creatures",
+      "Spirits"
+    ],
+    "Book": "Thaumatology: Alchemical Baroque",
+    "Page": "18",
+    "Link": "TAB18"
   },
   {
     "Rule": "Chi",
