@@ -113188,6 +113188,999 @@
     "Link": "HTEE51"
   },
   {
+    "Rule": "Firearms and the Law (Pulp-Era Control Ratings for Firearms)",
+    "Category": [
+      "Weapons",
+      "Setting"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "4",
+    "Link": "HTPG1:4"
+  },
+  {
+    "Rule": "Shopping Spree (Converting $ to Historical Dollars, Decorated Guns)",
+    "Category": [
+      "Weapons",
+      "Currency"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "5",
+    "Link": "HTPG1:5"
+  },
+  {
+    "Rule": "Non-Repeating Pistols (TL6, Remington Model 95 Double-Derringer, Mossberg Brownie)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "6",
+    "Link": "HTPG1:6"
+  },
+  {
+    "Rule": "Pulp Guns Slang",
+    "Category": [
+      "Setting"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "6",
+    "Link": "HTPG1:6"
+  },
+  {
+    "Rule": "Non-Repeating Pistols Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "7",
+    "Link": "HTPG1:7"
+  },
+  {
+    "Rule": "Revolvers (TL5-6, Colt .45 SAA, Chamelot-Delvigne Mle 1874, H&R Young America)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "7",
+    "Link": "HTPG1:7"
+  },
+  {
+    "Rule": "Revolvers (TL6, S&W .38 Safety Hammerless)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "7",
+    "Link": "HTPG1:7"
+  },
+  {
+    "Rule": "Hammerless Handguns (Pulp-Era Revolvers)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "8",
+    "Link": "HTPG1:8"
+  },
+  {
+    "Rule": "Revolvers (TL6, MAS Mle 1892, Galand Velo-Dog, Iver Johnson .32 Safety Automatic Hammerless)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "8",
+    "Link": "HTPG1:8"
+  },
+  {
+    "Rule": "Revolvers (TL6, Webley Mk III Police & Civilian, S&W .32 Hand-Ejector)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "8",
+    "Link": "HTPG1:8"
+  },
+  {
+    "Rule": "Fitz Special (Colt Revolver Concealed-Carry Conversion)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "9",
+    "Link": "HTPG1:9"
+  },
+  {
+    "Rule": "Revolvers (TL6, Nagant R-1895, Rast & Gasser M.98, Colt .45 New Service)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "9",
+    "Link": "HTPG1:9"
+  },
+  {
+    "Rule": "Driven to Tears (Muzzle Blast Tear Gas Ammunition, LECCO Tear Gas Pen, Federal Gas Billy)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "10",
+    "Link": "HTPG1:10"
+  },
+  {
+    "Rule": "Revolvers (TL6, Webley-Fosbery Automatic Mk I, S&W .22 LadySmith, S&W .38 Military & Police)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "10",
+    "Link": "HTPG1:10"
+  },
+  {
+    "Rule": "Revolvers (TL6, Colt .38 Police Positive Special, S&W .44 Hand-Ejector, HDH Mitrailleuse)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "11",
+    "Link": "HTPG1:11"
+  },
+  {
+    "Rule": "Revolvers (TL6, Pickert Arminius Modell 10, Colt .32 Pocket Positive)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "11",
+    "Link": "HTPG1:11"
+  },
+  {
+    "Rule": "Revolvers (TL6, Webley Mk VI, Colt .38 Banker's Special, Colt .38 Official Police)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "12",
+    "Link": "HTPG1:12"
+  },
+  {
+    "Rule": "Revolvers Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "12",
+    "Link": "HTPG1:12"
+  },
+  {
+    "Rule": "Cottrell Flashlight Revolver (Flashlight Revolver)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "13",
+    "Link": "HTPG1:13"
+  },
+  {
+    "Rule": "Revolvers (TL6, Colt .38 Detective Special, Iver Johnson Protector, S&W .357 Magnum)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "13",
+    "Link": "HTPG1:13"
+  },
+  {
+    "Rule": "Revolvers (TL6, Enfield Number 2 Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "13",
+    "Link": "HTPG1:13"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Mauser C96)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "13",
+    "Link": "HTPG1:13"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, FN-Browning Mle 1900)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "14",
+    "Link": "HTPG1:14"
+  },
+  {
+    "Rule": "The Boxed Cannon (Mauser C96 in China)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "14",
+    "Link": "HTPG1:14"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, FN-Browning Mle 1903, Colt .32 Pocket, Webley & Scott M.P. Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "15",
+    "Link": "HTPG1:15"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, FN-Browning Mle 1906)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "15",
+    "Link": "HTPG1:15"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Rheinmetall-Dreyse M07, Savage Model 1907, Luger P08 Parabellum)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "16",
+    "Link": "HTPG1:16"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Webley & Scott Military & Police)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "16",
+    "Link": "HTPG1:16"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, FN-Browning Mle 1910, Colt .45 Government)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "17",
+    "Link": "HTPG1:17"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Webley & Scott .455 SL Mk I, Walther Mod 4, Steyr M.12)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "17",
+    "Link": "HTPG1:17"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Sauer Selbstladepistole, Mauser C14)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "18",
+    "Link": "HTPG1:18"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Pfannl Kolibri, Beretta Mod 15, Colt Woodsman)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "19",
+    "Link": "HTPG1:19"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Remington Model 51, Walther Modell 8, Ortgies Selbstladepistole)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "19",
+    "Link": "HTPG1:19"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Unceta Astra Mod 400)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "19",
+    "Link": "HTPG1:19"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Gabilondo Llama Plus Ultra)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "20",
+    "Link": "HTPG1:20"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Lignose Einhand-Pistole Modell 3A, Menz Liliput)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "20",
+    "Link": "HTPG1:20"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Nambu Taishou 14 Shiki, CZ Pi vz. 27, Walther PPK)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "20",
+    "Link": "HTPG1:20"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL6, Nambu 94 Shiki, FN-Browning High Power)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "21",
+    "Link": "HTPG1:21"
+  },
+  {
+    "Rule": "Semiautomatic Pistols Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "21",
+    "Link": "HTPG1:21"
+  },
+  {
+    "Rule": "Semiautomatic Pistols (TL7, Walther HP)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "22",
+    "Link": "HTPG1:22"
+  },
+  {
+    "Rule": "Shotguns (TL6, Colt Model 1878, Greener F35 Far-Killer, H&H Paradox Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "22",
+    "Link": "HTPG1:22"
+  },
+  {
+    "Rule": "Shotguns (TL6, Winchester Model 1887, Winchester Model 97)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "22",
+    "Link": "HTPG1:22"
+  },
+  {
+    "Rule": "Exotic Shotgun Ammo (Pulp Era, Wooden Slug TL3, Wire Shot TL6)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "23",
+    "Link": "HTPG1:23"
+  },
+  {
+    "Rule": "Shotguns (TL6, FN-Browning Auto-5)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "23",
+    "Link": "HTPG1:23"
+  },
+  {
+    "Rule": "Shotgun Chokes (Pulp Era)",
+    "Category": [
+      "Weapons",
+      "Combat"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "24",
+    "Link": "HTPG1:24"
+  },
+  {
+    "Rule": "Shotguns (TL6, H&R Model 8 Standard, Marble Model 1908 Game Getter, Merkel Modell 145)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "24",
+    "Link": "HTPG1:24"
+  },
+  {
+    "Rule": "Shotguns (TL6, Remington Model 17, LeFever Nitro Special, Ithaca Auto & Burglar)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "25",
+    "Link": "HTPG1:25"
+  },
+  {
+    "Rule": "Shotguns (TL6, Winchester Model 12, Greener Police Gun Mk I, H&R Handy-Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "25",
+    "Link": "HTPG1:25"
+  },
+  {
+    "Rule": "Shotguns (TL6, Ithaca NID Field Grade, Marlin Lever-Action, Winchester Model 21)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "26",
+    "Link": "HTPG1:26"
+  },
+  {
+    "Rule": "Shotguns (TL6, Remington Model 32, Manville M12)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "26",
+    "Link": "HTPG1:26"
+  },
+  {
+    "Rule": "Shotguns Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "27",
+    "Link": "HTPG1:27"
+  },
+  {
+    "Rule": "Submachine Guns (TL6, Bergmann MP18/I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "27",
+    "Link": "HTPG1:27"
+  },
+  {
+    "Rule": "Submachine Guns (TL6, Beretta Mod 18, Auto-Ordnance Model 1921)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "28",
+    "Link": "HTPG1:28"
+  },
+  {
+    "Rule": "Submachine Guns (TL6, Steyr-Solothurn S1-100, ERMA EMP, Tikkakoski KP/31 Suomi)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "30",
+    "Link": "HTPG1:30"
+  },
+  {
+    "Rule": "The Cutts Compensator (Recoil-Reducing Muzzle Attachment)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "30",
+    "Link": "HTPG1:30"
+  },
+  {
+    "Rule": "Submachine Guns (TL6, Bergmann MP34/I, SIG MKMO, ZiD PPD-34)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "31",
+    "Link": "HTPG1:31"
+  },
+  {
+    "Rule": "Submachine Guns Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "31",
+    "Link": "HTPG1:31"
+  },
+  {
+    "Rule": "Ammunition Tables (Handguns and Submachine Guns, Shotguns, Rifled Combination Guns)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "32",
+    "Link": "HTPG1:32"
+  },
+  {
+    "Rule": "Explosives (Pulp Era, Dynamite, Black Powder, Nitroglycerin)",
+    "Category": [
+      "Weapons",
+      "Gear"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "32",
+    "Link": "HTPG1:32"
+  },
+  {
+    "Rule": "Gun Cases and Load-Bearing Equipment (Pulp Era)",
+    "Category": [
+      "Gear",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 1",
+    "Page": "33",
+    "Link": "HTPG1:33"
+  },
+  {
+    "Rule": "Rifles (TL6, Lebel Mle 1886)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "4",
+    "Link": "HTPG2:4"
+  },
+  {
+    "Rule": "Assembling a Take-Down Gun (20 Seconds, IQ-Based Guns (Rifle) or Armoury)",
+    "Category": [
+      "Weapons",
+      "Skills"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "5",
+    "Link": "HTPG2:5"
+  },
+  {
+    "Rule": "Rifles (TL6, Mannlicher-Carcano Mod 91, Winchester Model 92, Winchester Model 94)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "5",
+    "Link": "HTPG2:5"
+  },
+  {
+    "Rule": "Rifles (TL6, Winchester Model 86 Extra Lightweight, Savage Model 99A, Mauser Gew98)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "6",
+    "Link": "HTPG2:6"
+  },
+  {
+    "Rule": "Rifles (TL6, Winchester Model 03, H&H Royal Double-Express, Winchester Model 95)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "7",
+    "Link": "HTPG2:7"
+  },
+  {
+    "Rule": "Rifles (TL6, Mannlicher-Schönauer Modell 1903, Winchester Model 06, Remington Model 8)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "8",
+    "Link": "HTPG2:8"
+  },
+  {
+    "Rule": "Rifles (TL6, Springfield M1903)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "8",
+    "Link": "HTPG2:8"
+  },
+  {
+    "Rule": "Rifles (TL6, Arisaka Meiji 38 Shiki Shoujuu, Enfield SMLE Mk III, Winchester Model 07)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "9",
+    "Link": "HTPG2:9"
+  },
+  {
+    "Rule": "Rifles (TL6, Rigby Best Quality Double, SIG-Mondragon Mod 1908)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "10",
+    "Link": "HTPG2:10"
+  },
+  {
+    "Rule": "Rifles (TL6, Sestrorests AVF-16, Enfield M1917)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "10",
+    "Link": "HTPG2:10"
+  },
+  {
+    "Rule": "Rifles (TL6, Stevens Number 14 1/2 Little Scout, H&H Best Quality Magazine Rifle)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "10",
+    "Link": "HTPG2:10"
+  },
+  {
+    "Rule": "Rifles (TL6, Mauser Tank-Gewehr 18, Browning M1918 BAR)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "11",
+    "Link": "HTPG2:11"
+  },
+  {
+    "Rule": "Exotic Rifle and MG Ammo (Pulp Era)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "12",
+    "Link": "HTPG2:12"
+  },
+  {
+    "Rule": "Rifles (TL6, Greener Light Harpoon Gun Mk II, Mauser Modell 10E)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "12",
+    "Link": "HTPG2:12"
+  },
+  {
+    "Rule": "Rifles (TL6, Mannlicher-Schönauer Grosswildbüchse, Savage Model 23A)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "13",
+    "Link": "HTPG2:13"
+  },
+  {
+    "Rule": "Rifles (TL6, Steyr-Solothurn S18-100)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "13",
+    "Link": "HTPG2:13"
+  },
+  {
+    "Rule": "Rifles (TL6, Winchester Model 54 Sporter, Savage Model 45 Super, ZB ZH29, Remington Model 34)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "13",
+    "Link": "HTPG2:13"
+  },
+  {
+    "Rule": "Rifles Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "14",
+    "Link": "HTPG2:14"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Madsen M/03)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "15",
+    "Link": "HTPG2:15"
+  },
+  {
+    "Rule": "Rifles (TL6, Kokura 97 Shiki Jidouhou)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "15",
+    "Link": "HTPG2:15"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Maxim MG08, TOZ PM-1910)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "16",
+    "Link": "HTPG2:16"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Steyr-Schwarzlose M.07/12, Vickers Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "17",
+    "Link": "HTPG2:17"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Colt Model 1914, FIAT-Revelli Mod 14, Hotchkiss Mle 1914)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "18",
+    "Link": "HTPG2:18"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, BSA Lewis Mk I, FIAT-Villar Perosa Mod 15)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "19",
+    "Link": "HTPG2:19"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, CSRG Mle 1915 Chauchat, Hotchkiss Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "20",
+    "Link": "HTPG2:20"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Browning M1917, Nambu Taishou 11 Shiki Kikanjuu)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "21",
+    "Link": "HTPG2:21"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Oerlikon Typ L, Browning M1921)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "22",
+    "Link": "HTPG2:22"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, ZB ZB26, SIG KE7, Vickers-Berthier Mk I, ZiD DP)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "23",
+    "Link": "HTPG2:23"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Steyr-Solothurn S2-200)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "24",
+    "Link": "HTPG2:24"
+  },
+  {
+    "Rule": "Military Surplus (Bannerman and Pulp-Era Surplus Weapons)",
+    "Category": [
+      "Weapons",
+      "Resources"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "24",
+    "Link": "HTPG2:24"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, Breda Mod 30, Simson-Dreyse MG13, Browning M1919A4)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "25",
+    "Link": "HTPG2:25"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "26",
+    "Link": "HTPG2:26"
+  },
+  {
+    "Rule": "Machine Guns and Autocannon (TL6, TOZ ShKAS, Rheinmetall 2cm FlAK30, Ikaria-Oerlikon MG-FF)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "27",
+    "Link": "HTPG2:27"
+  },
+  {
+    "Rule": "The Electric Machine Gun (Rigsby Electric Gun, 20mm)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "27",
+    "Link": "HTPG2:27"
+  },
+  {
+    "Rule": "Cannon (TL6, Hotchkiss 6-pdr 7-cwt Q.F. Mk II, APX Mle 1916TRP)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "28",
+    "Link": "HTPG2:28"
+  },
+  {
+    "Rule": "Cannon Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "28",
+    "Link": "HTPG2:28"
+  },
+  {
+    "Rule": "Grenade Launchers Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "28",
+    "Link": "HTPG2:28"
+  },
+  {
+    "Rule": "Grenade Launcher Ammo (Pulp Era, Early Liquid, Muzzle Blast Tear Gas)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "29",
+    "Link": "HTPG2:29"
+  },
+  {
+    "Rule": "Grenade Launchers (TL6, Manville Machine Gas Projector)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "29",
+    "Link": "HTPG2:29"
+  },
+  {
+    "Rule": "Grenade Launchers (TL6, Walther Leuchtpistole, Federal Model 201-Z Gas Riot Gun)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "29",
+    "Link": "HTPG2:29"
+  },
+  {
+    "Rule": "Grenade Launchers (TL6, Webley & Scott Number 1 Mk I, Remington MK III)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "29",
+    "Link": "HTPG2:29"
+  },
+  {
+    "Rule": "Hand Grenades (TL6, Stielhandgranate, Mills Number 36M Mk I)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "30",
+    "Link": "HTPG2:30"
+  },
+  {
+    "Rule": "Hand Grenades Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "30",
+    "Link": "HTPG2:30"
+  },
+  {
+    "Rule": "Flamethrowers (TL6, Schilt Number 3)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "31",
+    "Link": "HTPG2:31"
+  },
+  {
+    "Rule": "The Flamethrower-SMG (Kuusinen LH/44)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "31",
+    "Link": "HTPG2:31"
+  },
+  {
+    "Rule": "Ammunition Tables (Rifles and Machine Guns, Autocannon and Cannon, Grenade Launchers)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "32",
+    "Link": "HTPG2:32"
+  },
+  {
+    "Rule": "Flamethrowers (TL6, HAG WEX17)",
+    "Category": [
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "32",
+    "Link": "HTPG2:32"
+  },
+  {
+    "Rule": "Flamethrowers Table (Pulp Era)",
+    "Category": [
+      "Reference",
+      "Weapons"
+    ],
+    "Book": "High-Tech: Pulp Guns 2",
+    "Page": "32",
+    "Link": "HTPG2:32"
+  },
+  {
     "Rule": "Curse",
     "Category": [
       "Afflictions"
@@ -211859,6 +212852,3986 @@
     "Link": "SS1:68"
   },
   {
+    "Rule": "Outlander-Class Deep-Space Freighter (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "5",
+    "Link": "SS2:5"
+  },
+  {
+    "Rule": "Pioneer-Class Freighter (TL9^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "5",
+    "Link": "SS2:5"
+  },
+  {
+    "Rule": "Anthem-Class Light Star Freighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "6",
+    "Link": "SS2:6"
+  },
+  {
+    "Rule": "Kiev-Class Farhauler (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "6",
+    "Link": "SS2:6"
+  },
+  {
+    "Rule": "Dark Horse-Class Free Trader (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "7",
+    "Link": "SS2:7"
+  },
+  {
+    "Rule": "Prosperity-Class Heavy Star Freighter (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "8",
+    "Link": "SS2:8"
+  },
+  {
+    "Rule": "Titan-Class Heavy Space-Transport Vehicle (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "8",
+    "Link": "SS2:8"
+  },
+  {
+    "Rule": "Betelgeuse-Class Super Freighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "9",
+    "Link": "SS2:9"
+  },
+  {
+    "Rule": "Ricardo-Class LASH Freight Carrier (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "9",
+    "Link": "SS2:9"
+  },
+  {
+    "Rule": "Regulus-Class Frontier Transport (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "10",
+    "Link": "SS2:10"
+  },
+  {
+    "Rule": "Endymion-Class Translunar Cruise Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "11",
+    "Link": "SS2:11"
+  },
+  {
+    "Rule": "Prospero-Class Interplanetary Liner (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "11",
+    "Link": "SS2:11"
+  },
+  {
+    "Rule": "Empress-Class Star Liner (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "12",
+    "Link": "SS2:12"
+  },
+  {
+    "Rule": "Icarus-Class Sunjammer (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "13",
+    "Link": "SS2:13"
+  },
+  {
+    "Rule": "Xanadu-Class Luxury Liner (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "13",
+    "Link": "SS2:13"
+  },
+  {
+    "Rule": "Kaufman-Class Packet Hauler (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "14",
+    "Link": "SS2:14"
+  },
+  {
+    "Rule": "Vega-Class Executive Transport (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "14",
+    "Link": "SS2:14"
+  },
+  {
+    "Rule": "Maltese Falcon-Class Yacht (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "15",
+    "Link": "SS2:15"
+  },
+  {
+    "Rule": "Taj Mahal-Class Luxury Yacht (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "15",
+    "Link": "SS2:15"
+  },
+  {
+    "Rule": "Ulysses-Class Frontier Yacht (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "16",
+    "Link": "SS2:16"
+  },
+  {
+    "Rule": "Baikonur Launch Vehicle (TL7)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "17",
+    "Link": "SS2:17"
+  },
+  {
+    "Rule": "Zeta Reticuli-Class Galactic Yacht (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "17",
+    "Link": "SS2:17"
+  },
+  {
+    "Rule": "Conestoga-Class Heavy Lift Vehicle (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "18",
+    "Link": "SS2:18"
+  },
+  {
+    "Rule": "Condor Spaceplane (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "19",
+    "Link": "SS2:19"
+  },
+  {
+    "Rule": "Thunderbird Cargo Lighter (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "19",
+    "Link": "SS2:19"
+  },
+  {
+    "Rule": "Alpha Shuttlecraft (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "20",
+    "Link": "SS2:20"
+  },
+  {
+    "Rule": "Hermes-Class Interplanetary Courier (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "20",
+    "Link": "SS2:20"
+  },
+  {
+    "Rule": "Aurora Orbital Transfer Vehicle (OTV) (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "21",
+    "Link": "SS2:21"
+  },
+  {
+    "Rule": "Dart-Class Interstellar Speedster (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "21",
+    "Link": "SS2:21"
+  },
+  {
+    "Rule": "100-Ton Container Barge (TL7)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "22",
+    "Link": "SS2:22"
+  },
+  {
+    "Rule": "Copernicus Cislunar Ferry (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "22",
+    "Link": "SS2:22"
+  },
+  {
+    "Rule": "30-Ton Drop Can (TL7)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "23",
+    "Link": "SS2:23"
+  },
+  {
+    "Rule": "Heavy Cargo Barge (TL7)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "23",
+    "Link": "SS2:23"
+  },
+  {
+    "Rule": "Sling Liner Passenger Barge (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "23",
+    "Link": "SS2:23"
+  },
+  {
+    "Rule": "Spaceport Classes (Class 0 No Facilities to Class V Full Facilities)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "24",
+    "Link": "SS2:24"
+  },
+  {
+    "Rule": "Spacecraft Port of Registry (Flag-of-Convenience, Dubious, and Dual Registry)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "25",
+    "Link": "SS2:25"
+  },
+  {
+    "Rule": "Partial Multimillionaire Levels (0.2 to 0.8 Levels, 5 to 20 Points)",
+    "Category": [
+      "Traits",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "26",
+    "Link": "SS2:26"
+  },
+  {
+    "Rule": "Conditional Ownership (Wealth Limitation)",
+    "Category": [
+      "Traits",
+      "Limitations",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "27",
+    "Link": "SS2:27"
+  },
+  {
+    "Rule": "Signature Assets (+1% per 5% of Starting Wealth, Wealth Enhancement)",
+    "Category": [
+      "Traits",
+      "Enhancements",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "27",
+    "Link": "SS2:27"
+  },
+  {
+    "Rule": "Spacecraft Financing (Bank Financing, Government Subsidies, Cheap and Used Ships)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "27",
+    "Link": "SS2:27"
+  },
+  {
+    "Rule": "Getting a Ship Without Buying It",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "28",
+    "Link": "SS2:28"
+  },
+  {
+    "Rule": "Spacecraft Crew Types (Hired, Partners, Family, Pressed, Robots and Cyborgs)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "NPCs"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "28",
+    "Link": "SS2:28"
+  },
+  {
+    "Rule": "Spacecraft Bank Payments (Monthly Loan Payments)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "29",
+    "Link": "SS2:29"
+  },
+  {
+    "Rule": "Spacecraft Crew Salary Table (Merchant Rank 0-3, TL7-12)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "29",
+    "Link": "SS2:29"
+  },
+  {
+    "Rule": "Crew Benefits and Union Dues (Spacecraft Crews)",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "30",
+    "Link": "SS2:30"
+  },
+  {
+    "Rule": "Spacecraft Fuel and Provisions Costs",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Consumables"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "30",
+    "Link": "SS2:30"
+  },
+  {
+    "Rule": "Spacecraft Maintenance Costs",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "31",
+    "Link": "SS2:31"
+  },
+  {
+    "Rule": "Spaceport Docking and Service Fees (Berthing, Transport Fees, Customs Duties)",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "31",
+    "Link": "SS2:31"
+  },
+  {
+    "Rule": "Spaceship Red Tape and Fudging It (Licenses, Inspections, Bribes)",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "31",
+    "Link": "SS2:31"
+  },
+  {
+    "Rule": "Spacecraft Corporate Taxes",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "32",
+    "Link": "SS2:32"
+  },
+  {
+    "Rule": "Spacecraft Insurance (Hull and Machinery, Cargo, Hazard Rates, Claims)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "32",
+    "Link": "SS2:32"
+  },
+  {
+    "Rule": "Spacecraft Factories and Trade (Producing Trade Goods Aboard Ship)",
+    "Category": [
+      "Space",
+      "Resources",
+      "Crafting"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "33",
+    "Link": "SS2:33"
+  },
+  {
+    "Rule": "Speculative Trade: Finding Goods for Sale (Merchant Roll)",
+    "Category": [
+      "Space",
+      "Resources",
+      "Skills"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "35",
+    "Link": "SS2:35"
+  },
+  {
+    "Rule": "Trade Classifications (Agricultural, Industrial, Rich, Poor, etc.)",
+    "Category": [
+      "Space",
+      "Setting",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "36",
+    "Link": "SS2:36"
+  },
+  {
+    "Rule": "Speculative Cargo Table (Commodity, Price per Ton, Lot Size, Price Modifiers)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "37",
+    "Link": "SS2:37"
+  },
+  {
+    "Rule": "Focused Cargo Searches",
+    "Category": [
+      "Space",
+      "Resources",
+      "Skills"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "38",
+    "Link": "SS2:38"
+  },
+  {
+    "Rule": "Speculative Trade Actual Price Table (Purchase and Selling Price)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "38",
+    "Link": "SS2:38"
+  },
+  {
+    "Rule": "Basic Shipping and Passenger Rates (Deep-Space, Stardrive, and Interface Rate Tables)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "39",
+    "Link": "SS2:39"
+  },
+  {
+    "Rule": "Freight Special Conditions (Hazardous, Perishable, and Other Cargo)",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "39",
+    "Link": "SS2:39"
+  },
+  {
+    "Rule": "Looking for Freight or Passengers (Merchant Roll, Combination Rates)",
+    "Category": [
+      "Space",
+      "Resources",
+      "Skills"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "41",
+    "Link": "SS2:41"
+  },
+  {
+    "Rule": "Slower-Than-Light Interstellar Trade",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "41",
+    "Link": "SS2:41"
+  },
+  {
+    "Rule": "Tramp Freight and Special-Delivery Options Table (Express, Accompanied, Surge, Illegal)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "42",
+    "Link": "SS2:42"
+  },
+  {
+    "Rule": "Passengers Table (Passenger Type, Class of Service, Per Diem, Number)",
+    "Category": [
+      "Reference",
+      "Space",
+      "NPCs"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "43",
+    "Link": "SS2:43"
+  },
+  {
+    "Rule": "Special Passenger Events Table",
+    "Category": [
+      "Reference",
+      "Space",
+      "Encounters"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "44",
+    "Link": "SS2:44"
+  },
+  {
+    "Rule": "Full Charter and Working Passage (Spacecraft)",
+    "Category": [
+      "Space",
+      "Resources"
+    ],
+    "Book": "Spaceships 2: Traders, Liners, and Transports",
+    "Page": "45",
+    "Link": "SS2:45"
+  },
+  {
+    "Rule": "Ragnarok-Class Battleship (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "8",
+    "Link": "SS3:8"
+  },
+  {
+    "Rule": "Admiral-Class Battleship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "9",
+    "Link": "SS3:9"
+  },
+  {
+    "Rule": "Empire-Class Dreadnought (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "10",
+    "Link": "SS3:10"
+  },
+  {
+    "Rule": "Fenris-Class Robot Battleship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "10",
+    "Link": "SS3:10"
+  },
+  {
+    "Rule": "Adversary-Class Super Dreadnought (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "11",
+    "Link": "SS3:11"
+  },
+  {
+    "Rule": "Trinity-Class Heavy Cruiser (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "12",
+    "Link": "SS3:12"
+  },
+  {
+    "Rule": "Victory-Class Space Cruiser (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "12",
+    "Link": "SS3:12"
+  },
+  {
+    "Rule": "Tsunami-Class Strike Cruiser (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "13",
+    "Link": "SS3:13"
+  },
+  {
+    "Rule": "Eclipse-Class Battle Cruiser (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "14",
+    "Link": "SS3:14"
+  },
+  {
+    "Rule": "Sword-Class Heavy Cruiser (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "14",
+    "Link": "SS3:14"
+  },
+  {
+    "Rule": "Intrepid-Class Frontier Cruiser (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "15",
+    "Link": "SS3:15"
+  },
+  {
+    "Rule": "Anson-Class Space Patrol Ship (TL9^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "16",
+    "Link": "SS3:16"
+  },
+  {
+    "Rule": "Deimos-Class Frigate (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "16",
+    "Link": "SS3:16"
+  },
+  {
+    "Rule": "Battle-Class Frigate (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "17",
+    "Link": "SS3:17"
+  },
+  {
+    "Rule": "Cossack-Class Patrol Ship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "17",
+    "Link": "SS3:17"
+  },
+  {
+    "Rule": "Tiger-Class Frigate (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "18",
+    "Link": "SS3:18"
+  },
+  {
+    "Rule": "Vixen-Class Patrol Ship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "18",
+    "Link": "SS3:18"
+  },
+  {
+    "Rule": "Seraphim-Class Frigate (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "19",
+    "Link": "SS3:19"
+  },
+  {
+    "Rule": "Loki-Class Corsair (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "20",
+    "Link": "SS3:20"
+  },
+  {
+    "Rule": "Renegade-Class Corsair (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "20",
+    "Link": "SS3:20"
+  },
+  {
+    "Rule": "Gibraltar-Class Battle Station (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "21",
+    "Link": "SS3:21"
+  },
+  {
+    "Rule": "Sentinel-Class SDP (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "21",
+    "Link": "SS3:21"
+  },
+  {
+    "Rule": "Citadel-Class Orbital Fort (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "22",
+    "Link": "SS3:22"
+  },
+  {
+    "Rule": "Warden-Class Battle Station (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "22",
+    "Link": "SS3:22"
+  },
+  {
+    "Rule": "Azrael-Class World Killer (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "23",
+    "Link": "SS3:23"
+  },
+  {
+    "Rule": "Tactical Space Combat Scale (Hex Size and Turn Length)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "24",
+    "Link": "SS3:24"
+  },
+  {
+    "Rule": "Tactical Space Combat Starting Velocity, Thrust Rating, and Burn Points",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "24",
+    "Link": "SS3:24"
+  },
+  {
+    "Rule": "Stardrives in Tactical Combat",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "25",
+    "Link": "SS3:25"
+  },
+  {
+    "Rule": "Tactical Space Combat Hex Map and Counters (Placement, Stacking, Facing)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "25",
+    "Link": "SS3:25"
+  },
+  {
+    "Rule": "Velocity, Thrust, and Burn Table (Tactical Space Combat)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "25",
+    "Link": "SS3:25"
+  },
+  {
+    "Rule": "Tactical Space Combat Pre-Battle Turns and Sequence of Action",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "26",
+    "Link": "SS3:26"
+  },
+  {
+    "Rule": "Tactical Space Combat Turn Tasks (Command, Engineering, Navigation, Piloting, Gunnery)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat",
+      "Activities"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "27",
+    "Link": "SS3:27"
+  },
+  {
+    "Rule": "Facing Change Table (Tactical Space Combat)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "28",
+    "Link": "SS3:28"
+  },
+  {
+    "Rule": "Tactical Maneuvering (Change Facing, Accelerate, Fractional Thrust, Launch)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "28",
+    "Link": "SS3:28"
+  },
+  {
+    "Rule": "Tactical Space Combat Crew Tasks and Movement",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "28",
+    "Link": "SS3:28"
+  },
+  {
+    "Rule": "Tactical Formations, Rendezvous, Docking, and Recovery",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "29",
+    "Link": "SS3:29"
+  },
+  {
+    "Rule": "Tactical Gun and Missile Salvos (Maneuvering Missile Salvos, Ballistic Impulse)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "29",
+    "Link": "SS3:29"
+  },
+  {
+    "Rule": "Dodge in Tactical Space Combat",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "30",
+    "Link": "SS3:30"
+  },
+  {
+    "Rule": "Tactical Beam Fire and Space Range Modifier Table",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "30",
+    "Link": "SS3:30"
+  },
+  {
+    "Rule": "Tactical Ballistic Attack (Relative Velocity Ballistic Modifier Table, Removing Salvos)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "31",
+    "Link": "SS3:31"
+  },
+  {
+    "Rule": "Nuclear and Antimatter Warheads in Tactical Combat",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "32",
+    "Link": "SS3:32"
+  },
+  {
+    "Rule": "Tactical Ballistic Attack Damage (Collision, Conventional Warheads, Scale Factor Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "32",
+    "Link": "SS3:32"
+  },
+  {
+    "Rule": "Tactical Hull Damage and Hit Location",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "32",
+    "Link": "SS3:32"
+  },
+  {
+    "Rule": "Vector Movement (Tactical Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "32",
+    "Link": "SS3:32"
+  },
+  {
+    "Rule": "Celestial Bodies in Tactical Combat (Typical Gravity and Diameter, G-Thrust Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "33",
+    "Link": "SS3:33"
+  },
+  {
+    "Rule": "Tactical Space Combat Formations",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "33",
+    "Link": "SS3:33"
+  },
+  {
+    "Rule": "Tractor Beams in Tactical Combat",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "33",
+    "Link": "SS3:33"
+  },
+  {
+    "Rule": "Flag Command Tasks (Fleet Commanders in Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat",
+      "Activities"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "34",
+    "Link": "SS3:34"
+  },
+  {
+    "Rule": "Gravity Band Table and Gravity Effects (Tactical Space Combat)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "34",
+    "Link": "SS3:34"
+  },
+  {
+    "Rule": "ECCM and ECM Tasks (Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat",
+      "Electronics"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "35",
+    "Link": "SS3:35"
+  },
+  {
+    "Rule": "Greater Survivability (Optional Space Combat Rule)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "35",
+    "Link": "SS3:35"
+  },
+  {
+    "Rule": "Gun Ballistic Impulse Table (Tactical Space Combat)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "36",
+    "Link": "SS3:36"
+  },
+  {
+    "Rule": "Tactical Missile Tables (TL7-8, TL9-12, Super Missile, Warp Missile)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "36",
+    "Link": "SS3:36"
+  },
+  {
+    "Rule": "Tactical Beam Weapon Tables (Laser, Graser, Particle, Antiparticle, Tractor, Plasma)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 3: Warships and Space Pirates",
+    "Page": "37",
+    "Link": "SS3:37"
+  },
+  {
+    "Rule": "Meteor Aerospace Fighter (TL9^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "5",
+    "Link": "SS4:5"
+  },
+  {
+    "Rule": "Red Arrow Aerospace Fighter (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "5",
+    "Link": "SS4:5"
+  },
+  {
+    "Rule": "Dragon Orbital Gunship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "6",
+    "Link": "SS4:6"
+  },
+  {
+    "Rule": "Shrike Aerospace Fighter-Bomber (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "6",
+    "Link": "SS4:6"
+  },
+  {
+    "Rule": "Overlord-Class Assault Carrier (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "7",
+    "Link": "SS4:7"
+  },
+  {
+    "Rule": "Ranger-Class Assault Corvette (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "8",
+    "Link": "SS4:8"
+  },
+  {
+    "Rule": "Viking-Class Planetary Assault Carrier (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "9",
+    "Link": "SS4:9"
+  },
+  {
+    "Rule": "Warrior-Class Assault Carrier (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "9",
+    "Link": "SS4:9"
+  },
+  {
+    "Rule": "Nova Space Fighter (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "10",
+    "Link": "SS4:10"
+  },
+  {
+    "Rule": "Lancer Deep Space Fighter (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "11",
+    "Link": "SS4:11"
+  },
+  {
+    "Rule": "Panther Heavy Fighter (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "11",
+    "Link": "SS4:11"
+  },
+  {
+    "Rule": "Typhoon Space Fighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "11",
+    "Link": "SS4:11"
+  },
+  {
+    "Rule": "Starhawk Star Fighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "12",
+    "Link": "SS4:12"
+  },
+  {
+    "Rule": "Wyvern Star Fighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "12",
+    "Link": "SS4:12"
+  },
+  {
+    "Rule": "Mirage Star Fighter (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "13",
+    "Link": "SS4:13"
+  },
+  {
+    "Rule": "ASAT Interceptor (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "14",
+    "Link": "SS4:14"
+  },
+  {
+    "Rule": "Assegai Dogfight Drone (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "14",
+    "Link": "SS4:14"
+  },
+  {
+    "Rule": "Hornet Drone Star Fighter (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "15",
+    "Link": "SS4:15"
+  },
+  {
+    "Rule": "Nightgaunt Dogfight Drone (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "15",
+    "Link": "SS4:15"
+  },
+  {
+    "Rule": "Bolide Assault Pod (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "16",
+    "Link": "SS4:16"
+  },
+  {
+    "Rule": "Valkyrie-Class Drop Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "16",
+    "Link": "SS4:16"
+  },
+  {
+    "Rule": "Alexander-Class Drop Ship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "17",
+    "Link": "SS4:17"
+  },
+  {
+    "Rule": "Banshee-Class Drop Ship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "17",
+    "Link": "SS4:17"
+  },
+  {
+    "Rule": "Tungusku-Class Drop Ship (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "18",
+    "Link": "SS4:18"
+  },
+  {
+    "Rule": "Alliance-Class Fleet Carrier (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "19",
+    "Link": "SS4:19"
+  },
+  {
+    "Rule": "Yamamoto-Class Fleet Carrier (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "19",
+    "Link": "SS4:19"
+  },
+  {
+    "Rule": "Thor-Class Fleet Carrier (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "20",
+    "Link": "SS4:20"
+  },
+  {
+    "Rule": "Continent-Class Super Carrier (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "21",
+    "Link": "SS4:21"
+  },
+  {
+    "Rule": "God of War-Class Fleet Carrier (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "21",
+    "Link": "SS4:21"
+  },
+  {
+    "Rule": "Ahab-Class Boarding Cutter (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "22",
+    "Link": "SS4:22"
+  },
+  {
+    "Rule": "Corvus Assault Boat (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "23",
+    "Link": "SS4:23"
+  },
+  {
+    "Rule": "Samson-Class Grappler Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "23",
+    "Link": "SS4:23"
+  },
+  {
+    "Rule": "Beowulf-Class Grappler Ship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "24",
+    "Link": "SS4:24"
+  },
+  {
+    "Rule": "Mithra-Class Light Carrier (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "24",
+    "Link": "SS4:24"
+  },
+  {
+    "Rule": "Inferno-Class Strike Carrier (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "25",
+    "Link": "SS4:25"
+  },
+  {
+    "Rule": "Nebula-Class Light Carrier (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "26",
+    "Link": "SS4:26"
+  },
+  {
+    "Rule": "Tarot-Class Light Carrier (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "26",
+    "Link": "SS4:26"
+  },
+  {
+    "Rule": "Hades Battle Mecha (TL9^)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "27",
+    "Link": "SS4:27"
+  },
+  {
+    "Rule": "Spartan Space-Assault Mecha (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "27",
+    "Link": "SS4:27"
+  },
+  {
+    "Rule": "Ariel Transformable Fighter (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "28",
+    "Link": "SS4:28"
+  },
+  {
+    "Rule": "Black Knight Space Mecha (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "28",
+    "Link": "SS4:28"
+  },
+  {
+    "Rule": "Galaxy Striker Super Mecha (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "29",
+    "Link": "SS4:29"
+  },
+  {
+    "Rule": "Closing Strategy: Reversal (Cinematic Space Piloting)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "30",
+    "Link": "SS4:30"
+  },
+  {
+    "Rule": "Hugging the Enemy (Cinematic Space Piloting)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "30",
+    "Link": "SS4:30"
+  },
+  {
+    "Rule": "Aggressive Maneuvering (Space Piloting Technique)",
+    "Category": [
+      "Techniques",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Ambush Maneuver (Space Piloting Technique)",
+    "Category": [
+      "Techniques",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Escape Maneuver (Space Piloting Technique)",
+    "Category": [
+      "Techniques",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Evasive Maneuvering (Space Piloting Technique)",
+    "Category": [
+      "Techniques",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Landing on a Spacecraft (Cinematic Space Piloting)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Reversal Maneuver (Space Piloting Technique)",
+    "Category": [
+      "Techniques",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "Sacrificial Dodge (Cinematic Space Piloting)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "31",
+    "Link": "SS4:31"
+  },
+  {
+    "Rule": "2D Thinking (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "32",
+    "Link": "SS4:32"
+  },
+  {
+    "Rule": "Accidental Collisions While Dodging (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "32",
+    "Link": "SS4:32"
+  },
+  {
+    "Rule": "Fuel and Ammunition Transfers (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "32",
+    "Link": "SS4:32"
+  },
+  {
+    "Rule": "Large Space Battles (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "32",
+    "Link": "SS4:32"
+  },
+  {
+    "Rule": "Airplane-Style Dogfights (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Cockpit Multitasking (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Exploding Instrumentation (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Exploding Spacecraft and Fireballs (Fireball Damage Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Force Screen Options (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Improvised Spacecraft Weapons (Reaction Drives, Lightsails, Stardrives, Sensors, Missiles)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "33",
+    "Link": "SS4:33"
+  },
+  {
+    "Rule": "Crash Landings in Hangar Bays",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "34",
+    "Link": "SS4:34"
+  },
+  {
+    "Rule": "Fighting in Low Orbit",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "35",
+    "Link": "SS4:35"
+  },
+  {
+    "Rule": "Nebulas, Ion Storms, and Gas Clouds (Space Combat Environment)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat",
+      "Environment"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "35",
+    "Link": "SS4:35"
+  },
+  {
+    "Rule": "Relative Target Size (Cinematic Space Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "35",
+    "Link": "SS4:35"
+  },
+  {
+    "Rule": "Unpredictable Debris Fields (Cover, Risking Collision, Object Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat",
+      "Hazard"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "35",
+    "Link": "SS4:35"
+  },
+  {
+    "Rule": "Area Jammer (TL7) Design Feature and Area Jam Radius Table",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Electronics"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "37",
+    "Link": "SS4:37"
+  },
+  {
+    "Rule": "Robot Leg (TL9) [Hull!]",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "37",
+    "Link": "SS4:37"
+  },
+  {
+    "Rule": "Robot Leg (TL9) Spacecraft System and Robot Leg Table",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Mechanism"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "37",
+    "Link": "SS4:37"
+  },
+  {
+    "Rule": "Building Small Spacecraft (SM +4 Hull Size Table)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "38",
+    "Link": "SS4:38"
+  },
+  {
+    "Rule": "Handheld Major Batteries and Optimized Hangar Bay (TL7) (Small Craft Systems)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "38",
+    "Link": "SS4:38"
+  },
+  {
+    "Rule": "SM +4 Spacecraft System Statistics (Armor, Weapons Batteries, Other Systems, Design Features)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "39",
+    "Link": "SS4:39"
+  },
+  {
+    "Rule": "Customized Missile Warheads (X-Ray Laser Warheads TL10, Devourer Warheads TL11)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "40",
+    "Link": "SS4:40"
+  },
+  {
+    "Rule": "Spacecraft Bombs (Statistics and Bombing)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 4: Fighters, Carriers, and Mecha",
+    "Page": "40",
+    "Link": "SS4:40"
+  },
+  {
+    "Rule": "Icarus-Class Space Probe (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "4",
+    "Link": "SS5:4"
+  },
+  {
+    "Rule": "Comet-Class Deep Space Probe (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "5",
+    "Link": "SS5:5"
+  },
+  {
+    "Rule": "Polaris-Class Multi-Stage Star Probe (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "5",
+    "Link": "SS5:5"
+  },
+  {
+    "Rule": "Nova-Class Rocket Ship (TL7-8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "6",
+    "Link": "SS5:6"
+  },
+  {
+    "Rule": "Chariot-Class Nuclear Booster (TL8)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "7",
+    "Link": "SS5:7"
+  },
+  {
+    "Rule": "Phobos-Class Deep-Space Rocket (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "7",
+    "Link": "SS5:7"
+  },
+  {
+    "Rule": "Prometheus-Class Nuclear Rocket Ship (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "8",
+    "Link": "SS5:8"
+  },
+  {
+    "Rule": "Constellation-Class Exploration Starship (TL9^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "9",
+    "Link": "SS5:9"
+  },
+  {
+    "Rule": "Enceladus-Class Exploration Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "9",
+    "Link": "SS5:9"
+  },
+  {
+    "Rule": "Kilroy-Class Armored Scout Ship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "10",
+    "Link": "SS5:10"
+  },
+  {
+    "Rule": "Odyssey-Class Exploration Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "10",
+    "Link": "SS5:10"
+  },
+  {
+    "Rule": "Dirac-Class Exploration Cruiser (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "11",
+    "Link": "SS5:11"
+  },
+  {
+    "Rule": "Einstein-Class Exploration Ramship (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "11",
+    "Link": "SS5:11"
+  },
+  {
+    "Rule": "Relativistic Travel and Time Dilation",
+    "Category": [
+      "Space",
+      "Calculations"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "11",
+    "Link": "SS5:11"
+  },
+  {
+    "Rule": "Palomar-Class Exploration Cruiser (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "12",
+    "Link": "SS5:12"
+  },
+  {
+    "Rule": "Artemis-Class Lander (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "13",
+    "Link": "SS5:13"
+  },
+  {
+    "Rule": "Lowell-Class Planetary Lander (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "13",
+    "Link": "SS5:13"
+  },
+  {
+    "Rule": "Helldiver-Class Armored Lander (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "14",
+    "Link": "SS5:14"
+  },
+  {
+    "Rule": "Grissom-Class Exploration Shuttle (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "15",
+    "Link": "SS5:15"
+  },
+  {
+    "Rule": "Komarov-Class Winged Lander (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "15",
+    "Link": "SS5:15"
+  },
+  {
+    "Rule": "Darwin-Class Bio-Survey Starship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "16",
+    "Link": "SS5:16"
+  },
+  {
+    "Rule": "Orpheus-Class Interplanetary Survey Ship (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "16",
+    "Link": "SS5:16"
+  },
+  {
+    "Rule": "Columbia-Class Survey Ship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "17",
+    "Link": "SS5:17"
+  },
+  {
+    "Rule": "Serengeti-Class Bio-Survey Ship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "17",
+    "Link": "SS5:17"
+  },
+  {
+    "Rule": "Roswell-Class Covert Survey Ship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "18",
+    "Link": "SS5:18"
+  },
+  {
+    "Rule": "Star Hunter-Class Covert Survey Ship (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "18",
+    "Link": "SS5:18"
+  },
+  {
+    "Rule": "Genesis-Class Colonial Transport (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "19",
+    "Link": "SS5:19"
+  },
+  {
+    "Rule": "Mayflower-Class Colonial Transport (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "19",
+    "Link": "SS5:19"
+  },
+  {
+    "Rule": "Exodus-Class Colonial Transport (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "20",
+    "Link": "SS5:20"
+  },
+  {
+    "Rule": "Endeavor-Class Generation Ship (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "21",
+    "Link": "SS5:21"
+  },
+  {
+    "Rule": "Universe-Class Generation Ship (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "21",
+    "Link": "SS5:21"
+  },
+  {
+    "Rule": "Magellan-Class Worldship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "22",
+    "Link": "SS5:22"
+  },
+  {
+    "Rule": "Growth Tanks (Seedship Artificial Wombs)",
+    "Category": [
+      "Space",
+      "Medical"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "23",
+    "Link": "SS5:23"
+  },
+  {
+    "Rule": "Johnny Appleseed-Class Seedship (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "23",
+    "Link": "SS5:23"
+  },
+  {
+    "Rule": "Charon-Class Sleeper Ship (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "24",
+    "Link": "SS5:24"
+  },
+  {
+    "Rule": "Star Seed-Class Factory Probe (TL11)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "24",
+    "Link": "SS5:24"
+  },
+  {
+    "Rule": "Suspended Animation and Nanostasis",
+    "Category": [
+      "Space",
+      "Medical"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "24",
+    "Link": "SS5:24"
+  },
+  {
+    "Rule": "Alcatraz-Class Colonial Transport (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "25",
+    "Link": "SS5:25"
+  },
+  {
+    "Rule": "Margrave-Class Outpost Station (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "26",
+    "Link": "SS5:26"
+  },
+  {
+    "Rule": "Van Allen-Class Space Lab (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "26",
+    "Link": "SS5:26"
+  },
+  {
+    "Rule": "Labyrinth-Class Jump Station (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "27",
+    "Link": "SS5:27"
+  },
+  {
+    "Rule": "Small Sensor Drones and Probes",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "27",
+    "Link": "SS5:27"
+  },
+  {
+    "Rule": "Remote Survey: System Mapping (Out-System Survey Task)",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "31",
+    "Link": "SS5:31"
+  },
+  {
+    "Rule": "Remote Survey: Basic Planetary Analysis and Interstellar Signal Detection",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "32",
+    "Link": "SS5:32"
+  },
+  {
+    "Rule": "Remote Survey: Scientific Instrument Survey and Direct Planetary Imaging (In-System)",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "32",
+    "Link": "SS5:32"
+  },
+  {
+    "Rule": "Planetary Exploration: Biological Survey",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "34",
+    "Link": "SS5:34"
+  },
+  {
+    "Rule": "Planetary Exploration: Geological Survey",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "34",
+    "Link": "SS5:34"
+  },
+  {
+    "Rule": "Surveys on Non-Garden Worlds",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "34",
+    "Link": "SS5:34"
+  },
+  {
+    "Rule": "First Contact: Linguistic Assessment",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "35",
+    "Link": "SS5:35"
+  },
+  {
+    "Rule": "Planetary Exploration: Ecological Survey",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "35",
+    "Link": "SS5:35"
+  },
+  {
+    "Rule": "First Contact: Sociological Assessment",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "36",
+    "Link": "SS5:36"
+  },
+  {
+    "Rule": "First Contact: Covert Contact",
+    "Category": [
+      "Space",
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "37",
+    "Link": "SS5:37"
+  },
+  {
+    "Rule": "First Contact: Overt Contact",
+    "Category": [
+      "Space",
+      "Skills",
+      "Influence"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "38",
+    "Link": "SS5:38"
+  },
+  {
+    "Rule": "Interstellar Impact Hazards and Ablation Table",
+    "Category": [
+      "Space",
+      "Hazard",
+      "Reference"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "39",
+    "Link": "SS5:39"
+  },
+  {
+    "Rule": "Meteoroids and Space Junk (Cascade Catastrophes)",
+    "Category": [
+      "Space",
+      "Hazard"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "39",
+    "Link": "SS5:39"
+  },
+  {
+    "Rule": "Space Radiation Hazards (Cosmic Rays, Solar Flares, Planetary Radiation Belts)",
+    "Category": [
+      "Space",
+      "Hazard"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "40",
+    "Link": "SS5:40"
+  },
+  {
+    "Rule": "Spacecraft Radiation Protection Table and Mitigating Radiation Effects",
+    "Category": [
+      "Space",
+      "Hazard",
+      "Reference"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "41",
+    "Link": "SS5:41"
+  },
+  {
+    "Rule": "Lost in Space (Pulsar Navigation for Lost Starships)",
+    "Category": [
+      "Space",
+      "Skills"
+    ],
+    "Book": "Spaceships 5: Exploration and Colony Spacecraft",
+    "Page": "42",
+    "Link": "SS5:42"
+  },
+  {
+    "Rule": "Space Construction Times (Building Spacecraft at Shipyards)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "4",
+    "Link": "SS6:4"
+  },
+  {
+    "Rule": "Blueprints and New Spacecraft",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "5",
+    "Link": "SS6:5"
+  },
+  {
+    "Rule": "Inventing New Sizes of Spacecraft Systems",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "5",
+    "Link": "SS6:5"
+  },
+  {
+    "Rule": "Port Size and Ship Construction (Class III to Class V Shipyards)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "5",
+    "Link": "SS6:5"
+  },
+  {
+    "Rule": "Modular Spacecraft Systems and Upgrades (Habitat and Weapon Upgrades)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "6",
+    "Link": "SS6:6"
+  },
+  {
+    "Rule": "Shipbreaker Yards",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "6",
+    "Link": "SS6:6"
+  },
+  {
+    "Rule": "Spacecraft Refitting and Repairs",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "6",
+    "Link": "SS6:6"
+  },
+  {
+    "Rule": "Work Shack (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "7",
+    "Link": "SS6:7"
+  },
+  {
+    "Rule": "Solar Power Satellite (SPS) (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "8",
+    "Link": "SS6:8"
+  },
+  {
+    "Rule": "Space Industrial Park (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "8",
+    "Link": "SS6:8"
+  },
+  {
+    "Rule": "Class III Orbital Spaceport (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "9",
+    "Link": "SS6:9"
+  },
+  {
+    "Rule": "Class IV Orbital Spaceport (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "9",
+    "Link": "SS6:9"
+  },
+  {
+    "Rule": "Space Factory (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "9",
+    "Link": "SS6:9"
+  },
+  {
+    "Rule": "Class V Orbital Spaceport (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "10",
+    "Link": "SS6:10"
+  },
+  {
+    "Rule": "Manchester-Class Industrial Star City (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "10",
+    "Link": "SS6:10"
+  },
+  {
+    "Rule": "Leviathan-Class Super Constructor Ship (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "11",
+    "Link": "SS6:11"
+  },
+  {
+    "Rule": "Dealing with Space Junk",
+    "Category": [
+      "Space",
+      "Hazard"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "12",
+    "Link": "SS6:12"
+  },
+  {
+    "Rule": "Kobold Work Bug (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "12",
+    "Link": "SS6:12"
+  },
+  {
+    "Rule": "Planetoid-Class Orbital Salvage Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "13",
+    "Link": "SS6:13"
+  },
+  {
+    "Rule": "Samaritan-Class Rescue-and-Salvage Ship (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "13",
+    "Link": "SS6:13"
+  },
+  {
+    "Rule": "Panama-Class Orbital Transport Vehicle (TL8)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "14",
+    "Link": "SS6:14"
+  },
+  {
+    "Rule": "Kinshasa-Class Heavy Interstellar Towing Vehicle (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "15",
+    "Link": "SS6:15"
+  },
+  {
+    "Rule": "Quarterhorse-Class Deep Space Tug (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "15",
+    "Link": "SS6:15"
+  },
+  {
+    "Rule": "Nomad-Class Catapult Ship (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "16",
+    "Link": "SS6:16"
+  },
+  {
+    "Rule": "Termagant-Class Advanced Orbital Tug (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "16",
+    "Link": "SS6:16"
+  },
+  {
+    "Rule": "Mosquito-Class Volatile Miner (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "17",
+    "Link": "SS6:17"
+  },
+  {
+    "Rule": "Vredefort-Class Asteroid Mine Station (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "17",
+    "Link": "SS6:17"
+  },
+  {
+    "Rule": "Klondike-Class Mining Starship (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "18",
+    "Link": "SS6:18"
+  },
+  {
+    "Rule": "Wildcat-Class Asteroid Prospector (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "18",
+    "Link": "SS6:18"
+  },
+  {
+    "Rule": "Pluto-Class Ice Ship (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "19",
+    "Link": "SS6:19"
+  },
+  {
+    "Rule": "Rock Snake Mobile Industrial Colony (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "19",
+    "Link": "SS6:19"
+  },
+  {
+    "Rule": "Nugget-Class Interstellar Prospector (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "20",
+    "Link": "SS6:20"
+  },
+  {
+    "Rule": "Tempest-Class Gas-Mining Cruiser (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "21",
+    "Link": "SS6:21"
+  },
+  {
+    "Rule": "Storm Bird-Class Helium-3 Shuttle (TL9)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "22",
+    "Link": "SS6:22"
+  },
+  {
+    "Rule": "Titanic-Class Gas-Mining Platform (TL10^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "22",
+    "Link": "SS6:22"
+  },
+  {
+    "Rule": "Aquarius-Class Interstellar Supertanker (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "23",
+    "Link": "SS6:23"
+  },
+  {
+    "Rule": "Jupiter-Class Deep Space Tanker (TL10)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 6: Mining and Industrial Spacecraft",
+    "Page": "23",
+    "Link": "SS6:23"
+  },
+  {
+    "Rule": "Smaller Systems (Cramming Spacecraft Systems from a Smaller SM)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "4",
+    "Link": "SS7:4"
+  },
+  {
+    "Rule": "Etherwood Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "5",
+    "Link": "SS7:5"
+  },
+  {
+    "Rule": "Larger Systems (Spacecraft Systems from a Larger SM)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "5",
+    "Link": "SS7:5"
+  },
+  {
+    "Rule": "Wooden Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "5",
+    "Link": "SS7:5"
+  },
+  {
+    "Rule": "Adamant Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "6",
+    "Link": "SS7:6"
+  },
+  {
+    "Rule": "Iron Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "6",
+    "Link": "SS7:6"
+  },
+  {
+    "Rule": "Orichalcum Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "6",
+    "Link": "SS7:6"
+  },
+  {
+    "Rule": "Skystone Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "6",
+    "Link": "SS7:6"
+  },
+  {
+    "Rule": "Digestive System (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "7",
+    "Link": "SS7:7"
+  },
+  {
+    "Rule": "Ether Propulsion (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "7",
+    "Link": "SS7:7"
+  },
+  {
+    "Rule": "Structural Field Armor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "7",
+    "Link": "SS7:7"
+  },
+  {
+    "Rule": "Exophase Field (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "8",
+    "Link": "SS7:8"
+  },
+  {
+    "Rule": "Extradimensional Interface (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "8",
+    "Link": "SS7:8"
+  },
+  {
+    "Rule": "Factory (Divergent Tech Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "9",
+    "Link": "SS7:9"
+  },
+  {
+    "Rule": "Gasbag (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "9",
+    "Link": "SS7:9"
+  },
+  {
+    "Rule": "Habitat Options (Magical Life Support and Other Habitat Modifications)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "9",
+    "Link": "SS7:9"
+  },
+  {
+    "Rule": "Helicopter Rotor (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "10",
+    "Link": "SS7:10"
+  },
+  {
+    "Rule": "Holoprojector (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Electronics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "10",
+    "Link": "SS7:10"
+  },
+  {
+    "Rule": "Jet Engine (Divergent Tech Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "10",
+    "Link": "SS7:10"
+  },
+  {
+    "Rule": "Lightspeed Drive (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "11",
+    "Link": "SS7:11"
+  },
+  {
+    "Rule": "Magnetic Planetary Drive (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "11",
+    "Link": "SS7:11"
+  },
+  {
+    "Rule": "Maneuver Enhancement (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "11",
+    "Link": "SS7:11"
+  },
+  {
+    "Rule": "Maw (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "12",
+    "Link": "SS7:12"
+  },
+  {
+    "Rule": "Maws and Other Spacecraft Melee Attacks",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "12",
+    "Link": "SS7:12"
+  },
+  {
+    "Rule": "Ornithopter Wings (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "12",
+    "Link": "SS7:12"
+  },
+  {
+    "Rule": "Parachronic Flux and Time-Flux Drive (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "12",
+    "Link": "SS7:12"
+  },
+  {
+    "Rule": "Ether Furnace Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "13",
+    "Link": "SS7:13"
+  },
+  {
+    "Rule": "Magical Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "13",
+    "Link": "SS7:13"
+  },
+  {
+    "Rule": "Orgone Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "14",
+    "Link": "SS7:14"
+  },
+  {
+    "Rule": "Perpetual Motion Machine Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "14",
+    "Link": "SS7:14"
+  },
+  {
+    "Rule": "Power Siphoning (Mages or Psis Drawing FP from Ship Power Plants)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Magic",
+      "Psionics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "14",
+    "Link": "SS7:14"
+  },
+  {
+    "Rule": "Psychotronic Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Psionics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "15",
+    "Link": "SS7:15"
+  },
+  {
+    "Rule": "Solar Boiler Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "15",
+    "Link": "SS7:15"
+  },
+  {
+    "Rule": "Laser Rocket Reaction Engine (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "16",
+    "Link": "SS7:16"
+  },
+  {
+    "Rule": "Plasma Reaction Engine (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "16",
+    "Link": "SS7:16"
+  },
+  {
+    "Rule": "Solar Thermal Reaction Engine (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "16",
+    "Link": "SS7:16"
+  },
+  {
+    "Rule": "Vacuum Energy Power Plant (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "16",
+    "Link": "SS7:16"
+  },
+  {
+    "Rule": "Radioisotope Sails (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "17",
+    "Link": "SS7:17"
+  },
+  {
+    "Rule": "Tachyon Sails (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "17",
+    "Link": "SS7:17"
+  },
+  {
+    "Rule": "Sapient Brain (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Electronics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "18",
+    "Link": "SS7:18"
+  },
+  {
+    "Rule": "Small Upper Stage (TL7) (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "18",
+    "Link": "SS7:18"
+  },
+  {
+    "Rule": "Solar Mirror (Spacecraft System)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "18",
+    "Link": "SS7:18"
+  },
+  {
+    "Rule": "Tail (Spacecraft System) and Tail Table",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "18",
+    "Link": "SS7:18"
+  },
+  {
+    "Rule": "Biomorphics (Spacecraft Design Feature) and Biomorphics Table",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "19",
+    "Link": "SS7:19"
+  },
+  {
+    "Rule": "Divergent Spacecraft Weaponry (Beam Types, Guns, Catapults, Launcher Types)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "19",
+    "Link": "SS7:19"
+  },
+  {
+    "Rule": "Energy-Phasing Surface (TL12^) Design Feature and Table",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Essential Fuel (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Grabber (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Hidden Weapons Batteries (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Lacks Automation (Spacecraft Design Feature, Workspace Table)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Magic-Powered Spacecraft (Design Feature, Magic Cost Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Magic"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Magnetic Tractor Beams (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "20",
+    "Link": "SS7:20"
+  },
+  {
+    "Rule": "Methane and Ammonia Reaction Mass (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Nautical Lines (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Open-Frame Armor (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Armor"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Phased Arrays (Spacecraft Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Electronics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Psi Shielding (TL^) (Spacecraft Design Feature, Psi Shielding Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Psionics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Psi-Powered Spacecraft (TL^) (Design Feature)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Psionics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "21",
+    "Link": "SS7:21"
+  },
+  {
+    "Rule": "Accelerator Tube Limits and Minimum Hull SM for Weapons Table",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Drive Field (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Etheric Cosmos and Ether Drives",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Setting"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Regeneration and Self-Healing (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Spin Tethers (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Top Deck (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "22",
+    "Link": "SS7:22"
+  },
+  {
+    "Rule": "Boost Drives (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Exotic Force Screen Variants (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Hazardous Drives and Power Plants (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Hazard"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Maturing Living Ship (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Sealed Vessels at Low Tech Levels",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Slower Industrial Systems (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "23",
+    "Link": "SS7:23"
+  },
+  {
+    "Rule": "Hyperdynamic Field (TL^) (Spacecraft Design Switch, Hyperdynamic Field Table)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "24",
+    "Link": "SS7:24"
+  },
+  {
+    "Rule": "No Computer and Pre-Radio (Spacecraft Design Switches)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "24",
+    "Link": "SS7:24"
+  },
+  {
+    "Rule": "Zombie Spaceships (Spacecraft Design Switch)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Undead"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "24",
+    "Link": "SS7:24"
+  },
+  {
+    "Rule": "Divergent Spacecraft Statistics Block (HT, Hnd/SR, Air Performance, Boost Drive)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "25",
+    "Link": "SS7:25"
+  },
+  {
+    "Rule": "Nonhuman Accommodations and Crew Stations (Spacecraft)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "25",
+    "Link": "SS7:25"
+  },
+  {
+    "Rule": "Zombie Vehicle Spell",
+    "Category": [
+      "Spells",
+      "Magic",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "25",
+    "Link": "SS7:25"
+  },
+  {
+    "Rule": "Fantastic Cosmology (Crystal Spheres, Edge of the World, Hyperdynamic, Air-Filled Cosmos)",
+    "Category": [
+      "Space",
+      "Setting"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "26",
+    "Link": "SS7:26"
+  },
+  {
+    "Rule": "Boost-Drive Basic Combat (Scale Table for Boost Drives)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "27",
+    "Link": "SS7:27"
+  },
+  {
+    "Rule": "Boost-Drive Tactical Combat (Movement Points Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "27",
+    "Link": "SS7:27"
+  },
+  {
+    "Rule": "Boost-Drive Travel (Getting into Space, Travel Time Formula)",
+    "Category": [
+      "Space",
+      "Vehicles"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "27",
+    "Link": "SS7:27"
+  },
+  {
+    "Rule": "Heliographs (Signaling Between Ships)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Electronics"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "28",
+    "Link": "SS7:28"
+  },
+  {
+    "Rule": "Pseudo-Atmospheric Movement (Travel, Basic Combat, Tactical Combat)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "28",
+    "Link": "SS7:28"
+  },
+  {
+    "Rule": "Divergent Tech Consumables (Fuel, Supplies, Warheads)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Consumables"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "29",
+    "Link": "SS7:29"
+  },
+  {
+    "Rule": "EM Disruptors and Mind Disruptors (New Spacecraft Beam Weapons Table)",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "30",
+    "Link": "SS7:30"
+  },
+  {
+    "Rule": "Proximity and Timed Fuses with TL3-6 Guns, Rockets, and Catapults",
+    "Category": [
+      "Space",
+      "Vehicles",
+      "Weapons"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "30",
+    "Link": "SS7:30"
+  },
+  {
+    "Rule": "Slow Rate of Fire Table (TL3-5 Guns, Rockets, and Catapults)",
+    "Category": [
+      "Reference",
+      "Space",
+      "Vehicles",
+      "Combat"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "30",
+    "Link": "SS7:30"
+  },
+  {
+    "Rule": "Star Galleon (TL4^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "31",
+    "Link": "SS7:31"
+  },
+  {
+    "Rule": "Soul Slaver (TL3^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "32",
+    "Link": "SS7:32"
+  },
+  {
+    "Rule": "Ether Ironclad (TL5+2^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "33",
+    "Link": "SS7:33"
+  },
+  {
+    "Rule": "Ether Steamship (TL5+2^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "33",
+    "Link": "SS7:33"
+  },
+  {
+    "Rule": "Psi-Jammer (TL11^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "34",
+    "Link": "SS7:34"
+  },
+  {
+    "Rule": "God Ship (TL3+4^)",
+    "Category": [
+      "Creatures",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "35",
+    "Link": "SS7:35"
+  },
+  {
+    "Rule": "Operator-Class Reality Police Cruiser (TL12^)",
+    "Category": [
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "35",
+    "Link": "SS7:35"
+  },
+  {
+    "Rule": "Space Amoeba",
+    "Category": [
+      "Creatures",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "36",
+    "Link": "SS7:36"
+  },
+  {
+    "Rule": "Space Whale",
+    "Category": [
+      "Creatures",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "36",
+    "Link": "SS7:36"
+  },
+  {
+    "Rule": "Tree Ship (TL10^)",
+    "Category": [
+      "Creatures",
+      "Vehicles",
+      "Space"
+    ],
+    "Book": "Spaceships 7: Divergent and Paranormal Tech",
+    "Page": "37",
+    "Link": "SS7:37"
+  },
+  {
     "Rule": "Transhuman Space Glossary (Spacecraft Terms)",
     "Category": [
       "Vehicles",
@@ -245557,6 +250530,16 @@
     "Link": "UA5"
   },
   {
+    "Rule": "Geological Ages Table (Eons, Eras, and Periods, Millions of Years Ago)",
+    "Category": [
+      "Reference",
+      "Environment"
+    ],
+    "Book": "Underground Adventures",
+    "Page": "7",
+    "Link": "UA7"
+  },
+  {
     "Rule": "Physics of Earth's Interior",
     "Category": [
       "Reference",
@@ -245575,6 +250558,16 @@
     "Book": "Underground Adventures",
     "Page": "9",
     "Link": "UA9"
+  },
+  {
+    "Rule": "Fright Checks (Underground Hazards)",
+    "Category": [
+      "Traits",
+      "Combat"
+    ],
+    "Book": "Underground Adventures",
+    "Page": "10",
+    "Link": "UA10"
   },
   {
     "Rule": "Hearing Underground",
@@ -245830,16 +250823,6 @@
     "Rule": "Cave-In Effects",
     "Category": [
       "Hazard",
-      "Combat"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "14",
-    "Link": "UA14"
-  },
-  {
-    "Rule": "Fright Checks (Underground Hazards)",
-    "Category": [
-      "Traits",
       "Combat"
     ],
     "Book": "Underground Adventures",
@@ -246647,16 +251630,6 @@
     "Link": "UA23"
   },
   {
-    "Rule": "Rope Fault-Checking",
-    "Category": [
-      "Gear",
-      "Skills"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "23",
-    "Link": "UA23"
-  },
-  {
     "Rule": "Sealed Oil Lamp (TL2, Miner's Head Lamp, Darkness -4, Burns 8 hrs., $10, 1 lb.)",
     "Category": [
       "Gear"
@@ -246731,27 +251704,9 @@
     "Link": "UA24"
   },
   {
-    "Rule": "Earthquake Detector (Didong Yi)",
-    "Category": [
-      "Gear"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "24",
-    "Link": "UA24"
-  },
-  {
     "Rule": "Earthquake Detector, Didong Yi (TL2, Shows Quake Direction, $5,000, 240 lbs.)",
     "Category": [
       "Mechanism",
-      "Gear"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "24",
-    "Link": "UA24"
-  },
-  {
-    "Rule": "Geophone",
-    "Category": [
       "Gear"
     ],
     "Book": "Underground Adventures",
@@ -246783,15 +251738,6 @@
     "Category": [
       "Gear",
       "Armor"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "24",
-    "Link": "UA24"
-  },
-  {
-    "Rule": "Local Positioning System (LPS)",
-    "Category": [
-      "Gear"
     ],
     "Book": "Underground Adventures",
     "Page": "24",
@@ -246847,6 +251793,15 @@
     "Link": "UA24"
   },
   {
+    "Rule": "Seismic Source",
+    "Category": [
+      "Gear"
+    ],
+    "Book": "Underground Adventures",
+    "Page": "24",
+    "Link": "UA24"
+  },
+  {
     "Rule": "Seismic Source, Thumper (TL8, Battery-Powered Vibrator, $10,500, 220 lbs., Battery $35)",
     "Category": [
       "Mechanism",
@@ -246861,15 +251816,6 @@
     "Category": [
       "Gear",
       "Skills"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "24",
-    "Link": "UA24"
-  },
-  {
-    "Rule": "Seismograph",
-    "Category": [
-      "Gear"
     ],
     "Book": "Underground Adventures",
     "Page": "24",
@@ -246897,15 +251843,6 @@
   },
   {
     "Rule": "Surveyor's Kit (TL2, Keeps Tunnels Level and Straight, $245, 40 lbs.)",
-    "Category": [
-      "Gear"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "24",
-    "Link": "UA24"
-  },
-  {
-    "Rule": "Surveyor's Kit (Underground Navigation Bonus)",
     "Category": [
       "Gear"
     ],
@@ -247088,27 +252025,9 @@
     "Link": "UA25"
   },
   {
-    "Rule": "Remote Substance Detector",
-    "Category": [
-      "Gear"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "25",
-    "Link": "UA25"
-  },
-  {
     "Rule": "Remote Substance Detector (TL8, Fraudulent Dowsing Device, Fortune-Telling, $6,000, 6 lbs.)",
     "Category": [
       "Electronics",
-      "Gear"
-    ],
-    "Book": "Underground Adventures",
-    "Page": "25",
-    "Link": "UA25"
-  },
-  {
-    "Rule": "Seismic Source",
-    "Category": [
       "Gear"
     ],
     "Book": "Underground Adventures",
